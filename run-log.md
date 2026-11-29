@@ -22,6 +22,12 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 - Images: featured + 5 body, all owner photos from the Media Library; no Unsplash, no credits. No field notes available. Credit check: no rule file or validate.py requires a credit and no posts/market-*.json carried one, so nothing to strip.
 - OWNER NOTE: travel.state.gov still shows Kenya at Level 2 (issued 28 Jul 2026) but US news on 21 Oct 2026 reported a raise to Level 3; the post tells readers to check the live level. Worth correcting the 25 and 26 Nov US posts if Level 3 is confirmed.
 - Could not open: none (WebFetch via helper agent).
+## 2026-11-29 14:45 | Market agent dach-nl-be
+- What a Private Kenya Safari Really Costs in Euros, From Four Days to Ten: https://divulgeadventures.com/private-kenya-safari-cost/ (queue row 4, focus keyword "private kenya safari cost"; row 3 "kenya and tanzania safari combination" set to skip, same intent as /kenya-and-tanzania-safari/)
+- Status publish, scheduled 2026-11-29 18:00 Nairobi (15:00-17:00 taken by other market posts); review score 9
+- Images: 6 owner photos (featured + 5 body), 0 Unsplash; no photo credits anywhere. Credit check: no posts/market-*.json has a credit and none of MARKET_AGENT.md, TEMPLATE.md, CONTENT_MAP.md, POST_FORMAT.md or validate.py requires one. OWNER NOTE: 63 older non-market posts/*.json files still contain "Photo: Divulge Adventures" or "Photo by" captions; left unchanged (outside this run's scope)
+- Verified: ECB EUR/USD 1.0957 (27 Nov 2026), KWS non-resident fees (Amboseli/Nakuru US$90, Nairobi/Tsavo US$80, Hell's Gate US$50); Mara US$100/200 and eTA US$30 + US$44 insurance from the 24-26 Nov checks; Kenyan health insurance rule (Gazette Notice 11492, 30 Jul 2026)
+- Could not open: etakenya.go.ke/faqs (fetch blocked), ECB CHF page (not fetched); Mara Triangle fee table is an image, so Mara figures rely on the 24 Nov check
 
 ## 2026-11-26 12:48 | New post 2
 - "Queen Elizabeth vs Murchison Falls, or Both? How to Choose Your Uganda Savannah Park" – https://divulgeadventures.com/queen-elizabeth-vs-murchison-falls/

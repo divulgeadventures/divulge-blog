@@ -1014,3 +1014,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-11-29 | https://divulgeadventures.com/wp-content/uploads/2025/12/Divulge-Adventures-Copy1-58.jpg | masai-mara-package-from-mumbai
 2026-11-29 | https://divulgeadventures.com/wp-content/uploads/2026/10/leopard-on-a-tree-branch-in-the-masai-mara.jpg | masai-mara-package-from-mumbai
 2026-11-29 | https://divulgeadventures.com/wp-content/uploads/2026/11/masai-mara-elephant.jpeg | masai-mara-package-from-mumbai
+2026-11-29 | https://divulgeadventures.com/wp-content/uploads/2026/02/WhatsApp-Image-2025-10-09-at-20.55.13.jpeg | private-kenya-safari-cost
+2026-11-29 | https://divulgeadventures.com/wp-content/uploads/2026/10/IMG_6321_5_11zon.jpg | private-kenya-safari-cost
+2026-11-29 | https://divulgeadventures.com/wp-content/uploads/2025/11/divulge-adventures-at-Amboseli-National-Park-Kimana-Gate.jpeg | private-kenya-safari-cost
+2026-11-29 | https://divulgeadventures.com/wp-content/uploads/2025/11/divulge-adventures-safari-at-solio-game-reserve.jpeg | private-kenya-safari-cost
+2026-11-29 | https://divulgeadventures.com/wp-content/uploads/2025/11/masai-mara-entrance-fee-divulge-adventures.jpeg | private-kenya-safari-cost
+2026-11-29 | https://divulgeadventures.com/wp-content/uploads/2026/08/the-cliff-nakuru-divulge-adventures.jpeg | private-kenya-safari-cost

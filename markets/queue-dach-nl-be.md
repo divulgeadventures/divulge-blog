@@ -10,8 +10,8 @@ Will be re-ranked with Semrush volumes in early Dec 2026.
 |---|---|---|---|---|---|
 | 1 | kenya safari from germany | From-country guide | GSC: Germany 241 impr at pos 10.9 (near page 1); Bing: kenia safari 716 | /kenya-eta/: Frankfurt/Munich routes, EUR budgets, German travel advice | done 2026-11-25 https://divulgeadventures.com/kenya-safari-from-germany/ |
 | 2 | kenya safari from netherlands | From-country guide | GSC: NL 477 impr, pos 18.6 | Germany guide: KLM Amsterdam route, EUR, Dutch travel advice | done 2026-11-26 https://divulgeadventures.com/kenya-safari-from-the-netherlands/ |
-| 3 | kenya and tanzania safari combination | Combo itinerary | Europeans favour multi-country | /kenya-and-tanzania-safari/: European holiday lengths and routing | todo |
-| 4 | private safari kenya prices in euros | Cost guide (EUR) | Cost intent; EUR | /kenya-safari-cost/: EUR figures, private vs small group | todo |
+| 3 | kenya and tanzania safari combination | Combo itinerary | Europeans favour multi-country | /kenya-and-tanzania-safari/: European holiday lengths and routing | skip (overlaps /kenya-and-tanzania-safari/) |
+| 4 | private safari kenya prices in euros | Cost guide (EUR) | Cost intent; EUR | /kenya-safari-cost/: EUR figures, private vs small group | done 2026-11-29 https://divulgeadventures.com/private-kenya-safari-cost/ |
 | 5 | kenya safari from switzerland | From-country guide | GSC: Switzerland 117 impr, pos 17.9 | Germany guide: Zurich/Geneva routes, CHF | todo |
 | 6 | sustainable safari kenya | Ethics guide | Strong European interest | /masai-mara-sustainable-tourism/: conservancies, community, carbon, across Kenya | todo |
 | 7 | kenya safari from belgium | From-country guide | GSC: Belgium 88 impr, pos 9.7 | NL guide: Brussels routing | todo |
