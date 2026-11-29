@@ -4,6 +4,12 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-11-29 15:55 | Market agent asia-gulf
+- "Vegetarian Food on Kenya Safari, From the Lodge Buffet to a Jain Packed Lunch" https://divulgeadventures.com/vegetarian-food-on-kenya-safari/ (queue row 3, focus keyword "vegetarian food on kenya safari", Safari Planning Tips; TOPIC_BANK KE-365 marked done). Status publish, scheduled 2026-11-29 21:00 +03:00 (15:00-20:00 taken); review score 9.
+- Second asia-gulf run today (row 2 /masai-mara-package-from-mumbai/ was posted at 14:55), so this run took row 3. Facts checked Nov 2026: Kenya Airways special meals (VJML, HVML, AVML, VLML, VGML; request 24 h ahead), CDC food and water precautions, Kenya Plant Protection (Importation) Rules LN 108/2009 (declare plant products; permit + phytosanitary certificate), Nairobi sunset ~6:30 pm (Time and Date); INR at BoE 92.915 (23 Nov). Prices from the Sopa circuit (USD 2,595) and Ol Pejeta-Meru-Samburu (USD 2,915) trips.
+- Images: 4 owner photos (featured + 3 body: Ol Pejeta Safari Cottages, Solio, Kenya safari scene), 2 Unsplash (vegetarian thali, chapati); none used in the last 14 days or today. No photo credits anywhere; credit check found no credit requirement in MARKET_AGENT.md, TEMPLATE.md, CONTENT_MAP.md, POST_FORMAT.md or validate.py and no credit captions in posts/market-*.json, so nothing to strip. No field notes available. Added 11 food words to spelling-allowlist.txt.
+- Could not open: none (Time and Date served a Dec 2025 snapshot, so the sunset figure is given as approximate). Optional reviews line under the orange CTA left out (validate.py flags its bold markup).
+
 ## 2026-11-29 15:20 | Market agent dach-nl-be
 - "Booking a Safari in Kenya From Zurich or Geneva? Start With the Connection" https://divulgeadventures.com/kenya-safari-from-switzerland/ (queue row 5, focus keyword "kenya safari from switzerland", Safari Planning Tips). Status publish, scheduled 2026-11-29 20:00 +03:00 (15:00-19:00 taken); review score 9.
 - Second dach-nl-be post today: another session had already pushed row 4 (/private-kenya-safari-cost/, 18:00) while this scheduled run was writing, so this run took row 5. No nonstop Zurich/Geneva to Nairobi or Mombasa (route listing updated 29 Nov 2026); CHF prices from 4 Divulge trips at the ECB 27 Nov 2026 cross rate (about CHF 0.84 per US$); eTA from US$30 (etakenya.go.ke) plus US$44 health cover (flagged as under court challenge).
