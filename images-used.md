@@ -1009,8 +1009,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-11-29 | https://divulgeadventures.com/wp-content/uploads/2025/12/6000-x-4000divulge_adventures-25-scaled.jpg | kenya-safari-packages-from-usa
 2026-11-29 | https://divulgeadventures.com/wp-content/uploads/2025/11/DSC_1727edited-scaled.jpg | kenya-safari-packages-from-usa
 2026-11-29 | https://divulgeadventures.com/wp-content/uploads/2025/11/divulge_adventures_safari-31-8-scaled.jpg | kenya-safari-packages-from-usa
-2026-11-29 | https://divulgeadventures.com/wp-content/uploads/2025/12/6000-x-4000divulge_adventures-25-scaled.jpg | masai-mara-package-from-mumbai
+2026-11-29 | https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_safari-8.jpg | masai-mara-package-from-mumbai
 2026-11-29 | https://divulgeadventures.com/wp-content/uploads/2026/11/divulge_adventures_masai_mara_safari-126.jpg | masai-mara-package-from-mumbai
-2026-11-29 | https://divulgeadventures.com/wp-content/uploads/2025/11/divulge_adventures_safari-31-8-scaled.jpg | masai-mara-package-from-mumbai
+2026-11-29 | https://divulgeadventures.com/wp-content/uploads/2025/12/Divulge-Adventures-Copy1-58.jpg | masai-mara-package-from-mumbai
 2026-11-29 | https://divulgeadventures.com/wp-content/uploads/2026/10/leopard-on-a-tree-branch-in-the-masai-mara.jpg | masai-mara-package-from-mumbai
 2026-11-29 | https://divulgeadventures.com/wp-content/uploads/2026/11/masai-mara-elephant.jpeg | masai-mara-package-from-mumbai
