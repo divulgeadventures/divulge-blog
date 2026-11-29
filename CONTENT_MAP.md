@@ -359,3 +359,4 @@ The original 8 clusters were moved into TOPIC_BANK.csv on 2026-10-08 (their unwr
 - https://divulgeadventures.com/queen-elizabeth-vs-murchison-falls/ (queen elizabeth vs murchison falls)
 - https://divulgeadventures.com/kenya-beach-and-safari-holiday/ (kenya beach and safari holiday)
 - https://divulgeadventures.com/kenya-safari-packages-from-usa/ (kenya safari packages from usa)
+- https://divulgeadventures.com/masai-mara-package-from-mumbai/ (masai mara package from mumbai)

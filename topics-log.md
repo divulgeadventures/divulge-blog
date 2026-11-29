@@ -186,3 +186,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-11-26 | Uganda UG-031 | Destination Tips | queen elizabeth vs murchison falls | queen-elizabeth-vs-murchison-falls
 2026-11-29 | MARKET uk-ie-au-nz | Safari Themes | kenya beach and safari holiday | kenya-beach-and-safari-holiday
 2026-11-29 | MARKET us-canada | Safari Planning Tips | kenya safari packages from usa | kenya-safari-packages-from-usa
+2026-11-29 | MARKET asia-gulf | Safari Planning Tips | masai mara package from mumbai | masai-mara-package-from-mumbai
