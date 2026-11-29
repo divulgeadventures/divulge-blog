@@ -10,7 +10,7 @@ Will be re-ranked with Semrush volumes in early Dec 2026.
 |---|---|---|---|---|---|
 | 1 | kenya safari cost from usa | Cost guide (USD) | GSC: US 5,958 impr at pos 30; cost = top buying intent | /kenya-safari-cost/ (generic): add US flights, USD totals, what Americans pay for | | done 2026-11-25 https://divulgeadventures.com/kenya-safari-cost-from-usa/ |
 | 2 | kenya safari from usa | From-country guide | Bing: kenya safari US 327 impr | /kenya-eta/: cover flights, routing, jet lag, trip length for US vacation days | done 2026-11-26 https://divulgeadventures.com/kenya-safari-from-usa/ |
-| 3 | kenya safari packages from usa | Packages comparison | Money keyword; links trip pages | /kenya-safari-cost/: compare 5/7/10-day Divulge itineraries for US travellers | todo |
+| 3 | kenya safari packages from usa | Packages comparison | Money keyword; links trip pages | /kenya-safari-cost/: compare 5/7/10-day Divulge itineraries for US travellers | done 2026-11-29 https://divulgeadventures.com/kenya-safari-packages-from-usa/ |
 | 4 | kenya and tanzania safari 10 days | Itinerary | High-intent combo search | /kenya-and-tanzania-safari/: a specific 10-day day-by-day plan | todo |
 | 5 | luxury masai mara safari | Luxury guide | US travellers skew luxury | /best-masai-mara-camps-by-budget/: focus on the luxury experience end to end | todo |
 | 6 | is kenya safe for american tourists | Safety FAQ | Common US question; State Dept advisory | /is-kenya-safe-for-safari/: US advisory levels, insurance, US embassy | todo |

@@ -10,6 +10,12 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 - Facts checked Nov 2026: KWS marine park fee USD 25/15, FCDO regional risks (Lamu fly-in only; Tana-Galana coastal strip), Madaraka Express fares KES 1,000/3,000 (Kenya Railways), Divulge trip prices from site-data.
 - Images: featured + 2 body owner photos (south coast, Tsavo red elephants, Lamu dhow), 3 body Unsplash (Diani x2, lion); no credits. No field notes available.
 - Could not open: none (runs of 27-28 Nov did not post for this group).
+## 2026-11-29 14:55 | Market agent us-canada
+- "Kenya Safari Packages for Travelers Flying From the USA, Sorted by Days Off and Dollars" – https://divulgeadventures.com/kenya-safari-packages-from-usa/
+- Queue row 3; status publish, scheduled 2026-11-29 16:00 Nairobi (15:00 taken by uk-ie-au-nz); review score 9. Compares six Divulge Kenya trips (US$880-4,435) with vacation days used.
+- Images: featured + 5 body, all owner photos from the Media Library; no Unsplash, no credits. No field notes available. Credit check: no rule file or validate.py requires a credit and no posts/market-*.json carried one, so nothing to strip.
+- OWNER NOTE: travel.state.gov still shows Kenya at Level 2 (issued 28 Jul 2026) but US news on 21 Oct 2026 reported a raise to Level 3; the post tells readers to check the live level. Worth correcting the 25 and 26 Nov US posts if Level 3 is confirmed.
+- Could not open: none (WebFetch via helper agent).
 
 ## 2026-11-26 12:48 | New post 2
 - "Queen Elizabeth vs Murchison Falls, or Both? How to Choose Your Uganda Savannah Park" – https://divulgeadventures.com/queen-elizabeth-vs-murchison-falls/

@@ -1003,3 +1003,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-11-29 | https://divulgeadventures.com/wp-content/uploads/2026/02/Tsavo-West-National-Park-8.jpg | kenya-beach-and-safari-holiday
 2026-11-29 | https://divulgeadventures.com/wp-content/uploads/2026/11/traditional-dhow-sailing-off-lamu-island-kenya.jpg | kenya-beach-and-safari-holiday
 2026-11-29 | https://images.unsplash.com/photo-1602579350028-3b6e757e379c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8M3x8RGlhbmklMjBiZWFjaCUyMEtlbnlhfGVufDB8MHx8fDE3OTU5NTE0MDJ8Mg&ixlib=rb-4.1.0&q=80&w=1080 | kenya-beach-and-safari-holiday
+2026-11-29 | https://divulgeadventures.com/wp-content/uploads/2025/12/lake-naivasha-in-kenyas-great-rift-valley.jpg | kenya-safari-packages-from-usa
+2026-11-29 | https://divulgeadventures.com/wp-content/uploads/2025/11/IMG_5622-scaled.jpg | kenya-safari-packages-from-usa
+2026-11-29 | https://divulgeadventures.com/wp-content/uploads/2026/10/flamingos-taking-flight-over-lake-nakuru-kenya.jpg | kenya-safari-packages-from-usa
+2026-11-29 | https://divulgeadventures.com/wp-content/uploads/2025/12/6000-x-4000divulge_adventures-25-scaled.jpg | kenya-safari-packages-from-usa
+2026-11-29 | https://divulgeadventures.com/wp-content/uploads/2025/11/DSC_1727edited-scaled.jpg | kenya-safari-packages-from-usa
+2026-11-29 | https://divulgeadventures.com/wp-content/uploads/2025/11/divulge_adventures_safari-31-8-scaled.jpg | kenya-safari-packages-from-usa
