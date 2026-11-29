@@ -1028,3 +1028,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-11-29 | https://images.unsplash.com/photo-1662446497511-d741525d7bfd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MTB8fFdhdGFtdXxlbnwwfDB8fHwxNzk1OTUxNzc2fDI&ixlib=rb-4.1.0&q=80&w=1080 | safari-and-watamu-beach
 2026-11-29 | https://images.unsplash.com/photo-1645689258319-3dcb737eee5e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Mnx8V2F0YW11fGVufDB8MHx8fDE3OTU5NTE3NzZ8Mg&ixlib=rb-4.1.0&q=80&w=1080 | safari-and-watamu-beach
 2026-11-29 | https://images.unsplash.com/photo-1658486621789-93a619bbe048?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8NXx8TWFsaW5kaSUyMEtlbnlhfGVufDB8MHx8fDE3OTU5NTE3NzZ8Mg&ixlib=rb-4.1.0&q=80&w=1080 | safari-and-watamu-beach
+2026-11-29 | https://divulgeadventures.com/wp-content/uploads/2026/11/divulge-adventures-masai-mara-national-reserve-narok-county-kenya-africa.jpg | kenya-safari-from-switzerland
+2026-11-29 | https://divulgeadventures.com/wp-content/uploads/2026/10/elephants-grazing-below-mount-kilimanjaro-in-amboseli-1-scaled.jpg | kenya-safari-from-switzerland
+2026-11-29 | https://divulgeadventures.com/wp-content/uploads/2025/11/divulge-adventures-9.jpg | kenya-safari-from-switzerland
+2026-11-29 | https://divulgeadventures.com/wp-content/uploads/2025/11/divulge_adventures_safari-415-scaled.jpg | kenya-safari-from-switzerland
+2026-11-29 | https://divulgeadventures.com/wp-content/uploads/2026/11/divulge-adventures-masai-mara-national-reserve-narok-county-kenya-africa-83_7_11zon.jpg | kenya-safari-from-switzerland

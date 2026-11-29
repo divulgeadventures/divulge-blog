@@ -362,3 +362,4 @@ The original 8 clusters were moved into TOPIC_BANK.csv on 2026-10-08 (their unwr
 - https://divulgeadventures.com/kenya-safari-packages-from-usa/ (kenya safari packages from usa)
 - https://divulgeadventures.com/masai-mara-package-from-mumbai/ (masai mara package from mumbai)
 - https://divulgeadventures.com/private-kenya-safari-cost/ (private kenya safari cost)
+- https://divulgeadventures.com/kenya-safari-from-switzerland/ (kenya safari from switzerland)

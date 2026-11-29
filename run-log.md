@@ -4,6 +4,12 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-11-29 15:20 | Market agent dach-nl-be
+- "Booking a Safari in Kenya From Zurich or Geneva? Start With the Connection" https://divulgeadventures.com/kenya-safari-from-switzerland/ (queue row 5, focus keyword "kenya safari from switzerland", Safari Planning Tips). Status publish, scheduled 2026-11-29 20:00 +03:00 (15:00-19:00 taken); review score 9.
+- Second dach-nl-be post today: another session had already pushed row 4 (/private-kenya-safari-cost/, 18:00) while this scheduled run was writing, so this run took row 5. No nonstop Zurich/Geneva to Nairobi or Mombasa (route listing updated 29 Nov 2026); CHF prices from 4 Divulge trips at the ECB 27 Nov 2026 cross rate (about CHF 0.84 per US$); eTA from US$30 (etakenya.go.ke) plus US$44 health cover (flagged as under court challenge).
+- Images: 5 owner photos (featured + 4 body), 0 Unsplash, none used in the last 14 days or in today's other posts; no photo credits anywhere. Credit check: no credit requirement in MARKET_AGENT.md, TEMPLATE.md, CONTENT_MAP.md, POST_FORMAT.md or validate.py, and no credit captions in any posts/market-*.json, so nothing to strip. No field notes available.
+- Could not open: SWISS route pages (swiss.com, client error); the FDFA Kenya advice page loads without its text, so the post links it without quoting regions.
+
 ## 2026-11-29 14:55 | Market agent asia-gulf
 - "How to Fit a Masai Mara Safari From Mumbai Around the Overnight Flight" https://divulgeadventures.com/masai-mara-package-from-mumbai/ (queue row 2, focus keyword "masai mara package from mumbai", Safari Planning Tips). Status publish, scheduled 2026-11-29 17:00 +03:00 (15:00 and 16:00 taken by uk-ie-au-nz and us-canada); review score 8.
 - Angle kept apart from /kenya-tour-package-from-india/ and /masai-mara-safari-packages/: Mara-only 1-3 night fly-in trips timed to the overnight Mumbai nonstop (IndiGo, Kenya Airways landing ~6am), JKIA-Wilson transfer, 15 kg bag rule, INR prices from 5 Divulge trips at BoE ₹92.915 (23 Nov), reserve fee jump on 1 July (Narok County), Diwali 29 Oct 2027. Kenya Airways return fare from ₹43,563 (sample Jan 2027 dates, checked Nov 2026). Air India nonstop not re-confirmed, so not claimed.

@@ -189,3 +189,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-11-29 | MARKET asia-gulf | Safari Planning Tips | masai mara package from mumbai | masai-mara-package-from-mumbai
 2026-11-29 | MARKET dach-nl-be | Safari Planning Tips | private kenya safari cost | private-kenya-safari-cost
 2026-11-29 | MARKET fr-it-es | Safari Themes | safari and watamu beach | safari-and-watamu-beach
+2026-11-29 | MARKET dach-nl-be | Safari Planning Tips | kenya safari from switzerland | kenya-safari-from-switzerland
