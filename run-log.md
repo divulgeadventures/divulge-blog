@@ -12,7 +12,7 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ## 2026-11-29 14:45 | Market agent uk-ie-au-nz
 - "A Kenya Beach and Safari Holiday Works Best With the Bush First and the Indian Ocean Last" – https://divulgeadventures.com/kenya-beach-and-safari-holiday/
-- Queue row 4 (bank KE-017), Safari Themes; status publish, scheduled 15:00 Nairobi time; review score 8. Row 3 (kenya safari from uk) skipped: same intent as /kenya-safari-holidays/ (London flights, FCDO, eTA, school holidays already covered).
+- Queue row 4 (bank KE-017), Safari Themes; status publish, scheduled 19:00 Nairobi time (15:00-18:00 taken by other market posts); review score 8. Row 3 (kenya safari from uk) skipped: same intent as /kenya-safari-holidays/ (London flights, FCDO, eTA, school holidays already covered).
 - Facts checked Nov 2026: KWS marine park fee USD 25/15, FCDO regional risks (Lamu fly-in only; Tana-Galana coastal strip), Madaraka Express fares KES 1,000/3,000 (Kenya Railways), Divulge trip prices from site-data.
 - Images: featured + 2 body owner photos (south coast, Tsavo red elephants, Lamu dhow), 3 body Unsplash (Diani x2, lion); no credits. No field notes available.
 - Could not open: none (runs of 27-28 Nov did not post for this group).
@@ -28,6 +28,12 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 - Images: 6 owner photos (featured + 5 body), 0 Unsplash; no photo credits anywhere. Credit check: no posts/market-*.json has a credit and none of MARKET_AGENT.md, TEMPLATE.md, CONTENT_MAP.md, POST_FORMAT.md or validate.py requires one. OWNER NOTE: 63 older non-market posts/*.json files still contain "Photo: Divulge Adventures" or "Photo by" captions; left unchanged (outside this run's scope)
 - Verified: ECB EUR/USD 1.0957 (27 Nov 2026), KWS non-resident fees (Amboseli/Nakuru US$90, Nairobi/Tsavo US$80, Hell's Gate US$50); Mara US$100/200 and eTA US$30 + US$44 insurance from the 24-26 Nov checks; Kenyan health insurance rule (Gazette Notice 11492, 30 Jul 2026)
 - Could not open: etakenya.go.ke/faqs (fetch blocked), ECB CHF page (not fetched); Mara Triangle fee table is an image, so Mara figures rely on the 24 Nov check
+## 2026-11-29 14:40 | Market agent fr-it-es
+- "How to Combine a Tsavo Safari With a Week on Watamu Beach" https://divulgeadventures.com/safari-and-watamu-beach/
+- Queue row 2 (safari and watamu beach), Safari Themes; status publish, review score 9; scheduled 19:00 Nairobi time (15:00-18:00 taken by other market posts). Runs for 26-28 Nov did not post for this group; this run continued from row 2.
+- Facts: KWS Watamu page (US$25/15 non-resident fees, 10 km² no-take zone), FCDO regional risks (Sabaki River line), Neos Rome-Mombasa weekly nonstop (route listing), ECB rate from the 25 Nov run; Divulge prices from site-data trips.
+- Images: 3 owner photos (bush and beach, Tsavo West leopard, Tsavo West landscape) + featured and 4 body from Unsplash; no captions or credits. No photo-credit text found in any posts/market-*.json, and no rule file requires credits, so nothing to strip. No field notes available.
+- Could not open: nation.africa (robots), flightsfrom MXP-MBA and MYD-NBO (site error), Italian Viaggiare Sicuri page (no official URL found in search).
 
 ## 2026-11-26 12:48 | New post 2
 - "Queen Elizabeth vs Murchison Falls, or Both? How to Choose Your Uganda Savannah Park" – https://divulgeadventures.com/queen-elizabeth-vs-murchison-falls/

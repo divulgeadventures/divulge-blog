@@ -1020,3 +1020,11 @@ Format: YYYY-MM-DD | image URL | slug
 2026-11-29 | https://divulgeadventures.com/wp-content/uploads/2025/11/divulge-adventures-safari-at-solio-game-reserve.jpeg | private-kenya-safari-cost
 2026-11-29 | https://divulgeadventures.com/wp-content/uploads/2025/11/masai-mara-entrance-fee-divulge-adventures.jpeg | private-kenya-safari-cost
 2026-11-29 | https://divulgeadventures.com/wp-content/uploads/2026/08/the-cliff-nakuru-divulge-adventures.jpeg | private-kenya-safari-cost
+2026-11-29 | https://images.unsplash.com/photo-1692935045168-c80632f56b06?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8V2F0YW11fGVufDB8MHx8fDE3OTU5NTE3NzZ8Mg&ixlib=rb-4.1.0&q=80&w=1080 | safari-and-watamu-beach
+2026-11-29 | https://divulgeadventures.com/wp-content/uploads/2025/11/divulge-adventures-46.jpg | safari-and-watamu-beach
+2026-11-29 | https://divulgeadventures.com/wp-content/uploads/2026/01/Tsavo-West-National-Park-Leopard.jpg | safari-and-watamu-beach
+2026-11-29 | https://divulgeadventures.com/wp-content/uploads/2026/01/Tsavo-West-National-Park.jpg | safari-and-watamu-beach
+2026-11-29 | https://images.unsplash.com/photo-1651860282136-b3c78d3286fc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Nnx8V2F0YW11fGVufDB8MHx8fDE3OTU5NTE3NzZ8Mg&ixlib=rb-4.1.0&q=80&w=1080 | safari-and-watamu-beach
+2026-11-29 | https://images.unsplash.com/photo-1662446497511-d741525d7bfd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MTB8fFdhdGFtdXxlbnwwfDB8fHwxNzk1OTUxNzc2fDI&ixlib=rb-4.1.0&q=80&w=1080 | safari-and-watamu-beach
+2026-11-29 | https://images.unsplash.com/photo-1645689258319-3dcb737eee5e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Mnx8V2F0YW11fGVufDB8MHx8fDE3OTU5NTE3NzZ8Mg&ixlib=rb-4.1.0&q=80&w=1080 | safari-and-watamu-beach
+2026-11-29 | https://images.unsplash.com/photo-1658486621789-93a619bbe048?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8NXx8TWFsaW5kaSUyMEtlbnlhfGVufDB8MHx8fDE3OTU5NTE3NzZ8Mg&ixlib=rb-4.1.0&q=80&w=1080 | safari-and-watamu-beach
