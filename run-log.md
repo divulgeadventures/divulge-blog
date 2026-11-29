@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-11-29 14:45 | Market agent uk-ie-au-nz
+- "A Kenya Beach and Safari Holiday Works Best With the Bush First and the Indian Ocean Last" – https://divulgeadventures.com/kenya-beach-and-safari-holiday/
+- Queue row 4 (bank KE-017), Safari Themes; status publish, scheduled 15:00 Nairobi time; review score 8. Row 3 (kenya safari from uk) skipped: same intent as /kenya-safari-holidays/ (London flights, FCDO, eTA, school holidays already covered).
+- Facts checked Nov 2026: KWS marine park fee USD 25/15, FCDO regional risks (Lamu fly-in only; Tana-Galana coastal strip), Madaraka Express fares KES 1,000/3,000 (Kenya Railways), Divulge trip prices from site-data.
+- Images: featured + 2 body owner photos (south coast, Tsavo red elephants, Lamu dhow), 3 body Unsplash (Diani x2, lion); no credits. No field notes available.
+- Could not open: none (runs of 27-28 Nov did not post for this group).
+
 ## 2026-11-26 12:48 | New post 2
 - "Queen Elizabeth vs Murchison Falls, or Both? How to Choose Your Uganda Savannah Park" – https://divulgeadventures.com/queen-elizabeth-vs-murchison-falls/
 - Uganda (cycle step 2), bank row UG-031 (BOOST comparison), Destination Tips; status publish, review score 8; scheduled for 14:00 Nairobi time. The next owner idea (Mara Sopa Lodge) was left for another day because post 1 was already Kenya.

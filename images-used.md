@@ -997,3 +997,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-11-26 | https://divulgeadventures.com/wp-content/uploads/2026/04/hippo-swimming-in-the-kazinga-channel-queen-elizabeth-national-park.jpg | queen-elizabeth-vs-murchison-falls
 2026-11-26 | https://images.unsplash.com/photo-1749453501718-a600b9d78e04 | queen-elizabeth-vs-murchison-falls
 2026-11-26 | https://divulgeadventures.com/wp-content/uploads/2026/04/game-drive-queen.jpg | queen-elizabeth-vs-murchison-falls
+2026-11-29 | https://divulgeadventures.com/wp-content/uploads/2026/11/girls-trip-to-kenya.jpg | kenya-beach-and-safari-holiday
+2026-11-29 | https://images.unsplash.com/photo-1651860282131-e3257674ccd1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Mnx8RGlhbmklMjBiZWFjaCUyMEtlbnlhfGVufDB8MHx8fDE3OTU5NTE0MDJ8Mg&ixlib=rb-4.1.0&q=80&w=1080 | kenya-beach-and-safari-holiday
+2026-11-29 | https://images.unsplash.com/photo-1651663513258-1528b7b173d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8M3x8TWFzYWklMjBNYXJhJTIwbGlvbnxlbnwwfDB8fHwxNzk1OTUxNDAyfDI&ixlib=rb-4.1.0&q=80&w=1080 | kenya-beach-and-safari-holiday
+2026-11-29 | https://divulgeadventures.com/wp-content/uploads/2026/02/Tsavo-West-National-Park-8.jpg | kenya-beach-and-safari-holiday
+2026-11-29 | https://divulgeadventures.com/wp-content/uploads/2026/11/traditional-dhow-sailing-off-lamu-island-kenya.jpg | kenya-beach-and-safari-holiday
+2026-11-29 | https://images.unsplash.com/photo-1602579350028-3b6e757e379c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8M3x8RGlhbmklMjBiZWFjaCUyMEtlbnlhfGVufDB8MHx8fDE3OTU5NTE0MDJ8Mg&ixlib=rb-4.1.0&q=80&w=1080 | kenya-beach-and-safari-holiday
