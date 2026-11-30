@@ -4,6 +4,12 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-11-30 12:05 | Market agent dach-nl-be
+- "A Sustainable Safari in Kenya Starts With Who Owns the Land You Sleep On" https://divulgeadventures.com/sustainable-safari-in-kenya/ (queue row 6; focus keyword refined from "sustainable safari kenya" to "sustainable safari in kenya" so it reads naturally at the density validate.py needs). Safari Themes; status publish, scheduled 2026-11-30 12:00 +03:00; review score 9. Kept apart from /masai-mara-sustainable-tourism/ (Mara eco lodges): conservancy model across Kenya, checking eco claims, plastics rules, routes from DACH/NL/BE, EUR/CHF prices of 3 Divulge conservancy trips (ECB 27 Nov 2026).
+- Facts checked Nov 2026: KWCA 2024 report (245 conservancies, 10.6 M ha, 15% of land, 1.3 M households, 65% of wildlife outside parks); UNEP (protected-areas single-use plastics ban from 5 Jun 2020, bag ban 2017); Magical Kenya DE (Gold eco-rated lodges, local-hiring figures); Grevy's Zebra Trust; Mara fees, KWS, KLM, Lufthansa, eTA reused from the 29 Nov checks.
+- Images: 5 owner photos (featured Amboseli elephants + 4 body: Laikipia Grevy's zebra, Tsavo East vehicles, Madaraka Express, Samburu zebra), 0 Unsplash, none used in the last 14 days; no photo credits. Credit check: nothing in MARKET_AGENT.md, TEMPLATE.md, CONTENT_MAP.md, POST_FORMAT.md or validate.py requires a credit and no posts/market-*.json has one, so nothing to strip. No field notes available. Indexing brake: research/gsc-weekly.md does not exist, so no pause. Catch-up: 29 Nov has dach-nl-be entries, none missed. Monday report in markets/dach-nl-be.md.
+- Could not open: ecotourismkenya.org (fetch permission not answered), so the eco-rating scheme is cited via Magical Kenya only.
+
 ## 2026-11-30 08:05 | Weekly Search Console review
 - Not done: Claude in Chrome could not be reached (the Chrome tools were not available to this cloud run), so Search Console was not opened and no GSC data was read.
 - No queue, market or research files changed; research/gsc-weekly.md not written this week.

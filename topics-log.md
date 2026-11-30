@@ -192,3 +192,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-11-29 | MARKET dach-nl-be | Safari Planning Tips | kenya safari from switzerland | kenya-safari-from-switzerland
 2026-11-29 | MARKET asia-gulf | Safari Planning Tips | vegetarian food on kenya safari | vegetarian-food-on-kenya-safari
 2026-11-30 | MARKET us-canada | Safari Planning Tips | 10 day kenya and tanzania safari | 10-day-kenya-and-tanzania-safari
+2026-11-30 | MARKET dach-nl-be | Safari Themes | sustainable safari in kenya | sustainable-safari-in-kenya

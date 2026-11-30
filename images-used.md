@@ -1045,3 +1045,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/11/tanzania-school-trip.jpg | 10-day-kenya-and-tanzania-safari
 2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/11/tanzania-family-safari.jpg | 10-day-kenya-and-tanzania-safari
 2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/11/tanzania-mission-trip.jpg | 10-day-kenya-and-tanzania-safari
+2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/11/kenya-family-reunion-safari.jpg | sustainable-safari-in-kenya
+2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/11/university-study-tour-kenya.jpg | sustainable-safari-in-kenya
+2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/11/group-safari-cost-per-person.jpg | sustainable-safari-in-kenya
+2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/11/kenya-safari-by-train.jpg | sustainable-safari-in-kenya
+2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/10/samburu-lodges.jpg | sustainable-safari-in-kenya
