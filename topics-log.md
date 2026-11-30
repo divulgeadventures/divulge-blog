@@ -196,3 +196,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-11-30 | Kenya KE-390 | Safari Planning Tips | group travel insurance | group-travel-insurance-safari
 2026-11-30 | MARKET fr-it-es | Safari Planning Tips | kenya safari from italy | kenya-safari-from-italy
 2026-11-30 | MARKET asia-gulf | Great Migration & River Crossing | great migration tour from india | great-migration-tour-from-india
+2026-11-30 | MARKET uk-ie-au-nz | Safari Themes | kenya and zanzibar holiday | kenya-and-zanzibar-holiday

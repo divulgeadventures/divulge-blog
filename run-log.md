@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-11-30 16:55 | Market agent uk-ie-au-nz (catch-up for 27 Nov)
+- "How to Plan a Kenya and Zanzibar Holiday Around One Short Flight From Nairobi" https://divulgeadventures.com/kenya-and-zanzibar-holiday/ (queue row 6, focus keyword "kenya and zanzibar holiday", Safari Themes; TOPIC_BANK KE-259 marked done). Status publish, scheduled 2026-11-30 17:00 +03:00 (08:00, 12:00, 14:00, 15:00, 16:00 taken); review score 8. Monday report added to markets/uk-ie-au-nz.md.
+- Queue row 5 (kenya safari cost in pounds) set to skip under the 30 Nov indexing brake (reworded cost guide in another currency). No research/gsc-weekly.md, so no pause.
+- Facts checked Nov 2026: NBO-ZNZ nonstop 1h20, about 33 flights a week (flightconnections); Qatar Airways DOH-ZNZ daily; FCDO Tanzania entry (e-visa, 6-month passport, ZIC/NIC inbound insurance up to 92 days) and safety pages; TravelHealthPro Tanzania (yellow fever from risk countries, malaria on Zanzibar); Smartraveller "reconsider your need to travel", SafeTravel "exercise increased caution"; x-rates 30 Nov (1 USD = 0.7669 GBP). Kenya eTA, US$44 health cover and Tanzania US$50 visa reused from earlier November checks.
+- Images: featured + 4 body, all owner photos (none used in the last 14 days), 0 Unsplash; no captions or credits. No field notes available.
+- Could not open: sussexexpress.co.uk BA Gatwick article (fetch error; not used).
+
 ## 2026-11-30 15:29 | Market agent asia-gulf
 - "Which Indian Holiday Fits a Great Migration Tour From India? Match Your Leave to the Herds" https://divulgeadventures.com/great-migration-tour-from-india/ (queue row 4, focus keyword "great migration tour from india", Great Migration & River Crossing; no TOPIC_BANK match). Status publish, scheduled 2026-11-30 16:00 +03:00 (08:00, 12:00, 14:00, 15:00 taken); review score 9. Monday report added to markets/asia-gulf.md.
 - Angle kept apart from /great-migration-month-by-month/ and the India package posts: 2027 Indian holidays from the DoPT central government list (Id-ul-Fitr 10 Mar, Id-ul-Zuha 17 May, Independence Day 15 Aug Sun, Janmashtami 25 Aug, Ganesh Chaturthi 4 Sep restricted, Dussehra 9 Oct, Diwali 29 Oct) matched to herd positions; Kenya vs Tanzania side from India; INR prices of 4 Divulge migration trips at BoE 92.915 (23 Nov). Facts checked Nov 2026: Air Tanzania Mumbai-Dar daily since 1 Jun 2026 (ATTA notice), Mara fee US$100 to US$200 from 1 July (Narok County, as in the 29 Nov check), Serengeti US$82.60 incl. VAT, eTA and yellow fever reused from the 25-29 Nov checks.

@@ -1068,3 +1068,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/10/marabou-stork-and-vulture-at-a-wildebeest-carcass-by-the-mara-river.jpg | great-migration-tour-from-india
 2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/10/wildebeest-herd-kicking-up-dust-on-the-dry-savanna.jpg | great-migration-tour-from-india
 2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/11/divulge-adventures-masai-mara-national-reserve-narok-county-kenya-africa-39_2_11zon.jpg | great-migration-tour-from-india
+2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/05/white-sand-beach-with-palm-trees-and-a-wooden-pier-in-zanzibar.jpg | kenya-and-zanzibar-holiday
+2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/11/divulge-adventures-masai-mara-national-reserve-narok-county-kenya-africa-45_4_11zon.jpg | kenya-and-zanzibar-holiday
+2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/05/Mara-Triangle.webp | kenya-and-zanzibar-holiday
+2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/05/silhouette-of-a-sailing-boat-at-sunset-off-zanzibar.jpg | kenya-and-zanzibar-holiday
+2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/05/old-building-with-a-palm-tree-in-stone-town-zanzibar.jpg | kenya-and-zanzibar-holiday
