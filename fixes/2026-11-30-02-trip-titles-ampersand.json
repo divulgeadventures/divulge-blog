@@ -1,0 +1,8 @@
+{
+  "note": "Retry of the 3 trip titles skipped in 01 because WordPress stores & as &amp;",
+  "changes": [
+    { "type": "post", "id": 7380, "expect_title": "12 Days Magical Kenya &amp; Tanzania Safari", "title": "12 Day Magical Kenya & Tanzania Safari" },
+    { "type": "post", "id": 7364, "expect_title": "6-Day Best of Amboseli &amp; Masai Mara Safari", "title": "6 Day Best of Amboseli & Masai Mara Safari" },
+    { "type": "post", "id": 7356, "expect_title": "10-Day Amboseli, Nakuru &amp; Masai Mara Safari", "title": "10 Day Amboseli, Nakuru & Masai Mara Safari" }
+  ]
+}
