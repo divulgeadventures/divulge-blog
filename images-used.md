@@ -1062,3 +1062,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/10/leopard-in-the-long-grass-of-the-masai-mara-national-reserve.jpg | kenya-safari-from-italy
 2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/01/Tsavo-West-National-Park-Shetani-Lava-Flow.jpg | kenya-safari-from-italy
 2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/06/lion-standing-in-open-grassland-at-sunset.jpg | kenya-safari-from-italy
+2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/10/large-herd-of-wildebeest-crossing-a-river-during-the-migration.jpg | great-migration-tour-from-india
+2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/11/divulge-adventures-masai-mara-national-reserve-narok-county-kenya-africa-43_3_11zon.jpg | great-migration-tour-from-india
+2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/07/wildebeest-serengeti_11zon-scaled.jpg | great-migration-tour-from-india
+2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/10/marabou-stork-and-vulture-at-a-wildebeest-carcass-by-the-mara-river.jpg | great-migration-tour-from-india
+2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/10/wildebeest-herd-kicking-up-dust-on-the-dry-savanna.jpg | great-migration-tour-from-india
+2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/11/divulge-adventures-masai-mara-national-reserve-narok-county-kenya-africa-39_2_11zon.jpg | great-migration-tour-from-india

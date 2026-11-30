@@ -4,6 +4,12 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-11-30 15:29 | Market agent asia-gulf
+- "Which Indian Holiday Fits a Great Migration Tour From India? Match Your Leave to the Herds" https://divulgeadventures.com/great-migration-tour-from-india/ (queue row 4, focus keyword "great migration tour from india", Great Migration & River Crossing; no TOPIC_BANK match). Status publish, scheduled 2026-11-30 16:00 +03:00 (08:00, 12:00, 14:00, 15:00 taken); review score 9. Monday report added to markets/asia-gulf.md.
+- Angle kept apart from /great-migration-month-by-month/ and the India package posts: 2027 Indian holidays from the DoPT central government list (Id-ul-Fitr 10 Mar, Id-ul-Zuha 17 May, Independence Day 15 Aug Sun, Janmashtami 25 Aug, Ganesh Chaturthi 4 Sep restricted, Dussehra 9 Oct, Diwali 29 Oct) matched to herd positions; Kenya vs Tanzania side from India; INR prices of 4 Divulge migration trips at BoE 92.915 (23 Nov). Facts checked Nov 2026: Air Tanzania Mumbai-Dar daily since 1 Jun 2026 (ATTA notice), Mara fee US$100 to US$200 from 1 July (Narok County, as in the 29 Nov check), Serengeti US$82.60 incl. VAT, eTA and yellow fever reused from the 25-29 Nov checks.
+- Images: featured + 5 body, all owner photos, 0 Unsplash, none used in the last 14 days; no captions or credits. Credit check: no rule file or validate.py requires a credit and no posts/market-*.json has one, so nothing to strip. No field notes available. Added ganesh, chaturthi to spelling-allowlist.txt. No catch-up needed (29 Nov has asia-gulf entries; earlier dates are outside the window). No indexing brake (research/gsc-weekly.md does not exist).
+- Could not open: nation.africa Air Tanzania article (robots blocked; ATTA notice used instead).
+
 ## 2026-11-30 14:05 | Market agent fr-it-es
 - "Nonstop to Mombasa or One Stop to Nairobi: Planning a Kenya Safari From Italy" https://divulgeadventures.com/kenya-safari-from-italy/ (queue row 3, focus keyword "kenya safari from italy"; TOPIC_BANK KE-179 marked done)
 - Status publish, scheduled 2026-11-30 15:00 Nairobi (08:00, 12:00 and 14:00 already taken); review score 9. Monday report added to markets/fr-it-es.md. No catch-up needed (29 Nov has an fr-it-es entry; earlier dates are outside the window). No indexing brake (research/gsc-weekly.md does not exist).
