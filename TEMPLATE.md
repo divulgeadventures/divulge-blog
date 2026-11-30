@@ -66,7 +66,7 @@ Image alt text:
 ## RULES FOR A 90+ RANK MATH SCORE
 
 - Length: at least 1,600 words; aim for 1,800-2,300. Pillar posts 2,500+.
-- Keyword density: 1-1.2%, spread naturally (intro, an H2, an H3, body, Final Thoughts).
+- Keyword density: 1.05-1.3%, spread naturally (intro, an H2, an H3, body, Final Thoughts). Rank Math docks 3 points below 1.0%.
 - Internal links: at least 3 internal links: 1+ to a money page (destination, activity, trip or mountain climbing page on divulgeadventures.com), 2+ to existing Divulge Diaries posts listed in CONTENT_MAP.md (never the post itself).
 - External link: at least 1 dofollow link to an authority source (official park, tourism board, government, WHO/CDC/NHS travel health, IATA, UNESCO) with target="_blank" rel="noopener". Never nofollow. Never link to other tour operators or booking sites (no Safaribookings, TripAdvisor tour listings, Viator, GetYourGuide, competitor agencies). The only exception is Divulge's own review line under the Plan My Safari CTA (exact TripAdvisor and SafariBookings profile links shown there).
 - Paragraphs under 120 words, ideally 2-4 sentences.
@@ -74,7 +74,7 @@ Image alt text:
 - At least 4 images inside the body (the featured image does not count), spread across different sections, no image used twice in a post. The first has the keyword in its alt text; the others describe what they show.
 - Focus keyword must appear word-for-word in: the SEO title (ideally first), the slug, the meta description, the first paragraph, at least one H2 and the first body image alt. Pick a keyword the post genuinely uses; never a phrase that only fits the title.
 - SEO title should also carry a positive or power word (best, complete, essential, easy, proven, ultimate) where it reads naturally.
-- Self-check before saving: Rank Math target is 90+. Most common misses on this site: fewer than 4 body images, keyword missing from an H2 or image alt, keyword density under 1%.
+- Self-check before saving: Rank Math target is 96+ (owner rule, 30 Nov 2026; rankmath_gate.py enforces it). The SEO title needs a number, a power word and a positive or negative word, and 2,500+ words earns the full content-length points. Most common misses on this site: fewer than 4 body images, keyword missing from an H2 or image alt, keyword density under 1%.
 - Every word earns its place: reach length through useful coverage (comparisons, month-by-month detail, costs broken down, follow-up questions), never padding.
 
 

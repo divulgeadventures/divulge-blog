@@ -11,6 +11,7 @@ from html.parser import HTMLParser
 
 import quality_checks
 import quality_gates
+import rankmath_gate
 
 CATEGORIES = {
     "Destination Tips", "Safari Themes", "Great Migration & River Crossing",
@@ -92,6 +93,10 @@ def _shape(text, kw):
     return " ".join(re.findall(r"[a-z#']+", t)[:3])
 
 
+def _wc_hint(p):
+    return len(words(re.sub(r"<[^>]+>", " ", p.get("content", ""))))
+
+
 def title_variety(path, p, kw):
     """New posts must not copy the title pattern of recent posts (owner asked: titles must not look automated)."""
     import glob, os
@@ -118,8 +123,9 @@ def title_variety(path, p, kw):
         if phrase in both and any(phrase in (t + " " + m).lower() for _, t, m in prev[-12:]):
             errs.append(f'"{phrase}" was used in a recent title; pick fresh wording')
     numbered = sum(1 for _, _, m in prev[-6:] if re.search(r"\d", m))
-    if re.search(r"\d", mt) and numbered >= 4:
-        errs.append(f"{numbered} of the last 6 SEO titles already have a number; write this one without a number")
+    if re.search(r"\d", mt) and numbered >= 4 and rankmath_gate.length_loss(_wc_hint(p)) > 2:
+        errs.append(f"{numbered} of the last 6 SEO titles already have a number; write this one without a number "
+                    "(then reach 2,500+ words, a power word and a sentiment word so it still scores 96+)")
     colon = sum(1 for _, t, _ in prev[-6:] if ":" in t)
     if ":" in h1 and colon >= 5:
         errs.append("5 of the last 6 post titles use 'Keyword: ...'; write this H1 without a colon (question, how-to or plain sentence)")
@@ -199,11 +205,14 @@ def check(path):
     wc = len(words(body_text))
     if wc < 1600:
         errs.append(f"only {wc} words (min 1,600)")
+    errs += rankmath_gate.check(p["meta_title"], wc)
     kw_count = len(re.findall(r"\b" + re.escape(kw) + r"\b", body_text.lower()))
     density = kw_count * len(words(kw)) / max(wc, 1) * 100
     raw_density = kw_count / max(wc, 1) * 100
-    if not 0.9 <= raw_density <= 1.3:
-        errs.append(f"keyword density {raw_density:.2f}% ({kw_count} uses in {wc} words); target 1-1.2%")
+    # Rank Math gives full density points only from 1.0% (0.9-0.99% loses 3 points), so aim for 1.05-1.3%
+    if not 1.05 <= raw_density <= 1.3:
+        errs.append(f"keyword density {raw_density:.2f}% ({kw_count} uses in {wc} words); target 1.05-1.3% "
+                    "(Rank Math docks 3 points below 1.0%)")
 
     h2 = [t for tag, t in ps.headings if tag == "h2"]
     h3 = [t for tag, t in ps.headings if tag == "h3"]
