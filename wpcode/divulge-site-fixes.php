@@ -859,3 +859,12 @@ add_action( 'wp_head', function () {
 @media(max-width:640px){#wte_enquiry_form_scroll_wrapper{padding:18px}#wte_enquiry_form_scroll_wrapper form{grid-template-columns:1fr!important}}
 </style>';
 } );
+
+// Trip pages: fill the required Enquiry Subject with the trip name and hide it (added 30 Nov 2026).
+add_action( 'wp_footer', function () {
+	if ( ! is_singular( 'trip' ) ) {
+		return;
+	}
+	$subject = 'Enquiry: ' . wp_strip_all_tags( get_the_title() );
+	echo '<script id="dvg-enquiry-subject">(function(){var w=document.getElementById("wte_enquiry_form_scroll_wrapper");if(!w){return;}w.querySelectorAll("input,textarea").forEach(function(f){var n=(f.name||"")+" "+(f.id||"");if(!/subject/i.test(n)||f.type==="hidden"){return;}f.value=' . wp_json_encode( $subject ) . ';var b=f.closest("form>*");if(b&&!b.querySelector("textarea,[type=submit],button")){b.style.display="none";}else{f.style.display="none";var l=w.querySelector("label[for=\'"+f.id+"\']");if(l){l.style.display="none";}}});})();</script>';
+} );
