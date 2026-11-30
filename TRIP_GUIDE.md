@@ -79,7 +79,7 @@ See `trips/kenya-8080-7-day-masai-mara-river-crossing-safari.json` as the model.
 
 Divulge targets mid-range clients and up (no budget tier). Every trip gets three low-season "from" prices per adult sharing: **Mid-range**, **Luxury** and **Premium Luxury**. Mid-range is the trip's "From" price.
 
-**Each run:** after the queued trips, also give tiers to the next 2 published trips that have none (`tiers` is null in https://divulgeadventures.com/wp-json/dvg/v1/trip-prices; skip team building, day trips, excursions and hikes/climbs, which keep a single price).
+**Each run:** after the queued trips, also give tiers to the next 2 published trips that have none (`tiers` is null in https://divulgeadventures.com/wp-json/dvg/v1/trip-prices; skip team building, day trips, excursions, hikes/climbs and trips in the "Budget Safaris" category, which keep a single price).
 
 **Calculation (owner's inputs, same in all six countries):**
 - Vehicle: private Land Cruiser USD 250 per vehicle per day, divided by a full vehicle of 6 guests, for each day the vehicle is used.

@@ -5,16 +5,16 @@ Status values: `todo`, `done YYYY-MM-DD`, `skip (<reason>)`. When you finish a t
 The first 10 Kenya rows are in the owner's priority order. Rwanda trips were optimised earlier and are not in this list.
 `4-day-wildebeest-migration-safari`: confirmed as a Tanzania trip on 2026-10-23 (destination term 31, breadcrumb "Trips > Tanzania", Serengeti itinerary) and moved to the top of the Tanzania block.
 
-**Budget conversions (owner, 30 Nov 2026):** rows C1-C6 come first. Divulge no longer sells budget trips. For each: keep the slug and URL (never change them), remove "Budget" from the title, replace budget hotels, campsites and backpackers with real, currently operating mid-range lodges or tented camps on the same route (check each on its official site), rewrite the text for mid-range travellers (no "budget", "cheap" or "camping" wording unless the trip is a genuine mid-range mobile camping safari), add "terms": { "activities": [ "bush-safaris-wildlife-tours" ] }, and give it the three price tiers (TRIP_GUIDE.md). Then add a fixes/ file removing the "Budget Safaris" category from it (remove_term).
+**Budget trips (owner, 30 Nov 2026):** the 6 budget trips (rows C1-C6) stay budget trips: keep their titles, budget lodges, "Budget Safaris" category and single price. Do not give them price tiers.
 
 | # | Destination | Trip slug (https://divulgeadventures.com/trip/<slug>/) | ID | Status | Focus keyword | File |
 |---|---|---|---|---|---|---|
-| C1 | Kenya | 4-day-budget-kenya-safari-masai-mara-lake-nakuru | 13674 | todo | CONVERT to mid-range (see TRIP_GUIDE.md) |  |
-| C2 | Tanzania | 5-day-budget-tanzania-camping-safari | 13678 | todo | CONVERT to mid-range (see TRIP_GUIDE.md) |  |
-| C3 | Uganda | 3-day-budget-uganda-safari-murchison-falls | 13680 | todo | CONVERT to mid-range (see TRIP_GUIDE.md) |  |
-| C4 | Rwanda | budget-rwanda-safari | 11562 | todo | CONVERT to mid-range (see TRIP_GUIDE.md) |  |
-| C5 | Namibia | 5-day-budget-namibia-camping-safari | 13676 | todo | CONVERT to mid-range (see TRIP_GUIDE.md) |  |
-| C6 | Botswana | 7-day-botswana-family-camping-safari | 13063 | todo | CONVERT to mid-range (see TRIP_GUIDE.md) |  |
+| C1 | Kenya | 4-day-budget-kenya-safari-masai-mara-lake-nakuru | 13674 | skip (owner keeps it as a budget trip, 30 Nov 2026) |  |  |
+| C2 | Tanzania | 5-day-budget-tanzania-camping-safari | 13678 | skip (owner keeps it as a budget trip, 30 Nov 2026) |  |  |
+| C3 | Uganda | 3-day-budget-uganda-safari-murchison-falls | 13680 | skip (owner keeps it as a budget trip, 30 Nov 2026) |  |  |
+| C4 | Rwanda | budget-rwanda-safari | 11562 | skip (owner keeps it as a budget trip, 30 Nov 2026) |  |  |
+| C5 | Namibia | 5-day-budget-namibia-camping-safari | 13676 | skip (owner keeps it as a budget trip, 30 Nov 2026) |  |  |
+| C6 | Botswana | 7-day-botswana-family-camping-safari | 13063 | skip (owner keeps it as a budget trip, 30 Nov 2026) |  |  |
 | 1 | Kenya | 7-day-luxury-mara-river-crossing-safari | 8080 | done 2026-10-14 | 7 day masai mara river crossing safari | kenya-8080-7-day-masai-mara-river-crossing-safari.json |
 | 2 | Kenya | best-of-amboseli-masai-mara-safari | 7364 | done 2026-10-14 | 6 day amboseli and masai mara safari | kenya-7364-6-day-amboseli-and-masai-mara-safari.json |
 | 3 | Kenya | sopa-lodges-circuit-amboseli-to-mara | 7460 | done 2026-10-16 | 7 day kenya sopa lodges safari | kenya-7460-7-day-kenya-sopa-lodges-safari.json |
