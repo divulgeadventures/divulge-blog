@@ -17,6 +17,8 @@
  *  - remove_term:     { "type":"remove_term", "id":123, "term_name":"Gorilla Trekking" }  (removes it from any category type on that trip/post)
  *  - elementor_text:  { "type":"elementor_text", "page":"front" or 789, "find":"Old text", "replace":"New text", "count":1 }
  *  - rankmath_option: { "type":"rankmath_option", "group":"general", "key":"bing_verify", "expect":"000000", "value":"" }
+ *  - trip_tiers:      { "type":"trip_tiers", "id":123, "source_trip":8080, "mid":2070, "luxury":2900, "premium":4100 }
+ *                     Sets Mid-range, Luxury and Premium Luxury packages (low-season from prices); Mid-range becomes the "From" price.
  *  - trip_price:      { "type":"trip_price", "id":123, "source_trip":8080, "price":2070, "sale_price":0, "dry_run":true }
  *                     Gives a trip a "From" price (copies the package set-up of a priced trip). dry_run only reports.
  * Every "expect..." value is checked first; if the site does not match, that change is skipped and logged.
@@ -218,6 +220,10 @@ if ( ! function_exists( 'dvg_fix_apply' ) ) {
 			return dvg_fix_trip_price( $c );
 		}
 
+		if ( 'trip_tiers' === $type ) {
+			return dvg_fix_trip_tiers( $c );
+		}
+
 		return 'unknown change type "' . $type . '", skipped.';
 	}
 }
@@ -376,6 +382,112 @@ if ( ! function_exists( 'dvg_fix_trip_price' ) ) {
 		return 'trip_price "' . get_the_title( $id ) . '" (' . $id . '): ' . implode( '; ', $note ) . '.';
 	}
 }
+
+
+if ( ! function_exists( 'dvg_fix_trip_tiers' ) ) {
+	// Three packages per trip (Mid-range, Luxury, Premium Luxury), each copied from the source trip's package set-up.
+	function dvg_fix_trip_tiers( $c ) {
+		$id  = isset( $c['id'] ) ? (int) $c['id'] : 0;
+		$src = isset( $c['source_trip'] ) ? (int) $c['source_trip'] : 0;
+		$tiers = array(
+			'mid'     => array( 'Mid-range', isset( $c['mid'] ) ? (int) $c['mid'] : 0 ),
+			'luxury'  => array( 'Luxury', isset( $c['luxury'] ) ? (int) $c['luxury'] : 0 ),
+			'premium' => array( 'Premium Luxury', isset( $c['premium'] ) ? (int) $c['premium'] : 0 ),
+		);
+		if ( 'trip' !== get_post_type( $id ) || 'trip' !== get_post_type( $src ) || $tiers['mid'][1] <= 0 ) {
+			return 'trip_tiers ' . $id . ': needs a trip id, a priced source_trip and at least a mid price.';
+		}
+		$sp = get_post_meta( $src, 'packages_ids', true );
+		$sp = is_array( $sp ) ? array_values( array_filter( $sp ) ) : array();
+		if ( ! $sp || ! get_post( (int) $sp[0] ) ) {
+			return 'trip_tiers ' . $id . ': source trip ' . $src . ' has no package to copy.';
+		}
+		$sp  = (int) $sp[0];
+		$spo = get_post( $sp );
+		if ( ! empty( $c['dry_run'] ) ) {
+			return 'trip_tiers ' . $id . ' (dry run): would create ' . implode( ', ', array_map( function ( $t ) { return $t[0] . ' $' . $t[1]; }, array_filter( $tiers, function ( $t ) { return $t[1] > 0; } ) ) ) . '.';
+		}
+		// Reuse this trip's own tier packages if an earlier run made them.
+		$made = get_post_meta( $id, 'dvg_tier_packages', true );
+		$made = is_array( $made ) ? $made : array();
+		$ids  = array();
+		$out  = array();
+		foreach ( $tiers as $k => $t ) {
+			if ( $t[1] <= 0 ) {
+				continue;
+			}
+			$pkg = ( ! empty( $made[ $k ] ) && get_post( (int) $made[ $k ] ) ) ? (int) $made[ $k ] : 0;
+			if ( ! $pkg ) {
+				$pkg = wp_insert_post( array( 'post_type' => $spo->post_type, 'post_status' => $spo->post_status, 'post_title' => $t[0], 'post_author' => (int) $spo->post_author ), true );
+				if ( is_wp_error( $pkg ) ) {
+					return 'trip_tiers ' . $id . ': could not create package: ' . $pkg->get_error_message();
+				}
+				foreach ( get_post_meta( $sp ) as $mk => $vals ) {
+					if ( in_array( $mk, array( '_edit_lock', '_edit_last' ), true ) ) {
+						continue;
+					}
+					update_post_meta( $pkg, $mk, dvg_fix_swap_ids( dvg_fix_swap_ids( maybe_unserialize( $vals[0] ), $src, $id ), $sp, $pkg ) );
+				}
+			} else {
+				wp_update_post( array( 'ID' => $pkg, 'post_title' => $t[0] ) );
+			}
+			$cat = get_post_meta( $pkg, 'package-categories', true );
+			if ( is_array( $cat ) ) {
+				update_post_meta( $pkg, 'package-categories', dvg_fix_set_prices( $cat, $t[1], 0 ) );
+			}
+			$made[ $k ] = $pkg;
+			$ids[]      = $pkg;
+			$out[]      = $t[0] . ' $' . $t[1];
+		}
+		update_post_meta( $id, 'dvg_tier_packages', $made );
+		update_post_meta( $id, 'packages_ids', $ids );
+		update_post_meta( $id, 'primary_package', $made['mid'] );
+		update_post_meta( $id, 'dvg_tiers', array( 'mid' => $tiers['mid'][1], 'luxury' => $tiers['luxury'][1], 'premium' => $tiers['premium'][1] ) );
+		$from = $tiers['mid'][1];
+		update_post_meta( $id, 'wp_travel_engine_setting_trip_price', (string) $from );
+		update_post_meta( $id, 'wp_travel_engine_setting_trip_actual_price', (string) $from );
+		update_post_meta( $id, '_s_price', (string) $from );
+		update_post_meta( $id, '_s_has_sale', 'no' );
+		dvg_fix_purge_caches( $id );
+		return 'trip_tiers "' . get_the_title( $id ) . '" (' . $id . '): ' . implode( ', ', $out ) . '.';
+	}
+}
+
+if ( ! function_exists( 'dvg_tiers_table' ) ) {
+	function dvg_tiers_table( $tiers, $caption = '' ) {
+		$g = '#043D0E';
+		$o = '#C97A3D';
+		$h = '<div class="dvg-tiers" style="margin:18px 0;padding:16px;border:1px solid #e3e3e3;border-radius:12px;background:#fff">';
+		if ( $caption ) {
+			$h .= '<p style="margin:0 0 10px;font-weight:600;color:' . $g . '">' . $caption . '</p>';
+		}
+		$h .= '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px">';
+		foreach ( array( 'mid' => 'Mid-range', 'luxury' => 'Luxury', 'premium' => 'Premium luxury' ) as $k => $label ) {
+			if ( empty( $tiers[ $k ] ) ) {
+				continue;
+			}
+			$bd = ( 'premium' === $k ) ? '2px solid ' . $o : '1px solid #e3e3e3';
+			$h .= '<div style="border:' . $bd . ';border-radius:10px;padding:12px"><span style="display:block;font-size:13px;color:#555">' . $label . '</span>';
+			$h .= '<span style="display:block;font-size:22px;font-weight:600;color:' . $g . '">from $' . esc_html( number_format( (int) $tiers[ $k ] ) ) . '</span></div>';
+		}
+		$h .= '</div><p style="margin:10px 0 0;font-size:13px;color:#555">Per adult sharing, low season (April to May), based on a full vehicle of 6 guests. Other seasons and smaller groups cost more; we confirm your exact price.</p></div>';
+		return $h;
+	}
+}
+
+// Trip pages: tier prices under the title (just after the review bar).
+add_filter( 'the_content', function ( $content ) {
+	static $done = false;
+	if ( $done || is_admin() || is_feed() || ! is_singular( 'trip' ) || ! in_the_loop() || ! is_main_query() ) {
+		return $content;
+	}
+	$t = get_post_meta( get_the_ID(), 'dvg_tiers', true );
+	if ( ! is_array( $t ) || empty( $t['mid'] ) ) {
+		return $content;
+	}
+	$done = true;
+	return dvg_tiers_table( $t, 'Choose your safari style' ) . $content;
+}, 24 );
 
 if ( ! function_exists( 'dvg_fixes_run' ) ) {
 	function dvg_fixes_run() {
@@ -583,14 +695,40 @@ add_action( 'save_post_trip', function () {
 	$wpdb->query( "DELETE FROM {$wpdb->options} WHERE option_name LIKE '\\_transient\\_dvg\\_bands%' OR option_name LIKE '\\_transient\\_timeout\\_dvg\\_bands%'" );
 } );
 
+if ( ! function_exists( 'dvg_dest_sample' ) ) {
+	// The destination's sample trip for the tier table: a safari with tier prices, closest to 4 days.
+	function dvg_dest_sample( $term ) {
+		$ids  = get_posts( array( 'post_type' => 'trip', 'post_status' => 'publish', 'posts_per_page' => 300, 'fields' => 'ids', 'meta_key' => 'dvg_tiers',
+			'tax_query' => array( array( 'taxonomy' => $term->taxonomy, 'field' => 'term_id', 'terms' => (int) $term->term_id, 'include_children' => true ) ) ) );
+		$best = null;
+		foreach ( $ids as $id ) {
+			$t = get_post_meta( $id, 'dvg_tiers', true );
+			if ( ! is_array( $t ) || empty( $t['mid'] ) || ! dvg_is_safari_trip( $id ) ) {
+				continue;
+			}
+			$s    = get_post_meta( $id, 'wp_travel_engine_setting', true );
+			$days = ( is_array( $s ) && isset( $s['trip_duration'] ) ) ? (int) $s['trip_duration'] : 0;
+			$score = abs( $days - 4 ) * 100000 + (int) $t['mid'];
+			if ( ! $best || $score < $best['score'] ) {
+				$best = array( 'score' => $score, 'tiers' => $t, 'title' => get_the_title( $id ), 'url' => get_permalink( $id ) );
+			}
+		}
+		return $best;
+	}
+}
+
 if ( ! function_exists( 'dvg_dest_box_html' ) ) {
 	function dvg_dest_box_html( $term ) {
-		$bands = dvg_dest_bands( $term );
+		$bands  = dvg_dest_bands( $term );
+		$sample = dvg_dest_sample( $term );
 		$name  = preg_replace( '/\s+(safaris?|gorilla trek(king)?|tours?)$/i', '', $term->name );
 		$g     = '#043D0E';
 		$o     = '#C97A3D';
 		$h     = '<section id="dvg-prices" style="margin:32px 0;padding:20px;border:1px solid #e3e3e3;border-radius:12px;background:#fff">';
-		if ( $bands ) {
+		if ( $sample ) {
+			$h .= '<h2 style="margin:0 0 4px;color:' . $g . '">' . esc_html( $name ) . ' safari prices at a glance</h2>';
+			$h .= dvg_tiers_table( $sample['tiers'], 'Example: <a href="' . esc_url( $sample['url'] ) . '">' . esc_html( $sample['title'] ) . '</a>' );
+		} elseif ( $bands ) {
 			$h .= '<h2 style="margin:0 0 4px;color:' . $g . '">' . esc_html( $name ) . ' safari prices at a glance</h2>';
 			$h .= '<p style="margin:0 0 14px;color:#555;font-size:15px">Low-season "from" prices per adult sharing. Each trip page shows its full price.</p>';
 			$h .= '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px">';
@@ -690,7 +828,7 @@ add_action( 'rest_api_init', function () {
 		'callback'            => function () {
 			$out = array();
 			foreach ( get_posts( array( 'post_type' => 'trip', 'post_status' => 'publish', 'posts_per_page' => 500, 'fields' => 'ids' ) ) as $id ) {
-				$out[] = array( 'id' => $id, 'slug' => get_post_field( 'post_name', $id ), 'title' => get_the_title( $id ), 'price' => dvg_trip_price_of( $id ), 'tier' => dvg_trip_tier( $id ) );
+				$out[] = array( 'id' => $id, 'slug' => get_post_field( 'post_name', $id ), 'title' => get_the_title( $id ), 'price' => dvg_trip_price_of( $id ), 'tier' => dvg_trip_tier( $id ), 'tiers' => get_post_meta( $id, 'dvg_tiers', true ) ?: null );
 			}
 			return $out;
 		},

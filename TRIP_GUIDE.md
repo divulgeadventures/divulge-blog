@@ -75,10 +75,18 @@ See `trips/kenya-8080-7-day-masai-mara-river-crossing-safari.json` as the model.
 - Next: <next 2 trips in the queue>
 ```
 
-## Trips with no price (owner's rule, 30 Nov 2026)
+## Price tiers for every trip (owner's rule, 30 Nov 2026)
 
-Every trip must show a "From" price. When a trip you work on, or a new trip you create, has no price on its page:
+Divulge targets mid-range clients and up (no budget tier). Every trip gets three low-season "from" prices per adult sharing: **Mid-range**, **Luxury** and **Premium Luxury**. Mid-range is the trip's "From" price.
 
-1. If the trip's own text (overview, FAQ or a run-log note) already states a calculated "from USD x" figure, use that figure. Never change a price the owner set himself.
-2. Otherwise calculate a low-season estimate per adult sharing a double room from the owner's pricing inputs: private Land Cruiser USD 250 per vehicle per day, shared by a full vehicle of 6 guests (the lowest rate; owner confirmed 30 Nov 2026); net lodge rate USD 160 pp per night (luxury trips USD 350); Nairobi-Mara flight USD 250 pp one way; park and conservancy fees as currently published (check the official source); then add an 8% markup and round up to the nearest USD 10. Climbs and Botswana/Namibia trips: use typical current market prices for the same itinerary. State it in the content as "from USD x per adult sharing (low season estimate)".
-3. Apply it to the site by adding a new file in `fixes/` (see `fixes/README.md`), one change per trip: `{ "type": "trip_price", "id": <trip id>, "source_trip": 8080, "price": <x> }` (no sale price). Note it in the run log.
+**Each run:** after the queued trips, also give tiers to the next 2 published trips that have none (`tiers` is null in https://divulgeadventures.com/wp-json/dvg/v1/trip-prices; skip team building, day trips, excursions and hikes/climbs, which keep a single price).
+
+**Calculation (owner's inputs, same in all six countries):**
+- Vehicle: private Land Cruiser USD 250 per vehicle per day, divided by a full vehicle of 6 guests, for each day the vehicle is used.
+- Lodge or camp, per person per night sharing (low season): Mid-range USD 160, Luxury USD 350, Premium Luxury USD 650.
+- Plus park and conservancy fees as currently published (check the official source; count the park days the itinerary actually spends), permits (gorilla, chimp, golden monkey), and flights in the itinerary (e.g. Nairobi-Mara USD 250 pp one way).
+- Add an 8% markup and round up to the nearest USD 10.
+- If the owner set the trip's current price himself, keep that figure for the tier its lodges match and calculate only the other two.
+- Climbs and Botswana/Namibia trips: use typical current market prices for each level.
+
+**Apply:** add a new file in `fixes/` (see `fixes/README.md`), one change per trip: `{ "type": "trip_tiers", "id": <trip id>, "source_trip": 8080, "mid": <x>, "luxury": <y>, "premium": <z> }`. In the trip's text use "from USD <mid> per adult sharing (low season, mid-range lodges)". Note it in the run log.
