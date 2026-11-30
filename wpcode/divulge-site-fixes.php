@@ -529,9 +529,29 @@ if ( ! function_exists( 'dvg_trip_tier' ) ) {
 	}
 }
 
+if ( ! function_exists( 'dvg_is_safari_trip' ) ) {
+	// Price bands only use safaris of 2+ days: no day trips, team building, excursions, hikes or climbs.
+	function dvg_is_safari_trip( $id ) {
+		$s    = get_post_meta( $id, 'wp_travel_engine_setting', true );
+		$days = ( is_array( $s ) && isset( $s['trip_duration'] ) ) ? (int) $s['trip_duration'] : 0;
+		$unit = ( is_array( $s ) && isset( $s['trip_duration_unit'] ) ) ? strtolower( (string) $s['trip_duration_unit'] ) : 'days';
+		if ( false !== strpos( $unit, 'hour' ) || $days < 2 ) {
+			return false;
+		}
+		$names = array( get_the_title( $id ) );
+		foreach ( get_object_taxonomies( 'trip' ) as $tax ) {
+			$t = wp_get_object_terms( $id, $tax, array( 'fields' => 'names' ) );
+			if ( ! is_wp_error( $t ) ) {
+				$names = array_merge( $names, $t );
+			}
+		}
+		return ! preg_match( '/team building|excursion|day trip|climb|hike|hiking/i', implode( ' | ', $names ) );
+	}
+}
+
 if ( ! function_exists( 'dvg_dest_bands' ) ) {
 	function dvg_dest_bands( $term ) {
-		$key  = 'dvg_bands_' . $term->term_id;
+		$key  = 'dvg_bands2_' . $term->term_id;
 		$hit  = get_transient( $key );
 		if ( is_array( $hit ) ) {
 			return $hit;
@@ -546,7 +566,7 @@ if ( ! function_exists( 'dvg_dest_bands' ) ) {
 		$best = array();
 		foreach ( $ids as $id ) {
 			$price = dvg_trip_price_of( $id );
-			if ( ! $price ) {
+			if ( ! $price || ! dvg_is_safari_trip( $id ) ) {
 				continue;
 			}
 			$tier = dvg_trip_tier( $id );
@@ -560,7 +580,7 @@ if ( ! function_exists( 'dvg_dest_bands' ) ) {
 }
 add_action( 'save_post_trip', function () {
 	global $wpdb;
-	$wpdb->query( "DELETE FROM {$wpdb->options} WHERE option_name LIKE '\\_transient\\_dvg\\_bands\\_%' OR option_name LIKE '\\_transient\\_timeout\\_dvg\\_bands\\_%'" );
+	$wpdb->query( "DELETE FROM {$wpdb->options} WHERE option_name LIKE '\\_transient\\_dvg\\_bands%' OR option_name LIKE '\\_transient\\_timeout\\_dvg\\_bands%'" );
 } );
 
 if ( ! function_exists( 'dvg_dest_box_html' ) ) {
@@ -675,4 +695,25 @@ add_action( 'rest_api_init', function () {
 			return $out;
 		},
 	) );
+} );
+
+// Trip pages: brand styling for the WP Travel Engine enquiry form (added 30 Nov 2026).
+add_action( 'wp_head', function () {
+	if ( ! is_singular( 'trip' ) ) {
+		return;
+	}
+	echo '<style id="dvg-enquiry-style">
+#wte_enquiry_form_scroll_wrapper{background:#fff;border:1px solid #e6e1da;border-top:5px solid #043D0E;border-radius:14px;padding:24px;margin:28px 0;box-shadow:0 6px 24px rgba(4,61,14,.08)}
+#wte_enquiry_form_scroll_wrapper h2,#wte_enquiry_form_scroll_wrapper h3,#wte_enquiry_form_scroll_wrapper h4{color:#043D0E;margin-top:0}
+#wte_enquiry_form_scroll_wrapper form{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+#wte_enquiry_form_scroll_wrapper form>*{margin:0!important}
+#wte_enquiry_form_scroll_wrapper label{display:block;font-size:14px;font-weight:600;color:#333;margin-bottom:6px}
+#wte_enquiry_form_scroll_wrapper input:not([type=submit]):not([type=checkbox]):not([type=radio]):not([type=hidden]),#wte_enquiry_form_scroll_wrapper select,#wte_enquiry_form_scroll_wrapper textarea{width:100%!important;box-sizing:border-box;padding:12px 14px!important;border:1px solid #d6d0c8!important;border-radius:10px!important;background:#faf8f5!important;font-size:15px!important;transition:border-color .2s,box-shadow .2s}
+#wte_enquiry_form_scroll_wrapper input:focus,#wte_enquiry_form_scroll_wrapper select:focus,#wte_enquiry_form_scroll_wrapper textarea:focus{outline:0;border-color:#C97A3D!important;box-shadow:0 0 0 3px rgba(201,122,61,.2)!important;background:#fff!important}
+#wte_enquiry_form_scroll_wrapper textarea{min-height:120px}
+#wte_enquiry_form_scroll_wrapper form>*:has(textarea),#wte_enquiry_form_scroll_wrapper form>*:has([type=submit]),#wte_enquiry_form_scroll_wrapper form>*:has(button){grid-column:1/-1}
+#wte_enquiry_form_scroll_wrapper [type=submit],#wte_enquiry_form_scroll_wrapper button[type=submit]{width:100%;padding:14px 20px!important;border:0!important;border-radius:10px!important;background:#C97A3D!important;color:#fff!important;font-size:17px!important;font-weight:700!important;letter-spacing:.3px;cursor:pointer;transition:background .2s,transform .1s}
+#wte_enquiry_form_scroll_wrapper [type=submit]:hover,#wte_enquiry_form_scroll_wrapper button[type=submit]:hover{background:#043D0E!important}
+#wte_enquiry_form_scroll_wrapper [type=submit]:active{transform:scale(.99)}
+</style>';
 } );

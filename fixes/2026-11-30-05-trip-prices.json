@@ -1,0 +1,23 @@
+{
+  "note": "From prices for the last 3 trips with no price (Uganda-Rwanda recalculated at a full vehicle of 6; Namibia-Botswana and Chobe-Victoria Falls priced from market rates)",
+  "changes": [
+    {
+      "type": "trip_price",
+      "id": 13752,
+      "source_trip": 8080,
+      "price": 3950
+    },
+    {
+      "type": "trip_price",
+      "id": 13750,
+      "source_trip": 8080,
+      "price": 3030
+    },
+    {
+      "type": "trip_price",
+      "id": 13748,
+      "source_trip": 8080,
+      "price": 1600
+    }
+  ]
+}
