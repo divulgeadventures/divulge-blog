@@ -4,6 +4,9 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-11-30 08:10 Trip Optimiser
+- Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run). The budget rows C1-C6 were set to skip by the owner at 07:35 (commit 2c17593, "Owner keeps the 6 budget trips"), after this run had started; a mid-range conversion of C1 and C2 written from the earlier queue was discarded unpushed, so nothing about the budget trips changed. Catch-up for 29 Nov not needed (queue empty).
+
 ## 2026-11-30 07:35 | Market agent us-canada
 - "Ten Days, Two Countries, One Border: A Kenya and Tanzania Safari Planned for Travelers From the US" https://divulgeadventures.com/10-day-kenya-and-tanzania-safari/ (queue row 4; focus keyword refined from "kenya and tanzania safari 10 days" to "10 day kenya and tanzania safari", which reads naturally at the density validate.py needs; TOPIC_BANK TZ-195 marked done). Safari Planning Tips; status publish, scheduled 2026-11-30 08:00 +03:00; review score 9. Day-by-day plan from our 10 day Kenya-Tanzania trip (US$4,030), kept apart from /kenya-and-tanzania-safari/ (routes and borders overview).
 - Facts checked Nov 2026: Tanzania visa US$100 multiple-entry, 12 months, for US citizens (us.tzembassy.go.tz); no US nonstop to Kilimanjaro, links via Amsterdam, Doha, Istanbul, Addis Ababa and Nairobi (route listing); Tanzania advisory back to Level 2 from 16 Oct 2026 (news report; state.gov page would not open). Park fees and eTA from the 25 Nov-29 Nov checks.
