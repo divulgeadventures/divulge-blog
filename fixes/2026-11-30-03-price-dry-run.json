@@ -1,0 +1,6 @@
+{
+  "note": "Dry run only: shows how a priced trip's package is set up before giving the 4 Day Masai Mara Conservancy Walking Safari its price",
+  "changes": [
+    { "type": "trip_price", "id": 13756, "source_trip": 8080, "price": 2070, "dry_run": true }
+  ]
+}

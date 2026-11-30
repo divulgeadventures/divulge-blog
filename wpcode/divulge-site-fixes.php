@@ -17,6 +17,8 @@
  *  - remove_term:     { "type":"remove_term", "id":123, "term_name":"Gorilla Trekking" }  (removes it from any category type on that trip/post)
  *  - elementor_text:  { "type":"elementor_text", "page":"front" or 789, "find":"Old text", "replace":"New text", "count":1 }
  *  - rankmath_option: { "type":"rankmath_option", "group":"general", "key":"bing_verify", "expect":"000000", "value":"" }
+ *  - trip_price:      { "type":"trip_price", "id":123, "source_trip":8080, "price":2070, "sale_price":0, "dry_run":true }
+ *                     Gives a trip a "From" price (copies the package set-up of a priced trip). dry_run only reports.
  * Every "expect..." value is checked first; if the site does not match, that change is skipped and logged.
  */
 
@@ -212,7 +214,175 @@ if ( ! function_exists( 'dvg_fix_apply' ) ) {
 			return 'rankmath_option ' . $key . ': "' . $old . '" -> "' . $opt[ $key ] . '".';
 		}
 
+		if ( 'trip_price' === $type ) {
+			return dvg_fix_trip_price( $c );
+		}
+
 		return 'unknown change type "' . $type . '", skipped.';
+	}
+}
+
+if ( ! function_exists( 'dvg_fix_swap_ids' ) ) {
+	// Recursively replaces one post ID with another inside a meta value (ints and numeric strings).
+	function dvg_fix_swap_ids( $v, $from, $to ) {
+		if ( is_array( $v ) ) {
+			$out = array();
+			foreach ( $v as $k => $x ) {
+				$nk         = ( (string) $k === (string) $from ) ? $to : $k;
+				$out[ $nk ] = dvg_fix_swap_ids( $x, $from, $to );
+			}
+			return $out;
+		}
+		if ( ( is_int( $v ) || ( is_string( $v ) && ctype_digit( $v ) ) ) && (int) $v === (int) $from ) {
+			return is_int( $v ) ? (int) $to : (string) $to;
+		}
+		return $v;
+	}
+}
+
+if ( ! function_exists( 'dvg_fix_set_prices' ) ) {
+	// In a WP Travel Engine "package-categories" style array: sets every price, and the sale price (or turns sale off).
+	function dvg_fix_set_prices( $v, $price, $sale ) {
+		if ( ! is_array( $v ) ) {
+			return $v;
+		}
+		foreach ( $v as $k => $x ) {
+			if ( in_array( $k, array( 'prices', 'price' ), true ) && is_array( $x ) ) {
+				foreach ( $x as $i => $unused ) {
+					$v[ $k ][ $i ] = (string) $price;
+				}
+			} elseif ( in_array( $k, array( 'sale_prices', 'sale_price' ), true ) && is_array( $x ) ) {
+				foreach ( $x as $i => $unused ) {
+					$v[ $k ][ $i ] = $sale ? (string) $sale : '';
+				}
+			} elseif ( in_array( $k, array( 'enabled_sale', 'sale_enabled' ), true ) && is_array( $x ) ) {
+				foreach ( $x as $i => $unused ) {
+					$v[ $k ][ $i ] = $sale ? '1' : '';
+				}
+			} elseif ( is_array( $x ) ) {
+				$v[ $k ] = dvg_fix_set_prices( $x, $price, $sale );
+			}
+		}
+		return $v;
+	}
+}
+
+if ( ! function_exists( 'dvg_fix_short' ) ) {
+	function dvg_fix_short( $v ) {
+		$s = is_scalar( $v ) ? (string) $v : wp_json_encode( $v );
+		return strlen( $s ) > 400 ? substr( $s, 0, 400 ) . '...' : $s;
+	}
+}
+
+if ( ! function_exists( 'dvg_fix_trip_price' ) ) {
+	// { "type":"trip_price", "id":13756, "source_trip":8080, "price":2070, "sale_price":0, "dry_run":true }
+	// Gives a trip with no package a "From" price by copying the package set-up of a priced trip (source_trip),
+	// or updates the prices of the trip's own package if it already has one. dry_run only reports.
+	function dvg_fix_trip_price( $c ) {
+		$id    = isset( $c['id'] ) ? (int) $c['id'] : 0;
+		$src   = isset( $c['source_trip'] ) ? (int) $c['source_trip'] : 0;
+		$price = isset( $c['price'] ) ? (int) $c['price'] : 0;
+		$sale  = ! empty( $c['sale_price'] ) ? (int) $c['sale_price'] : 0;
+		$dry   = ! empty( $c['dry_run'] );
+		if ( 'trip' !== get_post_type( $id ) || 'trip' !== get_post_type( $src ) || $price <= 0 ) {
+			return 'trip_price ' . $id . ': needs a trip id, a priced source_trip and a price.';
+		}
+		$eff  = $sale ? $sale : $price;
+		$note = array();
+		$keep = '/price|package|pax|sale|primary|categor|_s_/i';
+
+		if ( $dry ) {
+			foreach ( get_post_meta( $src ) as $k => $vals ) {
+				if ( preg_match( $keep, $k ) ) {
+					$note[] = 'source trip meta ' . $k . ' = ' . dvg_fix_short( maybe_unserialize( $vals[0] ) );
+				}
+			}
+			$s = get_post_meta( $src, 'wp_travel_engine_setting', true );
+			if ( is_array( $s ) ) {
+				foreach ( $s as $k => $x ) {
+					if ( preg_match( $keep, $k ) ) {
+						$note[] = 'source trip setting ' . $k . ' = ' . dvg_fix_short( $x );
+					}
+				}
+			}
+		}
+
+		$own = get_post_meta( $id, 'packages_ids', true );
+		$own = is_array( $own ) ? array_values( array_filter( $own ) ) : array();
+		if ( $own ) {
+			$pkg = (int) $own[0];
+			$cat = get_post_meta( $pkg, 'package-categories', true );
+			if ( $dry ) {
+				$note[] = 'trip already has package ' . $pkg . '; package-categories = ' . dvg_fix_short( $cat ) . '; would set price ' . $price . ( $sale ? ', sale ' . $sale : '' ) . '.';
+				return 'trip_price ' . $id . ' (dry run): ' . implode( ' || ', $note );
+			}
+			if ( ! is_array( $cat ) ) {
+				return 'trip_price ' . $id . ': package ' . $pkg . ' has no package-categories, skipped.';
+			}
+			update_post_meta( $pkg, 'package-categories', dvg_fix_set_prices( $cat, $price, $sale ) );
+		} else {
+			$sp = get_post_meta( $src, 'packages_ids', true );
+			$sp = is_array( $sp ) ? array_values( array_filter( $sp ) ) : array();
+			if ( ! $sp || ! get_post( (int) $sp[0] ) ) {
+				return 'trip_price ' . $id . ': source trip ' . $src . ' has no package to copy.';
+			}
+			$sp  = (int) $sp[0];
+			$spo = get_post( $sp );
+			if ( $dry ) {
+				$note[] = 'source package ' . $sp . ' (type ' . $spo->post_type . ', parent ' . $spo->post_parent . ', title "' . $spo->post_title . '")';
+				foreach ( get_post_meta( $sp ) as $k => $vals ) {
+					if ( '_edit_lock' !== $k && '_edit_last' !== $k ) {
+						$note[] = 'source package meta ' . $k . ' = ' . dvg_fix_short( maybe_unserialize( $vals[0] ) );
+					}
+				}
+				$note[] = 'would create a copy for trip ' . $id . ' at price ' . $price . ( $sale ? ', sale ' . $sale : '' ) . '.';
+				return 'trip_price ' . $id . ' (dry run): ' . implode( ' || ', $note );
+			}
+			$pkg = wp_insert_post( array(
+				'post_type'   => $spo->post_type,
+				'post_status' => $spo->post_status,
+				'post_title'  => $spo->post_title,
+				'post_parent' => ( (int) $spo->post_parent === $src ) ? $id : (int) $spo->post_parent,
+				'post_author' => (int) $spo->post_author,
+			), true );
+			if ( is_wp_error( $pkg ) ) {
+				return 'trip_price ' . $id . ': could not create package: ' . $pkg->get_error_message();
+			}
+			foreach ( get_post_meta( $sp ) as $k => $vals ) {
+				if ( in_array( $k, array( '_edit_lock', '_edit_last' ), true ) ) {
+					continue;
+				}
+				$v = dvg_fix_swap_ids( dvg_fix_swap_ids( maybe_unserialize( $vals[0] ), $src, $id ), $sp, $pkg );
+				if ( 'package-categories' === $k ) {
+					$v = dvg_fix_set_prices( $v, $price, $sale );
+				}
+				update_post_meta( $pkg, $k, $v );
+			}
+			// Trip-level package and price meta, copied from the source trip with this trip's own values.
+			foreach ( get_post_meta( $src ) as $k => $vals ) {
+				if ( ! preg_match( $keep, $k ) || 'wp_travel_engine_setting' === $k ) {
+					continue;
+				}
+				$v = dvg_fix_swap_ids( dvg_fix_swap_ids( maybe_unserialize( $vals[0] ), $src, $id ), $sp, $pkg );
+				update_post_meta( $id, $k, $v );
+			}
+			update_post_meta( $id, 'packages_ids', array( $pkg ) );
+			$note[] = 'created package ' . $pkg . ' (copied from ' . $sp . ')';
+		}
+		// Plain price fields used for sorting, search and the trip schema.
+		$s = get_post_meta( $id, 'wp_travel_engine_setting', true );
+		if ( is_array( $s ) ) {
+			$s['trip_price']      = (string) $eff;
+			$s['trip_prev_price'] = (string) $price;
+			$s['sale']            = $sale ? '1' : '';
+			update_post_meta( $id, 'wp_travel_engine_setting', $s );
+		}
+		update_post_meta( $id, 'wp_travel_engine_setting_trip_price', (string) $eff );
+		update_post_meta( $id, 'wp_travel_engine_setting_trip_actual_price', (string) $price );
+		update_post_meta( $id, '_s_price', (string) $eff );
+		dvg_fix_purge_caches( $id );
+		$note[] = 'from price USD ' . $eff . ( $sale ? ' (regular ' . $price . ')' : '' );
+		return 'trip_price "' . get_the_title( $id ) . '" (' . $id . '): ' . implode( '; ', $note ) . '.';
 	}
 }
 
