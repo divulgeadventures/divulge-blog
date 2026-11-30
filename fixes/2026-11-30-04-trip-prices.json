@@ -1,0 +1,35 @@
+{
+  "note": "From prices (low season, per adult sharing, full vehicle of 6) for 5 trips with no price",
+  "changes": [
+    {
+      "type": "trip_price",
+      "id": 13756,
+      "source_trip": 8080,
+      "price": 2070
+    },
+    {
+      "type": "trip_price",
+      "id": 13754,
+      "source_trip": 8080,
+      "price": 1720
+    },
+    {
+      "type": "trip_price",
+      "id": 13746,
+      "source_trip": 8080,
+      "price": 1610
+    },
+    {
+      "type": "trip_price",
+      "id": 13744,
+      "source_trip": 8080,
+      "price": 660
+    },
+    {
+      "type": "trip_price",
+      "id": 13742,
+      "source_trip": 8080,
+      "price": 1040
+    }
+  ]
+}
