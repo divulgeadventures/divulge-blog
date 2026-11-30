@@ -6,13 +6,13 @@
  * Spreads Google Business Profile posts through the day (updated 30 Nov 2026):
  * - the plugin no longer posts the moment something is published;
  * - instead one item goes out at each slot below (site time, Nairobi):
- *   10:00 newest blog post, 14:00 a trip, 18:00 newest blog post;
- * - the newest item not yet shared goes first, so new content is shared the same
- *   day and older content fills the gaps when nothing new is waiting.
+ *   10:00 newest blog post not yet shared, 14:00 newest trip not yet shared,
+ *   18:00 a random blog post over 14 days old that was never shared;
+ * - each item is shared once; if a slot has nothing, it falls back to the other type.
  */
 
 if ( ! defined( 'DVG_GBP_SLOTS' ) ) {
-	define( 'DVG_GBP_SLOTS', '10:post,14:trip,18:post' );
+	define( 'DVG_GBP_SLOTS', '10:post,14:trip,18:oldpost' );
 }
 
 if ( ! function_exists( 'dvg_gbp_slots' ) ) {
@@ -39,15 +39,20 @@ add_action( 'init', function () {
 
 if ( ! function_exists( 'dvg_gbp_next' ) ) {
 	function dvg_gbp_next( $pt ) {
-		$q = get_posts( array(
-			'post_type'      => $pt,
+		$args = array(
+			'post_type'      => ( 'oldpost' === $pt ) ? 'post' : $pt,
 			'post_status'    => 'publish',
 			'posts_per_page' => 1,
 			'fields'         => 'ids',
 			'orderby'        => 'date',
 			'order'          => 'DESC',
 			'meta_query'     => array( array( 'key' => 'mbp_autopost_created', 'compare' => 'NOT EXISTS' ) ),
-		) );
+		);
+		if ( 'oldpost' === $pt ) {
+			$args['orderby']    = 'rand';
+			$args['date_query'] = array( array( 'before' => '14 days ago' ) );
+		}
+		$q = get_posts( $args );
 		return $q ? (int) $q[0] : 0;
 	}
 }
