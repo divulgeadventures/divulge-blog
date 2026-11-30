@@ -4,6 +4,11 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-11-30 08:05 | Weekly Search Console review
+- Not done: Claude in Chrome could not be reached (the Chrome tools were not available to this cloud run), so Search Console was not opened and no GSC data was read.
+- No queue, market or research files changed; research/gsc-weekly.md not written this week.
+- To fix: run it while Chrome with the Claude extension is open and signed in to Search Console, or set the task to "Require this computer" in the Claude desktop app.
+
 ## 2026-11-30 07:41 Trip Optimiser (extra run)
 - Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run).
 - The manual run asked for the budget-to-mid-range conversion of rows C1 (13674) and C2 (13678). Not done: TRIP_QUEUE.md (owner commit 2c17593, 07:35 today) marks C1-C6 as skip and says they stay budget trips with no price tiers. If the conversion is wanted after all, set C1/C2 back to `todo` and restore the conversion note; for C2 also name the mid-range Serengeti and crater-rim lodges (Serengeti Sopa is now the luxury Serengeti Explorer; Ngorongoro Explorer opens June 2027).
