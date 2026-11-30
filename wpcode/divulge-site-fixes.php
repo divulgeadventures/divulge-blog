@@ -1,0 +1,331 @@
+/**
+ * Divulge Site Fixes
+ * Applies small, approved site fixes written as JSON files in the GitHub repo's /fixes folder,
+ * so changes can be made from a phone without wp-admin or Chrome.
+ *
+ * WPCode: Code Snippets > Add Snippet > Add Your Custom Code > PHP Snippet > paste everything below.
+ * Insert Method: Auto Insert, Location: Run Everywhere > set to Active > Save.
+ *
+ * The site checks /fixes hourly and applies each new file once (in name order).
+ * Run it on demand (admins only): Tools > Divulge Site Fixes > Apply now, or /wp-admin/?dvg_fixes=1
+ * Results: Tools > Divulge Site Fixes, or the public read-only log at /wp-json/dvg/v1/fixes-log
+ *
+ * Supported change types (each change in a file's "changes" list):
+ *  - post:            { "type":"post", "id":123, "expect_title":"Old", "title":"New", "new_slug":"new-slug" }
+ *                     Trips, posts and pages only. A slug change keeps a 301 redirect from the old address.
+ *  - image_alt:       { "type":"image_alt", "id":456, "expect_alt":"Old alt", "alt":"New alt", "title":"Optional new title" }
+ *  - remove_term:     { "type":"remove_term", "id":123, "term_name":"Gorilla Trekking" }  (removes it from any category type on that trip/post)
+ *  - elementor_text:  { "type":"elementor_text", "page":"front" or 789, "find":"Old text", "replace":"New text", "count":1 }
+ *  - rankmath_option: { "type":"rankmath_option", "group":"general", "key":"bing_verify", "expect":"000000", "value":"" }
+ * Every "expect..." value is checked first; if the site does not match, that change is skipped and logged.
+ */
+
+// ---- Settings -------------------------------------------------------------
+if ( ! defined( 'DVG_FIX_OWNER' ) )  define( 'DVG_FIX_OWNER', 'divulgeadventures' );
+if ( ! defined( 'DVG_FIX_REPO' ) )   define( 'DVG_FIX_REPO', 'divulge-blog' );
+if ( ! defined( 'DVG_FIX_BRANCH' ) ) define( 'DVG_FIX_BRANCH', 'main' );
+if ( ! defined( 'DVG_FIX_TOKEN' ) )  define( 'DVG_FIX_TOKEN', '' ); // leave empty for a public repo
+// ---------------------------------------------------------------------------
+
+add_action( 'init', function () {
+	if ( ! wp_next_scheduled( 'dvg_site_fixes' ) ) {
+		wp_schedule_event( time() + 120, 'hourly', 'dvg_site_fixes' );
+	}
+} );
+add_action( 'dvg_site_fixes', 'dvg_fixes_run' );
+
+if ( ! function_exists( 'dvg_fix_gh_get' ) ) {
+	function dvg_fix_gh_get( $url, $raw = false ) {
+		$headers = array(
+			'User-Agent' => 'Divulge-Site-Fixes',
+			'Accept'     => $raw ? 'application/vnd.github.raw+json' : 'application/vnd.github+json',
+		);
+		if ( DVG_FIX_TOKEN ) {
+			$headers['Authorization'] = 'Bearer ' . DVG_FIX_TOKEN;
+		}
+		$r = wp_remote_get( $url, array( 'headers' => $headers, 'timeout' => 25 ) );
+		if ( is_wp_error( $r ) ) {
+			return new WP_Error( 'dvg_fix_http', $r->get_error_message() );
+		}
+		$code = (int) wp_remote_retrieve_response_code( $r );
+		if ( 404 === $code ) {
+			return new WP_Error( 'dvg_fix_404', 'No /fixes folder on GitHub yet.' );
+		}
+		if ( 200 !== $code ) {
+			return new WP_Error( 'dvg_fix_http', 'GitHub returned HTTP ' . $code );
+		}
+		return wp_remote_retrieve_body( $r );
+	}
+}
+
+if ( ! function_exists( 'dvg_fix_purge_caches' ) ) {
+	function dvg_fix_purge_caches( $post_id = 0 ) {
+		if ( $post_id ) {
+			clean_post_cache( $post_id );
+		}
+		if ( class_exists( '\Elementor\Plugin' ) && isset( \Elementor\Plugin::$instance->files_manager ) ) {
+			\Elementor\Plugin::$instance->files_manager->clear_cache();
+		}
+		do_action( 'litespeed_purge_all' );
+		if ( function_exists( 'rocket_clean_domain' ) ) {
+			rocket_clean_domain();
+		}
+		if ( function_exists( 'w3tc_flush_all' ) ) {
+			w3tc_flush_all();
+		}
+		if ( function_exists( 'wp_cache_clear_cache' ) ) {
+			wp_cache_clear_cache();
+		}
+	}
+}
+
+if ( ! function_exists( 'dvg_fix_apply' ) ) {
+	// Applies one change and returns a one-line result.
+	function dvg_fix_apply( $c ) {
+		$type = isset( $c['type'] ) ? $c['type'] : '';
+
+		if ( 'post' === $type ) {
+			$id = isset( $c['id'] ) ? (int) $c['id'] : 0;
+			$p  = $id ? get_post( $id ) : null;
+			if ( ! $p || ! in_array( $p->post_type, array( 'trip', 'post', 'page' ), true ) ) {
+				return 'post ' . $id . ': not found (only trips, posts and pages).';
+			}
+			if ( isset( $c['expect_title'] ) && $c['expect_title'] !== $p->post_title ) {
+				return 'post ' . $id . ': skipped, title is now "' . $p->post_title . '" (expected "' . $c['expect_title'] . '").';
+			}
+			$args = array( 'ID' => $id );
+			$out  = array();
+			if ( ! empty( $c['title'] ) && $c['title'] !== $p->post_title ) {
+				$args['post_title'] = sanitize_text_field( $c['title'] );
+				$out[]              = 'title "' . $p->post_title . '" -> "' . $args['post_title'] . '"';
+			}
+			$old_url = get_permalink( $id );
+			if ( ! empty( $c['new_slug'] ) && sanitize_title( $c['new_slug'] ) !== $p->post_name ) {
+				$args['post_name'] = sanitize_title( $c['new_slug'] );
+				$out[]             = 'slug ' . $p->post_name . ' -> ' . $args['post_name'];
+			}
+			if ( count( $args ) === 1 ) {
+				return 'post ' . $id . ': nothing to change.';
+			}
+			$r = wp_update_post( $args, true );
+			if ( is_wp_error( $r ) ) {
+				return 'post ' . $id . ': error ' . $r->get_error_message();
+			}
+			if ( isset( $args['post_name'] ) ) {
+				$old_path = trailingslashit( (string) wp_parse_url( $old_url, PHP_URL_PATH ) );
+				$redirs   = get_option( 'dvg_fix_redirects', array() );
+				$redirs   = is_array( $redirs ) ? $redirs : array();
+				$redirs[ $old_path ] = (int) $id;
+				update_option( 'dvg_fix_redirects', $redirs, false );
+				$out[] = '301 from ' . $old_path . ' to ' . get_permalink( $id );
+			}
+			dvg_fix_purge_caches( $id );
+			return 'post ' . $id . ': ' . implode( '; ', $out ) . '.';
+		}
+
+		if ( 'image_alt' === $type ) {
+			$id = isset( $c['id'] ) ? (int) $c['id'] : 0;
+			if ( ! $id || 'attachment' !== get_post_type( $id ) ) {
+				return 'image ' . $id . ': not found.';
+			}
+			$now = (string) get_post_meta( $id, '_wp_attachment_image_alt', true );
+			if ( isset( $c['expect_alt'] ) && $c['expect_alt'] !== $now ) {
+				return 'image ' . $id . ': skipped, alt is now "' . $now . '".';
+			}
+			update_post_meta( $id, '_wp_attachment_image_alt', sanitize_text_field( $c['alt'] ) );
+			if ( ! empty( $c['title'] ) ) {
+				wp_update_post( array( 'ID' => $id, 'post_title' => sanitize_text_field( $c['title'] ) ) );
+			}
+			dvg_fix_purge_caches( $id );
+			return 'image ' . $id . ': alt "' . $now . '" -> "' . sanitize_text_field( $c['alt'] ) . '".';
+		}
+
+		if ( 'remove_term' === $type ) {
+			$id = isset( $c['id'] ) ? (int) $c['id'] : 0;
+			$p  = $id ? get_post( $id ) : null;
+			if ( ! $p || ! in_array( $p->post_type, array( 'trip', 'post' ), true ) || empty( $c['term_name'] ) ) {
+				return 'remove_term ' . $id . ': not found.';
+			}
+			$out = array();
+			foreach ( get_object_taxonomies( $p->post_type ) as $tax ) {
+				$terms = wp_get_object_terms( $id, $tax );
+				if ( is_wp_error( $terms ) ) {
+					continue;
+				}
+				foreach ( $terms as $t ) {
+					if ( 0 === strcasecmp( html_entity_decode( $t->name ), $c['term_name'] ) ) {
+						wp_remove_object_terms( $id, (int) $t->term_id, $tax );
+						$left  = wp_get_object_terms( $id, $tax, array( 'fields' => 'names' ) );
+						$out[] = 'removed "' . $t->name . '" from ' . $tax . ' (still has: ' . ( $left && ! is_wp_error( $left ) ? implode( ', ', $left ) : 'none' ) . ')';
+					}
+				}
+			}
+			dvg_fix_purge_caches( $id );
+			return '"' . $p->post_title . '" (' . $id . '): ' . ( $out ? implode( '; ', $out ) : 'did not have "' . $c['term_name'] . '"' ) . '.';
+		}
+
+		if ( 'elementor_text' === $type ) {
+			$id = ( isset( $c['page'] ) && 'front' === $c['page'] ) ? (int) get_option( 'page_on_front' ) : ( isset( $c['page'] ) ? (int) $c['page'] : 0 );
+			if ( ! $id || ! get_post( $id ) || empty( $c['find'] ) || ! isset( $c['replace'] ) ) {
+				return 'elementor_text: page not found.';
+			}
+			$want = isset( $c['count'] ) ? (int) $c['count'] : 1;
+			$data = (string) get_post_meta( $id, '_elementor_data', true );
+			$f    = substr( wp_json_encode( (string) $c['find'] ), 1, -1 );
+			$rp   = substr( wp_json_encode( (string) $c['replace'] ), 1, -1 );
+			$n    = $data ? substr_count( $data, $f ) : 0;
+			if ( $n !== $want ) {
+				return 'elementor_text page ' . $id . ': skipped, found "' . $c['find'] . '" ' . $n . ' time(s), expected ' . $want . '.';
+			}
+			update_post_meta( $id, '_dvg_fix_backup_' . gmdate( 'YmdHis' ), wp_slash( $data ) );
+			update_post_meta( $id, '_elementor_data', wp_slash( str_replace( $f, $rp, $data ) ) );
+			$content = get_post_field( 'post_content', $id );
+			if ( false !== strpos( $content, $c['find'] ) ) {
+				wp_update_post( array( 'ID' => $id, 'post_content' => str_replace( $c['find'], $c['replace'], $content ) ) );
+			}
+			delete_post_meta( $id, '_elementor_css' );
+			dvg_fix_purge_caches( $id );
+			return 'elementor_text page ' . $id . ': "' . $c['find'] . '" -> "' . $c['replace'] . '" (backup kept).';
+		}
+
+		if ( 'rankmath_option' === $type ) {
+			$group = isset( $c['group'] ) ? sanitize_key( $c['group'] ) : '';
+			$name  = 'rank-math-options-' . $group;
+			$opt   = get_option( $name );
+			$key   = isset( $c['key'] ) ? (string) $c['key'] : '';
+			if ( ! is_array( $opt ) || '' === $key ) {
+				return 'rankmath_option: option ' . $name . ' not found.';
+			}
+			if ( ! array_key_exists( $key, $opt ) ) {
+				$similar = array_filter( array_keys( $opt ), function ( $k ) use ( $key ) {
+					return false !== stripos( $k, substr( $key, 0, 4 ) );
+				} );
+				return 'rankmath_option: no key "' . $key . '" in ' . $name . ' (similar keys: ' . ( $similar ? implode( ', ', $similar ) : 'none' ) . ').';
+			}
+			if ( isset( $c['expect'] ) && (string) $c['expect'] !== (string) $opt[ $key ] ) {
+				return 'rankmath_option ' . $key . ': skipped, value is now "' . $opt[ $key ] . '".';
+			}
+			$old         = $opt[ $key ];
+			$opt[ $key ] = sanitize_text_field( (string) $c['value'] );
+			update_option( $name, $opt );
+			dvg_fix_purge_caches();
+			return 'rankmath_option ' . $key . ': "' . $old . '" -> "' . $opt[ $key ] . '".';
+		}
+
+		return 'unknown change type "' . $type . '", skipped.';
+	}
+}
+
+if ( ! function_exists( 'dvg_fixes_run' ) ) {
+	function dvg_fixes_run() {
+		if ( get_transient( 'dvg_fixes_lock' ) ) {
+			return array( 'Another run is in progress.' );
+		}
+		set_transient( 'dvg_fixes_lock', 1, 5 * MINUTE_IN_SECONDS );
+		$done = get_option( 'dvg_fixes_done', array() );
+		$done = is_array( $done ) ? $done : array();
+		$hist = get_option( 'dvg_fixes_log', array() );
+		$hist = is_array( $hist ) ? $hist : array();
+		$log  = array();
+
+		$list = dvg_fix_gh_get( sprintf( 'https://api.github.com/repos/%s/%s/contents/fixes?ref=%s', rawurlencode( DVG_FIX_OWNER ), rawurlencode( DVG_FIX_REPO ), rawurlencode( DVG_FIX_BRANCH ) ) );
+		if ( is_wp_error( $list ) ) {
+			delete_transient( 'dvg_fixes_lock' );
+			update_option( 'dvg_fixes_last', array( 'time' => current_time( 'mysql' ), 'msg' => $list->get_error_message() ), false );
+			return array( $list->get_error_message() );
+		}
+		$files = json_decode( $list, true );
+		$files = is_array( $files ) ? $files : array();
+		usort( $files, function ( $a, $b ) {
+			return strcmp( $a['name'], $b['name'] );
+		} );
+		foreach ( $files as $f ) {
+			if ( empty( $f['name'] ) || substr( $f['name'], -5 ) !== '.json' || in_array( $f['name'], $done, true ) ) {
+				continue;
+			}
+			$body = dvg_fix_gh_get( $f['download_url'], true );
+			if ( is_wp_error( $body ) ) {
+				$log[] = $f['name'] . ': ' . $body->get_error_message();
+				continue; // try again next run
+			}
+			$j       = json_decode( $body, true );
+			$results = array();
+			if ( ! is_array( $j ) || empty( $j['changes'] ) || ! is_array( $j['changes'] ) ) {
+				$results[] = 'Not a valid fixes file (needs a "changes" list).';
+			} else {
+				foreach ( $j['changes'] as $c ) {
+					$results[] = is_array( $c ) ? dvg_fix_apply( $c ) : 'Invalid change, skipped.';
+				}
+			}
+			$done[] = $f['name'];
+			array_unshift( $hist, array( 'file' => $f['name'], 'time' => current_time( 'mysql' ), 'results' => $results ) );
+			$log[] = $f['name'] . ': ' . implode( ' | ', $results );
+		}
+		update_option( 'dvg_fixes_done', $done, false );
+		update_option( 'dvg_fixes_log', array_slice( $hist, 0, 30 ), false );
+		update_option( 'dvg_fixes_last', array( 'time' => current_time( 'mysql' ), 'msg' => $log ? count( $log ) . ' file(s) applied' : 'Nothing new' ), false );
+		delete_transient( 'dvg_fixes_lock' );
+		return $log ? $log : array( 'Nothing new in /fixes.' );
+	}
+}
+
+// 301 redirects for old addresses after a slug change (backup for WordPress's own old-slug redirect).
+add_action( 'template_redirect', function () {
+	if ( ! is_404() ) {
+		return;
+	}
+	$redirs = get_option( 'dvg_fix_redirects', array() );
+	if ( ! $redirs || ! is_array( $redirs ) ) {
+		return;
+	}
+	$path = trailingslashit( (string) wp_parse_url( isset( $_SERVER['REQUEST_URI'] ) ? wp_unslash( $_SERVER['REQUEST_URI'] ) : '', PHP_URL_PATH ) );
+	if ( isset( $redirs[ $path ] ) && 'publish' === get_post_status( $redirs[ $path ] ) ) {
+		wp_safe_redirect( get_permalink( $redirs[ $path ] ), 301 );
+		exit;
+	}
+}, 1 );
+
+// Public read-only results log (no private data): /wp-json/dvg/v1/fixes-log
+add_action( 'rest_api_init', function () {
+	register_rest_route( 'dvg/v1', '/fixes-log', array(
+		'methods'             => 'GET',
+		'permission_callback' => '__return_true',
+		'callback'            => function () {
+			return array(
+				'last'      => get_option( 'dvg_fixes_last' ),
+				'next'      => wp_next_scheduled( 'dvg_site_fixes' ) ? wp_date( 'c', wp_next_scheduled( 'dvg_site_fixes' ) ) : null,
+				'files'     => get_option( 'dvg_fixes_log', array() ),
+			);
+		},
+	) );
+} );
+
+// Tools > Divulge Site Fixes
+add_action( 'admin_menu', function () {
+	add_management_page( 'Divulge Site Fixes', 'Divulge Site Fixes', 'manage_options', 'dvg-site-fixes', function () {
+		$ran = null;
+		if ( isset( $_POST['dvg_fixes_now'] ) && check_admin_referer( 'dvg_fixes_now' ) ) {
+			$ran = dvg_fixes_run();
+		}
+		echo '<div class="wrap"><h1>Divulge Site Fixes</h1><p>Applies fix files from GitHub (' . esc_html( DVG_FIX_OWNER . '/' . DVG_FIX_REPO ) . '/fixes). Runs automatically every hour.</p>';
+		if ( $ran ) {
+			echo '<div class="notice notice-success"><p>' . implode( '<br>', array_map( 'esc_html', (array) $ran ) ) . '</p></div>';
+		}
+		echo '<form method="post">';
+		wp_nonce_field( 'dvg_fixes_now' );
+		echo '<p><button type="submit" name="dvg_fixes_now" value="1" class="button button-primary">Apply now</button></p></form><h2>Recent files</h2>';
+		foreach ( (array) get_option( 'dvg_fixes_log', array() ) as $e ) {
+			echo '<p><strong>' . esc_html( $e['file'] ) . '</strong> (' . esc_html( $e['time'] ) . ')<br>' . implode( '<br>', array_map( 'esc_html', (array) $e['results'] ) ) . '</p>';
+		}
+		echo '</div>';
+	} );
+} );
+
+// Manual run for admins: /wp-admin/?dvg_fixes=1
+add_action( 'admin_init', function () {
+	if ( isset( $_GET['dvg_fixes'] ) && current_user_can( 'manage_options' ) ) {
+		dvg_fixes_run();
+		wp_safe_redirect( admin_url( 'tools.php?page=dvg-site-fixes' ) );
+		exit;
+	}
+} );

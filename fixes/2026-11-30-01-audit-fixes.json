@@ -1,0 +1,19 @@
+{
+  "note": "Website audit fixes requested by Erick on 30 Nov 2026",
+  "changes": [
+    { "type": "rankmath_option", "group": "general", "key": "bing_verify", "expect": "000000", "value": "" },
+    { "type": "image_alt", "id": 7337, "expect_alt": "Gorilla Trekking Safari to Bwindi", "alt": "Mountain gorilla on a gorilla trekking safari in Rwanda", "title": "Gorilla trekking safari in Rwanda" },
+    { "type": "image_alt", "id": 6188, "expect_alt": "Gorilla Trekking Safari to Bwindi", "alt": "Mountain gorilla in Rwanda on a gorilla trekking safari", "title": "Mountain gorilla in Rwanda" },
+    { "type": "remove_term", "id": 11537, "term_name": "Gorilla Trekking" },
+    { "type": "remove_term", "id": 11543, "term_name": "Gorilla Trekking" },
+    { "type": "remove_term", "id": 11544, "term_name": "Gorilla Trekking" },
+    { "type": "remove_term", "id": 11548, "term_name": "Gorilla Trekking" },
+    { "type": "elementor_text", "page": "front", "find": "Welcome to Out of Africa", "replace": "Welcome to Divulge Adventures: Private African Safaris from Nairobi", "count": 1 },
+    { "type": "post", "id": 2957, "expect_title": "5 Days Mt Kenya Lake Tour Climb", "title": "5 Day Mount Kenya Lakes Trek: Chogoria to Sirimon", "new_slug": "5-day-mount-kenya-lakes-trek" },
+    { "type": "post", "id": 8080, "expect_title": "7-Day Luxury Mara River Crossing Safari", "title": "7 Day Luxury Mara River Crossing Safari" },
+    { "type": "post", "id": 7380, "expect_title": "12 Days Magical Kenya & Tanzania Safari", "title": "12 Day Magical Kenya & Tanzania Safari" },
+    { "type": "post", "id": 7364, "expect_title": "6-Day Best of Amboseli & Masai Mara Safari", "title": "6 Day Best of Amboseli & Masai Mara Safari" },
+    { "type": "post", "id": 7356, "expect_title": "10-Day Amboseli, Nakuru & Masai Mara Safari", "title": "10 Day Amboseli, Nakuru & Masai Mara Safari" },
+    { "type": "post", "id": 2762, "expect_title": "7 Days Amboseli, Naivasha, Nakuru, Masai Mara Kenya Safari", "title": "7 Day Amboseli, Naivasha, Nakuru, Masai Mara Kenya Safari" }
+  ]
+}
