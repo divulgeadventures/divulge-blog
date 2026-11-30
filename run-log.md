@@ -4,6 +4,10 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-11-30 07:39 Trip Optimiser (scheduled)
+- Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run). This run had started from the pre-07:35 queue and wrote mid-range conversions of C1 (13674) and C3 (13680) with price tiers; on push it met the owner's commit 2c17593 (budget trips kept, C1-C6 skip), so none of that work was pushed. No catch-up: the queue is empty.
+- Could not open: none.
+
 ## 2026-11-30 07:40 Trip Optimiser (extra run)
 - Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run).
 - The manual run asked for the budget-to-mid-range conversion of rows C3 (3-day-budget-uganda-safari-murchison-falls, 13680) and C4 (budget-rwanda-safari, 11562). Not done: TRIP_QUEUE.md (owner commit 2c17593, 07:35 today) marks C1-C6 as skip and says the budget trips keep their titles, budget lodges, category and single price, with no tiers. To go ahead, set C3 and C4 back to `todo` and restore the conversion note above the queue table, then run again.
