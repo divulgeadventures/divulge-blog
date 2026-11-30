@@ -4,6 +4,10 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-11-30 18:35 Trip Optimiser
+- Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run, as the scheduled task says to stop here). Catch-up not needed (queue empty). Price tiers not added (the scheduled prompt says do nothing else once the queue is empty).
+- Could not open: none.
+
 ## 2026-11-30 16:55 | Market agent uk-ie-au-nz (catch-up for 27 Nov)
 - "How to Plan a Kenya and Zanzibar Holiday Around One Short Flight From Nairobi" https://divulgeadventures.com/kenya-and-zanzibar-holiday/ (queue row 6, focus keyword "kenya and zanzibar holiday", Safari Themes; TOPIC_BANK KE-259 marked done). Status publish, scheduled 2026-11-30 17:00 +03:00 (08:00, 12:00, 14:00, 15:00, 16:00 taken); review score 8. Monday report added to markets/uk-ie-au-nz.md.
 - Queue row 5 (kenya safari cost in pounds) set to skip under the 30 Nov indexing brake (reworded cost guide in another currency). No research/gsc-weekly.md, so no pause.
