@@ -1056,3 +1056,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/11/gorilla-permits-for-tour-operators.jpg | group-travel-insurance-safari
 2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/10/lemosho-vs-machame.jpg | group-travel-insurance-safari
 2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/10/kenya-safari-in-december.jpg | group-travel-insurance-safari
+2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/10/wildebeest-crossing-the-mara-river-during-the-great-migration.jpg | kenya-safari-from-italy
+2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/11/wooden-boat-on-the-beach-at-malindi-kenya-coast.jpg | kenya-safari-from-italy
+2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/05/Yatta-Plateau-in-Tsavo.png | kenya-safari-from-italy
+2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/10/leopard-in-the-long-grass-of-the-masai-mara-national-reserve.jpg | kenya-safari-from-italy
+2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/01/Tsavo-West-National-Park-Shetani-Lava-Flow.jpg | kenya-safari-from-italy
+2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/06/lion-standing-in-open-grassland-at-sunset.jpg | kenya-safari-from-italy

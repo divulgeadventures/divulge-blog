@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-11-30 14:05 | Market agent fr-it-es
+- "Nonstop to Mombasa or One Stop to Nairobi: Planning a Kenya Safari From Italy" https://divulgeadventures.com/kenya-safari-from-italy/ (queue row 3, focus keyword "kenya safari from italy"; TOPIC_BANK KE-179 marked done)
+- Status publish, scheduled 2026-11-30 15:00 Nairobi (08:00, 12:00 and 14:00 already taken); review score 9. Monday report added to markets/fr-it-es.md. No catch-up needed (29 Nov has an fr-it-es entry; earlier dates are outside the window). No indexing brake (research/gsc-weekly.md does not exist).
+- Facts (checked Nov 2026): Viaggiare Sicuri Kenya PDF (updated 8 Oct 2026: zones, eTA, US$44 health insurance, yellow fever transit rule); Neos nonstop to Mombasa from VRN year-round and MXP/FCO/BRI/CAG/CTA seasonal (flightconnections); Etihad MXP-NBO from EUR587, Ethiopian MXP from EUR563 and FCO from EUR702; ECB rate 1.0957 (27 Nov, from the dach run); KWS Tsavo US$80; Divulge prices from site-data trips.
+- Images: featured + 5 body, all owner photos, 0 Unsplash; no captions or credits. No posts/market-*.json contains a credit and no rule file requires one, so nothing to strip. No field notes available. Added viaggiare, sicuri, nel to spelling-allowlist.txt.
+- Could not open: viaggiaresicuri.it country web page (used its official PDF instead), flightconnections NBO page, ECB page, Air France Rome-Nairobi page (all fetch errors).
+
 ## 2026-11-30 13:35 Trip Optimiser
 - Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run, as the scheduled task says to stop here). Price tiers (TRIP_GUIDE "each run" rule) not added: the scheduled prompt says to do nothing else when the queue is empty and not to open divulgeadventures.com (the tiers check needs /wp-json/dvg/v1/trip-prices). Catch-up not needed (queue empty).
 - Could not open: none.
