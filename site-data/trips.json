@@ -22,7 +22,7 @@
   "destination": [
    19
   ],
-  "modified": "2026-11-24T23:27:21",
+  "modified": "2026-11-30T06:33:38",
   "featured_image": {
    "id": 13741,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/11/guided-walking-safari-at-sunrise-in-kenya.jpg",
@@ -38,7 +38,7 @@
    33,
    27
   ],
-  "modified": "2026-11-25T13:34:10",
+  "modified": "2026-11-30T07:03:38",
   "featured_image": {
    "id": 12868,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/05/close-up-of-a-mountain-gorilla-face-in-bwindi-impenetrable-forest.jpg",
@@ -84,7 +84,7 @@
   "destination": [
    19
   ],
-  "modified": "2026-11-24T23:27:17",
+  "modified": "2026-11-30T06:33:37",
   "featured_image": {
    "id": 13739,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/11/wooden-boat-on-the-beach-at-malindi-kenya-coast.jpg",
@@ -99,7 +99,7 @@
   "destination": [
    19
   ],
-  "modified": "2026-11-24T23:27:15",
+  "modified": "2026-11-30T06:33:35",
   "featured_image": {
    "id": 7745,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/01/Tsavo-West-National-Park.jpg",
@@ -2038,11 +2038,11 @@
   "id": 9538,
   "slug": "tanzania-luxury-safari",
   "url": "https://divulgeadventures.com/trip/tanzania-luxury-safari/",
-  "title": "Tanzania Luxury Safari",
+  "title": "8 Day Tanzania Luxury Safari",
   "destination": [
    31
   ],
-  "modified": "2026-11-25T13:22:55",
+  "modified": "2026-11-30T12:48:04",
   "featured_image": {
    "id": 9550,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/05/Tanzania-Luxury-Safari.avif",
@@ -2098,11 +2098,11 @@
   "id": 9511,
   "slug": "tanzania-and-zanzibar-safari",
   "url": "https://divulgeadventures.com/trip/tanzania-and-zanzibar-safari/",
-  "title": "Family Tanzania and Zanzibar Safari",
+  "title": "8 Day Family Tanzania and Zanzibar Safari",
   "destination": [
    31
   ],
-  "modified": "2026-11-25T13:23:01",
+  "modified": "2026-11-30T12:48:03",
   "featured_image": {
    "id": 11848,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/wildebeest-herd-heading-across-the-serengeti-during-the-migration.jpg",
@@ -2128,11 +2128,11 @@
   "id": 9499,
   "slug": "tanzania-honeymoon-itinerary",
   "url": "https://divulgeadventures.com/trip/tanzania-honeymoon-itinerary/",
-  "title": "Tanzania Honeymoon Itinerary",
+  "title": "9 Day Tanzania and Zanzibar Honeymoon Safari",
   "destination": [
    31
   ],
-  "modified": "2026-11-25T13:23:05",
+  "modified": "2026-11-30T12:48:03",
   "featured_image": {
    "id": 9508,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/05/zanzibar_island_boat.jpg",
@@ -2323,11 +2323,11 @@
   "id": 8080,
   "slug": "7-day-luxury-mara-river-crossing-safari",
   "url": "https://divulgeadventures.com/trip/7-day-luxury-mara-river-crossing-safari/",
-  "title": "7-Day Luxury Mara River Crossing Safari",
+  "title": "7 Day Luxury Mara River Crossing Safari",
   "destination": [
    19
   ],
-  "modified": "2026-11-25T13:23:08",
+  "modified": "2026-11-30T06:05:37",
   "featured_image": {
    "id": 8084,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/01/mara-wildebeest-migration-1.jpg",
@@ -2443,12 +2443,12 @@
   "id": 7380,
   "slug": "12-days-magical-kenya-tanzania-safari",
   "url": "https://divulgeadventures.com/trip/12-days-magical-kenya-tanzania-safari/",
-  "title": "12 Days Magical Kenya & Tanzania Safari",
+  "title": "12 Day Magical Kenya & Tanzania Safari",
   "destination": [
    19,
    31
   ],
-  "modified": "2026-11-25T13:23:10",
+  "modified": "2026-11-30T06:08:53",
   "featured_image": {
    "id": 7369,
    "url": "https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_safari-66.jpg",
@@ -2474,11 +2474,11 @@
   "id": 7364,
   "slug": "best-of-amboseli-masai-mara-safari",
   "url": "https://divulgeadventures.com/trip/best-of-amboseli-masai-mara-safari/",
-  "title": "6-Day Best of Amboseli & Masai Mara Safari",
+  "title": "6 Day Best of Amboseli & Masai Mara Safari",
   "destination": [
    19
   ],
-  "modified": "2026-10-14T11:38:02",
+  "modified": "2026-11-30T06:08:54",
   "featured_image": {
    "id": 11748,
    "url": "https://divulgeadventures.com/wp-content/uploads/2025/12/6-day-amboseli-and-masai-mara-safari-wildebeest-migration-herds-in-kenya.jpg",
@@ -2489,11 +2489,11 @@
   "id": 7356,
   "slug": "amboseli-nakuru-masai-mara-safari",
   "url": "https://divulgeadventures.com/trip/amboseli-nakuru-masai-mara-safari/",
-  "title": "10-Day Amboseli, Nakuru & Masai Mara Safari",
+  "title": "10 Day Amboseli, Nakuru & Masai Mara Safari",
   "destination": [
    19
   ],
-  "modified": "2026-10-17T08:49:39",
+  "modified": "2026-11-30T06:08:55",
   "featured_image": {
    "id": 7361,
    "url": "https://divulgeadventures.com/wp-content/uploads/2025/12/Divulge-Adventures-Copy2-116-scaled.jpg",
@@ -2577,13 +2577,13 @@
  },
  {
   "id": 2957,
-  "slug": "mount-kenya",
-  "url": "https://divulgeadventures.com/trip/mount-kenya/",
-  "title": "5 Days Mt Kenya Lake Tour Climb",
+  "slug": "5-day-mount-kenya-lakes-trek",
+  "url": "https://divulgeadventures.com/trip/5-day-mount-kenya-lakes-trek/",
+  "title": "5 Day Mount Kenya Lakes Trek: Chogoria to Sirimon",
   "destination": [
    19
   ],
-  "modified": "2026-10-27T19:41:20",
+  "modified": "2026-11-30T06:05:36",
   "featured_image": {
    "id": 6579,
    "url": "https://divulgeadventures.com/wp-content/uploads/2025/11/DSC_1572-scaled.jpg",
@@ -2594,11 +2594,11 @@
   "id": 2762,
   "slug": "7-days-masai-mara-kenya-safari",
   "url": "https://divulgeadventures.com/trip/7-days-masai-mara-kenya-safari/",
-  "title": "7 Days Amboseli, Naivasha, Nakuru, Masai Mara Kenya Safari",
+  "title": "7 Day Amboseli, Naivasha, Nakuru, Masai Mara Kenya Safari",
   "destination": [
    19
   ],
-  "modified": "2026-10-20T08:37:44",
+  "modified": "2026-11-30T06:05:37",
   "featured_image": {
    "id": 6353,
    "url": "https://divulgeadventures.com/wp-content/uploads/2025/11/WhatsApp-Image-2025-11-03-at-19.29.18.jpeg",
