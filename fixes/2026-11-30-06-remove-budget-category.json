@@ -1,0 +1,65 @@
+{
+ "note": "Budget trips are being converted to mid-range: remove the budget category from them",
+ "changes": [
+  {
+   "type": "remove_term",
+   "id": 13674,
+   "term_name": "Budget Safaris"
+  },
+  {
+   "type": "remove_term",
+   "id": 13674,
+   "term_name": "Budget"
+  },
+  {
+   "type": "remove_term",
+   "id": 13678,
+   "term_name": "Budget Safaris"
+  },
+  {
+   "type": "remove_term",
+   "id": 13678,
+   "term_name": "Budget"
+  },
+  {
+   "type": "remove_term",
+   "id": 13680,
+   "term_name": "Budget Safaris"
+  },
+  {
+   "type": "remove_term",
+   "id": 13680,
+   "term_name": "Budget"
+  },
+  {
+   "type": "remove_term",
+   "id": 11562,
+   "term_name": "Budget Safaris"
+  },
+  {
+   "type": "remove_term",
+   "id": 11562,
+   "term_name": "Budget"
+  },
+  {
+   "type": "remove_term",
+   "id": 13676,
+   "term_name": "Budget Safaris"
+  },
+  {
+   "type": "remove_term",
+   "id": 13676,
+   "term_name": "Budget"
+  },
+  {
+   "type": "remove_term",
+   "id": 13063,
+   "term_name": "Budget Safaris"
+  },
+  {
+   "type": "remove_term",
+   "id": 13063,
+   "term_name": "Budget"
+  }
+ ]
+}
