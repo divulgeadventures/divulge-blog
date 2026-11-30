@@ -766,7 +766,7 @@ if ( ! function_exists( 'dvg_dest_box_html' ) ) {
 			$h .= '<input type="text" name="website" value="" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">';
 			$h .= '<input required name="name" placeholder="Your name" style="' . $in . '">';
 			$h .= '<input required type="email" name="email" placeholder="Your email" style="' . $in . '">';
-			$h .= '<input name="phone" placeholder="WhatsApp or phone (optional)" style="' . $in . '">';
+			$h .= '<input type="tel" name="phone" inputmode="tel" pattern="^\\+?[0-9 ()-]{7,20}$" title="Include your country code, for example +44 7700 900123" placeholder="WhatsApp number with country code, e.g. +44 7700 900123 (optional)" style="' . $in . '">';
 			$h .= '<input name="when" placeholder="Travel month and year" style="' . $in . '">';
 			$h .= '<input type="number" min="1" name="adults" placeholder="Adults" style="' . $in . '">';
 			$h .= '<input type="number" min="0" name="children" placeholder="Children" style="' . $in . '">';
