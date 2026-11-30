@@ -490,3 +490,189 @@ add_action( 'admin_init', function () {
 		exit;
 	}
 } );
+
+// ===========================================================================
+// Destination pages: price bands, booking terms and a short enquiry form,
+// shown just above the "Plan Your ... Today" call to action (added 30 Nov 2026).
+// Prices are read live from the trips in that destination, so they stay current.
+// ===========================================================================
+if ( ! defined( 'DVG_ENQUIRY_TO' ) ) define( 'DVG_ENQUIRY_TO', 'bookings@divulgeadventures.com' );
+
+if ( ! function_exists( 'dvg_trip_price_of' ) ) {
+	function dvg_trip_price_of( $id ) {
+		$p = get_post_meta( $id, 'wp_travel_engine_setting_trip_price', true );
+		if ( ! is_numeric( $p ) || (float) $p <= 0 ) {
+			$p = get_post_meta( $id, '_s_price', true );
+		}
+		return ( is_numeric( $p ) && (float) $p > 0 ) ? (int) round( (float) $p ) : 0;
+	}
+}
+
+if ( ! function_exists( 'dvg_trip_tier' ) ) {
+	// "budget", "luxury" or "mid", from the trip's categories (any trip taxonomy) or its title.
+	function dvg_trip_tier( $id ) {
+		$names = array( get_the_title( $id ) );
+		foreach ( get_object_taxonomies( 'trip' ) as $tax ) {
+			$t = wp_get_object_terms( $id, $tax, array( 'fields' => 'names' ) );
+			if ( ! is_wp_error( $t ) ) {
+				$names = array_merge( $names, $t );
+			}
+		}
+		$all = strtolower( implode( ' | ', $names ) );
+		if ( false !== strpos( $all, 'luxury' ) ) {
+			return 'luxury';
+		}
+		if ( false !== strpos( $all, 'budget' ) ) {
+			return 'budget';
+		}
+		return 'mid';
+	}
+}
+
+if ( ! function_exists( 'dvg_dest_bands' ) ) {
+	function dvg_dest_bands( $term ) {
+		$key  = 'dvg_bands_' . $term->term_id;
+		$hit  = get_transient( $key );
+		if ( is_array( $hit ) ) {
+			return $hit;
+		}
+		$ids  = get_posts( array(
+			'post_type'      => 'trip',
+			'post_status'    => 'publish',
+			'posts_per_page' => 300,
+			'fields'         => 'ids',
+			'tax_query'      => array( array( 'taxonomy' => $term->taxonomy, 'field' => 'term_id', 'terms' => (int) $term->term_id, 'include_children' => true ) ),
+		) );
+		$best = array();
+		foreach ( $ids as $id ) {
+			$price = dvg_trip_price_of( $id );
+			if ( ! $price ) {
+				continue;
+			}
+			$tier = dvg_trip_tier( $id );
+			if ( ! isset( $best[ $tier ] ) || $price < $best[ $tier ]['price'] ) {
+				$best[ $tier ] = array( 'price' => $price, 'title' => get_the_title( $id ), 'url' => get_permalink( $id ) );
+			}
+		}
+		set_transient( $key, $best, 6 * HOUR_IN_SECONDS );
+		return $best;
+	}
+}
+add_action( 'save_post_trip', function () {
+	global $wpdb;
+	$wpdb->query( "DELETE FROM {$wpdb->options} WHERE option_name LIKE '\\_transient\\_dvg\\_bands\\_%' OR option_name LIKE '\\_transient\\_timeout\\_dvg\\_bands\\_%'" );
+} );
+
+if ( ! function_exists( 'dvg_dest_box_html' ) ) {
+	function dvg_dest_box_html( $term ) {
+		$bands = dvg_dest_bands( $term );
+		$name  = preg_replace( '/\s+(safaris?|gorilla trek(king)?|tours?)$/i', '', $term->name );
+		$g     = '#043D0E';
+		$o     = '#C97A3D';
+		$h     = '<section id="dvg-prices" style="margin:32px 0;padding:20px;border:1px solid #e3e3e3;border-radius:12px;background:#fff">';
+		if ( $bands ) {
+			$h .= '<h2 style="margin:0 0 4px;color:' . $g . '">' . esc_html( $name ) . ' safari prices at a glance</h2>';
+			$h .= '<p style="margin:0 0 14px;color:#555;font-size:15px">Low-season "from" prices per adult sharing. Each trip page shows its full price.</p>';
+			$h .= '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px">';
+			foreach ( array( 'budget' => 'Budget', 'mid' => 'Mid-range', 'luxury' => 'Luxury' ) as $k => $label ) {
+				if ( empty( $bands[ $k ] ) ) {
+					continue;
+				}
+				$b  = $bands[ $k ];
+				$bd = ( 'luxury' === $k ) ? '2px solid ' . $o : '1px solid #e3e3e3';
+				$h .= '<a href="' . esc_url( $b['url'] ) . '" style="display:block;text-decoration:none;border:' . $bd . ';border-radius:10px;padding:12px;color:#1a1a1a">';
+				$h .= '<span style="display:block;font-size:13px;color:#555">' . esc_html( $label ) . '</span>';
+				$h .= '<span style="display:block;font-size:24px;font-weight:600;color:' . $g . '">from $' . esc_html( number_format( $b['price'] ) ) . '</span>';
+				$h .= '<span style="display:block;font-size:13px;color:#555">' . esc_html( $b['title'] ) . '</span></a>';
+			}
+			$h .= '</div>';
+		}
+		$h .= '<h3 style="margin:20px 0 8px;color:' . $g . '">Before you book</h3><ul style="margin:0 0 0 18px;padding:0;font-size:15px;line-height:1.7">';
+		$h .= '<li>Included: private Land Cruiser and guide, park fees, meals and lodges as listed on each trip</li>';
+		$h .= '<li>Deposit of 30% to 40% to confirm; balance due 2 to 4 weeks before travel</li>';
+		$h .= '<li>Cancellation: 90 days or more before travel, deposit kept; 90 to 60 days, 50%; 59 to 31 days, 75%; 30 days or less, 100%</li>';
+		$h .= '<li>Not included: international flights, travel insurance and tips</li></ul>';
+		$h .= '<p style="margin:6px 0 0;font-size:13px"><a href="' . esc_url( home_url( '/terms-and-conditions/' ) ) . '">Full terms and conditions</a></p>';
+
+		// Short enquiry form.
+		$sent = isset( $_GET['enquiry'] ) && 'sent' === $_GET['enquiry'];
+		$h   .= '<h3 id="dvg-enquiry" style="margin:22px 0 8px;color:' . $g . '">Ask about a ' . esc_html( $name ) . ' safari</h3>';
+		if ( $sent ) {
+			$h .= '<p style="padding:12px;border-radius:8px;background:#eef5ee;color:' . $g . '">Thank you. Your enquiry has reached our Nairobi office and we will reply by email shortly.</p>';
+		} else {
+			$in = 'width:100%;padding:10px;border:1px solid #ccc;border-radius:8px;font-size:15px;box-sizing:border-box';
+			$h .= '<form method="post" action="' . esc_url( admin_url( 'admin-post.php' ) ) . '" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px">';
+			$h .= '<input type="hidden" name="action" value="dvg_dest_enquiry"><input type="hidden" name="dest" value="' . esc_attr( $name ) . '">';
+			$h .= '<input type="hidden" name="back" value="' . esc_attr( get_term_link( $term ) ) . '"><input type="hidden" name="t" value="' . time() . '">';
+			$h .= wp_nonce_field( 'dvg_dest_enquiry', '_dvgn', true, false );
+			$h .= '<input type="text" name="website" value="" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">';
+			$h .= '<input required name="name" placeholder="Your name" style="' . $in . '">';
+			$h .= '<input required type="email" name="email" placeholder="Your email" style="' . $in . '">';
+			$h .= '<input name="phone" placeholder="WhatsApp or phone (optional)" style="' . $in . '">';
+			$h .= '<input name="when" placeholder="Travel month and year" style="' . $in . '">';
+			$h .= '<input type="number" min="1" name="adults" placeholder="Adults" style="' . $in . '">';
+			$h .= '<input type="number" min="0" name="children" placeholder="Children" style="' . $in . '">';
+			$h .= '<textarea name="message" rows="3" placeholder="Tell us what you would like to see and your budget" style="' . $in . ';grid-column:1/-1"></textarea>';
+			$h .= '<button type="submit" style="grid-column:1/-1;padding:12px;border:0;border-radius:8px;background:' . $o . ';color:#fff;font-size:16px;font-weight:600;cursor:pointer">Send enquiry</button></form>';
+		}
+		return $h . '</section>';
+	}
+}
+
+add_action( 'template_redirect', function () {
+	if ( ! is_tax( 'destination' ) ) {
+		return;
+	}
+	$term = get_queried_object();
+	if ( ! $term || empty( $term->term_id ) ) {
+		return;
+	}
+	ob_start( function ( $html ) use ( $term ) {
+		if ( false !== strpos( $html, 'id="dvg-prices"' ) ) {
+			return $html;
+		}
+		if ( ! preg_match( '/<h[23][^>]*>(?:(?!<\/h[23]>).){0,200}Plan Your/is', $html, $m, PREG_OFFSET_CAPTURE ) ) {
+			return $html; // no call-to-action heading found: leave the page unchanged
+		}
+		$pos = $m[0][1];
+		return substr( $html, 0, $pos ) . dvg_dest_box_html( $term ) . substr( $html, $pos );
+	} );
+}, 5 );
+
+// Enquiry form handler: emails the office, then returns the visitor to the page.
+foreach ( array( 'admin_post_dvg_dest_enquiry', 'admin_post_nopriv_dvg_dest_enquiry' ) as $hook ) {
+	add_action( $hook, function () {
+		$back = isset( $_POST['back'] ) ? esc_url_raw( wp_unslash( $_POST['back'] ) ) : home_url( '/' );
+		$back = wp_validate_redirect( $back, home_url( '/' ) );
+		$ok   = isset( $_POST['_dvgn'] ) && wp_verify_nonce( sanitize_text_field( wp_unslash( $_POST['_dvgn'] ) ), 'dvg_dest_enquiry' );
+		$bot  = ! empty( $_POST['website'] ) || ( time() - (int) ( isset( $_POST['t'] ) ? $_POST['t'] : 0 ) ) < 4;
+		$mail = isset( $_POST['email'] ) ? sanitize_email( wp_unslash( $_POST['email'] ) ) : '';
+		if ( $ok && ! $bot && is_email( $mail ) ) {
+			$f = function ( $k ) {
+				return isset( $_POST[ $k ] ) ? sanitize_textarea_field( wp_unslash( $_POST[ $k ] ) ) : '';
+			};
+			$body = "New enquiry from the " . $f( 'dest' ) . " destination page\n\n"
+				. 'Name: ' . $f( 'name' ) . "\nEmail: " . $mail . "\nPhone/WhatsApp: " . $f( 'phone' )
+				. "\nTravel: " . $f( 'when' ) . "\nAdults: " . $f( 'adults' ) . "\nChildren: " . $f( 'children' )
+				. "\n\nMessage:\n" . $f( 'message' ) . "\n\nPage: " . $back;
+			wp_mail( DVG_ENQUIRY_TO, 'Safari enquiry: ' . $f( 'dest' ) . ' - ' . $f( 'name' ), $body, array( 'Reply-To: ' . $f( 'name' ) . ' <' . $mail . '>' ) );
+		}
+		wp_safe_redirect( add_query_arg( 'enquiry', 'sent', $back ) . '#dvg-enquiry' );
+		exit;
+	} );
+}
+
+// Public read-only list of trips and their "from" prices, used to find trips with no price.
+add_action( 'rest_api_init', function () {
+	register_rest_route( 'dvg/v1', '/trip-prices', array(
+		'methods'             => 'GET',
+		'permission_callback' => '__return_true',
+		'callback'            => function () {
+			$out = array();
+			foreach ( get_posts( array( 'post_type' => 'trip', 'post_status' => 'publish', 'posts_per_page' => 500, 'fields' => 'ids' ) ) as $id ) {
+				$out[] = array( 'id' => $id, 'slug' => get_post_field( 'post_name', $id ), 'title' => get_the_title( $id ), 'price' => dvg_trip_price_of( $id ), 'tier' => dvg_trip_tier( $id ) );
+			}
+			return $out;
+		},
+	) );
+} );
