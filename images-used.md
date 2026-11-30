@@ -1039,3 +1039,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-11-29 | https://images.unsplash.com/photo-1754394483922-4d3a10cc6187?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Mnx8Y2hhcGF0aXxlbnwwfDB8fHwxNzk1OTU1MjE5fDI&ixlib=rb-4.1.0&q=80&w=1080 | vegetarian-food-on-kenya-safari
 2026-11-29 | https://divulgeadventures.com/wp-content/uploads/2025/12/solio.jpg | vegetarian-food-on-kenya-safari
 2026-11-29 | https://divulgeadventures.com/wp-content/uploads/2025/11/4020-x-3125divulge_adventures_1-1-scaled.jpg | vegetarian-food-on-kenya-safari
+2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/11/serengeti-photography-tour.jpg | 10-day-kenya-and-tanzania-safari
+2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/11/divulge-adventures-masai-mara-national-reserve-narok-county-kenya-africa-81_5_11zon.jpg | 10-day-kenya-and-tanzania-safari
+2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/11/tanzania-ground-handler.jpg | 10-day-kenya-and-tanzania-safari
+2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/11/tanzania-school-trip.jpg | 10-day-kenya-and-tanzania-safari
+2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/11/tanzania-family-safari.jpg | 10-day-kenya-and-tanzania-safari
+2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/11/tanzania-mission-trip.jpg | 10-day-kenya-and-tanzania-safari

@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-11-30 07:35 | Market agent us-canada
+- "Ten Days, Two Countries, One Border: A Kenya and Tanzania Safari Planned for Travelers From the US" https://divulgeadventures.com/10-day-kenya-and-tanzania-safari/ (queue row 4; focus keyword refined from "kenya and tanzania safari 10 days" to "10 day kenya and tanzania safari", which reads naturally at the density validate.py needs; TOPIC_BANK TZ-195 marked done). Safari Planning Tips; status publish, scheduled 2026-11-30 08:00 +03:00; review score 9. Day-by-day plan from our 10 day Kenya-Tanzania trip (US$4,030), kept apart from /kenya-and-tanzania-safari/ (routes and borders overview).
+- Facts checked Nov 2026: Tanzania visa US$100 multiple-entry, 12 months, for US citizens (us.tzembassy.go.tz); no US nonstop to Kilimanjaro, links via Amsterdam, Doha, Istanbul, Addis Ababa and Nairobi (route listing); Tanzania advisory back to Level 2 from 16 Oct 2026 (news report; state.gov page would not open). Park fees and eTA from the 25 Nov-29 Nov checks.
+- Images: 6 owner photos (featured + 5 body: Masai Mara game drive, wildebeest herd, Ngorongoro rhinos, Tarangire elephants, Mount Meru), 0 Unsplash, none used in the last 14 days; no photo credits. Credit check: no rule file or validate.py requires a credit and no posts/market-*.json has one, so nothing to strip. No field notes available. No catch-up needed (29 Nov entry present).
+- OWNER NOTE: the 10-day trip page still names Serengeti Sopa Lodge (now Serengeti Explorer by Elewana); the post says so. Monday report with 5 to-dos in markets/us-canada.md.
+- Could not open: travel.state.gov Tanzania advisory page (client error).
+
 ## 2026-11-29 15:55 | Market agent asia-gulf
 - "Vegetarian Food on Kenya Safari, From the Lodge Buffet to a Jain Packed Lunch" https://divulgeadventures.com/vegetarian-food-on-kenya-safari/ (queue row 3, focus keyword "vegetarian food on kenya safari", Safari Planning Tips; TOPIC_BANK KE-365 marked done). Status publish, scheduled 2026-11-29 21:00 +03:00 (15:00-20:00 taken); review score 9.
 - Second asia-gulf run today (row 2 /masai-mara-package-from-mumbai/ was posted at 14:55), so this run took row 3. Facts checked Nov 2026: Kenya Airways special meals (VJML, HVML, AVML, VLML, VGML; request 24 h ahead), CDC food and water precautions, Kenya Plant Protection (Importation) Rules LN 108/2009 (declare plant products; permit + phytosanitary certificate), Nairobi sunset ~6:30 pm (Time and Date); INR at BoE 92.915 (23 Nov). Prices from the Sopa circuit (USD 2,595) and Ol Pejeta-Meru-Samburu (USD 2,915) trips.
