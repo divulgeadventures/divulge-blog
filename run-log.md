@@ -4,6 +4,10 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-11-30 13:35 Trip Optimiser
+- Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run, as the scheduled task says to stop here). Price tiers (TRIP_GUIDE "each run" rule) not added: the scheduled prompt says to do nothing else when the queue is empty and not to open divulgeadventures.com (the tiers check needs /wp-json/dvg/v1/trip-prices). Catch-up not needed (queue empty).
+- Could not open: none.
+
 ## 2026-11-30 12:48 | New post 1 (catch-up for 29 Nov)
 - "Group Travel Insurance for a Safari Now Starts With Kenya's and Tanzania's Entry Cover" – https://divulgeadventures.com/group-travel-insurance-safari/
 - Kenya (cycle step 3), group row KE-390, Safari Planning Tips; status publish, review score 8; scheduled for 14:00 Nairobi time. Focus keyword refined from "travel insurance for group safari" to "group travel insurance" (the phrase people search; the long phrase could not reach the validator's density naturally). Catch-up: 29 Nov had no general posts and no run-log entries, so today's target is 4 (2 + 2 catch-up); this run wrote the first. No posts at all on 30 Nov before this run.
