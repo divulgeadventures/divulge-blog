@@ -2,60 +2,43 @@
 /**
  * Divulge GBP Pacing (WPCode PHP snippet: Auto Insert, Run Everywhere).
  * Works with the free "Post to Google My Business" plugin by Koen Reus.
+ *
+ * Spreads Google Business Profile posts through the day (updated 30 Nov 2026):
+ * - the plugin no longer posts the moment something is published;
+ * - instead one item goes out at each slot below (site time, Nairobi):
+ *   10:00 newest blog post, 14:00 a trip, 18:00 newest blog post;
+ * - the newest item not yet shared goes first, so new content is shared the same
+ *   day and older content fills the gaps when nothing new is waiting.
  */
 
-// ===========================================================================
-// Google Business Profile pacing (added 30 Nov 2026), for the free
-// "Post to Google My Business" plugin (Koen Reus):
-// - at most DVG_GBP_PER_DAY auto-posts per day (extra new posts wait in the pool);
-// - from 15:00 each day, if fewer than that went out, one older post or trip
-//   that was never shared is sent, so past content reaches Google for free.
-// ===========================================================================
-if ( ! defined( 'DVG_GBP_PER_DAY' ) ) define( 'DVG_GBP_PER_DAY', 3 );
+if ( ! defined( 'DVG_GBP_SLOTS' ) ) {
+	define( 'DVG_GBP_SLOTS', '10:post,14:trip,18:post' );
+}
 
-if ( ! function_exists( 'dvg_gbp_count' ) ) {
-	function dvg_gbp_count( $add = 0 ) {
-		$today = wp_date( 'Y-m-d' );
-		$c     = get_option( 'dvg_gbp_day', array() );
-		if ( ! is_array( $c ) || ( isset( $c['d'] ) ? $c['d'] : '' ) !== $today ) {
-			$c = array( 'd' => $today, 'n' => 0, 'ids' => array() );
+if ( ! function_exists( 'dvg_gbp_slots' ) ) {
+	function dvg_gbp_slots() {
+		$out = array();
+		foreach ( explode( ',', DVG_GBP_SLOTS ) as $s ) {
+			list( $h, $t ) = array_map( 'trim', explode( ':', $s ) );
+			$out[] = array( (int) $h, $t );
 		}
-		if ( $add ) {
-			$c['n']    += 1;
-			$c['ids'][] = (int) $add;
-			update_option( 'dvg_gbp_day', $c, false );
-		}
-		return (int) $c['n'];
+		return $out;
 	}
 }
 
+// Stop the plugin posting on publish; only our scheduled call may post.
 add_filter( 'mbp_autopost_before_insert_subpost', function ( $subpost ) {
-	if ( ! $subpost || ! is_object( $subpost ) || ! method_exists( $subpost, 'get_parent' ) ) {
-		return $subpost;
-	}
-	if ( dvg_gbp_count() >= DVG_GBP_PER_DAY ) {
-		return false; // over today's limit: stays in the pool for a later day
-	}
-	dvg_gbp_count( $subpost->get_parent() );
-	return $subpost;
+	return empty( $GLOBALS['dvg_gbp_sending'] ) ? false : $subpost;
 }, 20 );
 
 add_action( 'init', function () {
-	if ( ! wp_next_scheduled( 'dvg_gbp_backfill' ) ) {
-		wp_schedule_event( time() + 300, 'hourly', 'dvg_gbp_backfill' );
+	if ( ! wp_next_scheduled( 'dvg_gbp_slot' ) ) {
+		wp_schedule_event( time() + 300, 'hourly', 'dvg_gbp_slot' );
 	}
 } );
 
-add_action( 'dvg_gbp_backfill', function () {
-	if ( (int) wp_date( 'G' ) < 15 || dvg_gbp_count() >= DVG_GBP_PER_DAY || ! class_exists( '\PGMB\PostTypes\AutoPostFactory' ) ) {
-		return;
-	}
-	$types = array( 'trip', 'post' );
-	if ( (int) wp_date( 'z' ) % 2 ) {
-		$types = array_reverse( $types ); // alternate days: trips first, then posts first
-	}
-	$id = 0;
-	foreach ( $types as $pt ) {
+if ( ! function_exists( 'dvg_gbp_next' ) ) {
+	function dvg_gbp_next( $pt ) {
 		$q = get_posts( array(
 			'post_type'      => $pt,
 			'post_status'    => 'publish',
@@ -65,17 +48,39 @@ add_action( 'dvg_gbp_backfill', function () {
 			'order'          => 'DESC',
 			'meta_query'     => array( array( 'key' => 'mbp_autopost_created', 'compare' => 'NOT EXISTS' ) ),
 		) );
-		if ( $q ) {
-			$id = (int) $q[0];
-			break;
-		}
+		return $q ? (int) $q[0] : 0;
 	}
-	if ( ! $id ) {
+}
+
+add_action( 'dvg_gbp_slot', function () {
+	if ( ! class_exists( '\PGMB\PostTypes\AutoPostFactory' ) ) {
 		return;
 	}
-	$opt = get_option( 'mbp_quick_post_settings' );
-	$tpl = ( is_array( $opt ) && ! empty( $opt['autopost_template'] ) ) ? $opt['autopost_template'] : '';
-	$f   = new \PGMB\PostTypes\AutoPostFactory( $tpl );
-	$f->create_autopost( $id );
-	update_post_meta( $id, 'mbp_autopost_created', true ); // never pick it twice
+	$today = wp_date( 'Y-m-d' );
+	$hour  = (int) wp_date( 'G' );
+	$done  = get_option( 'dvg_gbp_done', array() );
+	if ( ! is_array( $done ) || ( isset( $done['d'] ) ? $done['d'] : '' ) !== $today ) {
+		$done = array( 'd' => $today, 'slots' => array() );
+	}
+	foreach ( dvg_gbp_slots() as $i => $slot ) {
+		if ( $hour < $slot[0] || in_array( $i, $done['slots'], true ) ) {
+			continue;
+		}
+		$done['slots'][] = $i; // one try per slot per day
+		update_option( 'dvg_gbp_done', $done, false );
+		$other = ( 'trip' === $slot[1] ) ? 'post' : 'trip';
+		$id    = dvg_gbp_next( $slot[1] );
+		$id    = $id ? $id : dvg_gbp_next( $other );
+		if ( ! $id ) {
+			return;
+		}
+		$opt = get_option( 'mbp_quick_post_settings' );
+		$tpl = ( is_array( $opt ) && ! empty( $opt['autopost_template'] ) ) ? $opt['autopost_template'] : '';
+		$GLOBALS['dvg_gbp_sending'] = true;
+		$f = new \PGMB\PostTypes\AutoPostFactory( $tpl );
+		$f->create_autopost( $id );
+		$GLOBALS['dvg_gbp_sending'] = false;
+		update_post_meta( $id, 'mbp_autopost_created', true ); // never pick it twice
+		return; // one post per run
+	}
 } );
