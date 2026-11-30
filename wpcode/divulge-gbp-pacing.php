@@ -11,7 +11,7 @@
 // - from 15:00 each day, if fewer than that went out, one older post or trip
 //   that was never shared is sent, so past content reaches Google for free.
 // ===========================================================================
-if ( ! defined( 'DVG_GBP_PER_DAY' ) ) define( 'DVG_GBP_PER_DAY', 2 );
+if ( ! defined( 'DVG_GBP_PER_DAY' ) ) define( 'DVG_GBP_PER_DAY', 3 );
 
 if ( ! function_exists( 'dvg_gbp_count' ) ) {
 	function dvg_gbp_count( $add = 0 ) {
