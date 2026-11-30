@@ -1,0 +1,109 @@
+{
+ "note": "Three prices for the luxury trips (their current price is the Luxury rate; 11564 Ultra Luxury is the Premium Luxury rate) and the 2 Tanzania trips (8 and 9 days).",
+ "changes": [
+  {
+   "type": "trip_tiers",
+   "id": 13696,
+   "source_trip": 8080,
+   "mid": 3970,
+   "luxury": 5400,
+   "premium": 7670
+  },
+  {
+   "type": "trip_tiers",
+   "id": 13694,
+   "source_trip": 8080,
+   "mid": 2040,
+   "luxury": 3270,
+   "premium": 5220
+  },
+  {
+   "type": "trip_tiers",
+   "id": 13692,
+   "source_trip": 8080,
+   "mid": 4280,
+   "luxury": 5510,
+   "premium": 7460
+  },
+  {
+   "type": "trip_tiers",
+   "id": 12072,
+   "source_trip": 8080,
+   "mid": 3320,
+   "luxury": 4550,
+   "premium": 6500
+  },
+  {
+   "type": "trip_tiers",
+   "id": 11557,
+   "source_trip": 8080,
+   "mid": 3740,
+   "luxury": 4760,
+   "premium": 6380
+  },
+  {
+   "type": "trip_tiers",
+   "id": 11552,
+   "source_trip": 8080,
+   "mid": 3100,
+   "luxury": 3920,
+   "premium": 5220
+  },
+  {
+   "type": "trip_tiers",
+   "id": 11551,
+   "source_trip": 8080,
+   "mid": 2990,
+   "luxury": 3810,
+   "premium": 5110
+  },
+  {
+   "type": "trip_tiers",
+   "id": 11541,
+   "source_trip": 8080,
+   "mid": 3690,
+   "luxury": 3890,
+   "premium": 4220
+  },
+  {
+   "type": "trip_tiers",
+   "id": 9538,
+   "source_trip": 8080,
+   "mid": 2160,
+   "luxury": 3588,
+   "premium": 5860
+  },
+  {
+   "type": "trip_tiers",
+   "id": 8080,
+   "source_trip": 8080,
+   "mid": 1620,
+   "luxury": 2850,
+   "premium": 4800
+  },
+  {
+   "type": "trip_tiers",
+   "id": 11564,
+   "source_trip": 8080,
+   "mid": 2630,
+   "luxury": 4680,
+   "premium": 7920
+  },
+  {
+   "type": "trip_tiers",
+   "id": 9511,
+   "source_trip": 8080,
+   "mid": 4120,
+   "luxury": 5560,
+   "premium": 7830
+  },
+  {
+   "type": "trip_tiers",
+   "id": 9499,
+   "source_trip": 8080,
+   "mid": 3242,
+   "luxury": 4890,
+   "premium": 7480
+  }
+ ]
+}
