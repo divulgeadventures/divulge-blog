@@ -4,6 +4,14 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-11-30 18:48 | New post 2 (catch-up for 29 Nov)
+- "Kyambura Gorge Lodge Sits on the Rim of Uganda's Sunken Chimp Forest" – https://divulgeadventures.com/kyambura-gorge-lodge/
+- Uganda, owner idea (Kyambura Gorge Lodge review, also bank row UG-105), Accommodation Guide; status publish, review score 9; scheduled for 20:00 Nairobi time. Picked Kyambura over the older Mara Sopa idea so today's two posts cover different countries (post 1 was Kenya); Mara Sopa, Kilaguni and Voi ideas stay next in line.
+- Catch-up count: only 29 Nov is inside the window (the rule starts at 29 Nov), so today's target was 3, not 4; with this post 29 Nov is fully caught up. Today's daily refresh was not done: the rule puts an owed catch-up post first, and this was the last run of the day.
+- Facts: lodge details from the owner's fact sheet (May 2024) and March 2026 lodge post (8 bandas, inclusions, under-15 chimp rule, access times); UWA fees (QENP entry US$40, Kyambura chimps US$100, launch US$30, guide US$25) from the UWA tariff PDFs as linked and checked on 26 Nov; 2027 chimp permit not given as a figure because sources differ (UWA revised tariff US$240 per the 26 Nov run, two operator blogs and the lodge say US$200). OWNER CHECK if you want the 2027 figure added. Trip price (from USD 5,400 low season) taken from the 8-day luxury trip page.
+- Images: featured + 1 body from the owner's Media Library, 4 body from Unsplash (savannah elephant, coffee plant, chimpanzee, tree-resting lion; none labelled as Kyambura). No credits.
+- Could not open: ugandawildlife.org homepage and Queen Elizabeth park page (permission not answered); UWA's 2027 tariff PDF not re-opened this run.
+
 ## 2026-11-30 18:35 Trip Optimiser
 - Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run, as the scheduled task says to stop here). Catch-up not needed (queue empty). Price tiers not added (the scheduled prompt says do nothing else once the queue is empty).
 - Could not open: none.
@@ -688,30 +696,3 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ## 2026-11-15 08:33 Trip Optimiser
 - Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run).
-
-## 2026-11-15 08:15 | New post 2
-- "Taking Your Club on a Rwanda Golf Trip? Play Kigali's 18 Holes, Then Meet the Gorillas": https://divulgeadventures.com/rwanda-golf-trip/ (Rwanda, Safari Themes, group sprint row RW-310; focus keyword refined from "golf and gorilla trip rwanda" to "rwanda golf trip"). Scheduled for 15 Nov 11:00 Nairobi time.
-- Group links: /group-safaris/club-safaris/ (intro and Trip CTA), /group-safaris/ once, /group-safaris/organise-a-group-safari/, orange button to the group inquiry form; trips: 5 Days Luxury Rwanda Golf and Gorilla Trekking Tour and 6 Day Rwanda Celebration Safari. No green fees stated (no official source found); costs given as labelled estimates.
-- Images: 3 from the owner's Media Library (featured + 2 body), 3 from Unsplash (body), no credits. Added "muhazi" to the spelling allowlist.
-- Could not open: https://visitrwandabookings.rdb.rw/rdbportal/low-season-discount (permission request timed out, so the discount percentage was left out); https://www.1golf.eu/en/club/kigali-golf-resort/ (site error).
-
-## 2026-11-15 06:48 | New post 1
-- "Safari Net Rates, Explained for Travel Agents Who Sell East Africa": https://divulgeadventures.com/safari-net-rates-for-travel-agents/ (owner idea, today's one owner idea during the sprint; added to the bank as KE-393, Safari Planning Tips, focus keyword refined to "safari net rates"). Scheduled for 15 Nov 10:00 Nairobi time.
-- Agent post: main link /group-safaris/safari-dmc/ (intro and Trip CTA), /group-safaris/ once, /b2b-agent-rates/, orange "Become a Partner Agent" button to the group inquiry form; trips: 7 Day Kenya Incentive Safari and 9 Day Uganda Gorilla Safari for Clubs. No real net rates or commission levels given; fee figures reused from the October/November verified fee posts with check dates. Uganda permit price not stated (sources conflict on the January 2027 change).
-- Images: 3 from the owner's Media Library, 2 from Unsplash (featured + 1 body), no credits.
-- Could not open: https://divulgeadventures.com/b2b-agent-rates/ (permission request timed out); owner photos could not be previewed (site blocked from the sandbox), chosen by title only.
-
-## 2026-11-14 19:48 | Nothing to do
-- Today's 9 group-sprint posts are already written and scheduled; refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left).
-- Could not open: none
-
-## 2026-11-14 18:49 | Nothing to do
-- Today's 9 group-sprint posts are already written and scheduled; refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left).
-- Could not open: none
-
-## 2026-11-14 18:33 Trip Optimiser
-- Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run).
-
-## 2026-11-14 17:49 | Nothing to do
-- Today's 9 group-sprint posts are already written and scheduled; refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left).
-- Could not open: none

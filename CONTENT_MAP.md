@@ -371,6 +371,7 @@ The original 8 clusters were moved into TOPIC_BANK.csv on 2026-10-08 (their unwr
 - https://divulgeadventures.com/kenya-safari-from-italy/ (kenya safari from italy)
 - https://divulgeadventures.com/great-migration-tour-from-india/ (great migration tour from india)
 - https://divulgeadventures.com/kenya-and-zanzibar-holiday/ (kenya and zanzibar holiday)
+- https://divulgeadventures.com/kyambura-gorge-lodge/ (kyambura gorge lodge)
 
 ## Indexing brake (owner rule, 30 Nov 2026)
 

@@ -1073,3 +1073,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/05/Mara-Triangle.webp | kenya-and-zanzibar-holiday
 2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/05/silhouette-of-a-sailing-boat-at-sunset-off-zanzibar.jpg | kenya-and-zanzibar-holiday
 2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/05/old-building-with-a-palm-tree-in-stone-town-zanzibar.jpg | kenya-and-zanzibar-holiday
+2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/04/Queen-Elizabeth-National-Park-640x450-1.jpg | kyambura-gorge-lodge
+2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/04/sasa.jpg | kyambura-gorge-lodge
+2026-11-30 | https://images.unsplash.com/photo-1773646323558-10047a5030c0 | kyambura-gorge-lodge
+2026-11-30 | https://images.unsplash.com/photo-1741012253817-67aacc8e25c6 | kyambura-gorge-lodge
+2026-11-30 | https://images.unsplash.com/photo-1742328114651-f4dbd710cd5d | kyambura-gorge-lodge
+2026-11-30 | https://images.unsplash.com/photo-1742327781242-0d867d18d390 | kyambura-gorge-lodge
