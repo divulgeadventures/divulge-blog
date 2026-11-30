@@ -366,6 +366,7 @@ The original 8 clusters were moved into TOPIC_BANK.csv on 2026-10-08 (their unwr
 - https://divulgeadventures.com/kenya-safari-from-switzerland/ (kenya safari from switzerland)
 - https://divulgeadventures.com/vegetarian-food-on-kenya-safari/ (vegetarian food on kenya safari)
 - https://divulgeadventures.com/sustainable-safari-in-kenya/ (sustainable safari in kenya)
+- https://divulgeadventures.com/group-travel-insurance-safari/ (group travel insurance)
 
 ## Indexing brake (owner rule, 30 Nov 2026)
 

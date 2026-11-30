@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-11-30 12:48 | New post 1 (catch-up for 29 Nov)
+- "Group Travel Insurance for a Safari Now Starts With Kenya's and Tanzania's Entry Cover" – https://divulgeadventures.com/group-travel-insurance-safari/
+- Kenya (cycle step 3), group row KE-390, Safari Planning Tips; status publish, review score 8; scheduled for 14:00 Nairobi time. Focus keyword refined from "travel insurance for group safari" to "group travel insurance" (the phrase people search; the long phrase could not reach the validator's density naturally). Catch-up: 29 Nov had no general posts and no run-log entries, so today's target is 4 (2 + 2 catch-up); this run wrote the first. No posts at all on 30 Nov before this run.
+- Facts checked Nov 2026: Kenya visitor health insurance ~US$44 via eTA/eCitizen from Oct 2026, High Court cleared it 7 Oct, US$50,000 gazetted minimum benefits (Fragomen, Kenyans.co.ke, VisasNews); Tanzania NIC inbound policy from 1 Oct 2026, US$44 adults / US$22 children 3-17, 10% off for 10+ adults, 92 days, EAC/SADC residents exempt (Norwegian embassy, ATTA); Zanzibar ZIC US$44 since Oct 2024 (Tanzanian embassy). OWNER CHECK: reports conflict on whether Kenya accepts a home policy instead of the Kenyan one; the post tells groups to assume everyone buys it.
+- Images: featured + 5 body, all from the owner's Media Library, 0 Unsplash; no credits. No field notes available.
+- Could not open: etakenya.go.ke/faqs (fetch permission not answered; linked as the official source), gov.uk Kenya and Tanzania entry-requirements pages (permission not answered), nation.africa court article (robots blocked).
+
 ## 2026-11-30 12:05 | Market agent dach-nl-be
 - "A Sustainable Safari in Kenya Starts With Who Owns the Land You Sleep On" https://divulgeadventures.com/sustainable-safari-in-kenya/ (queue row 6; focus keyword refined from "sustainable safari kenya" to "sustainable safari in kenya" so it reads naturally at the density validate.py needs). Safari Themes; status publish, scheduled 2026-11-30 12:00 +03:00; review score 9. Kept apart from /masai-mara-sustainable-tourism/ (Mara eco lodges): conservancy model across Kenya, checking eco claims, plastics rules, routes from DACH/NL/BE, EUR/CHF prices of 3 Divulge conservancy trips (ECB 27 Nov 2026).
 - Facts checked Nov 2026: KWCA 2024 report (245 conservancies, 10.6 M ha, 15% of land, 1.3 M households, 65% of wildlife outside parks); UNEP (protected-areas single-use plastics ban from 5 Jun 2020, bag ban 2017); Magical Kenya DE (Gold eco-rated lodges, local-hiring figures); Grevy's Zebra Trust; Mara fees, KWS, KLM, Lufthansa, eTA reused from the 29 Nov checks.
@@ -680,107 +687,3 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 ## 2026-11-14 17:49 | Nothing to do
 - Today's 9 group-sprint posts are already written and scheduled; refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left).
 - Could not open: none
-
-## 2026-11-14 16:49 | Nothing to do
-- Today's 9 group-sprint posts are already written and scheduled; refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left).
-- Could not open: none
-
-## 2026-11-14 15:49 | Nothing to do
-- Today's 9 group-sprint posts are already written and scheduled; refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left).
-- Could not open: none
-
-## 2026-11-14 14:49 | New post 9
-- **How to Fit a Safari Into Your Tanzania Mission Trip Without Losing the Point of Going**: https://divulgeadventures.com/tanzania-mission-trip/
-- Tanzania, Safari Themes; group sprint row TZ-327 (focus keyword refined from "tanzania mission trip and safari" to "tanzania mission trip" so it reads naturally). Scheduled to publish 14 Nov 2026 at 18:00 Nairobi time. Today's 9 sprint posts are now done.
-- Images: 4 from the owner's Media Library in the body (Serengeti plains, Ngorongoro Crater walls, Stone Town building, Tarangire elephants), 1 from Unsplash as the featured image (Mount Meru at sunset, Arusha); no credits. Class C permit rule (Tanzanian Embassy), Bagamoyo mission 1868 (Tanzania Tourist Board) and Christ Church Cathedral 1873-1880 (Anglican Diocese of Zanzibar) checked November 2026; permit fees left out because the only official schedule found is from 2011.
-- Skipped topics: none. Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left).
-- Could not open: https://immigration.go.tz/index.php/residence-permit-class-c?showall=1 (page needs JavaScript; used the Tanzanian Embassy permits page instead)
-
-## 2026-11-14 13:54 | New post 8
-- **Birding in Uganda With Your Club, From the Shoebill Canoe to Bwindi's Rift Endemics**: https://divulgeadventures.com/birding-in-uganda-for-groups/
-- Uganda, Safari Themes; group sprint row UG-316 (focus keyword refined to "birding in uganda" because the row's five-word phrase could not reach the keyword density naturally). Scheduled to publish 14 Nov 2026 at 17:00 Nairobi time.
-- Images: 5 from the owner's Media Library (featured shoebill, plus grey crowned cranes in Uganda, turaco, sunbird and the road north in the body), 1 from Unsplash (lodge on a hill in Bwindi); no credits. UWA tariff for January 2027 to June 2028, Uganda eVisa fee, Bwindi bird figures and Mabamba Ramsar details checked November 2026.
-- Skipped topics: none. Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left)
-- Could not open: https://datazone.birdlife.org/site/factsheet/bwindi-impenetrable-national-park-iba-uganda (page data did not load; used the Uganda Wildlife Authority Bwindi page instead)
-
-## 2026-11-14 10:33 Trip Optimiser
-- Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run).
-
-## 2026-11-14 13:00 | New post 7
-- **Leading a Church Group Trip to Kenya? Plan Fellowship, Service and Safari Together**: https://divulgeadventures.com/church-group-trip-to-kenya/
-- Kenya, Safari Themes; group sprint row KE-378 (focus keyword refined to "church group trip"). Scheduled to publish 14 Nov 2026 at 16:00 Nairobi time.
-- Images: 3 from the owner's Media Library (two Masai Mara photos and Rift Valley flamingos in the body), 3 from Unsplash (featured Nairobi skyline from Nairobi National Park, plus Nairobi city skyline and a Mara safari vehicle in the body); no credits. KWS and Mara fees, eTA processing time, volunteering authorisation rule and Kenya's children's-home phase-out checked November 2026.
-- Skipped topics: none. Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left)
-- Could not open: https://www.kws.go.ke/sites/default/files/2025-09/KWS%20Conservation%20Fee%20October%20%202025.pdf (permission request timed out; fees confirmed from The Star's report of the KWS schedule)
-
-## 2026-11-14 12:10 | New post 6
-- **A Botswana Incentive Trip Works Best With Small Camps, Shared Flights and an Early Plan**: https://divulgeadventures.com/botswana-incentive-trip/
-- Botswana, Team Building; group sprint row BW-314. Scheduled to publish 14 Nov 2026 at 15:00 Nairobi time.
-- Images: 2 from the owner's Media Library (featured Moremi/Khwai/Savuti photo, Boteti Tented Safari Lodge in the body), 4 from Unsplash (Chobe elephants, Okavango aerial, Victoria Falls, Chobe River sunset); no credits. Visa processing time, light-aircraft luggage rule and yellow fever/malaria advice checked November 2026; no park fee figures stated because the 2026 increase was postponed and official figures could not be confirmed.
-- Skipped topics: none. Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left)
-- Could not open: https://www.tourismupdate.com/article/botswana-increases-park-and-licence-fees and https://www.tourismupdate.com/article/botswana-cancels-tourism-development-levy (pages returned only site navigation)
-
-## 2026-11-14 10:56 | New post 5
-- **Planning a Namibia Geology Field Trip Around Granite, Dunes and Ancient Rock Engravings**: https://divulgeadventures.com/namibia-geology-field-trip/
-- Namibia, Safari Themes; group sprint row NA-317. Scheduled to publish 14 Nov 2026 at 14:00 Nairobi time.
-- Images: 4 from the owner's Media Library (featured Deadvlei clay pan, plus Namib Sand Sea aerial, Deadvlei from above and Swakopmund seafront in the body), 2 from Unsplash (Spitzkoppe, Fish River Canyon); no credits. Namibia park fees (reported January 2026, effective 1 April 2026) and visa rules checked November 2026; visa fee not stated because sources disagree.
-- Skipped topics: none. Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left)
-- Could not open: https://mme.gov.na/files/publications/c2a_A4_Fish River Canyon_en.pdf (blocked by the site's robots rules; used the Namibia Tourism Board page instead)
-
-## 2026-11-14 09:55 | New post 4
-- **Where Should a Primate Field Course in Uganda Be Based? Kibale, Budongo and Bwindi Compared**: https://divulgeadventures.com/uganda-primate-field-course/
-- Uganda, Safari Themes; group sprint row UG-315 (focus keyword refined to "primate field course"). Scheduled to publish 14 Nov 2026 at 13:00 Nairobi time.
-- Images: 5 from the owner's Media Library (featured + 4 in the body), 2 from Unsplash; no credits. UWA fees and the student field-course discount checked November 2026.
-- Skipped topics: none. Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left)
-- Could not open: none
-
-## 2026-11-14 09:30 | New post 3
-- "Gorillas, a Lake and a Gala Night: How a Rwanda Corporate Incentive Trip Fits Into Five Days": https://divulgeadventures.com/rwanda-corporate-incentive-trip/
-- Rwanda (group row RW-309), Team Building; scheduled for 14 Nov 2026 at 12:00 Nairobi time
-- Images: 5 from the owner's Media Library (featured + 4 in the body), 0 from Unsplash; no credits
-- Skipped topics: none. Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left)
-- Could not open: none
-
-## 2026-11-14 08:36 Trip Optimiser
-- Done: 6- Day Namibian Culture and Scenery Tour (9658, "6 day damaraland and kaokoland culture tour", namibia-9658-6-day-damaraland-and-kaokoland-culture-tour.json), 5-Day Namibian Southern Skeleton Coast Tour (9670, "5 day southern skeleton coast tour", namibia-9670-5-day-southern-skeleton-coast-tour.json)
-- Photos: 9658: 3 owner + 3 Unsplash; 9670: 5 owner + 2 Unsplash (no credits added; guide, model file and validator already enforce the no-credits rule, so no change needed there)
-- Owner to fix by hand (the importer cannot change these):
-  - 6- Day Namibian Culture and Scenery Tour (9658): title has a stray space ("6- Day", should be "6 Day"); no lodge is named for any night, although the includes say "Accommodation mentioned in the Itinerary" (Day 1 does not even say where the first night is); includes say "Meals as per day in the itinerary" but no day lists meals; no best months and no Safari Info box (arrival airport, accommodation class, meal plan); Day 1 text describes the whole trip rather than the arrival day; typos "Beginin" (Day 1 title), "thwe", "Divulge Adventure representative" (Adventures), "interpretated" (interpreted), odd low quote mark in "‚lost culture’", Day 6 "The marks the end" (This marks); highlights "Visits to authentic cultural living museums word." has a stray "word", and the last highlight just repeats the trip name; please verify the population figures (San 2.9 %, Damara 8.5 %) before keeping them; featured image file is named "nambia-photos.jpg" (typo, vague) and its alt "Namibian Culture and Scenery" does not describe the photo; the gallery has only that one photo; route overlaps the group trip "6 Day Namibia Culture Tour for Clubs" (Erongo, Damaraland, Kaokoland), so keep the two pages clearly different.
-  - 5-Day Namibian Southern Skeleton Coast Tour (9670): no accommodation named for any night (looks like 3 nights Swakopmund + 1 Spitzkoppe; please add the properties); includes list "Breakfast" only, but Day 3 has "lunch on the boat"; Day 1 calls the Swakopmund city tour a tour of "the Namibian Southern Skeleton Coast" and Day 2 says "Living Namibian Southern Skeleton Coast Desert Tour" (keyword stuffing; should be "Swakopmund" and "Living Desert Tour"); Day 5 sells a pre-breakfast "guided hike" up Groot Spitzkoppe but also says the summit "demands a technical climb", so please clarify what guests actually do; please verify "towers 600m above the surrounding plains" (often quoted as about 700 m) and "largest seal colony in the world" at Cape Cross; typos "Begining" (Day 1 title), "Divulge Adventure" (Adventures), "dolorite" (dolerite), "heavysides" (Heaviside's), Day 4 and the overview's last sentence lack a full stop, mixed "you"/"our"/"us" on Days 4-5; heading "Includes/ Excludes" has a stray space; highlights are category labels ("Wildlife & Marine Adventures", "Desert & Geological Marvels", "Cultural & Historic Sites") plus the trip name, not real highlights; no best months and no Safari Info box; slug has no duration (5-day), unlike the title; price USD 4,200 is close to the 4 day Desert Dash (9655, USD 4,500) but almost double the 5 day Sossusvlei and Swakopmund tour (9672, USD 2,150), so please confirm the Namibia price levels.
-- Could not open: none (worked from the 13 Nov 18:11 UTC site copy)
-- Next: none, the trip queue is finished (all rows done); the next run will log "Trip queue finished"
-
-## 2026-11-14 08:20 | New post 2
-- **A Family Reunion Safari in Kenya That Works for Grandparents, Parents and Toddlers Alike** — https://divulgeadventures.com/kenya-family-reunion-safari/
-- Kenya, Safari Themes; group sprint row KE-377 (focus keyword refined to "family reunion safari"). Scheduled to publish 11:00.
-- Images: 4 from the owner's Media Library (Amboseli elephants below Kilimanjaro, Lake Naivasha, Lake Nakuru flamingos, Mara wildebeest herds), 2 from Unsplash (featured Amboseli elephant family, plus Maasai Mara elephants in the body). No credits.
-- Fees checked November 2026 (KWS fee schedule, Mara reserve tariff, balloon minimum age, eTA rules); the eTA fee itself is left to the Kenya eTA post.
-- Could not open: https://wwwnc.cdc.gov/travel/destinations/traveler/none/kenya (permission request timed out).
-
-## 2026-11-14 06:53 | New post 1
-- **Tanzania Ground Handler Contracts: What to Settle Before Your First Client Lands** — https://divulgeadventures.com/tanzania-ground-handler/
-- Tanzania, Safari Planning Tips; owner idea from TOPIC_IDEAS.md (agent post, added to the bank as TZ-334). Scheduled to publish 10:00.
-- Images: 3 from the owner's Media Library (wildebeest herds, Kilimanjaro Lemosho route, impala), 3 from Unsplash (featured wildebeest herd with safari vehicles, plus a safari vehicle among buffalo and the Ngorongoro Crater road in the body). No credits.
-- Not stated: exact TALA licence fees and Tanzania park fee figures (post links the Tanzania park fees post instead); new inbound insurance figures checked November 2026.
-- Could not open: https://www.tourismupdate.com/article/tanzania-reduces-tourism-licence-fee (no article text loaded).
-
-## 2026-11-13 19:53 | Nothing to do
-- Today's work is complete: all 9 group sprint posts for 13 Nov are written and scheduled. Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left as todo).
-- Could not open: none
-
-## 2026-11-13 19:22 | Nothing to do
-- Today's work is complete: all 9 group sprint posts for 13 Nov are written and scheduled. Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left as todo).
-- Could not open: none
-
-## 2026-11-13 18:41 | Nothing to do
-- Today's work is complete: all 9 group sprint posts for 13 Nov are written and scheduled. Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left as todo).
-- Could not open: none
-
-## 2026-11-13 18:37 Trip Optimiser
-- Done: 4 Days Magical Namibia Safari (7859, "4 day sossusvlei and walvis bay safari", namibia-7859-4-day-sossusvlei-and-walvis-bay-safari.json), 5 Days Namibia Adventure (9672, "5 day sossusvlei and swakopmund tour", namibia-9672-5-day-sossusvlei-and-swakopmund-tour.json)
-- Photos: 7859: 5 owner + 1 Unsplash; 9672: 3 owner + 3 Unsplash (no credits added)
-- Owner to fix by hand (the importer cannot change these):
-  - 4 Days Magical Namibia Safari (7859): Safari Info says "Husea Kutako International Airport" (should be Hosea Kutako, as in the itinerary); includes list says "Pink Salt Lake at" / "Swapkomund" split over two lines (should be "Pink Salt Lake at Swakopmund"); includes list Sandwich Harbour as included, but Day 3 makes it an either/or with the Dolphin and Seal Cruise (and the cruise is not in the includes); includes list does not mention accommodation or meals, while Safari Info says full board; "Sandwich Harbor" (highlights) vs "Sandwich Harbour" (itinerary); stray spaces before commas in "Atlantic Villa Guest House , Swakopmund" and "The Weinberg Hotel , Windhoek"; "Accomodation" typo in Safari Info; no best months on the page; price USD 1,990 is far below the similar 4 day Sossusvlei and Swakopmund tour (9655, USD 4,500), so please confirm both; Day 4 ends with "signifying the end of safari" (redundant).
-  - 5 Days Namibia Adventure (9672): no accommodation named for the Day 3 night in Swakopmund; Day 2 does not name the lodge (only "return to the lodge"); "Ghaub" Pass should be "Gaub" Pass; includes say "Activities listed in BOLD" but nothing is bold, and "Meals: As indicated in tour description" but no meals are indicated; excludes say "Pre applications not required for Danish citizens" (looks copied from a supplier's itinerary); typos "Divulge adventures", "Namibia adventure majestic wildlife", "Namibia adventure diverse beauty", "the towns culture", Day 5 sentence missing a full stop; no best months and no Safari Info box (arrival/departure, accommodation class, meals); no sale price, unlike the 4-day trip.
-- Could not open: none (worked from the 13 Nov 10:08 UTC site copy)
-- Next: 6- Day Namibian Culture and Scenery Tour (6-day-namibian-culture-and-scenery-tour), Namibian Southern Skeleton Coast Tour (namibian-southern-skeleton-coast-tour)

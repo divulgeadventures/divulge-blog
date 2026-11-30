@@ -1050,3 +1050,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/11/group-safari-cost-per-person.jpg | sustainable-safari-in-kenya
 2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/11/kenya-safari-by-train.jpg | sustainable-safari-in-kenya
 2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/10/samburu-lodges.jpg | sustainable-safari-in-kenya
+2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/10/tipping-in-kenya.jpg | group-travel-insurance-safari
+2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/01/4160-x-1971divulge_adventures-scaled.jpg | group-travel-insurance-safari
+2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/11/okavango-field-course.jpg | group-travel-insurance-safari
+2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/11/gorilla-permits-for-tour-operators.jpg | group-travel-insurance-safari
+2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/10/lemosho-vs-machame.jpg | group-travel-insurance-safari
+2026-11-30 | https://divulgeadventures.com/wp-content/uploads/2026/10/kenya-safari-in-december.jpg | group-travel-insurance-safari
