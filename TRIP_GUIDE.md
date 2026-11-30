@@ -4,7 +4,7 @@ Goal: make every trip page on divulgeadventures.com rank on Google for its own s
 
 ## Each run (2 trips, about 30 minutes in total)
 
-1. `git pull`. Open TRIP_QUEUE.md and take the first 2 rows with status `todo`. If none are left, write "Trip queue finished" in run-log.md, commit, push and stop.
+1. `git pull`. Open TRIP_QUEUE.md and take the first 2 rows with status `todo`. If none are left, write "Trip queue finished" in run-log.md, then skip to "Price tiers for every trip" below and still give tiers to 2 trips this run (do not stop before that).
 2. For each trip:
    1. **Read the trip from the site copy:** `site-data/trips.json` gives the trip's `id`, `url`, `destination` and current featured image (url + alt). `site-data/trips/<slug>.txt` holds the full page text: overview, day-by-day itinerary with the lodge for each night, includes/excludes, price (the FIRST "From $x $y" line = regular then sale price; later "Duration … From" lines belong to related trips), trip facts, and the page's images at the end (gallery photos first; small 374x226 / 410x250 files are related-trip cards, ignore them). Use the full-size Media Library url from `site-data/media.json` for each photo. If the slug is missing from the copy or the copy is more than 2 days old (`site-data/snapshot.json`), WebFetch `https://divulgeadventures.com/trip/<slug>/` instead; if that also fails, leave the row `todo` and take the next one.
    2. Keep the page's real itinerary, lodges, price and inclusions. The importer never changes the itinerary. Never invent prices, lodges, reviews, awards or statistics. Note every typo, conflicting lodge name and wrong fact for the run log.
