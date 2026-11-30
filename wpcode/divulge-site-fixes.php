@@ -841,17 +841,21 @@ add_action( 'wp_head', function () {
 		return;
 	}
 	echo '<style id="dvg-enquiry-style">
-#wte_enquiry_form_scroll_wrapper{background:#fff;border:1px solid #e6e1da;border-top:5px solid #043D0E;border-radius:14px;padding:24px;margin:28px 0;box-shadow:0 6px 24px rgba(4,61,14,.08)}
-#wte_enquiry_form_scroll_wrapper h2,#wte_enquiry_form_scroll_wrapper h3,#wte_enquiry_form_scroll_wrapper h4{color:#043D0E;margin-top:0}
-#wte_enquiry_form_scroll_wrapper form{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
-#wte_enquiry_form_scroll_wrapper form>*{margin:0!important}
-#wte_enquiry_form_scroll_wrapper label{display:block;font-size:14px;font-weight:600;color:#333;margin-bottom:6px}
-#wte_enquiry_form_scroll_wrapper input:not([type=submit]):not([type=checkbox]):not([type=radio]):not([type=hidden]),#wte_enquiry_form_scroll_wrapper select,#wte_enquiry_form_scroll_wrapper textarea{width:100%!important;box-sizing:border-box;padding:12px 14px!important;border:1px solid #d6d0c8!important;border-radius:10px!important;background:#faf8f5!important;font-size:15px!important;transition:border-color .2s,box-shadow .2s}
+#wte_enquiry_form_scroll_wrapper{background:#fff;border:1px solid #e6e1da;border-top:5px solid #043D0E;border-radius:14px;padding:28px;margin:28px 0;box-shadow:0 6px 24px rgba(4,61,14,.08)}
+#wte_enquiry_form_scroll_wrapper form{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:18px 20px!important;background:transparent!important;padding:0!important}
+#wte_enquiry_form_scroll_wrapper form>*{margin:0!important;width:100%!important;max-width:100%!important;min-width:0!important;float:none!important;grid-column:auto!important}
+#wte_enquiry_form_scroll_wrapper form div{width:100%!important;max-width:100%!important;box-sizing:border-box}
+#wte_enquiry_form_scroll_wrapper h1,#wte_enquiry_form_scroll_wrapper h2,#wte_enquiry_form_scroll_wrapper h3,#wte_enquiry_form_scroll_wrapper h4,#wte_enquiry_form_scroll_wrapper h5,#wte_enquiry_form_scroll_wrapper .title{color:#043D0E;font-size:22px!important;line-height:1.3!important;margin:0 0 4px!important;font-weight:700}
+#wte_enquiry_form_scroll_wrapper form>*:has(h1,h2,h3,h4,h5,.title),#wte_enquiry_form_scroll_wrapper form>h1,#wte_enquiry_form_scroll_wrapper form>h2,#wte_enquiry_form_scroll_wrapper form>h3,#wte_enquiry_form_scroll_wrapper form>h4,#wte_enquiry_form_scroll_wrapper form>h5,#wte_enquiry_form_scroll_wrapper form>*:first-child:has(h1,h2,h3,h4,h5),#wte_enquiry_form_scroll_wrapper form>*:has(textarea),#wte_enquiry_form_scroll_wrapper form>*:has([type=submit]),#wte_enquiry_form_scroll_wrapper form>*:has(button),#wte_enquiry_form_scroll_wrapper form>*:last-child{grid-column:1/-1!important}
+#wte_enquiry_form_scroll_wrapper label{display:block!important;font-size:13px!important;font-weight:600;color:#043D0E;text-transform:uppercase;letter-spacing:.4px;margin:0 0 6px!important;white-space:nowrap}
+#wte_enquiry_form_scroll_wrapper label *{display:inline!important;color:#C97A3D}
+#wte_enquiry_form_scroll_wrapper input:not([type=submit]):not([type=checkbox]):not([type=radio]):not([type=hidden]),#wte_enquiry_form_scroll_wrapper select,#wte_enquiry_form_scroll_wrapper textarea{display:block!important;width:100%!important;max-width:100%!important;min-width:0!important;height:auto!important;box-sizing:border-box!important;padding:13px 15px!important;border:1px solid #d6d0c8!important;border-radius:10px!important;background:#faf8f5!important;color:#222!important;font-size:15px!important;line-height:1.4!important;transition:border-color .2s,box-shadow .2s}
+#wte_enquiry_form_scroll_wrapper ::placeholder{color:#8a857e!important;opacity:1}
 #wte_enquiry_form_scroll_wrapper input:focus,#wte_enquiry_form_scroll_wrapper select:focus,#wte_enquiry_form_scroll_wrapper textarea:focus{outline:0;border-color:#C97A3D!important;box-shadow:0 0 0 3px rgba(201,122,61,.2)!important;background:#fff!important}
-#wte_enquiry_form_scroll_wrapper textarea{min-height:120px}
-#wte_enquiry_form_scroll_wrapper form>*:has(textarea),#wte_enquiry_form_scroll_wrapper form>*:has([type=submit]),#wte_enquiry_form_scroll_wrapper form>*:has(button){grid-column:1/-1}
-#wte_enquiry_form_scroll_wrapper [type=submit],#wte_enquiry_form_scroll_wrapper button[type=submit]{width:100%;padding:14px 20px!important;border:0!important;border-radius:10px!important;background:#C97A3D!important;color:#fff!important;font-size:17px!important;font-weight:700!important;letter-spacing:.3px;cursor:pointer;transition:background .2s,transform .1s}
-#wte_enquiry_form_scroll_wrapper [type=submit]:hover,#wte_enquiry_form_scroll_wrapper button[type=submit]:hover{background:#043D0E!important}
+#wte_enquiry_form_scroll_wrapper textarea{min-height:140px!important;resize:vertical}
+#wte_enquiry_form_scroll_wrapper [type=submit],#wte_enquiry_form_scroll_wrapper button{display:block!important;width:100%!important;max-width:100%!important;padding:15px 20px!important;border:0!important;border-radius:10px!important;background:#C97A3D!important;color:#fff!important;font-size:17px!important;font-weight:700!important;letter-spacing:.3px;cursor:pointer;transition:background .2s,transform .1s}
+#wte_enquiry_form_scroll_wrapper [type=submit]:hover,#wte_enquiry_form_scroll_wrapper button:hover{background:#043D0E!important}
 #wte_enquiry_form_scroll_wrapper [type=submit]:active{transform:scale(.99)}
+@media(max-width:640px){#wte_enquiry_form_scroll_wrapper{padding:18px}#wte_enquiry_form_scroll_wrapper form{grid-template-columns:1fr!important}}
 </style>';
 } );
