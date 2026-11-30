@@ -461,13 +461,18 @@ if ( ! function_exists( 'dvg_tiers_table' ) ) {
 		if ( $caption ) {
 			$h .= '<p style="margin:0 0 10px;font-weight:600;color:' . $g . '">' . $caption . '</p>';
 		}
-		$h .= '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px">';
+		static $css = false;
+		if ( ! $css ) {
+			$css = true;
+			$h  .= '<style>.dvg-tier{transition:border-color .25s,transform .25s,box-shadow .25s}.dvg-tier-row:hover .dvg-tier{border-color:#e3e3e3!important}.dvg-tier-row .dvg-tier:hover{border-color:' . $o . '!important;transform:translateY(-3px);box-shadow:0 8px 20px rgba(4,61,14,.12)}</style>';
+		}
+		$h .= '<div class="dvg-tier-row" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px">';
 		foreach ( array( 'mid' => 'Mid-range', 'luxury' => 'Luxury', 'premium' => 'Premium luxury' ) as $k => $label ) {
 			if ( empty( $tiers[ $k ] ) ) {
 				continue;
 			}
-			$bd = ( 'premium' === $k ) ? '2px solid ' . $o : '1px solid #e3e3e3';
-			$h .= '<div style="border:' . $bd . ';border-radius:10px;padding:12px"><span style="display:block;font-size:13px;color:#555">' . $label . '</span>';
+			$bd = ( 'premium' === $k ) ? $o : '#e3e3e3';
+			$h .= '<div class="dvg-tier" style="border:2px solid ' . $bd . ';border-radius:10px;padding:12px"><span style="display:block;font-size:13px;color:#555">' . $label . '</span>';
 			$h .= '<span style="display:block;font-size:22px;font-weight:600;color:' . $g . '">from $' . esc_html( number_format( (int) $tiers[ $k ] ) ) . '</span></div>';
 		}
 		$h .= '</div><p style="margin:10px 0 0;font-size:13px;color:#555">Per adult sharing, low season (April to May), based on a full vehicle of 6 guests. Other seasons and smaller groups cost more; we confirm your exact price.</p></div>';
@@ -865,6 +870,7 @@ add_action( 'wp_footer', function () {
 	if ( ! is_singular( 'trip' ) ) {
 		return;
 	}
+	echo '<script id="dvg-tiers-move">(function(){var t=document.querySelector(".dvg-tiers");if(!t){return;}var hs=document.querySelectorAll("h2,h3,h4");for(var i=0;i<hs.length;i++){if(hs[i].textContent.trim().toLowerCase()==="highlights"&&!t.contains(hs[i])){hs[i].parentNode.insertBefore(t,hs[i]);break;}}})();</script>';
 	$subject = 'Enquiry: ' . wp_strip_all_tags( get_the_title() );
 	echo '<script id="dvg-enquiry-subject">(function(){var w=document.getElementById("wte_enquiry_form_scroll_wrapper");if(!w){return;}w.querySelectorAll("input,textarea").forEach(function(f){var n=(f.name||"")+" "+(f.id||"");if(!/subject/i.test(n)||f.type==="hidden"){return;}f.value=' . wp_json_encode( $subject ) . ';var b=f.closest("form>*");if(b&&!b.querySelector("textarea,[type=submit],button")){b.style.display="none";}else{f.style.display="none";var l=w.querySelector("label[for=\'"+f.id+"\']");if(l){l.style.display="none";}}});})();</script>';
 } );
