@@ -1,0 +1,173 @@
+{
+ "note": "Mid-range, Luxury and Premium Luxury prices. Mid-range = the trip's current from price; Luxury adds $190 and Premium Luxury $490 per person per night, plus 8%, rounded up to $10.",
+ "changes": [
+  {
+   "type": "trip_tiers",
+   "id": 8696,
+   "source_trip": 8080,
+   "mid": 1545,
+   "luxury": 2170,
+   "premium": 3140
+  },
+  {
+   "type": "trip_tiers",
+   "id": 8130,
+   "source_trip": 8080,
+   "mid": 4435,
+   "luxury": 6490,
+   "premium": 9730
+  },
+  {
+   "type": "trip_tiers",
+   "id": 8112,
+   "source_trip": 8080,
+   "mid": 2415,
+   "luxury": 3240,
+   "premium": 4540
+  },
+  {
+   "type": "trip_tiers",
+   "id": 8068,
+   "source_trip": 8080,
+   "mid": 3395,
+   "luxury": 4840,
+   "premium": 7100
+  },
+  {
+   "type": "trip_tiers",
+   "id": 7883,
+   "source_trip": 8080,
+   "mid": 2435,
+   "luxury": 3260,
+   "premium": 4560
+  },
+  {
+   "type": "trip_tiers",
+   "id": 7859,
+   "source_trip": 8080,
+   "mid": 1990,
+   "luxury": 2610,
+   "premium": 3580
+  },
+  {
+   "type": "trip_tiers",
+   "id": 7739,
+   "source_trip": 8080,
+   "mid": 595,
+   "luxury": 810,
+   "premium": 1130
+  },
+  {
+   "type": "trip_tiers",
+   "id": 7473,
+   "source_trip": 8080,
+   "mid": 2915,
+   "luxury": 4150,
+   "premium": 6100
+  },
+  {
+   "type": "trip_tiers",
+   "id": 7467,
+   "source_trip": 8080,
+   "mid": 3680,
+   "luxury": 4920,
+   "premium": 6860
+  },
+  {
+   "type": "trip_tiers",
+   "id": 7460,
+   "source_trip": 8080,
+   "mid": 2595,
+   "luxury": 3830,
+   "premium": 5780
+  },
+  {
+   "type": "trip_tiers",
+   "id": 7380,
+   "source_trip": 8080,
+   "mid": 3895,
+   "luxury": 6160,
+   "premium": 9720
+  },
+  {
+   "type": "trip_tiers",
+   "id": 7371,
+   "source_trip": 8080,
+   "mid": 3215,
+   "luxury": 4860,
+   "premium": 7450
+  },
+  {
+   "type": "trip_tiers",
+   "id": 7364,
+   "source_trip": 8080,
+   "mid": 2620,
+   "luxury": 3650,
+   "premium": 5270
+  },
+  {
+   "type": "trip_tiers",
+   "id": 7356,
+   "source_trip": 8080,
+   "mid": 3015,
+   "luxury": 4870,
+   "premium": 7780
+  },
+  {
+   "type": "trip_tiers",
+   "id": 6840,
+   "source_trip": 8080,
+   "mid": 4275,
+   "luxury": 5720,
+   "premium": 7980
+  },
+  {
+   "type": "trip_tiers",
+   "id": 6824,
+   "source_trip": 8080,
+   "mid": 1627,
+   "luxury": 2250,
+   "premium": 3220
+  },
+  {
+   "type": "trip_tiers",
+   "id": 2762,
+   "source_trip": 8080,
+   "mid": 2711,
+   "luxury": 3950,
+   "premium": 5890
+  },
+  {
+   "type": "trip_tiers",
+   "id": 13752,
+   "source_trip": 8080,
+   "mid": 3950,
+   "luxury": 5190,
+   "premium": 7130
+  },
+  {
+   "type": "trip_tiers",
+   "id": 13094,
+   "source_trip": 8080,
+   "mid": 2890,
+   "luxury": 4130,
+   "premium": 6070
+  },
+  {
+   "type": "trip_tiers",
+   "id": 11559,
+   "source_trip": 8080,
+   "mid": 4400,
+   "luxury": 5840,
+   "premium": 8110
+  },
+  {
+   "type": "trip_tiers",
+   "id": 11538,
+   "source_trip": 8080,
+   "mid": 560,
+   "luxury": 770,
+   "premium": 1090
+  }
+ ]
+}
