@@ -1,5 +1,5 @@
 {
- "checked_at_utc": "2026-11-30 12:31",
+ "checked_at_utc": "2026-11-30 23:54",
  "feeds": {
   "divulge": [
    {
@@ -9,9 +9,24 @@
     "starts_with": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\"\n\txmlns:content=\"http://purl.org/rss/1.0/modules/content/\"\n\txmln",
     "xml_ok": true,
     "items": 9,
-    "items_with_image": 8,
-    "newest": "Mon, 30 Nov 2026 12:00:00 +0000",
+    "items_with_image": 9,
+    "newest": "Mon, 30 Nov 2026 17:00:00 +0000",
     "sample": [
+     {
+      "title": "Kyambura Gorge Lodge Sits on the Rim of Uganda’s Sunken Chimp Forest",
+      "date": "Mon, 30 Nov 2026 17:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/04/Queen-Elizabeth-National-Park-640x450-1.jpg"
+     },
+     {
+      "title": "How to Plan a Kenya and Zanzibar Holiday Around One Short Flight From Nairobi",
+      "date": "Mon, 30 Nov 2026 14:24:25 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/05/white-sand-beach-with-palm-trees-and-a-wooden-pier-in-zanzibar-1024x767.jpg"
+     },
+     {
+      "title": "Which Indian Holiday Fits a Great Migration Tour From India? Match Your Leave to the Herds",
+      "date": "Mon, 30 Nov 2026 13:24:43 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/large-herd-of-wildebeest-crossing-a-river-during-the-migration-1024x683.jpg"
+     },
      {
       "title": "Nonstop to Mombasa or One Stop to Nairobi: Planning a Kenya Safari From Italy",
       "date": "Mon, 30 Nov 2026 12:00:00 +0000",
@@ -21,21 +36,6 @@
       "title": "Group Travel Insurance for a Safari Now Starts With Kenya’s and Tanzania’s Entry Cover",
       "date": "Mon, 30 Nov 2026 11:00:00 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/tipping-in-kenya-1024x683.jpg"
-     },
-     {
-      "title": "A Sustainable Safari in Kenya Starts With Who Owns the Land You Sleep On",
-      "date": "Mon, 30 Nov 2026 09:25:42 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/11/kenya-family-reunion-safari-1024x415.jpg"
-     },
-     {
-      "title": "Ten Days, Two Countries, One Border: A Kenya and Tanzania Safari Planned for Travelers Fro",
-      "date": "Mon, 30 Nov 2026 05:26:47 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/11/serengeti-photography-tour-1024x576.jpg"
-     },
-     {
-      "title": "Vegetarian Food on Kenya Safari, From the Lodge Buffet to a Jain Packed Lunch",
-      "date": "Sun, 29 Nov 2026 18:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/07/Luxury-Safari.jpg"
      }
     ]
    },
@@ -47,8 +47,13 @@
     "xml_ok": true,
     "items": 9,
     "items_with_image": 9,
-    "newest": "Thu, 26 Nov 2026 07:00:00 +0000",
+    "newest": "Mon, 30 Nov 2026 17:00:00 +0000",
     "sample": [
+     {
+      "title": "Kyambura Gorge Lodge Sits on the Rim of Uganda’s Sunken Chimp Forest",
+      "date": "Mon, 30 Nov 2026 17:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/04/Queen-Elizabeth-National-Park-640x450-1.jpg"
+     },
      {
       "title": "Ashnil Mara Camp Review, From the Riverside Tents to the Crossing Season",
       "date": "Thu, 26 Nov 2026 07:00:00 +0000",
@@ -68,11 +73,6 @@
       "title": "Lake Naivasha Lodges by Shore, From Hell’s Gate Resorts to Quiet Ranch Houses",
       "date": "Tue, 27 Oct 2026 11:00:00 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/lake-naivasha-lodges-1024x576.jpg"
-     },
-     {
-      "title": "How to Pick Between Amboseli Lodges for Kilimanjaro Views, Elephants and Budget",
-      "date": "Mon, 26 Oct 2026 15:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/divulge-adventures-kenya-safari-4-1024x533.jpg"
      }
     ]
    },
@@ -119,10 +119,15 @@
     "content_type": "application/rss+xml; charset=UTF-8",
     "starts_with": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\"\n\txmlns:content=\"http://purl.org/rss/1.0/modules/content/\"\n\txmln",
     "xml_ok": true,
-    "items": 7,
-    "items_with_image": 7,
-    "newest": "Wed, 11 Nov 2026 15:00:00 +0000",
+    "items": 8,
+    "items_with_image": 8,
+    "newest": "Mon, 30 Nov 2026 13:24:43 +0000",
     "sample": [
+     {
+      "title": "Which Indian Holiday Fits a Great Migration Tour From India? Match Your Leave to the Herds",
+      "date": "Mon, 30 Nov 2026 13:24:43 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/large-herd-of-wildebeest-crossing-a-river-during-the-migration-1024x683.jpg"
+     },
      {
       "title": "Serengeti in February: Peak Calving, Green Plains and the Bases Worth Booking Early",
       "date": "Wed, 11 Nov 2026 15:00:00 +0000",
@@ -142,11 +147,6 @@
       "title": "Serengeti in December: Where the Herds Are, Weather and Costs",
       "date": "Tue, 13 Oct 2026 07:00:00 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/serengeti-in-december-1024x871.jpg"
-     },
-     {
-      "title": "Great Migration Month by Month: Where the Herds Are and When to Go",
-      "date": "Thu, 08 Oct 2026 07:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/great-migration-month-by-month-1024x768.jpg"
      }
     ]
    },
@@ -195,8 +195,13 @@
     "xml_ok": true,
     "items": 9,
     "items_with_image": 8,
-    "newest": "Mon, 30 Nov 2026 09:25:42 +0000",
+    "newest": "Mon, 30 Nov 2026 14:24:25 +0000",
     "sample": [
+     {
+      "title": "How to Plan a Kenya and Zanzibar Holiday Around One Short Flight From Nairobi",
+      "date": "Mon, 30 Nov 2026 14:24:25 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/05/white-sand-beach-with-palm-trees-and-a-wooden-pier-in-zanzibar-1024x767.jpg"
+     },
      {
       "title": "A Sustainable Safari in Kenya Starts With Who Owns the Land You Sleep On",
       "date": "Mon, 30 Nov 2026 09:25:42 +0000",
@@ -216,11 +221,6 @@
       "title": "African Safari Guide: How to Plan Your First Safari",
       "date": "Sun, 29 Nov 2026 12:08:15 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2026/06/lion-standing-in-open-grassland-at-sunset-1024x576.jpg"
-     },
-     {
-      "title": "Mount Kilimanjaro: The Complete Guide to Climbing Africa’s Highest Peak",
-      "date": "Sun, 29 Nov 2026 12:01:49 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/11/1-8-day-kilimanjaro-marangu-route.jpg"
      }
     ]
    },
@@ -377,8 +377,18 @@
     "xml_ok": true,
     "items": 9,
     "items_with_image": 8,
-    "newest": "Mon, 30 Nov 2026 12:00:00 +0000",
+    "newest": "Mon, 30 Nov 2026 14:24:25 +0000",
     "sample": [
+     {
+      "title": "How to Plan a Kenya and Zanzibar Holiday Around One Short Flight From Nairobi",
+      "date": "Mon, 30 Nov 2026 14:24:25 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/05/white-sand-beach-with-palm-trees-and-a-wooden-pier-in-zanzibar-1024x767.jpg"
+     },
+     {
+      "title": "Which Indian Holiday Fits a Great Migration Tour From India? Match Your Leave to the Herds",
+      "date": "Mon, 30 Nov 2026 13:24:43 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/large-herd-of-wildebeest-crossing-a-river-during-the-migration-1024x683.jpg"
+     },
      {
       "title": "Nonstop to Mombasa or One Stop to Nairobi: Planning a Kenya Safari From Italy",
       "date": "Mon, 30 Nov 2026 12:00:00 +0000",
@@ -393,16 +403,6 @@
       "title": "A Sustainable Safari in Kenya Starts With Who Owns the Land You Sleep On",
       "date": "Mon, 30 Nov 2026 09:25:42 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2026/11/kenya-family-reunion-safari-1024x415.jpg"
-     },
-     {
-      "title": "Ten Days, Two Countries, One Border: A Kenya and Tanzania Safari Planned for Travelers Fro",
-      "date": "Mon, 30 Nov 2026 05:26:47 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/11/serengeti-photography-tour-1024x576.jpg"
-     },
-     {
-      "title": "Vegetarian Food on Kenya Safari, From the Lodge Buffet to a Jain Packed Lunch",
-      "date": "Sun, 29 Nov 2026 18:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/07/Luxury-Safari.jpg"
      }
     ]
    },
@@ -648,8 +648,13 @@
     "xml_ok": true,
     "items": 9,
     "items_with_image": 8,
-    "newest": "Mon, 30 Nov 2026 12:00:00 +0000",
+    "newest": "Mon, 30 Nov 2026 14:24:25 +0000",
     "sample": [
+     {
+      "title": "How to Plan a Kenya and Zanzibar Holiday Around One Short Flight From Nairobi",
+      "date": "Mon, 30 Nov 2026 14:24:25 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/05/white-sand-beach-with-palm-trees-and-a-wooden-pier-in-zanzibar-1024x767.jpg"
+     },
      {
       "title": "Nonstop to Mombasa or One Stop to Nairobi: Planning a Kenya Safari From Italy",
       "date": "Mon, 30 Nov 2026 12:00:00 +0000",
@@ -669,11 +674,6 @@
       "title": "Booking a Safari in Kenya From Zurich or Geneva? Start With the Connection",
       "date": "Sun, 29 Nov 2026 17:00:00 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2026/11/divulge-adventures-masai-mara-national-reserve-narok-county-kenya-africa-1024x683.jpg"
-     },
-     {
-      "title": "How to Combine a Tsavo Safari With a Week on Watamu Beach",
-      "date": "Sun, 29 Nov 2026 16:00:00 +0000",
-      "image": null
      }
     ]
    },
@@ -1310,8 +1310,18 @@
     "xml_ok": true,
     "items": 9,
     "items_with_image": 9,
-    "newest": "Mon, 30 Nov 2026 11:00:00 +0000",
+    "newest": "Mon, 30 Nov 2026 14:24:25 +0000",
     "sample": [
+     {
+      "title": "How to Plan a Kenya and Zanzibar Holiday Around One Short Flight From Nairobi",
+      "date": "Mon, 30 Nov 2026 14:24:25 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/05/white-sand-beach-with-palm-trees-and-a-wooden-pier-in-zanzibar-1024x767.jpg"
+     },
+     {
+      "title": "Which Indian Holiday Fits a Great Migration Tour From India? Match Your Leave to the Herds",
+      "date": "Mon, 30 Nov 2026 13:24:43 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/large-herd-of-wildebeest-crossing-a-river-during-the-migration-1024x683.jpg"
+     },
      {
       "title": "Group Travel Insurance for a Safari Now Starts With Kenya’s and Tanzania’s Entry Cover",
       "date": "Mon, 30 Nov 2026 11:00:00 +0000",
@@ -1326,16 +1336,6 @@
       "title": "Serengeti Sopa Lodge Is Now Serengeti Explorer, and the Hilltop View Is Still the Point",
       "date": "Wed, 25 Nov 2026 10:24:40 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/wildebeest-herd-heading-across-the-serengeti-during-the-migration-1024x683.jpg"
-     },
-     {
-      "title": "Zanzibar Travel Guide: Beaches, Stone Town and Safari Combos",
-      "date": "Wed, 18 Nov 2026 19:32:13 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/11/zanzibar-destination-wedding-1024x683.jpg"
-     },
-     {
-      "title": "The Big Five in Tanzania: Best Parks, Seasons and Tips",
-      "date": "Wed, 18 Nov 2026 18:48:05 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/serengeti-vs-ngorongoro-1024x667.jpg"
      }
     ]
    },
@@ -1520,8 +1520,13 @@
     "xml_ok": true,
     "items": 9,
     "items_with_image": 9,
-    "newest": "Thu, 26 Nov 2026 11:00:00 +0000",
+    "newest": "Mon, 30 Nov 2026 17:00:00 +0000",
     "sample": [
+     {
+      "title": "Kyambura Gorge Lodge Sits on the Rim of Uganda’s Sunken Chimp Forest",
+      "date": "Mon, 30 Nov 2026 17:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/04/Queen-Elizabeth-National-Park-640x450-1.jpg"
+     },
      {
       "title": "Queen Elizabeth vs Murchison Falls, or Both? How to Choose Your Uganda Savannah Park",
       "date": "Thu, 26 Nov 2026 11:00:00 +0000",
@@ -1541,11 +1546,6 @@
       "title": "A Rwenzori Trek Your Whole Club Can Finish, With or Without the Summit",
       "date": "Wed, 18 Nov 2026 14:00:00 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2026/11/rwenzori-magherita-peak-climb-1.jpg"
-     },
-     {
-      "title": "A Uganda Family Safari for Several Households Works Best When the Ages Set the Plan",
-      "date": "Wed, 18 Nov 2026 10:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/11/uganda-family-safari-1024x683.jpg"
      }
     ]
    },
@@ -1702,6 +1702,23 @@
       "title": "Uganda in February: Dry Trails, Quieter Lodges and the Last Weeks Before the Rains",
       "date": "Wed, 04 Nov 2026 16:25:01 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2026/11/uganda-in-february-1024x684.jpg"
+     }
+    ]
+   },
+   {
+    "url": "https://divulgeadventures.com/tag/uganda-safari-lodges/feed/",
+    "status": 200,
+    "content_type": "application/rss+xml; charset=UTF-8",
+    "starts_with": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\"\n\txmlns:content=\"http://purl.org/rss/1.0/modules/content/\"\n\txmln",
+    "xml_ok": true,
+    "items": 1,
+    "items_with_image": 1,
+    "newest": "Mon, 30 Nov 2026 17:00:00 +0000",
+    "sample": [
+     {
+      "title": "Kyambura Gorge Lodge Sits on the Rim of Uganda’s Sunken Chimp Forest",
+      "date": "Mon, 30 Nov 2026 17:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/04/Queen-Elizabeth-National-Park-640x450-1.jpg"
      }
     ]
    }
@@ -2096,6 +2113,7 @@
    "hot-air-balloon",
    "hot-springs",
    "incentive-travel",
+   "india-travellers",
    "iten",
    "jain-food",
    "january-safari",
@@ -2311,6 +2329,7 @@
    "uganda-national-parks",
    "uganda-photography-tour",
    "uganda-safari",
+   "uganda-safari-lodges",
    "uk-travellers",
    "university-field-course",
    "university-field-trip",
