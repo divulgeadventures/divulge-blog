@@ -870,7 +870,7 @@ add_action( 'wp_footer', function () {
 	if ( ! is_singular( 'trip' ) ) {
 		return;
 	}
-	echo '<script id="dvg-tiers-move">(function(){var t=document.querySelector(".dvg-tiers");if(!t){return;}var hs=document.querySelectorAll("h2,h3,h4");for(var i=0;i<hs.length;i++){if(hs[i].textContent.trim().toLowerCase()==="highlights"&&!t.contains(hs[i])){hs[i].parentNode.insertBefore(t,hs[i]);break;}}})();</script>';
+	echo '<script id="dvg-tiers-move">(function(){var t=document.querySelector(".dvg-tiers");if(!t){return;}var hs=document.querySelectorAll("h2,h3,h4");for(var i=0;i<hs.length;i++){if(hs[i].textContent.trim().toLowerCase()==="highlights"&&!t.contains(hs[i])){hs[i].parentNode.insertBefore(t,hs[i]);return;}}var c=document.querySelectorAll(".post-data.overview,[class*=overview],[id*=overview]");for(var k=0;k<c.length;k++){var el=c[k];if(/^(A|LI|UL|NAV|SPAN)$/.test(el.tagName)||el.contains(t)||el.closest("nav,ul")){continue;}var ps=el.querySelectorAll("p");if(!ps.length){continue;}var last=ps[ps.length-1];last.parentNode.insertBefore(t,last.nextSibling);return;}})();</script>';
 	$subject = 'Enquiry: ' . wp_strip_all_tags( get_the_title() );
 	echo '<script id="dvg-enquiry-subject">(function(){var w=document.getElementById("wte_enquiry_form_scroll_wrapper");if(!w){return;}w.querySelectorAll("input,textarea").forEach(function(f){var n=(f.name||"")+" "+(f.id||"");if(!/subject/i.test(n)||f.type==="hidden"){return;}f.value=' . wp_json_encode( $subject ) . ';var b=f.closest("form>*");if(b&&!b.querySelector("textarea,[type=submit],button")){b.style.display="none";}else{f.style.display="none";var l=w.querySelector("label[for=\'"+f.id+"\']");if(l){l.style.display="none";}}});})();</script>';
 } );
