@@ -1,0 +1,8 @@
+{
+ "note": "Add the day count to 3 Tanzania trip titles so they match the others (slugs unchanged).",
+ "changes": [
+  {"type": "post", "id": 9511, "expect_title": "Family Tanzania and Zanzibar Safari", "title": "8 Day Family Tanzania and Zanzibar Safari"},
+  {"type": "post", "id": 9499, "expect_title": "Tanzania Honeymoon Itinerary", "title": "9 Day Tanzania and Zanzibar Honeymoon Safari"},
+  {"type": "post", "id": 9538, "expect_title": "Tanzania Luxury Safari", "title": "8 Day Tanzania Luxury Safari"}
+ ]
+}
