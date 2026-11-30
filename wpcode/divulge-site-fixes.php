@@ -248,12 +248,16 @@ if ( ! function_exists( 'dvg_fix_set_prices' ) ) {
 		}
 		foreach ( $v as $k => $x ) {
 			if ( in_array( $k, array( 'prices', 'price' ), true ) && is_array( $x ) ) {
-				foreach ( $x as $i => $unused ) {
-					$v[ $k ][ $i ] = (string) $price;
+				foreach ( $x as $i => $old ) {
+					if ( '' !== (string) $old ) {
+						$v[ $k ][ $i ] = (string) $price;
+					}
 				}
 			} elseif ( in_array( $k, array( 'sale_prices', 'sale_price' ), true ) && is_array( $x ) ) {
-				foreach ( $x as $i => $unused ) {
-					$v[ $k ][ $i ] = $sale ? (string) $sale : '';
+				foreach ( $x as $i => $old ) {
+					if ( '' !== (string) $old ) {
+						$v[ $k ][ $i ] = $sale ? (string) $sale : '';
+					}
 				}
 			} elseif ( in_array( $k, array( 'enabled_sale', 'sale_enabled' ), true ) && is_array( $x ) ) {
 				foreach ( $x as $i => $unused ) {
@@ -358,28 +362,15 @@ if ( ! function_exists( 'dvg_fix_trip_price' ) ) {
 				}
 				update_post_meta( $pkg, $k, $v );
 			}
-			// Trip-level package and price meta, copied from the source trip with this trip's own values.
-			foreach ( get_post_meta( $src ) as $k => $vals ) {
-				if ( ! preg_match( $keep, $k ) || 'wp_travel_engine_setting' === $k ) {
-					continue;
-				}
-				$v = dvg_fix_swap_ids( dvg_fix_swap_ids( maybe_unserialize( $vals[0] ), $src, $id ), $sp, $pkg );
-				update_post_meta( $id, $k, $v );
-			}
 			update_post_meta( $id, 'packages_ids', array( $pkg ) );
+			update_post_meta( $id, 'primary_package', $pkg );
 			$note[] = 'created package ' . $pkg . ' (copied from ' . $sp . ')';
 		}
-		// Plain price fields used for sorting, search and the trip schema.
-		$s = get_post_meta( $id, 'wp_travel_engine_setting', true );
-		if ( is_array( $s ) ) {
-			$s['trip_price']      = (string) $eff;
-			$s['trip_prev_price'] = (string) $price;
-			$s['sale']            = $sale ? '1' : '';
-			update_post_meta( $id, 'wp_travel_engine_setting', $s );
-		}
+		// Plain price fields used for listings, sorting and the trip schema (same keys as the source trip).
 		update_post_meta( $id, 'wp_travel_engine_setting_trip_price', (string) $eff );
 		update_post_meta( $id, 'wp_travel_engine_setting_trip_actual_price', (string) $price );
 		update_post_meta( $id, '_s_price', (string) $eff );
+		update_post_meta( $id, '_s_has_sale', $sale ? 'yes' : 'no' );
 		dvg_fix_purge_caches( $id );
 		$note[] = 'from price USD ' . $eff . ( $sale ? ' (regular ' . $price . ')' : '' );
 		return 'trip_price "' . get_the_title( $id ) . '" (' . $id . '): ' . implode( '; ', $note ) . '.';
