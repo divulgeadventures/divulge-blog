@@ -1,6 +1,6 @@
 # France, Italy & Spain topic queue
 
-Used by Market Agent 4 (FR, IT & ES). Take the first `todo` row from the top each run (lowest priority number first).
+Used by Market Agent 4 (FR, IT & ES). Take the first `todo` row from the top each run (SEMRUSH rows numbered 0 come first: real search data, 30 Nov 2026) (lowest priority number first).
 When done: set status to `done YYYY-MM-DD https://divulgeadventures.com/<slug>/`. If the overlap
 check rejects it, set `skip (overlaps /<slug>/)` and take the next row. The owner may reorder or add rows.
 Evidence: GSC = Google Search Console (Aug-Nov 2026), Bing = Bing Webmaster keyword research (3 months).
@@ -8,6 +8,12 @@ Will be re-ranked with Semrush volumes in early Dec 2026.
 
 | # | Focus keyword | Type | Evidence / why | Differentiate from | Status |
 |---|---|---|---|---|---|
+| 0 | tanzania safari from france | Guide (EUR) | SEMRUSH 30 Nov 2026: FR 'safari tanzanie' 8,100/mo, 'voyage tanzanie' 3,600, 'safari tanzanie zanzibar' 1,300 | /tanzania-safari-guide/: Paris flights to Kilimanjaro/Zanzibar, EUR prices, French-speaking guides, safari + Zanzibar | todo |
+| 0 | kenya safari from france | Guide (EUR) | SEMRUSH 30 Nov 2026: FR 'safari kenya' 5,400/mo, 'voyage kenya' 2,900, 'circuit kenya' 1,300 | existing Kenya guides: Paris flights, EUR prices, a classic 'circuit' Kenya route | todo |
+| 0 | malindi travel guide | Beach guide | SEMRUSH 30 Nov 2026: IT 'malindi' 5,400/mo, KD 18 | /safari-and-watamu-beach/, /diani-beach/: Malindi itself for Italian travellers (Italian community, beaches, marine park) plus adding Tsavo | todo |
+| 0 | watamu holiday guide | Beach guide | SEMRUSH 30 Nov 2026: IT 'watamu' 8,100/mo | /safari-and-watamu-beach/: Watamu itself (where to stay, Mida Creek, marine park, best months) rather than the safari combo | todo |
+| 0 | tanzania safari from spain | Guide (EUR) | SEMRUSH 30 Nov 2026: ES 'safari tanzania' 1,600, 'viaje a tanzania' 1,600, 'safari en tanzania' 1,000; KD 15-18 | /tanzania-safari-guide/: Madrid/Barcelona flights, EUR prices, Spanish-speaking guides, Zanzibar add-on | todo |
+| 0 | namibia safari from france | Guide (EUR) | SEMRUSH 30 Nov 2026: FR 'safari namibie' 1,900/mo | /ultimate-namibia-safari-guide/: French travellers, flights, EUR prices, guided vs self-drive | todo |
 | 1 | kenya safari from spain | From-country guide | GSC: Spain 117 impr at pos 8.8 (page 1) | /kenya-eta/: Madrid/Barcelona routes, EUR, Spanish travel advice | done 2026-11-25 https://divulgeadventures.com/kenya-safari-from-spain/ |
 | 2 | safari and watamu beach | Combo itinerary | Watamu/Malindi popular with Italians | /diani-beach/: Watamu/Malindi focus with a Tsavo or Mara safari | done 2026-11-29 https://divulgeadventures.com/safari-and-watamu-beach/ |
 | 3 | kenya safari from italy | From-country guide | GSC: Italy 138 impr, pos 16.9 | Spain guide: Rome/Milan routes, Italian beach links | done 2026-11-30 https://divulgeadventures.com/kenya-safari-from-italy/ |

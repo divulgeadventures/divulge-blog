@@ -1,6 +1,6 @@
 # UK, Ireland, Australia & NZ topic queue
 
-Used by Market Agent 2 (UK, IE, AU & NZ). Take the first `todo` row from the top each run (lowest priority number first).
+Used by Market Agent 2 (UK, IE, AU & NZ). Take the first `todo` row from the top each run (SEMRUSH rows numbered 0 come first: real search data, 30 Nov 2026) (lowest priority number first).
 When done: set status to `done YYYY-MM-DD https://divulgeadventures.com/<slug>/`. If the overlap
 check rejects it, set `skip (overlaps /<slug>/)` and take the next row. The owner may reorder or add rows.
 Evidence: GSC = Google Search Console (Aug-Nov 2026), Bing = Bing Webmaster keyword research (3 months).
@@ -8,6 +8,10 @@ Will be re-ranked with Semrush volumes in early Dec 2026.
 
 | # | Focus keyword | Type | Evidence / why | Differentiate from | Status |
 |---|---|---|---|---|---|
+| 0 | safari holidays 2027 | Planner (GBP) | SEMRUSH 30 Nov 2026: UK 1,600/mo, KD 28, fastest-rising safari term (interest up every month this year). Owner allows the year in THIS title only | /kenya-safari-holidays/, /best-time-to-visit-kenya/: a 2027 month-by-month booking planner across all six countries, school holidays, when to book, GBP prices | todo |
+| 0 | tanzania safari holidays | Holiday guide (GBP) | SEMRUSH 30 Nov 2026: UK 'tanzania safari' 4,400/mo, KD 29 (as big as Kenya) | /tanzania-safari-guide/, /tanzania-safari-and-zanzibar/: UK holiday framing like /kenya-safari-holidays/: holiday lengths, GBP prices, flights from London | todo |
+| 0 | zanzibar holidays | Holiday guide (GBP) | SEMRUSH 30 Nov 2026: UK 9,900/mo, KD 23 | /zanzibar-travel-guide/, /tanzania-safari-and-zanzibar/: UK beach-holiday angle: where to stay by area, best months, adding a short safari | todo |
+| 0 | botswana safari holidays | Holiday guide (GBP) | SEMRUSH 30 Nov 2026: UK 'botswana safari' 2,900/mo, KD 29 | /botswana-safari-guide/: UK holiday framing, GBP prices, flights via Johannesburg, fly-in vs mobile | todo |
 | 1 | kenya safari holidays | Holiday guide (GBP) | Bing: 'safari holidays' 944 impr almost all UK; GSC UK pos 34.6 | /kenya-safari-cost/: UK wording, GBP prices, holiday lengths | done 2026-11-25 https://divulgeadventures.com/kenya-safari-holidays/ |
 | 2 | masai mara safari packages | Packages | Bing: masai mara 8K; masai mara national reserve 18.2K | /masai-mara-safari-cost/: package types and inclusions from the UK | done 2026-11-26 https://divulgeadventures.com/masai-mara-safari-packages/ |
 | 3 | kenya safari from uk | From-country guide | Bing: kenya safari UK 476 impr (more than US) | /kenya-eta/: London flights, FCDO advice, GBP budgets | skip (overlaps /kenya-safari-holidays/) |

@@ -1,6 +1,6 @@
 # Germany, Austria, Switzerland, Netherlands & Belgium topic queue
 
-Used by Market Agent 3 (DACH, NL & BE). Take the first `todo` row from the top each run (lowest priority number first).
+Used by Market Agent 3 (DACH, NL & BE). Take the first `todo` row from the top each run (SEMRUSH rows numbered 0 come first: real search data, 30 Nov 2026) (lowest priority number first).
 When done: set status to `done YYYY-MM-DD https://divulgeadventures.com/<slug>/`. If the overlap
 check rejects it, set `skip (overlaps /<slug>/)` and take the next row. The owner may reorder or add rows.
 Evidence: GSC = Google Search Console (Aug-Nov 2026), Bing = Bing Webmaster keyword research (3 months).
@@ -8,6 +8,10 @@ Will be re-ranked with Semrush volumes in early Dec 2026.
 
 | # | Focus keyword | Type | Evidence / why | Differentiate from | Status |
 |---|---|---|---|---|---|
+| 0 | tanzania safari and zanzibar from germany | Combo guide (EUR) | SEMRUSH 30 Nov 2026: DE 'tansania safari' 4,400 + 'safari tansania' 2,900/mo; 'sansibar urlaub' 22,200/mo | /tanzania-safari-and-zanzibar/: Frankfurt/Munich/Zurich/Amsterdam flights to Kilimanjaro and Zanzibar, EUR/CHF prices, German-speaking guides | todo |
+| 0 | kenya safari and beach holiday from germany | Combo guide (EUR) | SEMRUSH 30 Nov 2026: DE 'kenia safari und baden' 880/mo, 'kenia urlaub' 4,400/mo | /kenya-beach-and-safari-holiday/ (UK): flights to Mombasa from Germany/Switzerland, Diani and Watamu, EUR prices | todo |
+| 0 | namibia tour from the netherlands and germany | Tour guide (EUR) | SEMRUSH 30 Nov 2026: NL 'namibie rondreis' 1,600/mo, DE 'namibia safari' 1,900/mo | /ultimate-namibia-safari-guide/: guided vs self-drive round trips for Dutch and German travellers, German heritage in Namibia, EUR prices | todo |
+| 0 | botswana safari from germany | Guide (EUR) | SEMRUSH 30 Nov 2026: DE 'botswana safari' 1,300/mo, KD 13 (easy) | /botswana-safari-guide/: EUR prices, flights via Johannesburg/Windhoek, fly-in vs mobile | todo |
 | 1 | kenya safari from germany | From-country guide | GSC: Germany 241 impr at pos 10.9 (near page 1); Bing: kenia safari 716 | /kenya-eta/: Frankfurt/Munich routes, EUR budgets, German travel advice | done 2026-11-25 https://divulgeadventures.com/kenya-safari-from-germany/ |
 | 2 | kenya safari from netherlands | From-country guide | GSC: NL 477 impr, pos 18.6 | Germany guide: KLM Amsterdam route, EUR, Dutch travel advice | done 2026-11-26 https://divulgeadventures.com/kenya-safari-from-the-netherlands/ |
 | 3 | kenya and tanzania safari combination | Combo itinerary | Europeans favour multi-country | /kenya-and-tanzania-safari/: European holiday lengths and routing | skip (overlaps /kenya-and-tanzania-safari/) |

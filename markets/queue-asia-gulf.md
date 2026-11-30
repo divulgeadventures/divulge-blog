@@ -1,6 +1,6 @@
 # India, Malaysia, Sri Lanka & Gulf topic queue
 
-Used by Market Agent 5 (Asia & Gulf). Take the first `todo` row from the top each run (lowest priority number first).
+Used by Market Agent 5 (Asia & Gulf). Take the first `todo` row from the top each run (SEMRUSH rows numbered 0 come first: real search data, 30 Nov 2026) (lowest priority number first).
 When done: set status to `done YYYY-MM-DD https://divulgeadventures.com/<slug>/`. If the overlap
 check rejects it, set `skip (overlaps /<slug>/)` and take the next row. The owner may reorder or add rows.
 Evidence: GSC = Google Search Console (Aug-Nov 2026), Bing = Bing Webmaster keyword research (3 months).
@@ -8,6 +8,9 @@ Will be re-ranked with Semrush volumes in early Dec 2026.
 
 | # | Focus keyword | Type | Evidence / why | Differentiate from | Status |
 |---|---|---|---|---|---|
+| 0 | kenya visa for indians | Visa guide | SEMRUSH 30 Nov 2026: IN 4,400/mo, KD 16 (biggest India term found) | /kenya-eta/ (generic): Indian passport holders only: eTA steps, documents, fees in INR, processing time | todo |
+| 0 | masai mara tour package | Packages (INR) | SEMRUSH 30 Nov 2026: IN 1,600/mo, KD 15 | /kenya-tour-package-from-india/: Mara-only packages and prices for Indian travellers | todo |
+| 0 | kenya visa for uae residents | Visa guide | SEMRUSH 30 Nov 2026: AE 260/mo, KD 9 | /kenya-eta/: UAE residents of all nationalities, Dubai/Abu Dhabi flights | todo |
 | 1 | kenya tour package from india | Packages (INR) | GSC: India 499 impr at pos 11.5 (near page 1); Kenya's fastest-growing market | /kenya-safari-cost/: INR budgets, Mumbai/Delhi flights, Indian traveller needs | done 2026-11-25 https://divulgeadventures.com/kenya-tour-package-from-india/ |
 | 2 | masai mara package from mumbai | Packages | Bing: kenya safari India 57 | India package post: Mara-only short trips from Mumbai | done 2026-11-29 https://divulgeadventures.com/masai-mara-package-from-mumbai/ |
 | 3 | vegetarian food on kenya safari | Practical | Indian travellers ask this first | None: veg/Jain options at lodges, how to arrange | done 2026-11-29 https://divulgeadventures.com/vegetarian-food-on-kenya-safari/ |
