@@ -464,7 +464,7 @@ if ( ! function_exists( 'dvg_tiers_table' ) ) {
 		static $css = false;
 		if ( ! $css ) {
 			$css = true;
-			$h  .= '<style>.dvg-tier{transition:border-color .25s,transform .25s,box-shadow .25s}.dvg-tier-row:hover .dvg-tier{border-color:#e3e3e3!important}.dvg-tier-row .dvg-tier:hover{border-color:' . $o . '!important;transform:translateY(-3px);box-shadow:0 8px 20px rgba(4,61,14,.12)}.dvg-tier-row .dvg-tier.is-sel{border-color:' . $o . '!important;background:#fdf6f0}.dvg-tier-pick{display:block;margin-top:6px;font-size:12px;font-weight:600;color:' . $o . '}</style><script>document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".dvg-tier");if(!b){return;}var row=b.parentNode;row.querySelectorAll(".dvg-tier").forEach(function(x){x.classList.remove("is-sel");x.style.borderColor="#e3e3e3";});b.classList.add("is-sel");var line="Preferred safari style: "+b.getAttribute("data-style")+" (from $"+b.getAttribute("data-price")+" per adult)";var w=document.getElementById("wte_enquiry_form_scroll_wrapper")||document.getElementById("dvg-enquiry");if(!w){return;}var ta=w.querySelector("textarea");if(ta){var v=ta.value.replace(/^Preferred safari style:[^\n]*\n?/,"");ta.value=line+"\n"+v;}w.querySelectorAll("input").forEach(function(f){if(/subject/i.test((f.name||"")+(f.id||""))&&f.type!=="hidden"){f.value=f.value.replace(/ \| .*$/,"")+" | "+b.getAttribute("data-style");}});w.scrollIntoView({behavior:"smooth",block:"start"});var n=w.querySelector("input:not([type=hidden]):not([readonly])");if(n){setTimeout(function(){n.focus({preventScroll:true});},600);}});document.addEventListener("keydown",function(e){if((e.key==="Enter"||e.key===" ")&&e.target.classList&&e.target.classList.contains("dvg-tier")){e.preventDefault();e.target.click();}});</script>';
+			$h  .= '<style>.dvg-tier{transition:border-color .25s,transform .25s,box-shadow .25s}.dvg-tier-row:hover .dvg-tier{border-color:#e3e3e3!important}.dvg-tier-row .dvg-tier:hover{border-color:' . $o . '!important;transform:translateY(-3px);box-shadow:0 8px 20px rgba(4,61,14,.12)}.dvg-tier-row .dvg-tier.is-sel{border-color:' . $o . '!important;background:#fdf6f0}.dvg-tier-pick{display:block;margin-top:6px;font-size:12px;font-weight:600;color:' . $o . '}</style><script>document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".dvg-tier");if(!b){return;}var row=b.parentNode;row.querySelectorAll(".dvg-tier").forEach(function(x){x.classList.remove("is-sel");x.style.borderColor="#e3e3e3";});b.classList.add("is-sel");var line="Preferred safari style: "+b.getAttribute("data-style")+" (from $"+b.getAttribute("data-price")+" per adult)";var w=document.getElementById("wte_enquiry_form_scroll_wrapper")||document.getElementById("dvg-enquiry");if(!w){return;}var ta=w.querySelector("textarea");if(ta){var v=ta.value.replace(/^Preferred safari style:[^\n]*\n?/,"");ta.value=line+"\n"+v;}w.querySelectorAll("input").forEach(function(f){if(/subject/i.test((f.name||"")+(f.id||""))&&f.type!=="hidden"){f.value=f.value.replace(/ \| .*$/,"")+" | "+b.getAttribute("data-style");}});w.scrollIntoView({behavior:"smooth",block:"start"});var n=w.querySelector("input[name=name]")||w.querySelector("input:not([type=hidden]):not([readonly]):not([name=website]):not([name*=subject])");if(n){setTimeout(function(){n.focus({preventScroll:true});},600);}});document.addEventListener("keydown",function(e){if((e.key==="Enter"||e.key===" ")&&e.target.classList&&e.target.classList.contains("dvg-tier")){e.preventDefault();e.target.click();}});</script>';
 		}
 		$h .= '<div class="dvg-tier-row" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px">';
 		foreach ( array( 'mid' => 'Mid-range', 'luxury' => 'Luxury', 'premium' => 'Premium Luxury' ) as $k => $label ) {
@@ -759,25 +759,31 @@ if ( ! function_exists( 'dvg_dest_box_html' ) ) {
 
 		// Short enquiry form.
 		$sent = isset( $_GET['enquiry'] ) && 'sent' === $_GET['enquiry'];
-		$h   .= '<h3 id="dvg-enquiry" style="margin:22px 0 8px;color:' . $g . '">Ask about a ' . esc_html( $name ) . ' safari</h3>';
+		$h   .= '<div id="dvg-enquiry" class="dvg-df">';
+		$h   .= '<style>.dvg-df{margin:26px 0 0;background:#fff;border:1px solid #e6e1da;border-top:5px solid #043D0E;border-radius:14px;padding:26px;box-shadow:0 6px 24px rgba(4,61,14,.08)}.dvg-df h3{margin:0 0 4px!important;color:#043D0E;font-size:22px}.dvg-df .dvg-df-sub{margin:0 0 18px;color:#666;font-size:14px}.dvg-df form{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 18px}.dvg-df .dvg-f{display:flex;flex-direction:column;min-width:0}.dvg-df .dvg-full{grid-column:1/-1}.dvg-df label{font-size:13px;font-weight:600;color:#043D0E;text-transform:uppercase;letter-spacing:.4px;margin:0 0 6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.dvg-df label b{color:#C97A3D}.dvg-df input,.dvg-df textarea{width:100%;box-sizing:border-box;padding:13px 15px;border:1px solid #d6d0c8;border-radius:10px;background:#faf8f5;color:#222;font-size:15px;line-height:1.4;font-family:inherit;transition:border-color .2s,box-shadow .2s}.dvg-df ::placeholder{color:#8a857e;opacity:1}.dvg-df input:focus,.dvg-df textarea:focus{outline:0;border-color:#C97A3D;box-shadow:0 0 0 3px rgba(201,122,61,.2);background:#fff}.dvg-df textarea{min-height:140px;resize:vertical}.dvg-df button{grid-column:1/-1;padding:15px 20px;border:0;border-radius:10px;background:#C97A3D;color:#fff;font-size:17px;font-weight:700;letter-spacing:.3px;cursor:pointer;transition:background .2s}.dvg-df button:hover{background:#043D0E}@media(max-width:860px){.dvg-df form{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.dvg-df{padding:18px}.dvg-df form{grid-template-columns:1fr}}</style>';
+		$h   .= '<h3>Ask about a ' . esc_html( $name ) . ' safari</h3><p class="dvg-df-sub">Tell us your plans and we will send you a tailored proposal, usually within 24 hours.</p>';
 		if ( $sent ) {
 			$h .= '<p style="padding:12px;border-radius:8px;background:#eef5ee;color:' . $g . '">Thank you. Your enquiry has reached our Nairobi office and we will reply by email shortly.</p>';
 		} else {
-			$in = 'width:100%;padding:10px;border:1px solid #ccc;border-radius:8px;font-size:15px;box-sizing:border-box';
-			$h .= '<form method="post" action="' . esc_url( admin_url( 'admin-post.php' ) ) . '" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px">';
+			$fld = function ( $label, $req, $input, $full = false ) {
+				return '<div class="dvg-f' . ( $full ? ' dvg-full' : '' ) . '"><label>' . $label . ( $req ? ' <b>*</b>' : '' ) . '</label>' . $input . '</div>';
+			};
+			$h .= '<form method="post" action="' . esc_url( admin_url( 'admin-post.php' ) ) . '">';
 			$h .= '<input type="hidden" name="action" value="dvg_dest_enquiry"><input type="hidden" name="dest" value="' . esc_attr( $name ) . '">';
 			$h .= '<input type="hidden" name="back" value="' . esc_attr( get_term_link( $term ) ) . '"><input type="hidden" name="t" value="' . time() . '">';
 			$h .= wp_nonce_field( 'dvg_dest_enquiry', '_dvgn', true, false );
-			$h .= '<input type="text" name="website" value="" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">';
-			$h .= '<input required name="name" placeholder="Your name" style="' . $in . '">';
-			$h .= '<input required type="email" name="email" placeholder="Your email" style="' . $in . '">';
-			$h .= '<input type="tel" name="phone" inputmode="tel" pattern="^\\+?[0-9 ()-]{7,20}$" title="Include your country code, for example +44 7700 900123" placeholder="WhatsApp number with country code, e.g. +44 7700 900123 (optional)" style="' . $in . '">';
-			$h .= '<input name="when" placeholder="Travel month and year" style="' . $in . '">';
-			$h .= '<input type="number" min="1" name="adults" placeholder="Adults" style="' . $in . '">';
-			$h .= '<input type="number" min="0" name="children" placeholder="Children" style="' . $in . '">';
-			$h .= '<textarea name="message" rows="3" placeholder="Tell us what you would like to see and your budget" style="' . $in . ';grid-column:1/-1"></textarea>';
-			$h .= '<button type="submit" style="grid-column:1/-1;padding:12px;border:0;border-radius:8px;background:' . $o . ';color:#fff;font-size:16px;font-weight:600;cursor:pointer">Send enquiry</button></form>';
+			$h .= '<input type="text" name="website" value="" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;width:1px" aria-hidden="true">';
+			$h .= $fld( 'Subject', true, '<input required name="subject" value="' . esc_attr( $name . ' safari enquiry' ) . '" placeholder="What would you like to ask about?">', true );
+			$h .= $fld( 'Your name', true, '<input required name="name" placeholder="Enter your name">' );
+			$h .= $fld( 'Your email', true, '<input required type="email" name="email" placeholder="Enter your email">' );
+			$h .= $fld( 'WhatsApp number', false, '<input type="tel" name="phone" inputmode="tel" pattern="^\\+?[0-9 ()-]{7,20}$" title="Include your country code, for example +44 7700 900123" placeholder="+44 7700 900123">' );
+			$h .= $fld( 'Travel month and year', false, '<input name="when" placeholder="e.g. August 2027">' );
+			$h .= $fld( 'No. of adults', false, '<input type="number" min="1" name="adults" placeholder="Number of adults">' );
+			$h .= $fld( 'No. of children', false, '<input type="number" min="0" name="children" placeholder="Number of children">' );
+			$h .= $fld( 'Your message', false, '<textarea name="message" rows="4" placeholder="Your travel dates, number of travellers and anything else we should know"></textarea>', true );
+			$h .= '<button type="submit">Send enquiry</button></form>';
 		}
+		$h .= '</div>';
 		return $h . '</section>';
 	}
 }
@@ -818,7 +824,9 @@ foreach ( array( 'admin_post_dvg_dest_enquiry', 'admin_post_nopriv_dvg_dest_enqu
 				. 'Name: ' . $f( 'name' ) . "\nEmail: " . $mail . "\nPhone/WhatsApp: " . $f( 'phone' )
 				. "\nTravel: " . $f( 'when' ) . "\nAdults: " . $f( 'adults' ) . "\nChildren: " . $f( 'children' )
 				. "\n\nMessage:\n" . $f( 'message' ) . "\n\nPage: " . $back;
-			wp_mail( DVG_ENQUIRY_TO, 'Safari enquiry: ' . $f( 'dest' ) . ' - ' . $f( 'name' ), $body, array( 'Reply-To: ' . $f( 'name' ) . ' <' . $mail . '>' ) );
+			$subj = $f( 'subject' ) ? $f( 'subject' ) : $f( 'dest' );
+			$body = 'Subject: ' . $subj . "\n" . $body;
+			wp_mail( DVG_ENQUIRY_TO, 'Safari enquiry: ' . $subj . ' - ' . $f( 'name' ), $body, array( 'Reply-To: ' . $f( 'name' ) . ' <' . $mail . '>' ) );
 		}
 		wp_safe_redirect( add_query_arg( 'enquiry', 'sent', $back ) . '#dvg-enquiry' );
 		exit;
