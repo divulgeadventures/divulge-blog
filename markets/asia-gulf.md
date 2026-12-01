@@ -1,5 +1,7 @@
 # India, Malaysia, Sri Lanka & Gulf market agent reports (newest first)
 
+2026-12-01: https://divulgeadventures.com/kenya-visa-for-indians/ (kenya visa for indians), score 9
+
 ## 2026-11-30 (Monday report)
 2026-11-30: https://divulgeadventures.com/great-migration-tour-from-india/ (great migration tour from india), score 9
 - Top 5 for "great migration tour from india" / "masai mara package from india" (Indian search): large Indian online travel agencies and tour-package marketplaces dominate (fixed-departure group tours, package listing pages and an India-based Kenya specialist). What they do better: rupee prices on every listing, flights bundled into one price, EMI/part-payment offers, group departures with Indian meals named up front, and review counts on each package.

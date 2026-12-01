@@ -1113,3 +1113,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-01 | https://divulgeadventures.com/wp-content/uploads/2026/10/ngorongoro-crater-lodges.jpg | tanzania-safari-from-france
 2026-12-01 | https://divulgeadventures.com/wp-content/uploads/2026/10/tanzania-park-fees.jpg | tanzania-safari-from-france
 2026-12-01 | https://divulgeadventures.com/wp-content/uploads/2026/11/tanzania-safari-for-seniors.jpg | tanzania-safari-from-france
+2026-12-01 | https://divulgeadventures.com/wp-content/uploads/2026/10/kenya-eta.jpg | kenya-visa-for-indians
+2026-12-01 | https://divulgeadventures.com/wp-content/uploads/2026/10/african-safari-kenya.jpg | kenya-visa-for-indians
+2026-12-01 | https://divulgeadventures.com/wp-content/uploads/2026/10/giraffe-feeding-on-tree-tops-in-samburu_11zon-scaled.webp | kenya-visa-for-indians
+2026-12-01 | https://divulgeadventures.com/wp-content/uploads/2026/11/kenya-school-trip.jpg | kenya-visa-for-indians
+2026-12-01 | https://divulgeadventures.com/wp-content/uploads/2025/11/WhatsApp-Image-2025-10-09-at-20.55.13.jpeg | kenya-visa-for-indians

@@ -4,6 +4,12 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-01 15:55 | Market agent asia-gulf
+- "Sorting Your Kenya Visa From India Without an Agent, From eTA Form to Yellow Fever Card" https://divulgeadventures.com/kenya-visa-for-indians/ (queue row 0 SEMRUSH, focus keyword "kenya visa for indians", Safari Planning Tips; no TOPIC_BANK match). Status publish, scheduled 2026-12-01 16:00 +03:00; review score 9. Row 5 "kenya visa eta for indians" set to skip (overlaps this post).
+- Facts checked Nov 2026: eTA FAQs (from US$30, +US$100 expedited, ~72 h, documents), GOV.UK Kenya entry requirements (insurance from 5 Oct 2026, 90 days, foreign policies not accepted), eCitizen insurance portal, High Commission of India Nairobi (YF certificate for arrivals from Kenya, 10 days), MoHFW IHPOE (quarantine up to 6 days, Rs 300 per dose, lifetime validity). Insurance premium US$44 + US$1 from a news report of the portal (not shown on an official page). INR at about 93/USD.
+- Images: featured + 4 body, all owner photos, 0 Unsplash; no captions or credits. Credit check: no rule file or validate.py requires a credit; no posts/market-*.json has one. No field notes available. No catch-up needed (29 and 30 Nov have asia-gulf entries). No indexing brake (research/gsc-weekly.md does not exist).
+- Could not open: divulgeadventures.com images from the sandbox (alt text written from Media Library titles).
+
 ## 2026-12-01 13:35 Trip Optimiser
 - Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run, as the scheduled task says to stop here). Catch-up not needed (queue empty).
 - Could not open: none.
