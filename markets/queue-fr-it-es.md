@@ -8,7 +8,7 @@ Will be re-ranked with Semrush volumes in early Dec 2026.
 
 | # | Focus keyword | Type | Evidence / why | Differentiate from | Status |
 |---|---|---|---|---|---|
-| 0 | tanzania safari from france | Guide (EUR) | SEMRUSH 30 Nov 2026: FR 'safari tanzanie' 8,100/mo, 'voyage tanzanie' 3,600, 'safari tanzanie zanzibar' 1,300 | /tanzania-safari-guide/: Paris flights to Kilimanjaro/Zanzibar, EUR prices, French-speaking guides, safari + Zanzibar | todo |
+| 0 | tanzania safari from france | Guide (EUR) | SEMRUSH 30 Nov 2026: FR 'safari tanzanie' 8,100/mo, 'voyage tanzanie' 3,600, 'safari tanzanie zanzibar' 1,300 | /tanzania-safari-guide/: Paris flights to Kilimanjaro/Zanzibar, EUR prices, French-speaking guides, safari + Zanzibar | done 2026-12-01 https://divulgeadventures.com/tanzania-safari-from-france/ |
 | 0 | kenya safari from france | Guide (EUR) | SEMRUSH 30 Nov 2026: FR 'safari kenya' 5,400/mo, 'voyage kenya' 2,900, 'circuit kenya' 1,300 | existing Kenya guides: Paris flights, EUR prices, a classic 'circuit' Kenya route | todo |
 | 0 | malindi travel guide | Beach guide | SEMRUSH 30 Nov 2026: IT 'malindi' 5,400/mo, KD 18 | /safari-and-watamu-beach/, /diani-beach/: Malindi itself for Italian travellers (Italian community, beaches, marine park) plus adding Tsavo | todo |
 | 0 | watamu holiday guide | Beach guide | SEMRUSH 30 Nov 2026: IT 'watamu' 8,100/mo | /safari-and-watamu-beach/: Watamu itself (where to stay, Mida Creek, marine park, best months) rather than the safari combo | todo |

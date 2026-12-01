@@ -1107,3 +1107,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-01 | https://divulgeadventures.com/wp-content/uploads/2026/10/leopard-standing-on-a-tree-branch-in-the-masai-mara.jpg | mara-sopa-lodge
 2026-12-01 | https://images.unsplash.com/photo-1678092179785-a7cc7cdc5014?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8NXx8emVicmElMjBLZW55YXxlbnwwfDB8fHwxNzk2MTE4NjUwfDI&ixlib=rb-4.1.0&q=80&w=1080 | mara-sopa-lodge
 2026-12-01 | https://divulgeadventures.com/wp-content/uploads/2026/11/vulture-on-a-tree-in-masai-mara-divulge-adventures.jpeg | mara-sopa-lodge
+2026-12-01 | https://divulgeadventures.com/wp-content/uploads/2026/10/best-serengeti-camps.jpg | tanzania-safari-from-france
+2026-12-01 | https://divulgeadventures.com/wp-content/uploads/2026/10/serengeti-in-december.jpg | tanzania-safari-from-france
+2026-12-01 | https://divulgeadventures.com/wp-content/uploads/2026/10/best-time-to-climb-kilimanjaro.jpg | tanzania-safari-from-france
+2026-12-01 | https://divulgeadventures.com/wp-content/uploads/2026/10/ngorongoro-crater-lodges.jpg | tanzania-safari-from-france
+2026-12-01 | https://divulgeadventures.com/wp-content/uploads/2026/10/tanzania-park-fees.jpg | tanzania-safari-from-france
+2026-12-01 | https://divulgeadventures.com/wp-content/uploads/2026/11/tanzania-safari-for-seniors.jpg | tanzania-safari-from-france

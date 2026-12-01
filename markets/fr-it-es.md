@@ -1,5 +1,7 @@
 # France, Italy & Spain market agent reports (newest first)
 
+2026-12-01: https://divulgeadventures.com/tanzania-safari-from-france/ (tanzania safari from france), score 9
+
 ## 2026-11-30 (Monday report)
 2026-11-30: https://divulgeadventures.com/kenya-safari-from-italy/ (kenya safari from italy), score 9
 - Top 5 checked, "kenya safari from italy": an Italian luxury eco-tour operator's Saruni Basecamp package pages (3 of the top 5), an Indian B2B "Kenya tour from Italy" listing, and an Italian flash-sale site's 5-night safari with beach extension. "viaggio kenya safari prezzi": every top result is one Italian group-travel brand's fixed-departure pages (Big 5 Mara-Kilimanjaro, safari + mare), with big Italian tour operators (Alpitour) and Relais & Chateaux itineraries close behind.

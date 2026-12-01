@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-01 13:29 | Market agent fr-it-es
+- "A Tanzania Safari From France Starts With an Evening Landing at Kilimanjaro" https://divulgeadventures.com/tanzania-safari-from-france/ (SEO title "Tanzania Safari From France: 5 School Breaks That Work Best"; queue row 0 "tanzania safari from france", Safari Planning Tips; no TOPIC_BANK row matched). Status publish, scheduled 2026-12-01 15:00 +03:00 (08:00, 10:00, 11:00, 13:00, 14:00 taken); review score 9.
+- Angle kept apart from /tanzania-safari-guide/ and today's Germany post: Air France CDG-Kilimanjaro nonstop (about 6x weekly, 10:35-21:25, 8h50, flightconnections; AF874 continues to Zanzibar per the kvikr schedule listing, checked December 2026) and what the evening landing means for day one; all five 2026-27 French school breaks by zone (Onisep calendar) matched to the herds; EUR prices of 4 trips (5-day northern, 8-day migration, Machame climb, 11-day safari + Zanzibar) at ECB 1.0894 (30 Nov). Visa US$50 (visa.immigration.go.tz), US$44 NIC inbound insurance 92 days (Clyde & Co) and one-policy-by-first-entry for Zanzibar combos (TourMaG, Oct 2026). OWNER CHECK: the post says guides work in English and French-speaking guides are "checked on request"; confirm what we can offer.
+- Images: featured + 5 body, all owner photos (none used in the last 14 days or today), 0 Unsplash; no captions or credits. Credit check: no rule file or validate.py requires a credit and no posts/market-*.json has one, so nothing to strip. No field notes available. Dropped the review-badge line (validate.py flags its bold text). Added toulouse, printemps to spelling-allowlist.txt. Keyword density 1.15% because validate.py still requires 1.05-1.3%.
+- Catch-up: none owed (29 and 30 Nov both have fr-it-es entries). Indexing brake: research/gsc-weekly.md does not exist, no pause.
+- Could not open: diplomatie.gouv.fr Tanzania page, airfrance.fr Tanzania fares page and the Air France winter 2026-27 news page (client errors; France Diplomatie linked without quoting it).
+
 ## 2026-12-01 12:48 | New post 2
 - "Is Mara Sopa Lodge the Right Base for Your Masai Mara Safari?" https://divulgeadventures.com/mara-sopa-lodge/ (SEO title "Mara Sopa Lodge: 99 Hillside Rooms, Honest Pros and Cons").
 - Kenya, owner idea from TOPIC_IDEAS.md (bank row KE-187), Accommodation Guide; status publish, review score 9; scheduled 2026-12-01 14:00 Nairobi. Rwanda was the cycle step but has no group row, so the oldest owner idea came first. No catch-up owed (29 Nov has 2 catch-up entries, 30 Nov has 2 posts).

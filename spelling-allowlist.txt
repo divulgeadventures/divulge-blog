@@ -146,3 +146,5 @@ chaturthi
 gbp
 dik
 diks
+toulouse
+printemps
