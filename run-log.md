@@ -4,6 +4,10 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-01 08:33 Trip Optimiser
+- Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run, as the scheduled task says to stop here). Catch-up not needed (queue empty).
+- Could not open: none.
+
 ## 2026-12-01 07:40 | Market agent us-canada
 - "A Luxury Tanzania Safari From the US, Priced Tier by Tier With the Lodges That Fit" https://divulgeadventures.com/luxury-tanzania-safari/ (queue row 0, focus keyword "luxury tanzania safari", Accommodation Guide; bank row TZ-308 marked done). Status publish, scheduled 2026-12-01 08:00 +03:00; review score 9.
 - Facts: Luxury/Premium Luxury prices from six Tanzania trip pages; US$100 US-citizen visa (Tanzania Embassy Washington) and State Dept "increased caution" wording checked December 2026; Ngorongoro US$70.80 per adult and US$295 per vehicle from a published fee table that matches the 30 Nov post (official NCAA page not reachable this run). Serengeti fee left as a link because sources disagree (US$82.60 vs US$70.80). OWNER CHECK if you want a Serengeti figure added.
