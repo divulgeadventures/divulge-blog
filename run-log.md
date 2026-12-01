@@ -4,6 +4,10 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-01 13:35 Trip Optimiser
+- Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run, as the scheduled task says to stop here). Catch-up not needed (queue empty).
+- Could not open: none.
+
 ## 2026-12-01 13:29 | Market agent fr-it-es
 - "A Tanzania Safari From France Starts With an Evening Landing at Kilimanjaro" https://divulgeadventures.com/tanzania-safari-from-france/ (SEO title "Tanzania Safari From France: 5 School Breaks That Work Best"; queue row 0 "tanzania safari from france", Safari Planning Tips; no TOPIC_BANK row matched). Status publish, scheduled 2026-12-01 15:00 +03:00 (08:00, 10:00, 11:00, 13:00, 14:00 taken); review score 9.
 - Angle kept apart from /tanzania-safari-guide/ and today's Germany post: Air France CDG-Kilimanjaro nonstop (about 6x weekly, 10:35-21:25, 8h50, flightconnections; AF874 continues to Zanzibar per the kvikr schedule listing, checked December 2026) and what the evening landing means for day one; all five 2026-27 French school breaks by zone (Onisep calendar) matched to the herds; EUR prices of 4 trips (5-day northern, 8-day migration, Machame climb, 11-day safari + Zanzibar) at ECB 1.0894 (30 Nov). Visa US$50 (visa.immigration.go.tz), US$44 NIC inbound insurance 92 days (Clyde & Co) and one-policy-by-first-entry for Zanzibar combos (TourMaG, Oct 2026). OWNER CHECK: the post says guides work in English and French-speaking guides are "checked on request"; confirm what we can offer.
