@@ -200,3 +200,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-11-30 | Uganda UG-105 | Accommodation Guide | kyambura gorge lodge | kyambura-gorge-lodge
 2026-12-01 | MARKET us-canada | Accommodation Guide | luxury tanzania safari | luxury-tanzania-safari
 2026-12-01 | Namibia NA-078 | Destination Tips | sossusvlei | sossusvlei-guide
+2026-12-01 | MARKET uk-ie-au-nz | Safari Planning Tips | safari holidays 2027 | safari-holidays-2027

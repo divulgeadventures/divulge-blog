@@ -4,6 +4,14 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-01 09:55 | Market agent uk-ie-au-nz
+- "Planning Safari Holidays in 2027? Match Each Month to the Right Country" https://divulgeadventures.com/safari-holidays-2027/ (SEO title "Safari Holidays 2027: Best Month in 6 Countries, in GBP"; queue row 0, focus keyword "safari holidays 2027", Safari Planning Tips; no TOPIC_BANK row matched). Status publish, scheduled 2026-12-01 11:00 +03:00 (08:00 and 10:00 taken); review score 9.
+- Year in title and slug: the queue row allows the year in this title, but validate.py banned any year, so validate.py now has a one-slug exception (YEAR_OK_SLUGS = safari-holidays-2027). The slug also carries the year so the keyword is in the URL. OWNER CHECK: the URL will need a redirect or refresh for 2028.
+- Facts: Stockport 2026-27 term dates as the UK example (checked December 2026); Uganda gorilla permit US$1,000 from 1 Jan 2027 (UWA Jan 2027-June 2028 tariff, per earlier November checks; UWA PDF could not be opened this run); Rwanda US$1,500 and 30% Nov-May discount (RDB, checked October 2026); Mara fee US$100/200 by season (Narok, November 2026); Kenya eTA, Heathrow flights and FCDO from November checks. GBP at 0.765 per USD (OFX mid-market, 25 Nov 2026). Trip prices from six trip pages (mid-range, low season).
+- Images: featured + 5 body; 4 body owner photos (none used in the last 14 days), featured + 1 body Unsplash. No captions or credits; no existing market post had any credit to strip. No field notes available.
+- Catch-up: none written. 29 Nov has its entry; 30 Nov only has "Market agent uk-ie-au-nz (catch-up for 27 Nov)", which matches the rule's wording for a dated entry, so 30 Nov was not counted as missed. OWNER CHECK: if that run was meant as the 27 Nov catch-up only, the normal 30 Nov post is still owed.
+- Could not open: ugandawildlife.org UWA-Revised-Conservation-Tariff.pdf (permission not answered).
+
 ## 2026-12-01 08:48 | New post 1
 - "How to Plan Sossusvlei Around the Sunrise Gate, Deadvlei and Big Daddy" https://divulgeadventures.com/sossusvlei-guide/ (SEO title "Sossusvlei Guide: 5 Best Sights, Gate Times and Fees").
 - Namibia (cycle step 8, no Namibia group row left), SEMRUSH row NA-078, Destination Tips; status publish, review score 9; scheduled 2026-12-01 10:00 Nairobi. Rows NA-003, NA-121, NA-202 and NA-230 set to skip (covered by this post: same guide intent, how-to-get-there, map/gates and gate times). No catch-up owed (29 and 30 Nov each have 2 posts or catch-up entries).

@@ -1,5 +1,7 @@
 # UK, Ireland, Australia & NZ market agent reports (newest first)
 
+2026-12-01: https://divulgeadventures.com/safari-holidays-2027/ (safari holidays 2027), score 9
+
 ## 2026-11-30 (Monday report, catch-up run)
 2026-11-30: https://divulgeadventures.com/kenya-and-zanzibar-holiday/ (kenya and zanzibar holiday), score 8
 - Top 5 for "kenya and zanzibar holiday" (UK search): all UK tour-operator and travel-agent "twin-centre" package pages. What they do better: one GBP price including flights, financial protection logos, sample day-by-day itineraries with named beach hotels, and customer review counts on the page.

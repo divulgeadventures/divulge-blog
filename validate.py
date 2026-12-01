@@ -191,7 +191,10 @@ def check(path):
         errs.append(f"meta_description {len(p['meta_description'])} chars (must be < 160)")
     if kw not in p["meta_description"].lower():
         errs.append("meta_description must contain the keyword")
-    if re.search(r"20\d\d", p["title"] + p["slug"]):
+    # Owner exception (markets/queue-uk-ie-au-nz.md row 0, 30 Nov 2026): the year is allowed in the
+    # "safari holidays 2027" post only, because the year is part of the searched keyword.
+    YEAR_OK_SLUGS = {"safari-holidays-2027"}
+    if re.search(r"20\d\d", p["title"] + p["slug"]) and p["slug"] not in YEAR_OK_SLUGS:
         errs.append("no year in title or slug")
     if kw not in p["featured_image_alt"].lower():
         errs.append("featured_image_alt must contain the keyword")

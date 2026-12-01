@@ -1091,3 +1091,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-01 | https://divulgeadventures.com/wp-content/uploads/2026/06/oryx-crossing-the-sand-on-the-road-to-deadvlei-in-namib-naukluft.jpg | sossusvlei-guide
 2026-12-01 | https://divulgeadventures.com/wp-content/uploads/2026/06/orange-sand-dune-in-the-namib-desert-near-sossusvlei.jpg | sossusvlei-guide
 2026-12-01 | https://images.unsplash.com/photo-1709192856421-bd521d2dfcaf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8U2VzcmllbSUyMGNhbnlvbnxlbnwwfDB8fHwxNzk2MTA0NTU5fDI&ixlib=rb-4.1.0&q=80&w=1080 | sossusvlei-guide
+2026-12-01 | https://images.unsplash.com/photo-1775681461456-048505e5deca | safari-holidays-2027
+2026-12-01 | https://divulgeadventures.com/wp-content/uploads/2026/02/serengeti-wildebeest-migration-river-crossing-scaled.jpg | safari-holidays-2027
+2026-12-01 | https://divulgeadventures.com/wp-content/uploads/2025/11/mother-and-baby-elephants-on-dry-grass-in-the-serengeti.jpg | safari-holidays-2027
+2026-12-01 | https://divulgeadventures.com/wp-content/uploads/2026/06/young-zebra-standing-on-open-ground-in-etosha-national-park.jpg | safari-holidays-2027
+2026-12-01 | https://images.unsplash.com/photo-1762358511314-ac38f03cffbd | safari-holidays-2027
+2026-12-01 | https://divulgeadventures.com/wp-content/uploads/2026/06/elephant-standing-in-tall-grass-in-the-okavango-delta-botswana.jpg | safari-holidays-2027

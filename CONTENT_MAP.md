@@ -374,6 +374,7 @@ The original 8 clusters were moved into TOPIC_BANK.csv on 2026-10-08 (their unwr
 - https://divulgeadventures.com/kyambura-gorge-lodge/ (kyambura gorge lodge)
 - https://divulgeadventures.com/luxury-tanzania-safari/ (luxury tanzania safari)
 - https://divulgeadventures.com/sossusvlei-guide/ (sossusvlei)
+- https://divulgeadventures.com/safari-holidays-2027/ (safari holidays 2027)
 
 ## Indexing brake (owner rule, 30 Nov 2026)
 
