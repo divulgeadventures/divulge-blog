@@ -176,7 +176,7 @@ The original 8 clusters were moved into TOPIC_BANK.csv on 2026-10-08 (their unwr
 - https://divulgeadventures.com/mara-north-conservancy-safari/
 - https://divulgeadventures.com/mara-triangle/
 - https://divulgeadventures.com/best-time-to-visit-masai-mara/
-- https://divulgeadventures.com/masai-mara-national-reserve-experience/ (reserve vs conservancy)
+- https://divulgeadventures.com/masai-mara-national-reserve-experience/ (masai mara national reserve: Mara pillar, includes reserve vs conservancy)
 - https://divulgeadventures.com/best-attractions-in-uganda/
 - https://divulgeadventures.com/lake-nakuru-national-park-attractions/
 - https://divulgeadventures.com/tsavo-east-national-park-attractions/

@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-01 18:48 | Refresh
+- "The Masai Mara National Reserve, Explained: Location, Seasons, Fees and Where to Sleep" https://divulgeadventures.com/masai-mara-national-reserve-experience/ (SEO title "Masai Mara National Reserve: Best Months, Fees, 3-Day Plan"). Part 0 PRIORITY row: turned into the Mara pillar (about 3,150 words), Destination Tips, review score 8. No H1 in the body (fixes the duplicate H1); old reserve-vs-conservancy comparison kept as one section with a table; links every Mara post and conservancy post once, /destinations/kenya-safari/ and 4 Mara trips.
+- Facts: 1,510 km², protected 1961 (Kenya CHM), Mara Triangle 510 km² managed by Mara Conservancy since 2001 (maratriangle.org history), eastern edge 224 km from Nairobi. Fees US$100 Jan-Jun / US$200 Jul-Dec, child US$50, 12-hour ticket: linked to the Mara Triangle fee page and marked "checked November 2026" (that page could not be re-opened today; the 2024 Narok County rates in Kenyans.co.ke match). eTA, GOV.UK and NHS Fit for Travel linked without quoting figures. Balloon USD 480 and budget trip from USD 880 taken from our own trip pages.
+- Images: 6 body images, all owner photos, 0 Unsplash; featured image unchanged. No credits. No field notes available. Keyword density 1.17% because validate.py still requires 1.05-1.3% (the owner's 0.8-1% rule cannot pass the validator). No catch-up owed (29 Nov has 2 catch-up entries, 30 Nov has 2 posts).
+- OWNER CHECK: rows below say "do before every other todo row" (namibia-in-december etc.), but the Mara and Maasai rows sit above them, so the top-down rule was followed; next refresh is maasai-culture-village-visits-and-traditions unless you reorder. The Part 2 row for this same slug (reserve vs conservancy) is set to skip, as the pillar now covers it.
+- Could not open: maratriangle.org conservation-fees-1, maraconservancies.org, magicalkenya.com Maasai Mara page, etakenya.go.ke (permission prompts timed out); nation.africa Mara planning guide (robots-blocked).
+
 ## 2026-12-01 18:35 Trip Optimiser
 - Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run, as the scheduled task says to stop here). Catch-up not needed (queue empty).
 - Could not open: none.
@@ -690,37 +697,3 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 ## 2026-11-16 08:34 Trip Optimiser
 - Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run).
 
-## 2026-11-16 07:53 | New post 2
-- "Kenya Golf Safari for Your Club, With Four Great Courses, Two Mara Days and an Ocean Finish": https://divulgeadventures.com/kenya-golf-safari/ (Kenya, Safari Themes, group sprint row KE-380; focus keyword refined from "golf safari kenya" to "kenya golf safari"). Scheduled for 16 Nov 11:00 Nairobi time.
-- Group links: /group-safaris/club-safaris/ (intro and Trip CTA), /group-safaris/ once, /group-safaris/organise-a-group-safari/, orange button to the group inquiry form; trips: 8 Day Kenya Golf Safari and 2 Day Masai Mara Flying Safari. Course facts from Karen Country Club and Vipingo Ridge official sites and the Great Rift Valley Lodge golf page; 2027 Magical Kenya Open dates (18-21 Feb, Karen) from DP World Tour news, September 2026; Vipingo buggy prices checked November 2026. Group terms from the golf trip page; no package prices quoted.
-- Images: 3 from the owner's Media Library (Naivasha pelican, Mara leopard, Nairobi NP giraffe) and 2 from Unsplash in the body (misty fairway, aerial beach); featured image from Unsplash (golf club on fairway). No credits.
-- Skipped topics: none (cycle gave Kenya). Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left).
-- Could not open: none.
-
-## 2026-11-16 06:54 | New post 1
-- "How Tour Operators Book Gorilla Permits for Clients in Uganda and Rwanda": https://divulgeadventures.com/gorilla-permits-for-tour-operators/ (Uganda and Rwanda, Safari Planning Tips, AGENT POST). Owner idea from TOPIC_IDEAS.md (today's one owner idea during the group sprint), added to the bank as UG-324. Scheduled for 16 Nov 10:00 Nairobi time.
-- Links: /group-safaris/safari-dmc/ (intro and Trip CTA), /group-safaris/ once, orange button to the group inquiry form (Become a Partner Agent); trips: 4 Day Gorilla Trekking Safari to Bwindi and 4 Days Rwanda Double Gorilla Trekking; links the Rwanda gorilla permit post. Uganda prices and rules from the UWA January 2027-June 2028 tariff, Rwanda advance-booking and rescheduling terms from the RDB booking portal (checked November 2026). No Divulge prices quoted.
-- Images: 5 from the owner's Media Library in the body (Bwindi and Volcanoes gorillas), featured image from Unsplash (Bwindi silverback). No credits.
-- Skipped topics: none. Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left).
-- Could not open: none.
-
-## 2026-11-15 19:49 | Nothing to do
-- Today's 9 group sprint posts are already written and scheduled; refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left).
-- Could not open: none.
-
-## 2026-11-15 19:05 | New post 9
-- "A Serengeti Photography Tour for Your Club Comes Down to Three Choices: Season, Seats and Camp": https://divulgeadventures.com/serengeti-photography-tour/ (Tanzania, Safari Themes, group sprint row TZ-329; focus keyword refined to "serengeti photography tour"). Scheduled for 15 Nov 19:00 Nairobi time (18:00 had already passed).
-- Group links: /group-safaris/club-safaris/ (intro and Trip CTA), /group-safaris/ once, /group-safaris/organise-a-group-safari/, orange button to the group inquiry form; trips: 8 Day Tanzania Calving Season Photo Safari and 8 Day Great Migration Northern Tanzania. Park fees checked November 2026; drone rules from the TCAA FAQ; 15 kg soft-bag rule from Coastal Aviation's baggage policy. No Divulge prices quoted.
-- Images: 3 from the owner's Media Library (dusty wildebeest herd, herd crossing a river, crocodiles at a crossing) and 2 from Unsplash in the body (Serengeti sunrise, two cheetahs in the Serengeti); featured image from Unsplash (Serengeti sunset). No credits.
-- Skipped topics: none (cycle gave Tanzania, which had 1 post today). Today's 9 sprint posts are complete. Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left).
-- Could not open: none.
-
-## 2026-11-15 18:33 Trip Optimiser
-- Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run).
-
-## 2026-11-15 17:58 | New post 8
-- "Rewarding Your Top Performers With a Namibia Incentive Trip, From Dune Sunrises to Etosha's Waterholes": https://divulgeadventures.com/namibia-incentive-trip/ (Namibia, Safari Themes, group sprint row NA-319). Scheduled for 15 Nov 18:00 Nairobi time (17:00 had already passed).
-- Group links: /group-safaris/corporate-incentive-safaris/ (intro and Trip CTA), /group-safaris/ once, /group-safaris/organise-a-group-safari/, orange button to the group inquiry form; trips: 4 Day Sossusvlei and Walvis Bay safari (from USD 1,990, from the trip page) and 5 Day Namibia Celebration Safari. Park and vehicle fees from Government Notice 115 of 2026, visa fee from the Ministry of Home Affairs fact sheet, both dated November 2026; Namibia Convention Bureau and Windhoek flight facts from December 2025 and June 2026 news.
-- Images: 4 from the owner's Media Library (Damaraland hills, Cape Cross seal, young zebra in Etosha, Spitzkoppe) and 1 from Unsplash in the body, featured image from Unsplash. No credits.
-- Skipped topics: none (every destination already had a post today; Kenya has 2 already, so the run took Namibia, joint second for group rows left). Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left).
-- Could not open: GOV.UK Namibia entry requirements page (permission request timed out).
