@@ -1097,3 +1097,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-01 | https://divulgeadventures.com/wp-content/uploads/2026/06/young-zebra-standing-on-open-ground-in-etosha-national-park.jpg | safari-holidays-2027
 2026-12-01 | https://images.unsplash.com/photo-1762358511314-ac38f03cffbd | safari-holidays-2027
 2026-12-01 | https://divulgeadventures.com/wp-content/uploads/2026/06/elephant-standing-in-tall-grass-in-the-okavango-delta-botswana.jpg | safari-holidays-2027
+2026-12-01 | https://divulgeadventures.com/wp-content/uploads/2026/10/tanzania-visa.jpg | tanzania-safari-from-germany
+2026-12-01 | https://divulgeadventures.com/wp-content/uploads/2026/10/serengeti-in-january.jpg | tanzania-safari-from-germany
+2026-12-01 | https://divulgeadventures.com/wp-content/uploads/2026/10/tanzania-northern-circuit-itinerary.jpg | tanzania-safari-from-germany
+2026-12-01 | https://divulgeadventures.com/wp-content/uploads/2026/10/large-flock-of-flamingos-in-the-serengeti-tanzania.jpg | tanzania-safari-from-germany
+2026-12-01 | https://divulgeadventures.com/wp-content/uploads/2026/11/zanzibar-yoga-retreat-safari.jpg | tanzania-safari-from-germany

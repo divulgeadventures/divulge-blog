@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-01 12:20 | Market agent dach-nl-be
+- "Flying From Frankfurt, Zurich or Amsterdam? A Tanzania Safari From Germany With a Zanzibar Finish" https://divulgeadventures.com/tanzania-safari-from-germany/ (SEO title "Tanzania Safari From Germany: Best Flights, Euro Prices"; queue row 0 "tanzania safari and zanzibar from germany", focus keyword refined to "tanzania safari from germany" because the 6-word phrase cannot reach the 1.05% density without stuffing; TOPIC_BANK TZ-140 marked done). Status publish, scheduled 2026-12-01 13:00 +03:00 (08:00, 10:00, 11:00 taken); review score 9.
+- Facts: Condor winter timetable (updated 30 Nov 2026) lists Frankfurt-Zanzibar Fri/Sun plus some Tue and no Kilimanjaro this winter; Edelweiss Zurich-Kilimanjaro 2x weekly, about 8h15, and KLM Amsterdam-Kilimanjaro about 5x weekly, about 8h45 (route listings, checked December 2026); Tanzania eVisa US$50 single entry (visa.immigration.go.tz); inbound insurance US$44 mainland (NIC, GN 256 of 2026) and Zanzibar (ZIC), gov.uk entry requirements. EUR at ECB 1.0894 (30 Nov 2026), CHF at 0.84 per US$ (ECB cross, 27 Nov 2026). Prices from 5 Tanzania trip pages. OWNER CHECK: the post says guides are English or bilingual and German-speaking guides are "on request"; confirm what we can offer.
+- Images: featured + 4 body, all owner photos (none used in the last 14 days or today); no captions or credits. Credit check: no rule file or validate.py requires a credit and no posts/market-*.json has one, so nothing to strip. No field notes available.
+- Indexing brake: research/gsc-weekly.md does not exist, so no pause. Catch-up: 29 and 30 Nov both have dach-nl-be entries, none missed.
+- Could not open: flyedelweiss.com timetable pages and klm.nl Kilimanjaro page (client errors); used flightconnections route listings instead.
+
 ## 2026-12-01 09:55 | Market agent uk-ie-au-nz
 - "Planning Safari Holidays in 2027? Match Each Month to the Right Country" https://divulgeadventures.com/safari-holidays-2027/ (SEO title "Safari Holidays 2027: Best Month in 6 Countries, in GBP"; queue row 0, focus keyword "safari holidays 2027", Safari Planning Tips; no TOPIC_BANK row matched). Status publish, scheduled 2026-12-01 11:00 +03:00 (08:00 and 10:00 taken); review score 9.
 - Year in title and slug: the queue row allows the year in this title, but validate.py banned any year, so validate.py now has a one-slug exception (YEAR_OK_SLUGS = safari-holidays-2027). The slug also carries the year so the keyword is in the URL. OWNER CHECK: the URL will need a redirect or refresh for 2028.

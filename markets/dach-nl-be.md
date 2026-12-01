@@ -1,5 +1,7 @@
 # Germany, Austria, Switzerland, Netherlands & Belgium market agent reports (newest first)
 
+2026-12-01: https://divulgeadventures.com/tanzania-safari-from-germany/ (tanzania safari from germany; queue row 0 'tanzania safari and zanzibar from germany'), score 9
+
 ## 2026-11-30 (Monday report)
 2026-11-30: https://divulgeadventures.com/sustainable-safari-in-kenya/ (sustainable safari in kenya; queue row 6), score 9
 
@@ -28,6 +30,7 @@
 | kenia rundreise | not yet measured | /7-day-kenya-safari-itinerary/, /private-kenya-safari-cost/ (private Rundreise prices in EUR) | 2nd (DE) |
 | masai mara safari buchen | not yet measured | /masai-mara-safari-cost/, /best-masai-mara-camps-by-budget/, /private-kenya-safari-cost/ | 3rd (DE) |
 | safari kenia und tansania | not yet measured | /kenya-and-tanzania-safari/ | 4th (DE) |
+| tansania safari / safari tansania (+ sansibar urlaub) | Semrush DE 4,400 / 2,900 / 22,200 a month | /tanzania-safari-from-germany/ | Yes: 5th (DE), first Tanzania page |
 | nachhaltige safari kenia | not yet measured (German top 5 led by Magical Kenya's own page, 30 Nov) | /sustainable-safari-in-kenya/ | 5th (DE) |
 | kenia rondreis | not yet measured | /kenya-safari-from-the-netherlands/, /7-day-kenya-safari-itinerary/ | 1st (NL): translate /kenya-safari-from-the-netherlands/ first |
 First 2026-11-25 check: top results for "kenya safari from germany" are airline fare pages (Etihad, Ethiopian, KLM, Kenya Airways) and booking/route sites; almost no planning guides, so a German-language version of the new post has a clear gap to fill.

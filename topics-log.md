@@ -201,3 +201,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-12-01 | MARKET us-canada | Accommodation Guide | luxury tanzania safari | luxury-tanzania-safari
 2026-12-01 | Namibia NA-078 | Destination Tips | sossusvlei | sossusvlei-guide
 2026-12-01 | MARKET uk-ie-au-nz | Safari Planning Tips | safari holidays 2027 | safari-holidays-2027
+2026-12-01 | MARKET dach-nl-be | Safari Planning Tips | tanzania safari from germany | tanzania-safari-from-germany
