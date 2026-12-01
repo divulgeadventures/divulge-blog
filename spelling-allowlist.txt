@@ -144,3 +144,5 @@ nel
 ganesh
 chaturthi
 gbp
+dik
+diks

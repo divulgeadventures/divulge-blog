@@ -1102,3 +1102,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-01 | https://divulgeadventures.com/wp-content/uploads/2026/10/tanzania-northern-circuit-itinerary.jpg | tanzania-safari-from-germany
 2026-12-01 | https://divulgeadventures.com/wp-content/uploads/2026/10/large-flock-of-flamingos-in-the-serengeti-tanzania.jpg | tanzania-safari-from-germany
 2026-12-01 | https://divulgeadventures.com/wp-content/uploads/2026/11/zanzibar-yoga-retreat-safari.jpg | tanzania-safari-from-germany
+2026-12-01 | https://divulgeadventures.com/wp-content/uploads/2026/10/best-masai-mara-camps-by-budget.jpg | mara-sopa-lodge
+2026-12-01 | https://divulgeadventures.com/wp-content/uploads/2026/10/kenya-honeymoon-safari.jpg | mara-sopa-lodge
+2026-12-01 | https://divulgeadventures.com/wp-content/uploads/2026/10/leopard-standing-on-a-tree-branch-in-the-masai-mara.jpg | mara-sopa-lodge
+2026-12-01 | https://images.unsplash.com/photo-1678092179785-a7cc7cdc5014?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8NXx8emVicmElMjBLZW55YXxlbnwwfDB8fHwxNzk2MTE4NjUwfDI&ixlib=rb-4.1.0&q=80&w=1080 | mara-sopa-lodge
+2026-12-01 | https://divulgeadventures.com/wp-content/uploads/2026/11/vulture-on-a-tree-in-masai-mara-divulge-adventures.jpeg | mara-sopa-lodge

@@ -376,6 +376,7 @@ The original 8 clusters were moved into TOPIC_BANK.csv on 2026-10-08 (their unwr
 - https://divulgeadventures.com/tanzania-safari-from-germany/ (tanzania safari from germany)
 - https://divulgeadventures.com/sossusvlei-guide/ (sossusvlei)
 - https://divulgeadventures.com/safari-holidays-2027/ (safari holidays 2027)
+- https://divulgeadventures.com/mara-sopa-lodge/ (mara sopa lodge)
 
 ## Indexing brake (owner rule, 30 Nov 2026)
 
