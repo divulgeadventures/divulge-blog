@@ -205,3 +205,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-12-01 | Kenya KE-187 | Accommodation Guide | mara sopa lodge | mara-sopa-lodge
 2026-12-01 | MARKET fr-it-es | Safari Planning Tips | tanzania safari from france | tanzania-safari-from-france
 2026-12-01 | MARKET asia-gulf | Safari Planning Tips | kenya visa for indians | kenya-visa-for-indians
+2026-12-01 | MARKET uk-ie-au-nz | Safari Planning Tips | tanzania safari holidays | tanzania-safari-holidays

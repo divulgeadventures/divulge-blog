@@ -378,6 +378,7 @@ The original 8 clusters were moved into TOPIC_BANK.csv on 2026-10-08 (their unwr
 - https://divulgeadventures.com/safari-holidays-2027/ (safari holidays 2027)
 - https://divulgeadventures.com/mara-sopa-lodge/ (mara sopa lodge)
 - https://divulgeadventures.com/tanzania-safari-from-france/ (tanzania safari from france)
+- https://divulgeadventures.com/tanzania-safari-holidays/ (tanzania safari holidays)
 - https://divulgeadventures.com/kenya-visa-for-indians/ (kenya visa for indians)
 
 ## Indexing brake (owner rule, 30 Nov 2026)

@@ -1118,3 +1118,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-01 | https://divulgeadventures.com/wp-content/uploads/2026/10/giraffe-feeding-on-tree-tops-in-samburu_11zon-scaled.webp | kenya-visa-for-indians
 2026-12-01 | https://divulgeadventures.com/wp-content/uploads/2026/11/kenya-school-trip.jpg | kenya-visa-for-indians
 2026-12-01 | https://divulgeadventures.com/wp-content/uploads/2025/11/WhatsApp-Image-2025-10-09-at-20.55.13.jpeg | kenya-visa-for-indians
+2026-12-01 | https://images.unsplash.com/photo-1516426122078-c23e76319801?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Mnx8U2VyZW5nZXRpJTIwc2FmYXJpJTIwdmVoaWNsZXxlbnwwfDB8fHwxNzk2MTMyNjg0fDI&ixlib=rb-4.1.0&q=80&w=1080 | tanzania-safari-holidays
+2026-12-01 | https://divulgeadventures.com/wp-content/uploads/2026/11/tanzania-birthday-safari.jpg | tanzania-safari-holidays
+2026-12-01 | https://divulgeadventures.com/wp-content/uploads/2025/11/4558-x-3248divulge_adventures-scaled.jpg | tanzania-safari-holidays
+2026-12-01 | https://images.unsplash.com/photo-1600637468460-1fa84e8eddea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Nnx8Tmdvcm9uZ29ybyUyMGNyYXRlcnxlbnwwfDB8fHwxNzk2MTMyNjgzfDI&ixlib=rb-4.1.0&q=80&w=1080 | tanzania-safari-holidays
+2026-12-01 | https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_safari-167-scaled.jpg | tanzania-safari-holidays
+2026-12-01 | https://images.unsplash.com/photo-1620896712848-d05411ec91ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8WmFuemliYXIlMjBiZWFjaCUyMGRob3d8ZW58MHwwfHx8MTc5NjEzMjY4NHwy&ixlib=rb-4.1.0&q=80&w=1080 | tanzania-safari-holidays
