@@ -199,3 +199,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-11-30 | MARKET uk-ie-au-nz | Safari Themes | kenya and zanzibar holiday | kenya-and-zanzibar-holiday
 2026-11-30 | Uganda UG-105 | Accommodation Guide | kyambura gorge lodge | kyambura-gorge-lodge
 2026-12-01 | MARKET us-canada | Accommodation Guide | luxury tanzania safari | luxury-tanzania-safari
+2026-12-01 | Namibia NA-078 | Destination Tips | sossusvlei | sossusvlei-guide

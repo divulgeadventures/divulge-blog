@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-01 08:48 | New post 1
+- "How to Plan Sossusvlei Around the Sunrise Gate, Deadvlei and Big Daddy" https://divulgeadventures.com/sossusvlei-guide/ (SEO title "Sossusvlei Guide: 5 Best Sights, Gate Times and Fees").
+- Namibia (cycle step 8, no Namibia group row left), SEMRUSH row NA-078, Destination Tips; status publish, review score 9; scheduled 2026-12-01 10:00 Nairobi. Rows NA-003, NA-121, NA-202 and NA-230 set to skip (covered by this post: same guide intent, how-to-get-there, map/gates and gate times). No catch-up owed (29 and 30 Nov each have 2 posts or catch-up entries).
+- Facts: park fees N$280 per foreign adult, N$180 child 9-15, N$60 car, from the April 2026 Government Gazette No. 8877 (checked December 2026); Sossus Dune Lodge 25 chalets and early dune access from NWR; visa rule from the Ministry of Home Affairs fact sheet (fee not quoted, it is reviewed yearly); dune heights and Deadvlei tree age from Wilderness and BBC Wildlife (age estimates differ, said so in the post). Trip prices from the 3-day desert, 5-day camping and 7-day luxury trip pages. No field notes available.
+- Images: featured + 5 body; 4 body from the owner's Media Library (none used in the last 14 days), featured + 1 body from Unsplash. No credits.
+- Could not open: whc.unesco.org/en/list/1430 and en.wikipedia.org/wiki/Sossusvlei (permission not answered); WebFetch not directly available, pages read through a fetch helper.
+
 ## 2026-12-01 08:33 Trip Optimiser
 - Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run, as the scheduled task says to stop here). Catch-up not needed (queue empty).
 - Could not open: none.
@@ -689,20 +696,3 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 - Images: 2 from the owner's Media Library (helmeted guineafowl in Khwai, Moremi and Khwai) and 2 from Unsplash in the body, featured image from Unsplash. No credits. Added "pel's" to spelling-allowlist.txt.
 - Skipped topics: none (cycle gave Kenya, already written today, so it moved to Botswana).
 - Could not open: BirdLife DataZone Okavango Delta factsheet (page loads empty), Tourism Update article on Botswana park fees (no article text returned).
-
-## 2026-11-15 09:58 | New post 4
-- "How to Plan Jinja Team Building Around the Nile, From Rafting Day to Boardroom": https://divulgeadventures.com/jinja-team-building/ (Uganda, Team Building, group sprint row UG-317; focus keyword refined from "jinja corporate team retreat" to "jinja team building"). Scheduled for 15 Nov 13:00 Nairobi time.
-- Group links: /group-safaris/corporate-incentive-safaris/ (intro and Trip CTA), /group-safaris/ once, /group-safaris/organise-a-group-safari/, orange button to the group inquiry form; trips: 10 Days Primate and Wildlife Safari (starts with Mabira and the Source of the Nile) and 9 Day Uganda Gorilla Safari for Clubs. Uganda e-visa US$50 dated November 2026; no rafting, hotel or package prices stated (cost section explains cost drivers only).
-- Images: 2 from the owner's Media Library (Kampala sunset, colobus at Karuma Falls) and 3 from Unsplash in the body, featured image from Unsplash. No credits.
-- Skipped topics: none (Kenya and Tanzania already written today, so the cycle moved to Uganda).
-- Could not open: none.
-
-## 2026-11-15 08:55 | New post 3
-- "A Zanzibar Yoga Retreat Works Best After a Few Days in the Serengeti": https://divulgeadventures.com/zanzibar-yoga-retreat-safari/ (Tanzania, Safari Themes, group sprint row TZ-328; focus keyword refined from "zanzibar yoga retreat and safari" to "zanzibar yoga retreat"). Scheduled for 15 Nov 12:00 Nairobi time.
-- Group links: /group-safaris/club-safaris/ (intro and Trip CTA), /group-safaris/ once, /group-safaris/organise-a-group-safari/, orange button to the group inquiry form; trips: 8 Days Tanzania and Zanzibar Safari and Beach and 9 Day Tanzania Celebration Safari with Zanzibar. Insurance (Zanzibar US$44 + mainland US$44 from 1 Oct 2026) and park fees dated; no retreat or lodge prices stated.
-- Images: 4 from the owner's Media Library and 1 from Unsplash in the body, featured image from Unsplash. No credits. Added yoga/wind words (vinyasa, breathwork, kusi, kaskazi, shala, kitesurfers) to spelling-allowlist.txt.
-- Skipped topics: none (Kenya and Rwanda already written today, so the cycle moved to Tanzania).
-- Could not open: none.
-
-## 2026-11-15 08:33 Trip Optimiser
-- Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run).
