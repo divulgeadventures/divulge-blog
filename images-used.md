@@ -1079,3 +1079,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-11-30 | https://images.unsplash.com/photo-1741012253817-67aacc8e25c6 | kyambura-gorge-lodge
 2026-11-30 | https://images.unsplash.com/photo-1742328114651-f4dbd710cd5d | kyambura-gorge-lodge
 2026-11-30 | https://images.unsplash.com/photo-1742327781242-0d867d18d390 | kyambura-gorge-lodge
+2026-12-01 | https://divulgeadventures.com/wp-content/uploads/2025/12/Tanzania-Serengeti-safari.jpg | luxury-tanzania-safari
+2026-12-01 | https://divulgeadventures.com/wp-content/uploads/2026/10/male-lion-on-a-rock-in-the-serengeti.jpg | luxury-tanzania-safari
+2026-12-01 | https://divulgeadventures.com/wp-content/uploads/2025/12/4772-x-3324divulge_adventures-scaled.jpg | luxury-tanzania-safari
+2026-12-01 | https://divulgeadventures.com/wp-content/uploads/2025/11/6000-x-4000divulge_adventures-2-1-scaled.jpg | luxury-tanzania-safari
+2026-12-01 | https://divulgeadventures.com/wp-content/uploads/2026/05/elephants-at-a-waterhole-with-baobab-trees-in-tanzania.jpg | luxury-tanzania-safari
+2026-12-01 | https://divulgeadventures.com/wp-content/uploads/2026/05/zanzibar_island_boat.jpg | luxury-tanzania-safari

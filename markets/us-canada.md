@@ -1,5 +1,7 @@
 # US & Canada market agent reports (newest first)
 
+2026-12-01: https://divulgeadventures.com/luxury-tanzania-safari/ (luxury tanzania safari), score 9
+
 ## 2026-11-30 (Monday report)
 2026-11-30: https://divulgeadventures.com/10-day-kenya-and-tanzania-safari/ (10 day kenya and tanzania safari), score 9
 - Top 5 for "kenya and tanzania safari 10 days" (US search): kimkim (trip-builder itineraries from local operators), Asilia Africa (10-day camp-circuit itinerary), Porini (own-camp Kenya and Tanzania safari), wetu.com itinerary pages hosted for operators, safari.com (10-day exclusive and luxury fly-in versions). What they do better: a fly-in version next to the road version, photos for every day, visible prices per itinerary and review counts beside each trip.

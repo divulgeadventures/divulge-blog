@@ -4,6 +4,12 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-01 07:40 | Market agent us-canada
+- "A Luxury Tanzania Safari From the US, Priced Tier by Tier With the Lodges That Fit" https://divulgeadventures.com/luxury-tanzania-safari/ (queue row 0, focus keyword "luxury tanzania safari", Accommodation Guide; bank row TZ-308 marked done). Status publish, scheduled 2026-12-01 08:00 +03:00; review score 9.
+- Facts: Luxury/Premium Luxury prices from six Tanzania trip pages; US$100 US-citizen visa (Tanzania Embassy Washington) and State Dept "increased caution" wording checked December 2026; Ngorongoro US$70.80 per adult and US$295 per vehicle from a published fee table that matches the 30 Nov post (official NCAA page not reachable this run). Serengeti fee left as a link because sources disagree (US$82.60 vs US$70.80). OWNER CHECK if you want a Serengeti figure added.
+- Images: featured + 5 body, all owner photos (no Unsplash, no credits). Catch-up: not needed (29 and 30 Nov both logged).
+- Could not open: ncaa.go.tz/tariffs and tanzaniaparks.go.tz (permission not answered); immigration.go.tz (JavaScript-only page).
+
 ## 2026-11-30 18:48 | New post 2 (catch-up for 29 Nov)
 - "Kyambura Gorge Lodge Sits on the Rim of Uganda's Sunken Chimp Forest" – https://divulgeadventures.com/kyambura-gorge-lodge/
 - Uganda, owner idea (Kyambura Gorge Lodge review, also bank row UG-105), Accommodation Guide; status publish, review score 9; scheduled for 20:00 Nairobi time. Picked Kyambura over the older Mara Sopa idea so today's two posts cover different countries (post 1 was Kenya); Mara Sopa, Kilaguni and Voi ideas stay next in line.

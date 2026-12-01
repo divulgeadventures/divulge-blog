@@ -8,7 +8,7 @@ Will be re-ranked with Semrush volumes in early Dec 2026.
 
 | # | Focus keyword | Type | Evidence / why | Differentiate from | Status |
 |---|---|---|---|---|---|
-| 0 | luxury tanzania safari | Luxury guide (USD) | SEMRUSH 30 Nov 2026: US 880/mo, KD 24 | /luxury-safari-lodges/: Tanzania only, Luxury and Premium Luxury trips, best lodges by park, prices | todo |
+| 0 | luxury tanzania safari | Luxury guide (USD) | SEMRUSH 30 Nov 2026: US 880/mo, KD 24 | /luxury-safari-lodges/: Tanzania only, Luxury and Premium Luxury trips, best lodges by park, prices | done 2026-12-01 https://divulgeadventures.com/luxury-tanzania-safari/ |
 | 0 | african safari cost | Cost guide (USD) | PRIORITY (owner 30 Nov 2026). Semrush US: 1,600/mo, difficulty 20 | /kenya-safari-cost/, /kenya-safari-cost-from-usa/, /serengeti-safari-cost/: compare all six countries (Kenya, Tanzania, Uganda, Rwanda, Botswana, Namibia) per person per day by Mid-range, Luxury and Premium Luxury, with permits and flights; link each country's cost post instead of repeating it | todo |
 | 0 | tanzania safari cost | Cost guide (USD) | PRIORITY (owner 30 Nov 2026). Semrush US: 390/mo, difficulty 25 | /serengeti-safari-cost/ (Serengeti only): whole-Tanzania costs (northern circuit, south, Zanzibar add-on) by tier and trip length; link the Tanzania trips | todo |
 | 1 | kenya safari cost from usa | Cost guide (USD) | GSC: US 5,958 impr at pos 30; cost = top buying intent | /kenya-safari-cost/ (generic): add US flights, USD totals, what Americans pay for | | done 2026-11-25 https://divulgeadventures.com/kenya-safari-cost-from-usa/ |
