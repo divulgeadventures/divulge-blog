@@ -4,6 +4,10 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-01 18:35 Trip Optimiser
+- Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run, as the scheduled task says to stop here). Catch-up not needed (queue empty).
+- Could not open: none.
+
 ## 2026-12-01 17:05 | Market agent uk-ie-au-nz (catch-up for 28 Nov)
 - "How Long Should Tanzania Safari Holidays Be? Lengths, Pounds and Flights From the UK" https://divulgeadventures.com/tanzania-safari-holidays/ (SEO title "Tanzania Safari Holidays: 3 Best Trip Lengths in GBP"; queue row 0 SEMRUSH "tanzania safari holidays"; TOPIC_BANK TZ-013 marked done). Status publish, scheduled 2026-12-01 17:00 +03:00 (08:00, 10:00, 11:00, 13:00, 14:00, 15:00, 16:00 taken); review score 9. Extra catch-up post replacing the missed 28 Nov UK run.
 - Angle kept apart from today's Germany/France posts and /tanzania-safari-guide/: three UK trip lengths with our published USD prices shown in GBP (at an assumed £0.76/US$, €0.86 for Irish readers), one-stop Heathrow-Kilimanjaro routes and journey times (flightroutes.com), BA Gatwick-Kilimanjaro-Zanzibar Mon/Thu/Sat from 29 May 2027 (Wanderlust/Africanews), UK school breaks vs the herds, GOV.UK entry + safety pages, visa.immigration.go.tz (US$50), afyamsafiri health form. All checked Dec 2026.
