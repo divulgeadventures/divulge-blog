@@ -4,6 +4,9 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-02 18:33 Trip Optimiser
+- Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run, as the scheduled task says to stop here). Catch-up not needed (queue empty). Price tiers not added (the scheduled prompt says do nothing else once the queue is empty).
+
 ## 2026-12-02 18:45 | Market agent fr-it-es
 - "Southern or Northern Circuit? Choosing a Kenya Safari From France" https://divulgeadventures.com/kenya-safari-from-france/ (SEO title "Kenya Safari From France: 4 Best Circuits in Euros"; queue row 0 "kenya safari from france", Safari Planning Tips; duplicate row 4 set to skip; no TOPIC_BANK row matched). Status publish, scheduled 2026-12-02 21:00 +03:00 (19:00 and 20:00 taken); review score 9.
 - Angle kept apart from the Spain/Italy guides and yesterday's Tanzania-from-France post: Air France + Kenya Airways CDG-NBO nonstops (about 14 a week, about 8h35, evening arrival; flightconnections, checked December 2026), four private circuits (south, north, 11-day grand, Mara + Diani) compared, EUR prices of 5 trips at ECB 1.0894 (30 Nov), French holiday periods mapped to Kenya conditions. eTA US$30 + US$44 health insurance and Narok US$100/200 Mara fee reused from November checks. OWNER CHECK: post says guides work in English and a French-speaking guide is checked on request; confirm what we can offer.
