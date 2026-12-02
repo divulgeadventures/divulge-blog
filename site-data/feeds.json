@@ -1,5 +1,5 @@
 {
- "checked_at_utc": "2026-12-01 20:02",
+ "checked_at_utc": "2026-12-02 08:26",
  "feeds": {
   "divulge": [
    {
@@ -1731,9 +1731,14 @@
     "starts_with": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\"\n\txmlns:content=\"http://purl.org/rss/1.0/modules/content/\"\n\txmln",
     "xml_ok": true,
     "items": 10,
-    "items_with_image": 9,
-    "newest": "Tue, 01 Dec 2026 04:00:35 +0000",
+    "items_with_image": 10,
+    "newest": "Wed, 02 Dec 2026 04:00:47 +0000",
     "sample": [
+     {
+      "title": "Oloolua Forest Hike in Karen: A Waterfall, a Cave and 5 km of Shade",
+      "date": "Wed, 02 Dec 2026 04:00:47 +0000",
+      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/12/oloolua-forest-hike-757x1024.jpg"
+     },
      {
       "title": "Forest of the Lost Child: A Loita Hills Hike From Morijo to Entasopia",
       "date": "Tue, 01 Dec 2026 04:00:35 +0000",
@@ -1753,11 +1758,6 @@
       "title": "Which Cherangani Peak Should You Climb? Planning a Cherangani Hills Hike",
       "date": "Wed, 25 Nov 2026 04:00:27 +0000",
       "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/11/cherangani-hills-hike-1024x575.jpg"
-     },
-     {
-      "title": "Salt Caves, Moorland and a Crater Rim: How to Do the Mt Elgon Hike From Kenya",
-      "date": "Tue, 24 Nov 2026 04:00:50 +0000",
-      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/11/mt-elgon-hike-1024x682.jpg"
      }
     ]
    },
@@ -1842,9 +1842,14 @@
     "starts_with": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\"\n\txmlns:content=\"http://purl.org/rss/1.0/modules/content/\"\n\txmln",
     "xml_ok": true,
     "items": 10,
-    "items_with_image": 9,
-    "newest": "Tue, 01 Dec 2026 04:00:35 +0000",
+    "items_with_image": 10,
+    "newest": "Wed, 02 Dec 2026 04:00:47 +0000",
     "sample": [
+     {
+      "title": "Oloolua Forest Hike in Karen: A Waterfall, a Cave and 5 km of Shade",
+      "date": "Wed, 02 Dec 2026 04:00:47 +0000",
+      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/12/oloolua-forest-hike-757x1024.jpg"
+     },
      {
       "title": "Forest of the Lost Child: A Loita Hills Hike From Morijo to Entasopia",
       "date": "Tue, 01 Dec 2026 04:00:35 +0000",
@@ -1864,11 +1869,6 @@
       "title": "Which Cherangani Peak Should You Climb? Planning a Cherangani Hills Hike",
       "date": "Wed, 25 Nov 2026 04:00:27 +0000",
       "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/11/cherangani-hills-hike-1024x575.jpg"
-     },
-     {
-      "title": "Salt Caves, Moorland and a Crater Rim: How to Do the Mt Elgon Hike From Kenya",
-      "date": "Tue, 24 Nov 2026 04:00:50 +0000",
-      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/11/mt-elgon-hike-1024x682.jpg"
      }
     ]
    },
@@ -2465,6 +2465,7 @@
    "kajiado",
    "kakamega-forest",
    "kamelogon",
+   "karen",
    "karrimor",
    "karura-forest",
    "kasarani",
@@ -2517,6 +2518,7 @@
    "nairobi",
    "nairobi-day-hikes",
    "nairobi-gear-shop",
+   "nairobi-hikes",
    "nairobi-hiking",
    "nairobi-hiking-gear",
    "nairobi-outdoor-shop",
@@ -2532,6 +2534,7 @@
    "nyandarua",
    "ol-donyo-sabuk",
    "oldoinyo-lesatima",
+   "oloolua-forest",
    "osprey",
    "outdoor-brands",
    "outdoor-brands-kenya",
