@@ -209,3 +209,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-12-01 | REFRESH | Destination Tips | masai mara national reserve | masai-mara-national-reserve-experience
 2026-12-02 | MARKET asia-gulf | Safari Planning Tips | kenya visa for uae residents | kenya-visa-for-uae-residents
 2026-12-02 | MARKET uk-ie-au-nz | Destination Tips | zanzibar holidays | zanzibar-holidays
+2026-12-02 | MARKET fr-it-es | Safari Planning Tips | kenya safari from france | kenya-safari-from-france

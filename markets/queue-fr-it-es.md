@@ -9,7 +9,7 @@ Will be re-ranked with Semrush volumes in early Dec 2026.
 | # | Focus keyword | Type | Evidence / why | Differentiate from | Status |
 |---|---|---|---|---|---|
 | 0 | tanzania safari from france | Guide (EUR) | SEMRUSH 30 Nov 2026: FR 'safari tanzanie' 8,100/mo, 'voyage tanzanie' 3,600, 'safari tanzanie zanzibar' 1,300 | /tanzania-safari-guide/: Paris flights to Kilimanjaro/Zanzibar, EUR prices, French-speaking guides, safari + Zanzibar | done 2026-12-01 https://divulgeadventures.com/tanzania-safari-from-france/ |
-| 0 | kenya safari from france | Guide (EUR) | SEMRUSH 30 Nov 2026: FR 'safari kenya' 5,400/mo, 'voyage kenya' 2,900, 'circuit kenya' 1,300 | existing Kenya guides: Paris flights, EUR prices, a classic 'circuit' Kenya route | todo |
+| 0 | kenya safari from france | Guide (EUR) | SEMRUSH 30 Nov 2026: FR 'safari kenya' 5,400/mo, 'voyage kenya' 2,900, 'circuit kenya' 1,300 | existing Kenya guides: Paris flights, EUR prices, a classic 'circuit' Kenya route | done 2026-12-02 https://divulgeadventures.com/kenya-safari-from-france/ |
 | 0 | malindi travel guide | Beach guide | SEMRUSH 30 Nov 2026: IT 'malindi' 5,400/mo, KD 18 | /safari-and-watamu-beach/, /diani-beach/: Malindi itself for Italian travellers (Italian community, beaches, marine park) plus adding Tsavo | todo |
 | 0 | watamu holiday guide | Beach guide | SEMRUSH 30 Nov 2026: IT 'watamu' 8,100/mo | /safari-and-watamu-beach/: Watamu itself (where to stay, Mida Creek, marine park, best months) rather than the safari combo | todo |
 | 0 | tanzania safari from spain | Guide (EUR) | SEMRUSH 30 Nov 2026: ES 'safari tanzania' 1,600, 'viaje a tanzania' 1,600, 'safari en tanzania' 1,000; KD 15-18 | /tanzania-safari-guide/: Madrid/Barcelona flights, EUR prices, Spanish-speaking guides, Zanzibar add-on | todo |
@@ -17,7 +17,7 @@ Will be re-ranked with Semrush volumes in early Dec 2026.
 | 1 | kenya safari from spain | From-country guide | GSC: Spain 117 impr at pos 8.8 (page 1) | /kenya-eta/: Madrid/Barcelona routes, EUR, Spanish travel advice | done 2026-11-25 https://divulgeadventures.com/kenya-safari-from-spain/ |
 | 2 | safari and watamu beach | Combo itinerary | Watamu/Malindi popular with Italians | /diani-beach/: Watamu/Malindi focus with a Tsavo or Mara safari | done 2026-11-29 https://divulgeadventures.com/safari-and-watamu-beach/ |
 | 3 | kenya safari from italy | From-country guide | GSC: Italy 138 impr, pos 16.9 | Spain guide: Rome/Milan routes, Italian beach links | done 2026-11-30 https://divulgeadventures.com/kenya-safari-from-italy/ |
-| 4 | kenya safari from france | From-country guide | GSC: France 131 impr, pos 13.8 | Spain guide: Paris routes, French travel advice | todo |
+| 4 | kenya safari from france | From-country guide | GSC: France 131 impr, pos 13.8 | Spain guide: Paris routes, French travel advice | skip (overlaps /kenya-safari-from-france/) |
 | 5 | kenya tanzania and zanzibar itinerary | Combo itinerary | Popular with all three markets | /kenya-and-tanzania-safari/: adds Zanzibar, 12-14 days | todo |
 | 6 | honeymoon safari and beach kenya | Honeymoon | Strong FR/IT/ES honeymoon demand | /kenya-honeymoon-safari/: safari + beach split, coastal lodges | todo |
 | 7 | kenya safari prices in euros | Cost guide (EUR) | Cost intent | /kenya-safari-cost/: EUR figures | todo |

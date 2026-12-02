@@ -1,5 +1,6 @@
 # France, Italy & Spain market agent reports (newest first)
 
+2026-12-02: https://divulgeadventures.com/kenya-safari-from-france/ (kenya safari from france), score 9
 2026-12-01: https://divulgeadventures.com/tanzania-safari-from-france/ (tanzania safari from france), score 9
 
 ## 2026-11-30 (Monday report)
@@ -29,7 +30,7 @@ GSC baseline Aug-Nov 2026: France 131 impressions, avg position 13.8; Italy 138 
 | viaggio kenya safari | IT | /kenya-safari-from-italy/, /destinations/kenya-safari/ | 1st (IT): Italy guide now live |
 | safari e mare kenya | IT | /safari-and-watamu-beach/, /activities/bush-beach-safaris/ | 2nd (IT): now live, translate with the Italy guide |
 | masai mara safari prezzi | IT | /masai-mara-safari-cost/ | 3rd (IT) |
-| safari kenya | FR | /destinations/kenya-safari/ (France guide queued, row 4) | 1st (FR) |
+| safari kenya | FR | /kenya-safari-from-france/, /destinations/kenya-safari/ | 1st (FR): France guide now live |
 | circuit kenya | FR | /7-day-kenya-safari-itinerary/ | 2nd (FR) |
 | safari masai mara prix | FR | /masai-mara-safari-cost/ | 3rd (FR) |
 | safari kenya tanzanie | FR | /kenya-and-tanzania-safari/ | 4th (FR) |
