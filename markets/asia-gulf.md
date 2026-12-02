@@ -1,5 +1,6 @@
 # India, Malaysia, Sri Lanka & Gulf market agent reports (newest first)
 
+2026-12-02: https://divulgeadventures.com/kenya-visa-for-uae-residents/ (kenya visa for uae residents), score 9
 2026-12-01: https://divulgeadventures.com/kenya-visa-for-indians/ (kenya visa for indians), score 9
 
 ## 2026-11-30 (Monday report)

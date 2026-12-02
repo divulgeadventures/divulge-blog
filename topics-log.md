@@ -207,3 +207,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-12-01 | MARKET asia-gulf | Safari Planning Tips | kenya visa for indians | kenya-visa-for-indians
 2026-12-01 | MARKET uk-ie-au-nz | Safari Planning Tips | tanzania safari holidays | tanzania-safari-holidays
 2026-12-01 | REFRESH | Destination Tips | masai mara national reserve | masai-mara-national-reserve-experience
+2026-12-02 | MARKET asia-gulf | Safari Planning Tips | kenya visa for uae residents | kenya-visa-for-uae-residents

@@ -1130,3 +1130,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-01 | https://divulgeadventures.com/wp-content/uploads/2026/10/leopard-sleeping-next-to-its-catch-on-a-tree-branch-in-the-masai-mara-scaled.jpg | masai-mara-national-reserve-experience
 2026-12-01 | https://divulgeadventures.com/wp-content/uploads/2026/10/crocodiles-on-the-riverbank-as-wildebeest-cross-behind-them.jpg | masai-mara-national-reserve-experience
 2026-12-01 | https://divulgeadventures.com/wp-content/uploads/2026/05/masai-mara-accommodations-angama-mara-premium-lodge.jpg | masai-mara-national-reserve-experience
+2026-12-02 | https://divulgeadventures.com/wp-content/uploads/2025/11/divulge-adventures-Ol-Pejeta-Conservancy.jpeg | kenya-visa-for-uae-residents
+2026-12-02 | https://divulgeadventures.com/wp-content/uploads/2026/05/Lamek-Conservency-Safari.jpg | kenya-visa-for-uae-residents
+2026-12-02 | https://divulgeadventures.com/wp-content/uploads/2025/11/divulge-adventures-solio-game-reserve-safari.jpeg | kenya-visa-for-uae-residents
+2026-12-02 | https://divulgeadventures.com/wp-content/uploads/2025/12/divulge-adventures-leopard-1-scaled.jpg | kenya-visa-for-uae-residents
+2026-12-02 | https://divulgeadventures.com/wp-content/uploads/2025/11/5724-x-4000divulge_adventures-scaled.jpg | kenya-visa-for-uae-residents
