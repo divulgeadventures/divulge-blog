@@ -1,5 +1,6 @@
 # UK, Ireland, Australia & NZ market agent reports (newest first)
 
+2026-12-02: https://divulgeadventures.com/zanzibar-holidays/ (zanzibar holidays), score 9
 2026-12-01: https://divulgeadventures.com/tanzania-safari-holidays/ (tanzania safari holidays), score 9 (catch-up for 28 Nov)
 2026-12-01: https://divulgeadventures.com/safari-holidays-2027/ (safari holidays 2027), score 9
 

@@ -1135,3 +1135,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-02 | https://divulgeadventures.com/wp-content/uploads/2025/11/divulge-adventures-solio-game-reserve-safari.jpeg | kenya-visa-for-uae-residents
 2026-12-02 | https://divulgeadventures.com/wp-content/uploads/2025/12/divulge-adventures-leopard-1-scaled.jpg | kenya-visa-for-uae-residents
 2026-12-02 | https://divulgeadventures.com/wp-content/uploads/2025/11/5724-x-4000divulge_adventures-scaled.jpg | kenya-visa-for-uae-residents
+2026-12-02 | https://images.unsplash.com/photo-1502452302126-a987e1f3fea4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8M3x8U3RvbmUlMjBUb3duJTIwWmFuemliYXJ8ZW58MHwwfHx8MTc5NjIyNTM1M3wy&ixlib=rb-4.1.0&q=80&w=1080 | zanzibar-holidays
+2026-12-02 | https://divulgeadventures.com/wp-content/uploads/2026/07/zanzibar-beach-holidays.jpg | zanzibar-holidays
+2026-12-02 | https://images.unsplash.com/photo-1511684633137-6b5fc88b3dbc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Mnx8TnVuZ3dpJTIwYmVhY2h8ZW58MHwwfHx8MTc5NjIyNTM1NXwy&ixlib=rb-4.1.0&q=80&w=1080 | zanzibar-holidays
+2026-12-02 | https://images.unsplash.com/photo-1713253702141-6b95e745260d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8NXx8U3RvbmUlMjBUb3duJTIwWmFuemliYXJ8ZW58MHwwfHx8MTc5NjIyNTM1M3wy&ixlib=rb-4.1.0&q=80&w=1080 | zanzibar-holidays
+2026-12-02 | https://divulgeadventures.com/wp-content/uploads/2026/07/zanzibar-beach-holidays-1.jpg | zanzibar-holidays

@@ -4,6 +4,12 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-02 18:35 | Market agent uk-ie-au-nz
+- "Planning Zanzibar Holidays From the UK? Pick the Coast Before the Hotel" https://divulgeadventures.com/zanzibar-holidays/ (SEO title "Zanzibar Holidays: 4 Best Areas to Stay and When to Go"; queue row 0 SEMRUSH "zanzibar holidays", Destination Tips; no TOPIC_BANK row matched). Status publish, scheduled 2026-12-02 20:00 +03:00 (19:00 taken by asia-gulf); review score 9. Run started by Erick ("continue") in the catch-up session.
+- Angle kept apart from /zanzibar-travel-guide/ and REFRESH_QUEUE "zanzibar beach holiday after safari": the four coasts compared by tide and activity, UK school breaks vs the rains, Ramadan expected from about 8 Feb 2027 over February half term (Gulf News), one-stop Heathrow-Zanzibar routes (flightroutes.com), BA Gatwick-Kilimanjaro-Zanzibar from 29 May 2027 (Wanderlust), ZRA infrastructure tax US$1-5 pppn, FCDO dress fines and rains, e-visa US$50, inbound insurance; 4 safari+beach trips and 2 short safari add-ons priced in GBP (assumed £0.76/US$). All checked Dec 2026.
+- Images: Unsplash featured + 2 owner photos (zanzibar-beach-holidays, -1; last used 18 Oct and 15 Nov) + 3 Unsplash in the body; no captions or credits. No field notes available. Added "kitesurfing" to spelling-allowlist.txt.
+- Could not open: tourismupdate.com article on a $5 Zanzibar tax (not used).
+
 ## 2026-12-02 18:55 | Market agent asia-gulf
 - "Living in Dubai or Abu Dhabi? Your Kenya Visa Depends on the Passport, Not the Emirates ID" https://divulgeadventures.com/kenya-visa-for-uae-residents/ (SEMRUSH row 0, focus keyword "kenya visa for uae residents", Safari Planning Tips; no TOPIC_BANK match). Status publish, scheduled 2026-12-02 19:00 +03:00 (no other post today); review score 9; about 2,880 words.
 - Skipped row 0 "masai mara tour package": same search intent as /masai-mara-safari-packages/ and /masai-mara-package-from-mumbai/ (indexing-brake rule: it would only be a reworded post).
