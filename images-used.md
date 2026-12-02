@@ -1142,7 +1142,7 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-02 | https://divulgeadventures.com/wp-content/uploads/2026/07/zanzibar-beach-holidays-1.jpg | zanzibar-holidays
 2026-12-02 | https://divulgeadventures.com/wp-content/uploads/2025/12/4527-x-2741divulge_adventures_1-44-scaled.jpg | kenya-safari-from-france
 2026-12-02 | https://divulgeadventures.com/wp-content/uploads/2025/12/4527-x-2741divulge_adventures-scaled.jpg | kenya-safari-from-france
-2026-12-02 | https://divulgeadventures.com/wp-content/uploads/2025/11/divulge-adventures-Ol-Pejeta-Conservancy.jpeg | kenya-safari-from-france
+2026-12-02 | https://divulgeadventures.com/wp-content/uploads/2025/12/4527-x-2741divulge_adventures_1-46-scaled.jpg | kenya-safari-from-france
 2026-12-02 | https://divulgeadventures.com/wp-content/uploads/2026/02/wild-dog-2.jpg | kenya-safari-from-france
 2026-12-02 | https://divulgeadventures.com/wp-content/uploads/2025/11/divulge-adventures-solio-game-reserve.jpeg | kenya-safari-from-france
-2026-12-02 | https://divulgeadventures.com/wp-content/uploads/2025/12/divulge-adventures-leopard-1-scaled.jpg | kenya-safari-from-france
+2026-12-02 | https://divulgeadventures.com/wp-content/uploads/2025/12/leopard-night-game-drive-solio-game-reserve.jpg | kenya-safari-from-france
