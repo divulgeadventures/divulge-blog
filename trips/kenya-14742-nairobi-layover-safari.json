@@ -62,6 +62,37 @@
         "alt": "Safari scene in Nairobi National Park on a Divulge Adventures game drive"
       }
     ],
-    "status": "publish"
+    "status": "publish",
+    "title": "Nairobi Layover Safari: Private Game Drive from JKIA",
+    "itinerary": [
+      {
+        "label": "Arrival",
+        "title": "Meet at Jomo Kenyatta International Airport",
+        "content": "<p>After immigration, your guide meets you in the JKIA arrivals hall with a name board. Carry-on bags go in the private 4x4 Land Cruiser, which stays with your guide all day, and you drive about 20 to 30 minutes to Nairobi National Park.</p>"
+      },
+      {
+        "label": "Game drive",
+        "title": "Nairobi National Park game drive (3 to 4 hours)",
+        "content": "<p>Enter the park and head for the rhino areas first, then the open plains where lions, buffalo, zebras and giraffes graze. Time allowing, stop at the Hippo Pools on the Athi River for a short ranger-escorted walk and at the Ivory Burning Site viewpoint, with the Nairobi skyline behind the wildlife.</p>"
+      },
+      {
+        "label": "Departure",
+        "title": "Return to JKIA for your onward flight",
+        "content": "<p>Leave the park in time to reach JKIA departures at least 2 to 3 hours before your international flight. Your guide drops you at the terminal entrance for check-in.</p>"
+      }
+    ],
+    "includes": [
+      "Private pickup and drop-off at Jomo Kenyatta International Airport",
+      "Return transport in a 4x4 safari Land Cruiser",
+      "Professional English-speaking guide",
+      "Refillable drinking water"
+    ],
+    "excludes": [
+      "Nairobi National Park entry fee (USD 80 per non-resident adult)",
+      "Kenya eTA",
+      "Meals and snacks",
+      "Giraffe Centre and elephant orphanage visits",
+      "Tips"
+    ]
   }
 ]
