@@ -1170,3 +1170,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-06 | https://divulgeadventures.com/wp-content/uploads/2026/10/kenya-safari-vaccinations.jpg | safari-with-toddlers
 2026-12-06 | https://divulgeadventures.com/wp-content/uploads/2026/10/lake-naivasha-lodges.jpg | safari-with-toddlers
 2026-12-06 | https://divulgeadventures.com/wp-content/uploads/2025/11/5563-x-3708divulge_adventures-scaled.jpg | safari-with-toddlers
+2026-12-06 | https://divulgeadventures.com/wp-content/uploads/2026/10/divulge-adventures-kenya-safari-4-scaled.jpg | mandatory-travel-insurance-kenya-tanzania
+2026-12-06 | https://divulgeadventures.com/wp-content/uploads/2026/12/safari-holidays-2027.jpg | mandatory-travel-insurance-kenya-tanzania
+2026-12-06 | https://divulgeadventures.com/wp-content/uploads/2026/12/tanzania-safari-holidays.jpg | mandatory-travel-insurance-kenya-tanzania
+2026-12-06 | https://divulgeadventures.com/wp-content/uploads/2026/12/zanzibar-holidays.jpg | mandatory-travel-insurance-kenya-tanzania
+2026-12-06 | https://divulgeadventures.com/wp-content/uploads/2026/07/ngorongoro-crater.jpg | mandatory-travel-insurance-kenya-tanzania
+2026-12-06 | https://divulgeadventures.com/wp-content/uploads/2026/10/luxury-kenya-fly-in-safari.jpg | mandatory-travel-insurance-kenya-tanzania

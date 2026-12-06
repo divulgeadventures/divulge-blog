@@ -214,3 +214,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-12-06 | Kenya KE-398 | Safari Planning Tips | nairobi layover | nairobi-layover
 2026-12-06 | Kenya KE-399 | Safari Planning Tips | safari while pregnant | safari-while-pregnant
 2026-12-06 | Kenya KE-400 | Safari Themes | safari with toddlers | safari-with-toddlers
+2026-12-06 | Kenya KE-401 | Safari Planning Tips | mandatory travel insurance | mandatory-travel-insurance-kenya-tanzania

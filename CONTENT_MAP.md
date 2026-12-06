@@ -388,6 +388,7 @@ The original 8 clusters were moved into TOPIC_BANK.csv on 2026-10-08 (their unwr
 - https://divulgeadventures.com/nairobi-layover/ (nairobi layover)
 - https://divulgeadventures.com/safari-while-pregnant/ (safari while pregnant)
 - https://divulgeadventures.com/safari-with-toddlers/ (safari with toddlers)
+- https://divulgeadventures.com/mandatory-travel-insurance-kenya-tanzania/ (mandatory travel insurance)
 
 ## Indexing brake (owner rule, 30 Nov 2026)
 

@@ -4,6 +4,12 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-06 20:35 | New post 4
+- "Which Mandatory Travel Insurance Do You Need for Kenya, Tanzania and Zanzibar?" https://divulgeadventures.com/mandatory-travel-insurance-kenya-tanzania/ (SEO title "Mandatory Travel Insurance in Kenya and Tanzania Made Clear"). Owner idea "Kenya and Tanzania mandatory travel insurance" (card sprint), Kenya and Tanzania, Safari Planning Tips, new bank row KE-401. Status publish, review score 9, about 2,550 words, scheduled 2026-12-06 21:00 +03:00. Focus keyword refined to "mandatory travel insurance" (reads naturally for all three schemes; validate.py's 1.05% density would have meant stuffing "kenya mandatory travel insurance" 27 times). Today: 4 of 6 (4 sprint + 2 catch-up for 4 and 5 Dec); the refresh waits until the catch-up posts are done.
+- Facts checked Dec 2026: Kenya Ministry of Health administrative framework (health.go.ke), the inbound travel health insurance FAQ for the trade (exemptions, US$50,000 limits, exclusions, refund, proof at entry), ATTA summary (US$44), Citizen Digital (Gazette Notice 11492); Tanzania High Commission London page (NIC US$44 / US$22 ages 3-17 / under 3 free / 10% off 10+ adults / 92 days / mainland-Zanzibar mutual recognition), TanzaniaInvest (GN 256 of 2026, cover, non-refundable), Tanzanian embassy Tokyo notice (ZIC US$44, 92 days), RwandAir alert Nov 2026 (ZIC child rates). Linked etakenya.go.ke, inbound.nicinsurance.co.tz and inbound.visitzanzibar.go.tz as the places to buy, but could not open them, so no figure is taken from them. OWNER CHECK: Kenya's cover period differs between sources (FAQ says "per eTA validity", the 2025 framework says 30/60 days); the post follows the FAQ.
+- Images: featured + 5 body, all owner photos (none used in the last 14 days or today), 0 Unsplash; no credits. No field notes available. Differentiated from /group-travel-insurance-safari/ (organiser angle), which it links.
+- Could not open: etakenya.go.ke/faqs, insurance.ecitizen.go.ke, inbound.nicinsurance.co.tz, inbound.visitzanzibar.go.tz, the Fragomen alert, the ATTA Tanzania implementation update and the Norwegian embassy Tanzania page (all fetch permission timed out).
+
 ## 2026-12-06 16:19 | Nothing to do (topic already published)
 - This run was started by hand with the topic fixed to "Safari with toddlers", but that idea is already published today as post 3: https://divulgeadventures.com/safari-with-toddlers/ (scheduled 18:00). Writing it again would duplicate the post, and the instruction did not allow another topic or the refresh, so no post was written.
 - Today: 3 of 6 new posts done (nairobi-layover, safari-while-pregnant, safari-with-toddlers). Next sprint idea: "Kenya and Tanzania mandatory travel insurance".
@@ -693,6 +699,3 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 ## 2026-11-16 18:33 Trip Optimiser
 - Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run).
 
-## 2026-11-16 17:50 | Nothing to do
-- Today's 9 group-sprint posts are already written and scheduled; refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left). No changes made.
-- Could not open: none.
