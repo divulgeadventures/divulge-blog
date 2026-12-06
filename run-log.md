@@ -4,6 +4,11 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-06 16:19 | Nothing to do (topic already published)
+- This run was started by hand with the topic fixed to "Safari with toddlers", but that idea is already published today as post 3: https://divulgeadventures.com/safari-with-toddlers/ (scheduled 18:00). Writing it again would duplicate the post, and the instruction did not allow another topic or the refresh, so no post was written.
+- Today: 3 of 6 new posts done (nairobi-layover, safari-while-pregnant, safari-with-toddlers). Next sprint idea: "Kenya and Tanzania mandatory travel insurance".
+- Could not open: none.
+
 ## 2026-12-06 16:30 | Nothing to do (duplicate run)
 - This run (started about 16:07) also wrote the owner idea "Nairobi layover guide", but a parallel run pushed https://divulgeadventures.com/nairobi-layover/ first (16:13), so this run's version was discarded. By the time it finished, posts 2 (safari-while-pregnant) and 3 (safari-with-toddlers) were also pushed by parallel runs, so no other post was started to avoid another duplicate. Several copies of this task seem to be firing at once; worth checking the schedule.
 - Could not open: nation.africa JKIA article (robots block); divulgeadventures.com/trip/nairobi-layover-safari/ (fetch permission timed out), so whether that trip page is live is still unconfirmed.
@@ -691,8 +696,3 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 ## 2026-11-16 17:50 | Nothing to do
 - Today's 9 group-sprint posts are already written and scheduled; refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left). No changes made.
 - Could not open: none.
-
-## 2026-11-16 16:51 | Nothing to do
-- Today's 9 group-sprint posts are already written and scheduled; refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left). No changes made.
-- Could not open: none.
-
