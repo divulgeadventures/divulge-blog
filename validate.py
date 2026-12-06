@@ -200,6 +200,9 @@ def check(path):
         errs.append("featured_image_alt must contain the keyword")
 
     html = p["content"]
+    # Owner's rule: never show photo credits or mention Unsplash anywhere in the text
+    if re.search(r"photo by|unsplash|photographer:", re.sub(r'(src|href)="[^"]*"', "", html), re.I):
+        errs.append("content must not contain photo credits or any mention of Unsplash (owner's rule)")
     if "<h1" in html.lower():
         errs.append("content must not contain an H1")
     ps = Parser()
