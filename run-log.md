@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-06 16:19 | New post 3
+- "Safari With Toddlers in Kenya and Tanzania Works When the Drives Are Short and the Lodge Says Yes" https://divulgeadventures.com/safari-with-toddlers/ (SEO title "Safari With Toddlers: Honest Planning for Under-Fives"). Owner idea "Safari with toddlers" (card sprint), Kenya and Tanzania, Safari Themes, new bank row KE-400. Status publish, review score 9, about 2,400 words, scheduled 2026-12-06 18:00 +03:00.
+- Parallel runs: this run first wrote a Nairobi layover post, but another run pushed the same idea first (post 1), so this run's copy was discarded and it wrote the next unchecked sprint idea instead; numbered 3 because post 2 (safari while pregnant) landed during the rebase check. Today's target is 6 (4 card sprint + 2 catch-up for 4 and 5 Dec); 3 done.
+- Facts checked Dec 2026 on official sites: lodge child policies from Sopa Lodges rate sheet (under 3 free; sheet labelled earlier seasons), Serengeti Serena family page, Mahali Mzuri kids page (drives from 6), Porini family tents (over 8), Olare Mara Kempinski (8+, unfenced); CDC Yellow Book infants and children (antimalarials by age/weight, repellents, sun under 6 months, car seats, diarrhoea); NHS Fit for Travel Kenya (malaria low in Nairobi/highlands above 2,500 m, YF certificate from age 1); CDC Kenya malaria table (lists Nairobi; the conflict is stated in the post); KWS fee schedule (child band starts at 5). Mara and Tanzania child fees not stated (linked to our fee posts).
+- Images: featured + 5 body, all owner photos (none used in the last 14 days or today), 0 Unsplash; no captions or credits. No field notes available. Keyword density about 1.15% because validate.py still requires 1.05-1.3%.
+- Could not open: none.
+
 ## 2026-12-06 16:20 | New post 2
 - "A Safari While Pregnant Starts With Your Doctor, and Kenya's Malaria and Zika Advice" https://divulgeadventures.com/safari-while-pregnant/ (SEO title "Safari While Pregnant: 5 Honest Checks Before Kenya"). Kenya, Safari Planning Tips, owner idea "Safari while pregnant" (card sprint), new bank row KE-399. Status publish, review score 9, about 2,300 words, scheduled 2026-12-06 17:00 +03:00 (shares the hour with post 1, as the owner's instruction for this run allowed).
 - Topic fixed by the owner's instruction for this run (parallel runs are writing the other sprint posts), so "Safari with toddlers" was left for another run. No refresh this run.
@@ -688,10 +695,3 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 ## 2026-11-16 15:53 | Nothing to do
 - Today's 9 group-sprint posts are already written and scheduled; refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left). No changes made.
 - Could not open: none.
-
-## 2026-11-16 15:20 | New post 9
-- "Congo Nile Trail Cycling With Your Club, Stage by Stage Along Lake Kivu": https://divulgeadventures.com/congo-nile-trail-cycling/ (Rwanda, Safari Themes, group sprint row RW-312; focus keyword refined from "congo nile trail cycling group" to "congo nile trail cycling", the phrase people search). Scheduled for 16 Nov 18:00 Nairobi time.
-- Destination: cycle gave Tanzania (already 2 today); Rwanda and Uganda had the most group rows left (6 each) and Rwanda comes first in the cycle. Group links: /group-safaris/club-safaris/ (intro and Trip CTA), /group-safaris/ once, /group-safaris/organise-a-group-safari/, orange button to the group inquiry form; trips: 3 Day Nyungwe and Lake Kivu adventure and 8 Day Rwanda Primates and Lake Kivu (no prices quoted). Facts checked November 2026: 227 km / about 5 days (Visit Rwanda), Rwanda visa on arrival (visitrwanda.com), UK FCDO advice against all but essential travel to parts of Rusizi within 10 km of the DRC border, US State Department "do not travel" for Rubavu and Rusizi within 10 km of the border. Owner note: the post is honest that both ends of the trail sit in warning zones and recommends Karongi-centred routes; please keep this in mind when quoting.
-- Images: 2 from the owner's Media Library in the body (Nyungwe National Park, Nyungwe and Lake Kivu canopy walk) and 4 from Unsplash in the body (bikepacking bike, dirt road to a mountain, hardtail mountain bike, tree-lined dirt road); featured image from Unsplash (mountain bike beside a dirt road). No credits.
-- Skipped topics: none. Today's 9 sprint posts are complete. Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left).
-- Could not open: travel.state.gov new advisory URL (client error; the older advisory URL opened), divulgeadventures.com image files (blocked by the session's network proxy, so the two owner photos were chosen from their Media Library titles).

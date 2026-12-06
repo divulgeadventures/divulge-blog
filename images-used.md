@@ -1164,3 +1164,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-06 | https://divulgeadventures.com/wp-content/uploads/2026/10/lake-naivasha-lodges.jpg | safari-while-pregnant
 2026-12-06 | https://divulgeadventures.com/wp-content/uploads/2026/10/masai-mara-and-amboseli-fly-in-safari-2.jpg | safari-while-pregnant
 2026-12-06 | https://divulgeadventures.com/wp-content/uploads/2022/03/snow-capped-peaks-of-mount-kenya-seen-from-a-distance.jpg | safari-while-pregnant
+2026-12-06 | https://divulgeadventures.com/wp-content/uploads/2026/10/herd-of-elephants-crossing-the-plains-below-kilimanjaro.jpg | safari-with-toddlers
+2026-12-06 | https://divulgeadventures.com/wp-content/uploads/2025/11/divulge_adventures_safari-409-scaled.jpg | safari-with-toddlers
+2026-12-06 | https://divulgeadventures.com/wp-content/uploads/2026/01/6000-x-4000divulge_adventures-39-scaled.jpg | safari-with-toddlers
+2026-12-06 | https://divulgeadventures.com/wp-content/uploads/2026/10/kenya-safari-vaccinations.jpg | safari-with-toddlers
+2026-12-06 | https://divulgeadventures.com/wp-content/uploads/2026/10/lake-naivasha-lodges.jpg | safari-with-toddlers
+2026-12-06 | https://divulgeadventures.com/wp-content/uploads/2025/11/5563-x-3708divulge_adventures-scaled.jpg | safari-with-toddlers
