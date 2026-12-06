@@ -1,5 +1,20 @@
 [
  {
+  "id": 14742,
+  "slug": "nairobi-layover-safari",
+  "url": "https://divulgeadventures.com/trip/nairobi-layover-safari/",
+  "title": "Nairobi Layover Safari: Private Game Drive from JKIA",
+  "destination": [
+   19
+  ],
+  "modified": "2026-12-06T15:13:49",
+  "featured_image": {
+   "id": 10995,
+   "url": "https://divulgeadventures.com/wp-content/uploads/2026/08/gamedrive_nairobi_national_park-scaled.jpg",
+   "alt": "Nairobi layover safari: game drive in Nairobi National Park, Kenya"
+  }
+ },
+ {
   "id": 13756,
   "slug": "4-day-masai-mara-conservancy-walking-safari",
   "url": "https://divulgeadventures.com/trip/4-day-masai-mara-conservancy-walking-safari/",
@@ -991,7 +1006,7 @@
   "destination": [
    19
   ],
-  "modified": "2026-10-21T16:15:30",
+  "modified": "2026-12-06T15:30:58",
   "featured_image": {
    "id": 11809,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/male-lion-walking-across-the-plains-of-the-masai-mara.jpg",
@@ -1006,7 +1021,7 @@
   "destination": [
    19
   ],
-  "modified": "2026-10-21T16:15:28",
+  "modified": "2026-12-06T15:30:45",
   "featured_image": {
    "id": 11809,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/male-lion-walking-across-the-plains-of-the-masai-mara.jpg",
@@ -1757,7 +1772,7 @@
   "destination": [
    33
   ],
-  "modified": "2026-11-25T13:22:53",
+  "modified": "2026-12-06T15:31:01",
   "featured_image": {
    "id": 11589,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/Gorilla-Trekking-Rwanda-volcanoes-national-park-safari.jpeg",
@@ -1802,11 +1817,11 @@
   "destination": [
    19
   ],
-  "modified": "2026-10-19T08:39:24",
+  "modified": "2026-12-06T14:58:25",
   "featured_image": {
    "id": 10968,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/07/nairobi-national-park-safari-scaled.jpg",
-   "alt": "Nairobi National Park half day safari: wildlife in Nairobi National Park, Kenya"
+   "alt": "Wildlife in Nairobi National Park on a layover game drive"
   }
  },
  {
