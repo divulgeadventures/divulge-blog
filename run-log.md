@@ -4,6 +4,10 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-06 16:30 | Nothing to do (duplicate run)
+- This run (started about 16:07) also wrote the owner idea "Nairobi layover guide", but a parallel run pushed https://divulgeadventures.com/nairobi-layover/ first (16:13), so this run's version was discarded. By the time it finished, posts 2 (safari-while-pregnant) and 3 (safari-with-toddlers) were also pushed by parallel runs, so no other post was started to avoid another duplicate. Several copies of this task seem to be firing at once; worth checking the schedule.
+- Could not open: nation.africa JKIA article (robots block); divulgeadventures.com/trip/nairobi-layover-safari/ (fetch permission timed out), so whether that trip page is live is still unconfirmed.
+
 ## 2026-12-06 16:19 | New post 3
 - "Safari With Toddlers in Kenya and Tanzania Works When the Drives Are Short and the Lodge Says Yes" https://divulgeadventures.com/safari-with-toddlers/ (SEO title "Safari With Toddlers: Honest Planning for Under-Fives"). Owner idea "Safari with toddlers" (card sprint), Kenya and Tanzania, Safari Themes, new bank row KE-400. Status publish, review score 9, about 2,400 words, scheduled 2026-12-06 18:00 +03:00.
 - Parallel runs: this run first wrote a Nairobi layover post, but another run pushed the same idea first (post 1), so this run's copy was discarded and it wrote the next unchecked sprint idea instead; numbered 3 because post 2 (safari while pregnant) landed during the rebase check. Today's target is 6 (4 card sprint + 2 catch-up for 4 and 5 Dec); 3 done.
@@ -692,6 +696,3 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 - Today's 9 group-sprint posts are already written and scheduled; refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left). No changes made.
 - Could not open: none.
 
-## 2026-11-16 15:53 | Nothing to do
-- Today's 9 group-sprint posts are already written and scheduled; refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left). No changes made.
-- Could not open: none.
