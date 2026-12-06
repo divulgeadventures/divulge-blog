@@ -210,3 +210,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-12-02 | MARKET asia-gulf | Safari Planning Tips | kenya visa for uae residents | kenya-visa-for-uae-residents
 2026-12-02 | MARKET uk-ie-au-nz | Destination Tips | zanzibar holidays | zanzibar-holidays
 2026-12-02 | MARKET fr-it-es | Safari Planning Tips | kenya safari from france | kenya-safari-from-france
+2026-12-06 | MARKET asia-gulf | Safari Themes | kenya safari for indian families | kenya-safari-for-indian-families

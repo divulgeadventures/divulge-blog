@@ -1146,3 +1146,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-02 | https://divulgeadventures.com/wp-content/uploads/2026/02/wild-dog-2.jpg | kenya-safari-from-france
 2026-12-02 | https://divulgeadventures.com/wp-content/uploads/2025/11/divulge-adventures-solio-game-reserve.jpeg | kenya-safari-from-france
 2026-12-02 | https://divulgeadventures.com/wp-content/uploads/2025/12/leopard-night-game-drive-solio-game-reserve.jpg | kenya-safari-from-france
+2026-12-06 | https://divulgeadventures.com/wp-content/uploads/2026/10/kenya-safari-cost.jpg | kenya-safari-for-indian-families
+2026-12-06 | https://divulgeadventures.com/wp-content/uploads/2025/11/IMG_5961_1_11zon-scaled.jpg | kenya-safari-for-indian-families
+2026-12-06 | https://divulgeadventures.com/wp-content/uploads/2026/10/elephant-family-with-young-below-kilimanjaro.jpg | kenya-safari-for-indian-families
+2026-12-06 | https://divulgeadventures.com/wp-content/uploads/2026/11/naivasha-corporate-retreat.jpg | kenya-safari-for-indian-families
+2026-12-06 | https://divulgeadventures.com/wp-content/uploads/2026/06/zebra-drinking-at-a-waterhole.jpg | kenya-safari-for-indian-families

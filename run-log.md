@@ -4,6 +4,12 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-06 15:55 | Market agent asia-gulf
+- "A Kenya Safari for Indian Families Works Best When Grandparents and Children Set the Pace" https://divulgeadventures.com/kenya-safari-for-indian-families/ (SEO title "Kenya Safari for Indian Families: Safe 6-Day Plan in INR"; queue row 6, Safari Themes; no TOPIC_BANK match). Status publish, scheduled 2026-12-06 16:00 +03:00; review score 9; 2,579 words.
+- Facts checked Dec 2026: Kenya eTA FAQs (each passenger needs an eTA, from US$30, ~3 business days); India MoHFW yellow fever page (Kenya endemic, certificate valid 10 days after jab, Rs 300/dose, vaccine contraindicated under 9 months, medical exemption does not avoid quarantine); CDC Kenya traveller page. Prices from the 6 day Kenya family safari (USD 2,380 / 3,410) and 4 day budget Mara-Nakuru (USD 880) trips.
+- Images: featured + 4 body, all owner photos not used in the last 14 days, 0 Unsplash; no captions or credits. Credit check: no rule file or validate.py requires a credit; no posts/market-*.json has one. No field notes available. No indexing brake (research/gsc-weekly.md does not exist).
+- Catch-up: 4 Dec and 5 Dec have no asia-gulf entry (no commits to the repo since 2 Dec), so one catch-up post follows in this run.
+
 ## 2026-12-02 18:33 Trip Optimiser
 - Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run, as the scheduled task says to stop here). Catch-up not needed (queue empty). Price tiers not added (the scheduled prompt says do nothing else once the queue is empty).
 
