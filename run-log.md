@@ -4,6 +4,10 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-06 16:14 | Nothing to do (duplicate run)
+- A second copy of this task ran at the same time (started 16:07) and wrote the same owner idea, "Nairobi layover guide". The other run pushed https://divulgeadventures.com/nairobi-layover/ first (16:13), so this run's version was discarded and nothing else was changed. Two runs firing together may mean the scheduled task is duplicated; worth checking.
+- Could not open: osac.gov Kenya insurance notice and thekenyatimes.com KWS queue article (client errors).
+
 ## 2026-12-06 16:15 | New post 1
 - "Nairobi Layover Plans for Every Gap Between Flights, From Six Hours to Three Days" https://divulgeadventures.com/nairobi-layover/ (SEO title "Nairobi Layover: Best Plans for 6 Hours to 3 Days"). Kenya, Safari Planning Tips, owner idea "Nairobi layover guide" (card sprint), new bank row KE-398. Status publish, review score 9, about 2,970 words, scheduled 2026-12-06 17:00 +03:00. Does not target "nairobi layover safari" (the trip owns it); links /trip/nairobi-layover-safari/ as anchor text, plus the half-day, 2-day Mara flying and 3-day Amboseli fly-in trips.
 - Today's target: 6 new posts (card sprint target of 4, plus 2 catch-up for 4 and 5 Dec, which have no daily posts). Facts checked Dec 2026: eTA transit exemption and processing time (etakenya.go.ke), no eTA on arrival (Kenya High Commission UK), KWS Nairobi NP fee USD 80 / USD 40 child, Nairobi package USD 105, hours 6am-6pm, 117 km² (KWS fee PDF and park page), check in at least 2 hours before departure (KAA). eTA fee and the visitor health insurance amount not quoted (could not re-confirm on an official page today); the post links our Kenya eTA guide instead.
@@ -691,6 +695,3 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 - Images: 3 from the owner's Media Library in the body (Mount Kenya above the clouds, Laikipia wild dogs, Mara acacia sunset) and 2 from Unsplash in the body (Kenya south coast, deck over green hills); featured image from Unsplash (Diani Beach sunrise). No credits.
 - Skipped topics: none. Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left).
 - Could not open: etakenya.go.ke home page (permission request timed out; the FAQ page opened), flysafarilink.com Diani page (bot protection).
-
-## 2026-11-16 13:33 Trip Optimiser
-- Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run).
