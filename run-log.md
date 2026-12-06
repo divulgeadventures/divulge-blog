@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-06 16:15 | New post 1
+- "Nairobi Layover Plans for Every Gap Between Flights, From Six Hours to Three Days" https://divulgeadventures.com/nairobi-layover/ (SEO title "Nairobi Layover: Best Plans for 6 Hours to 3 Days"). Kenya, Safari Planning Tips, owner idea "Nairobi layover guide" (card sprint), new bank row KE-398. Status publish, review score 9, about 2,970 words, scheduled 2026-12-06 17:00 +03:00. Does not target "nairobi layover safari" (the trip owns it); links /trip/nairobi-layover-safari/ as anchor text, plus the half-day, 2-day Mara flying and 3-day Amboseli fly-in trips.
+- Today's target: 6 new posts (card sprint target of 4, plus 2 catch-up for 4 and 5 Dec, which have no daily posts). Facts checked Dec 2026: eTA transit exemption and processing time (etakenya.go.ke), no eTA on arrival (Kenya High Commission UK), KWS Nairobi NP fee USD 80 / USD 40 child, Nairobi package USD 105, hours 6am-6pm, 117 km² (KWS fee PDF and park page), check in at least 2 hours before departure (KAA). eTA fee and the visitor health insurance amount not quoted (could not re-confirm on an official page today); the post links our Kenya eTA guide instead.
+- Images: featured + 6 body, all owner photos (none used in the last 14 days or today), 0 Unsplash; no captions or credits. No field notes available. Keyword density 1.05%+ because validate.py still requires 1.05-1.3%.
+- OWNER CHECK: the layover trip page was imported today and is not yet in site-data/trips.json; the post links https://divulgeadventures.com/trip/nairobi-layover-safari/, so please confirm it is live.
+- Could not open: none.
+
 ## 2026-12-06 15:55 | Market agent asia-gulf
 - "A Kenya Safari for Indian Families Works Best When Grandparents and Children Set the Pace" https://divulgeadventures.com/kenya-safari-for-indian-families/ (SEO title "Kenya Safari for Indian Families: Safe 6-Day Plan in INR"; queue row 6, Safari Themes; no TOPIC_BANK match). Status publish, scheduled 2026-12-06 16:00 +03:00; review score 9; 2,579 words.
 - Facts checked Dec 2026: Kenya eTA FAQs (each passenger needs an eTA, from US$30, ~3 business days); India MoHFW yellow fever page (Kenya endemic, certificate valid 10 days after jab, Rs 300/dose, vaccine contraindicated under 9 months, medical exemption does not avoid quarantine); CDC Kenya traveller page. Prices from the 6 day Kenya family safari (USD 2,380 / 3,410) and 4 day budget Mara-Nakuru (USD 880) trips.
@@ -687,42 +694,3 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ## 2026-11-16 13:33 Trip Optimiser
 - Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run).
-
-## 2026-11-16 13:00 | New post 7
-- "Is a Tanzania Safari for Seniors Too Tiring? How to Plan One Your Group Will Enjoy": https://divulgeadventures.com/tanzania-safari-for-seniors/ (Tanzania, Safari Themes, group sprint row TZ-331). Scheduled for 16 Nov 16:00 Nairobi time.
-- Group links: /group-safaris/family-safaris/ (intro and Trip CTA), /group-safaris/ once, /group-safaris/organise-a-group-safari/, orange button to the group inquiry form; trips: 8 Day Tanzania Safari (premium parks) and Tanzania Luxury Safari (their "from" prices quoted from the trip pages). Facts checked November 2026: park fees and US$295 crater fee, Coastal Aviation 15 kg soft-bag rule and free mobility aids, Tanzania Tourist Board crater altitude, CDC yellow fever advice for over-60s, Tanzania inbound insurance (US$44, 10% group discount from 10 adults, ATTA). Park-fee totals labelled as estimates.
-- Images: 3 from the owner's Media Library in the body (Tarangire elephants, road above the Ngorongoro Crater, Serengeti cheetah) and 2 from Unsplash in the body (light aircraft on a Tanzania airstrip, safari tent porch); featured image from Unsplash (Serengeti sunset). No credits.
-- Skipped topics: none (cycle gave Tanzania; all six destinations already had a post today, so this is Tanzania's second). Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left).
-- Could not open: whc.unesco.org Ngorongoro page (permission request timed out).
-
-## 2026-11-16 11:56 | New post 6
-- "A Namibia Tour for Seniors Works Best With Short Drives, Two-Night Stops and a Guide at the Wheel": https://divulgeadventures.com/namibia-tour-for-seniors/ (Namibia, Safari Themes, group sprint row NA-320; focus keyword refined from "guided namibia tour for seniors" to "namibia tour for seniors", the shorter phrase people search). Scheduled for 16 Nov 15:00 Nairobi time.
-- Group links: /group-safaris/family-safaris/ (intro and Trip CTA), /group-safaris/ once, /group-safaris/organise-a-group-safari/, orange button to the group inquiry form; trips: 7 Day Namibia Family Safari and 5 Day Namibia Celebration Safari. Facts: Namibia visa N$1,600 for 33 nationalities (Namibian embassy notice), Etosha/Namib-Naukluft N$280 per foreign adult per day from 1 April 2026 (Namibian.org report), CDC malaria regions, NWR directions and Sossusvlei distances, all checked November 2026; no package prices quoted. Review-stars line left out because the validator fails bold text inside a paragraph (same as today's other posts).
-- Images: 2 from the owner's Media Library in the body (Walvis Bay flamingos, Damaraland trees) and 3 from Unsplash in the body (Etosha elephants, Dead Vlei, lodge lounge by red rocks); featured image from Unsplash (Etosha elephants). No credits.
-- Skipped topics: none (cycle gave Uganda, already written today, then Kenya, Botswana and Tanzania also written, so Namibia). Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left).
-- Could not open: none.
-
-## 2026-11-16 10:56 | New post 5
-- "How to Plan a Tanzania Birthday Safari for a Milestone Year With Friends": https://divulgeadventures.com/tanzania-birthday-safari/ (Tanzania, Safari Themes, group sprint row TZ-330; focus keyword refined from "milestone birthday safari tanzania" to "tanzania birthday safari", a shorter phrase that reads naturally). Scheduled for 16 Nov 14:00 Nairobi time.
-- Group links: /group-safaris/special-occasion-safaris/ (intro and Trip CTA), /group-safaris/ once, /group-safaris/organise-a-group-safari/, orange button to the group inquiry form; trips: 9 Day Tanzania Celebration Safari with Zanzibar and 8 Days Tanzania & Zanzibar Safari & Beach. Facts: park fees (US$82.60 Serengeti, US$70.80 Ngorongoro, US$295 crater fee per vehicle), Serengeti Balloon Safaris price and launch areas (US$599), eVisa fees, mainland US$44 inbound insurance from 1 Oct 2026, all checked November 2026; park-fee total labelled as an estimate, no package prices quoted.
-- Images: 3 from the owner's Media Library in the body (Serengeti plains, Ngorongoro Crater, balloon safari) and 2 from Unsplash in the body (Serengeti sunset, Zanzibar sailing boat); featured image from Unsplash (Serengeti sunset). No credits.
-- Skipped topics: none (cycle gave Tanzania). Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left).
-- Could not open: norway.no page on Tanzania's mandatory travel insurance (site error).
-
-## 2026-11-16 09:57 | New post 4
-- "A Botswana Mobile Safari With Friends: Crew, Campsites and How the Costs Split": https://divulgeadventures.com/botswana-mobile-safari/ (Botswana, Safari Themes, group sprint row BW-316; focus keyword refined from "botswana mobile camping safari for groups" to "botswana mobile safari"). Scheduled for 16 Nov 13:00 Nairobi time.
-- Group links: /group-safaris/special-occasion-safaris/ (intro and Trip CTA), /group-safaris/ once, /group-safaris/organise-a-group-safari/, orange button to the group inquiry form; trips: 7 Day Botswana Family Camping Safari and 7 Day Botswana Celebration Safari. Facts: campsite operators and fee-payment order (Getaway), drive distances, NHS Fit for Travel malaria advice, Botswana government visa page, proposed P380 to P500 park fee rise (Botswana Daily News, Feb 2026; reported postponed) — no fee stated as confirmed and no package prices quoted.
-- Images: 4 from the owner's Media Library in the body (Moremi trip photo, Okavango wild dogs, Moremi kudu, Okavango hippos) and 1 from Unsplash in the body (vehicle on a Chobe track); featured image from Unsplash (Okavango elephant). No credits.
-- Skipped topics: none (cycle gave Uganda, already written today, so Botswana). Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left).
-- Could not open: tourismupdate.com article on Botswana park fees (page loaded without the article text).
-
-## 2026-11-16 08:58 | New post 3
-- "Is a Lake Kivu Retreat Right for Your Yoga Group? What Rwanda's Quiet Shore Offers": https://divulgeadventures.com/lake-kivu-retreat/ (Rwanda, Safari Themes, group sprint row RW-311; focus keyword refined from "lake kivu wellness retreat" to "lake kivu retreat"). Scheduled for 16 Nov 12:00 Nairobi time.
-- Group links: /group-safaris/club-safaris/ (intro and Trip CTA), /group-safaris/ once, /group-safaris/organise-a-group-safari/, orange button to the group inquiry form; trips: 8 Days Rwanda Primates and Lake Kivu Experience and 6 Days Rwanda Wildlife, Culture and Lake Kivu Holiday. Facts from Visit Rwanda (towns, Congo Nile Trail), Rwanda Convention Bureau (Lake Kivu Serena facilities), Rwanda embassy visa page (US$50, checked November 2026) and CDC (freshwater/bilharzia advice); retreat costs are labelled estimates, no package prices quoted.
-- Images: 2 from the owner's Media Library (gorilla in Volcanoes NP, Nyungwe canopy walk) and 3 from Unsplash in the body (hamerkop on Napoleon Island, boat on calm water, road above a lake); featured image from Unsplash (island on Lake Kivu). No credits. Kivu owner photos were all used in the last 14 days, so Unsplash was used for the lake.
-- Skipped topics: none (cycle gave Rwanda). Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left).
-- Could not open: none.
-
-## 2026-11-16 08:34 Trip Optimiser
-- Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run).
-

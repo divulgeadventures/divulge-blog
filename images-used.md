@@ -1151,3 +1151,10 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-06 | https://divulgeadventures.com/wp-content/uploads/2026/10/elephant-family-with-young-below-kilimanjaro.jpg | kenya-safari-for-indian-families
 2026-12-06 | https://divulgeadventures.com/wp-content/uploads/2026/11/naivasha-corporate-retreat.jpg | kenya-safari-for-indian-families
 2026-12-06 | https://divulgeadventures.com/wp-content/uploads/2026/06/zebra-drinking-at-a-waterhole.jpg | kenya-safari-for-indian-families
+2026-12-06 | https://divulgeadventures.com/wp-content/uploads/2026/10/day-trips-from-nairobi.jpg | nairobi-layover
+2026-12-06 | https://divulgeadventures.com/wp-content/uploads/2025/11/nairobi-national-park-divulge-adventures-2-scaled.jpg | nairobi-layover
+2026-12-06 | https://divulgeadventures.com/wp-content/uploads/2026/08/divulge-adventures-nairobi-national-park-scaled.jpg | nairobi-layover
+2026-12-06 | https://divulgeadventures.com/wp-content/uploads/2026/11/elephant-orphanage-and-giraffe-centre.jpg | nairobi-layover
+2026-12-06 | https://divulgeadventures.com/wp-content/uploads/2026/07/nairobi-national-park-safari-divulge-adventures-scaled.jpg | nairobi-layover
+2026-12-06 | https://divulgeadventures.com/wp-content/uploads/2026/08/divulge-adventures-nairobi-national-park-5-scaled.jpg | nairobi-layover
+2026-12-06 | https://divulgeadventures.com/wp-content/uploads/2026/11/church-group-trip-to-kenya.jpg | nairobi-layover

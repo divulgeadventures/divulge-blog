@@ -385,6 +385,7 @@ The original 8 clusters were moved into TOPIC_BANK.csv on 2026-10-08 (their unwr
 - https://divulgeadventures.com/kenya-visa-for-uae-residents/ (kenya visa for uae residents)
 - https://divulgeadventures.com/kenya-safari-from-france/ (kenya safari from france)
 - https://divulgeadventures.com/kenya-safari-for-indian-families/ (kenya safari for indian families)
+- https://divulgeadventures.com/nairobi-layover/ (nairobi layover)
 
 ## Indexing brake (owner rule, 30 Nov 2026)
 
