@@ -212,3 +212,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-12-02 | MARKET fr-it-es | Safari Planning Tips | kenya safari from france | kenya-safari-from-france
 2026-12-06 | MARKET asia-gulf | Safari Themes | kenya safari for indian families | kenya-safari-for-indian-families
 2026-12-06 | Kenya KE-398 | Safari Planning Tips | nairobi layover | nairobi-layover
+2026-12-06 | Kenya KE-399 | Safari Planning Tips | safari while pregnant | safari-while-pregnant

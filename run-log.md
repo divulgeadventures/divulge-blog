@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-06 16:20 | New post 2
+- "A Safari While Pregnant Starts With Your Doctor, and Kenya's Malaria and Zika Advice" https://divulgeadventures.com/safari-while-pregnant/ (SEO title "Safari While Pregnant: 5 Honest Checks Before Kenya"). Kenya, Safari Planning Tips, owner idea "Safari while pregnant" (card sprint), new bank row KE-399. Status publish, review score 9, about 2,300 words, scheduled 2026-12-06 17:00 +03:00 (shares the hour with post 1, as the owner's instruction for this run allowed).
+- Topic fixed by the owner's instruction for this run (parallel runs are writing the other sprint posts), so "Safari with toddlers" was left for another run. No refresh this run.
+- Facts checked Dec 2026: CDC pregnant-traveller page and Kenya malaria table (malaria below 2,500 m incl. Nairobi and game parks), NHS Fit for Travel Kenya and pregnancy pages (low risk in Nairobi and highlands; Zika risk, postpone non-essential travel; declare pregnancy to insurer; YF certificate rule), TravelHealthPro pregnancy factsheet (YF vaccine generally avoided, DEET to 50%), UKHSA 2026 special risk groups (antimalarials in pregnancy), Kenya Airways expectant mothers page (clearance after 28 weeks, no travel from 36/32 weeks; page dated 2023). Post states it is not medical advice and sends readers to their doctor.
+- Images: featured + 5 body, all owner photos (none used in the last 14 days or today), 0 Unsplash; no captions or credits. No field notes available. Added zika, babymoon, factsheet to spelling-allowlist.txt.
+- Could not open: none.
+
 ## 2026-12-06 16:14 | Nothing to do (duplicate run)
 - A second copy of this task ran at the same time (started 16:07) and wrote the same owner idea, "Nairobi layover guide". The other run pushed https://divulgeadventures.com/nairobi-layover/ first (16:13), so this run's version was discarded and nothing else was changed. Two runs firing together may mean the scheduled task is duplicated; worth checking.
 - Could not open: osac.gov Kenya insurance notice and thekenyatimes.com KWS queue article (client errors).
@@ -688,10 +695,3 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 - Images: 2 from the owner's Media Library in the body (Nyungwe National Park, Nyungwe and Lake Kivu canopy walk) and 4 from Unsplash in the body (bikepacking bike, dirt road to a mountain, hardtail mountain bike, tree-lined dirt road); featured image from Unsplash (mountain bike beside a dirt road). No credits.
 - Skipped topics: none. Today's 9 sprint posts are complete. Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left).
 - Could not open: travel.state.gov new advisory URL (client error; the older advisory URL opened), divulgeadventures.com image files (blocked by the session's network proxy, so the two owner photos were chosen from their Media Library titles).
-
-## 2026-11-16 14:30 | New post 8
-- "A Kenya Yoga Retreat for Your Group, From Highland Mornings to Mara Sunrises": https://divulgeadventures.com/kenya-yoga-retreat/ (Kenya, Safari Themes, group sprint row KE-381; focus keyword refined from "yoga retreat kenya safari" to "kenya yoga retreat", the phrase people search). Scheduled for 16 Nov 17:00 Nairobi time.
-- Destination: every country already had a post today, so Kenya took its second slot because it has the most group rows left (9 before this post). Group links: /group-safaris/club-safaris/ (intro and Trip CTA), /group-safaris/ once, /group-safaris/organise-a-group-safari/, orange button to the group inquiry form; trips: 5 Day Diani to Amboseli and Masai Mara Fly-in Safari and 7 Day Solio, Naivasha and Masai Mara Triangle (no prices quoted). Facts checked November 2026: Kenya eTA from US$30 and 3 working days (official eTA FAQs), mandatory Kenyan travel health insurance from 5 Oct 2026 (GOV.UK), Travel Health Pro malaria and yellow fever advice, Mara fees US$100/US$200 by season, Nanyuki altitude.
-- Images: 3 from the owner's Media Library in the body (Mount Kenya above the clouds, Laikipia wild dogs, Mara acacia sunset) and 2 from Unsplash in the body (Kenya south coast, deck over green hills); featured image from Unsplash (Diani Beach sunrise). No credits.
-- Skipped topics: none. Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left).
-- Could not open: etakenya.go.ke home page (permission request timed out; the FAQ page opened), flysafarilink.com Diani page (bot protection).

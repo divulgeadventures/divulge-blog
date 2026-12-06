@@ -1158,3 +1158,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-06 | https://divulgeadventures.com/wp-content/uploads/2026/07/nairobi-national-park-safari-divulge-adventures-scaled.jpg | nairobi-layover
 2026-12-06 | https://divulgeadventures.com/wp-content/uploads/2026/08/divulge-adventures-nairobi-national-park-5-scaled.jpg | nairobi-layover
 2026-12-06 | https://divulgeadventures.com/wp-content/uploads/2026/11/church-group-trip-to-kenya.jpg | nairobi-layover
+2026-12-06 | https://divulgeadventures.com/wp-content/uploads/2026/10/giraffe-feeding-on-tree-tops-in-samburu-scaled.jpg | safari-while-pregnant
+2026-12-06 | https://divulgeadventures.com/wp-content/uploads/2022/03/mount-kenya-range-rising-above-the-clouds.jpg | safari-while-pregnant
+2026-12-06 | https://divulgeadventures.com/wp-content/uploads/2026/10/pair-of-grey-crowned-cranes-in-kenya.jpg | safari-while-pregnant
+2026-12-06 | https://divulgeadventures.com/wp-content/uploads/2026/10/lake-naivasha-lodges.jpg | safari-while-pregnant
+2026-12-06 | https://divulgeadventures.com/wp-content/uploads/2026/10/masai-mara-and-amboseli-fly-in-safari-2.jpg | safari-while-pregnant
+2026-12-06 | https://divulgeadventures.com/wp-content/uploads/2022/03/snow-capped-peaks-of-mount-kenya-seen-from-a-distance.jpg | safari-while-pregnant
