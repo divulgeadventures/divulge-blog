@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-07 19:50 | New post 5 (catch-up for 5 Dec)
+- "Tanzania Safari Vaccinations Depend on Your Route, Especially if You Cross From Kenya" https://divulgeadventures.com/tanzania-safari-vaccinations/ (SEO title "Tanzania Safari Vaccinations: Honest Advice on Malaria"). Owner idea (card sprint), Tanzania, Safari Planning Tips, new bank row TZ-336. Status publish, review score 8 (voice docked for the keyword repetition validate.py's density rule needs), about 3,000 words, scheduled 2026-12-07 21:00 +03:00.
+- Differs from /kenya-safari-vaccinations/ and /yellow-fever-requirements-ke-tz/: yellow fever rule by route (direct flights, Addis transit, Kenya leg via Namanga), CDC vs UK vaccine table, 1,800 m malaria table with the Ngorongoro rim, clinic timeline. Links /trip/7-day-kenya-tanzania-safari-amboseli-ngorongoro/ and /trip/tarangire-ngorongoro-serengeti-safari/. Official sources: CDC, TravelHealthPro, UK malaria guidelines 2026, FCDO, Tanzanian Embassy, WHO.
+- Images: featured + 5 body; 3 owner photos (Serengeti, Ngorongoro Crater, elephants with baobabs) and 3 Unsplash (mosquito net bed, beach from above, Serengeti plains). No credits. No field notes available. Owner photos were last used 1 Dec (none unused in the last 14 days fit Tanzania).
+- Card sprint still on. One more catch-up post for 5 Dec is owed today but this run did not write it (5 Dec leaves the window tomorrow). Next owner idea: Special diets on safari. Today's refresh is already done.
+- Could not open: the CDC Yellow Book country table (its Tanzania row did not load; CDC's Tanzania destination page was used instead); fitfortravel.nhs.uk Tanzania malaria map (updates paused since July 2025, no content).
+
 ## 2026-12-07 18:05 | New post 4
 - "Safari Lodges That Accept Toddlers in Kenya and Tanzania, Policy by Policy" https://divulgeadventures.com/safari-lodges-that-accept-toddlers/ (SEO title "Safari Lodges That Accept Toddlers: 11 Best Family Picks"). Owner idea (card sprint), Kenya and Tanzania, Accommodation Guide, new bank row KE-405. Focus keyword refined to "lodges that accept toddlers" (contained in the owner's phrase; validate.py's density rule would have meant stuffing the 5-word version). Status publish, review score 9, about 2,970 words, scheduled 2026-12-07 19:00 +03:00.
 - Differs from /safari-with-toddlers/ and /masai-mara-with-kids/ (5-6 lodges each): 11 lodges' own child policies with links (Governors' Camp, Mara Serena, Angama, Sopa, Amboseli Serena, Elewana Tortilis, Sweetwaters Serena, Four Seasons Serengeti, Serengeti Serena, Ngorongoro Serena, &Beyond Ngorongoro Crater Lodge), 4 camps with higher minimum ages, private-vehicle and fence rules, toddler costs. Links /trip/6-day-kenya-family-safari/ (US$2,380 from the trip page) and /trip/7-day-kenya-tanzania-safari-amboseli-ngorongoro/. Official sources: KWS fee PDF, CDC, NHS Fit for Travel. Elewana's family page is from 2019 and Sopa's child rates from an earlier rate sheet; both are labelled as such in the post.
@@ -763,11 +770,3 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ## 2026-11-18 08:33 Trip Optimiser
 - Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run).
-
-## 2026-11-18 08:05 | New post 2
-- "Masai Mara Photography Tour for a Camera Club: Conservancy Rules, Vehicle Seats and the Months That Shoot Best" – https://divulgeadventures.com/masai-mara-photography-tour/
-- Kenya, Safari Themes; group sprint row KE-383 (focus keyword refined to "masai mara photography tour", written for camera club organisers; differentiated from the Serengeti, Botswana and Namibia photography posts). Scheduled for 11:00 Nairobi time today.
-- Images: 5 from the owner's Media Library in the body (lion on golden grass, leopard in a tree, Mara River crossing, pair of lions, lion at sunset) plus an owner photo as featured image; 0 from Unsplash. No credits. Reserve fee (US$100/US$200) confirmed from an August 2026 K24 report; off-road, Triangle five-vehicle limit and conservancy rules from Africa Geographic; drone rules from KCAA regulations and a September 2026 guide. Camp costs given only as labelled estimates; no package prices quoted.
-- Skipped topics: none. Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left).
-- Could not open: nation.africa Masai Mara planning guide (blocked), thekenyatimes.com KCAA drone explainer (error), flysafarilink.com terms (bot protection; luggage weight not stated in the post).
-

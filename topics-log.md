@@ -228,3 +228,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-12-07 | Kenya KE-404 | Safari Planning Tips | jkia to nairobi national park | jkia-to-nairobi-national-park
 2026-12-07 | Kenya KE-405 | Accommodation Guide | lodges that accept toddlers | safari-lodges-that-accept-toddlers
 2026-12-07 | OWNER | Safari Planning Tips | winter sun safari | winter-sun-safari
+2026-12-07 | Tanzania TZ-336 | Safari Planning Tips | tanzania safari vaccinations | tanzania-safari-vaccinations

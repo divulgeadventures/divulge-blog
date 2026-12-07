@@ -1256,3 +1256,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/10/wildebeest-herd-kicking-up-dust-on-the-dry-savanna.jpg | winter-sun-safari
 2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/11/tanzania-ground-handler.jpg | winter-sun-safari
 2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/12/malindi-travel-guide.jpg | winter-sun-safari
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2025/12/Tanzania-Serengeti-safari.jpg | tanzania-safari-vaccinations
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2025/11/6000-x-4000divulge_adventures-2-1-scaled.jpg | tanzania-safari-vaccinations
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/05/elephants-at-a-waterhole-with-baobab-trees-in-tanzania.jpg | tanzania-safari-vaccinations
+2026-12-07 | https://images.unsplash.com/photo-1747056032562-1c73b853a79d?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8c2FmYXJpJTIwdGVudCUyMG1vc3F1aXRvJTIwbmV0fGVufDB8MHx8fDE3OTY2NjIyNTh8Mg&ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | tanzania-safari-vaccinations
+2026-12-07 | https://images.unsplash.com/photo-1634646350433-fe03ad698448?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8NXx8WmFuemliYXIlMjBiZWFjaHxlbnwwfDB8fHwxNzk2NjYyMjU5fDI&ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | tanzania-safari-vaccinations
+2026-12-07 | https://images.unsplash.com/photo-1586398001760-068b32569e00?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8OHx8U2VyZW5nZXRpJTIwYWNhY2lhJTIwc3Vuc2V0fGVufDB8MHx8fDE3OTY2NjIyNjB8Mg&ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | tanzania-safari-vaccinations
