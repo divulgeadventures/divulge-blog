@@ -1225,3 +1225,11 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-07 | https://images.unsplash.com/photo-1535758180808-99b1752d8522?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8NXx8c2FmYXJpJTIwdGVudCUyMGtlbnlhfGVufDB8MHx8fDE3OTY2MzM3NDB8Mg&ixlib=rb-4.1.0&q=80&w=1080 | masai-mara-with-kids
 2026-12-07 | https://images.unsplash.com/photo-1519659528534-7fd733a832a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8TWFzYWklMjBNYXJhfGVufDB8MHx8fDE3OTY2MzM3Mzh8Mg&ixlib=rb-4.1.0&q=80&w=1080 | masai-mara-with-kids
 2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/05/elephant-walking-through-green-grassland-on-safari.jpg | masai-mara-with-kids
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2025/11/4527-x-2741divulge_adventures_1-5-scaled.jpg | kenya-honeymoon-safari
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_safari-32-scaled.jpg | kenya-honeymoon-safari
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2025/11/divulge-adventures-46.jpg | kenya-honeymoon-safari
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_safari-66.jpg | kenya-honeymoon-safari
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/11/kenya-yoga-retreat.jpg | kenya-honeymoon-safari
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2025/11/5501-x-3667divulge_adventures-scaled.jpg | kenya-honeymoon-safari
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/11/masai-mara-balloon-safari.jpg | kenya-honeymoon-safari
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/11/traditional-dhow-sailing-off-lamu-island-kenya.jpg | kenya-honeymoon-safari

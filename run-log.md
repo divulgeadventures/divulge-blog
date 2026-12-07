@@ -20,6 +20,12 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 - Could not open: none (site copy from 6 Dec 19:01, under 2 days old). RDB and the Uganda fee pages were read through a fetch.
 - Next: R7 10-day-kenya-tanzania-safari-masai-mara-serengeti (13698), R8 7-day-kenya-honeymoon-safari-masai-mara-diani (13684).
 
+## 2026-12-07 11:40 | Refresh: kenya-honeymoon-safari (owner request)
+- Refreshed /kenya-honeymoon-safari/ in place (posts/refresh-2026-12-07-kenya-honeymoon-safari.json, validate.py PASS, about 3,100 words, review 8). Why: GSC impressions fell from about 35 a day to about 3 a day from 17 Nov, 0 clicks in 28 days.
+- New: H2 "Kenya Safari for Couples and Honeymooners", a who-should-choose-what table, our 7-day trip prices (Mid-range US$2,850, Luxury US$4,090, Premium Luxury US$6,030, low season, from the trip page), links to /trip/7-day-kenya-honeymoon-safari-masai-mara-diani/ in the intro, itinerary and green CTA, plus /ashnil-mara-camp/ and /diani-beach/. New title, SEO title and meta; fewer keyword H2s; KWS and Kenya eTA official links.
+- Images: all 5 Unsplash photos replaced with 7 Media Library photos (owner asked to treat Media Library uploads as theirs), new featured image from the Media Library.
+- Not done: no couple's review quoted (none found in site-data/reviews.json). Queue row set to done.
+
 ## 2026-12-07 12:10 | New post 2
 - "The Masai Mara With Kids, Age by Age: Camps, Game Drives and the Right Months" https://divulgeadventures.com/masai-mara-with-kids/ (SEO title "Masai Mara With Kids: Best Ages, Camps and Months"). Owner idea "Masai Mara with kids" (card sprint), Kenya, Safari Themes, new bank row KE-403. Status publish, review score 9, about 2,700 words, scheduled 2026-12-07 13:00 +03:00.
 - Facts checked Dec 2026: Mara reserve fees (adults USD 100 Jan-Jun / 200 Jul-Dec, children 9-17 USD 50, 8 and under free, 12-hour 6am-6pm ticket) from Angama Mara's rates page and the Mara Triangle fee page (age bands; its fee figures are images); balloon minimum age 8 and 1.2 m (Governors' Balloon Safaris FAQ, Angama balloon page); child policies from Mara Serena, Angama and Mahali Mzuri sites (re-checked today) plus Sopa, Porini and Kempinski policies as checked by the 6 Dec toddler post. Malaria/yellow fever wording uses the CDC, UK guidelines and NHS links checked in today's malaria post.
