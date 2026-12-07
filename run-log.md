@@ -4,6 +4,14 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-07 15:25 | New post 3
+- "How to Get From JKIA to Nairobi National Park, Gate by Gate and Hour by Hour" https://divulgeadventures.com/jkia-to-nairobi-national-park/ (SEO title "JKIA to Nairobi National Park: 3 Gates and the Best Route"). Owner idea "JKIA to Nairobi National Park" (card sprint), Kenya, Safari Planning Tips, new bank row KE-404. Status publish, review score 8, about 2,450 words, scheduled 2026-12-07 16:00 +03:00.
+- Differs from /nairobi-layover/ (that post plans by layover length): this one is the route itself, comparing East Gate (off Mombasa Road), Main Gate and Mbagathi Gate with drive times by traffic, transport options (private 4x4, KAA-licensed taxi, self-drive) and how to pay. Main link /trip/nairobi-layover-safari/, plus the half-day trip, /nairobi-national-park/, /nairobi-layover/, /kenya-eta/, /kenya-park-fees/ and /elephant-orphanage-and-giraffe-centre/. Gate drive times for Main and Mbagathi gates are labelled as planning estimates.
+- Facts checked Dec 2026: KWS Nairobi NP pages (117 km², 6am-6pm, USD 80/40, eCitizen payment, KES 600 vehicle charge, KES 2,000 guide, self-drive rules); KWS fee PDF (child 5-17, under-5 free); Kenyans.co.ke May 2025 reports on the gate queues, East and Mbagathi gates and express lanes for prepaid tickets; KAA taxi page. eTA link reused from the 6 Dec layover post.
+- Images: featured + 5 body; 4 owner photos (game drive, park near JKIA, skyline, park scene; all used within the last 14 days because every Nairobi NP photo in the Media Library was, none used today) and 2 Unsplash (rhinos and giraffe, both described as Nairobi National Park). No credits. No field notes available.
+- Card sprint still on (target 4 today, plus up to 2 catch-up for 5 Dec): 3 of 4 written; the 18:48 run should write post 4 (and catch-up posts if time allows) before any refresh. Today's refresh is already done.
+- Could not open: en.wikipedia.org Nairobi National Park (fetch permission timed out); thekenyatimes.com articles on the gate queues (site error).
+
 ## 2026-12-07 13:29 | Market agent fr-it-es (catch-up for 5 Dec)
 - "Watamu Works Best When You Plan Around the Tide, From the Reef to Mida Creek" https://divulgeadventures.com/watamu-holiday-guide/ (SEO title "Watamu in 5 Days: Best Tide-Timed Plan for Reef and Creek"). Queue row 0 "watamu holiday guide", focus keyword refined to "watamu" (Semrush IT 8,100/mo); TOPIC_BANK KE-366 marked done. Differs from /safari-and-watamu-beach/ (tide-timed 5-day stay, Mida Creek, Arabuko-Sokoke, Gede fees, month table) and today's Malindi post. Destination Tips.
 - Status publish, scheduled 2026-12-07 14:00 +03:00 (next free hour), review score 9, about 2,670 words. Today's normal fr-it-es post (/malindi-travel-guide/) was already done at 03:30, so this run wrote only the catch-up. 6 Dec is still owed; tomorrow's run can catch it up.
@@ -748,19 +756,3 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 ## 2026-11-17 19:49 | Nothing to do
 - Today's 9 sprint posts are already written and scheduled; refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left). No post changes.
 - Could not open: none.
-
-## 2026-11-17 18:49 | Nothing to do
-- Today's 9 sprint posts are already written and scheduled; refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left). No post changes.
-- Could not open: none.
-
-## 2026-11-17 18:33 Trip Optimiser
-- Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run).
-
-## 2026-11-17 17:50 | Nothing to do
-- Today's 9 sprint posts are already written and scheduled; refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left). No post changes.
-- Could not open: none.
-
-## 2026-11-17 16:50 | Nothing to do
-- Today's 9 sprint posts are already written and scheduled; refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left). No post changes.
-- Could not open: none.
-

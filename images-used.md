@@ -1238,3 +1238,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-07 | https://images.unsplash.com/photo-1589556183130-530470785fab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8S2VueWElMjBtYW5ncm92ZXN8ZW58MHwwfHx8MTc5NjYzOTE0NHwy&ixlib=rb-4.1.0&q=80&w=1080 | watamu-holiday-guide
 2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/10/sunbird-feeding-on-nectar-from-blossoms.jpg | watamu-holiday-guide
 2026-12-07 | https://images.unsplash.com/photo-1673883749932-e07c7a47bbc8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Mnx8R2VkZSUyMHJ1aW5zJTIwS2VueWF8ZW58MHwwfHx8MTc5NjYzOTEzMXwy&ixlib=rb-4.1.0&q=80&w=1080 | watamu-holiday-guide
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/08/gamedrive_nairobi_national_park-scaled.jpg | jkia-to-nairobi-national-park
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/08/divulge-adventures-nairobi-national-park-5-scaled.jpg | jkia-to-nairobi-national-park
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/11/church-group-trip-to-kenya.jpg | jkia-to-nairobi-national-park
+2026-12-07 | https://images.unsplash.com/photo-1736680838578-ce34c2046496?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Mnx8TmFpcm9iaSUyME5hdGlvbmFsJTIwUGFyayUyMHJoaW5vfGVufDB8MHx8fDE3OTY2NDQ1NzV8Mg&ixlib=rb-4.1.0&q=80&w=1080 | jkia-to-nairobi-national-park
+2026-12-07 | https://images.unsplash.com/photo-1740342540051-a29f8a9cddf6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Nnx8TmFpcm9iaSUyME5hdGlvbmFsJTIwUGFyayUyMHJoaW5vfGVufDB8MHx8fDE3OTY2NDQ1NzV8Mg&ixlib=rb-4.1.0&q=80&w=1080 | jkia-to-nairobi-national-park
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2025/11/nairobi-national-park-divulge-adventures-2-scaled.jpg | jkia-to-nairobi-national-park

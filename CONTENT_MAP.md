@@ -407,3 +407,4 @@ Keep the current posting rate, but never let it look like mass-produced content 
 EXISTING CONTENT SCORES (owner, 7 Dec 2026): published posts and pages that score 90 or more in Rank Math are fine. Do not spend runs refreshing them. New posts and trips still target 96+.
 - https://divulgeadventures.com/malindi-travel-guide/ (malindi)
 - https://divulgeadventures.com/masai-mara-with-kids/ (masai mara with kids)
+- https://divulgeadventures.com/jkia-to-nairobi-national-park/ (jkia to nairobi national park)
