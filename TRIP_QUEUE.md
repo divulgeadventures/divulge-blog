@@ -13,8 +13,8 @@ Trip pages with impressions but no clicks in Google Search Console (28 days to 4
 
 | # | Destination | Trip slug | ID | Status | Focus keyword | File |
 |---|---|---|---|---|---|---|
-| G1 | Uganda | gorilla-and-chimpanzee-trekking-safari | 8738 | todo |  |  |
-| G2 | Rwanda | mount-bisoke-hike | 11533 | todo |  |  |
+| G1 | Uganda | gorilla-and-chimpanzee-trekking-safari | 8738 | done 2026-12-07 | gorilla and chimpanzee trekking safari | uganda-8738-9-day-gorilla-and-chimpanzee-trekking-safari.json |
+| G2 | Rwanda | mount-bisoke-hike | 11533 | done 2026-12-07 | the mount bisoke hike | rwanda-11533-1-day-mount-bisoke-hike-crater-lake.json |
 
 - G1 note: GSC 2026-12-07: 65 impr, pos 8.4, 0 clicks (CTR 0%); fix: page 1 but no clicks, so rewrite the title and meta (days, gorillas + chimps in one trip, price from), and check the overview names Bwindi and Kibale in the first sentence.
 - G2 note: GSC 2026-12-07: 52 impr, pos 11.6, 0 clicks; "mount bisoke" 43 impr pos 12.2; fix: use "Mount Bisoke hike" in the title, first sentence and an H2; add hike time, distance, difficulty, permit fee (checked date) and the crater lake; a FAQ. It is a day trip: SEO fields and overview only.
