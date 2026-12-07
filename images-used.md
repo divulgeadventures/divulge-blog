@@ -1213,3 +1213,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2025/12/6000-x-4000divulge_adventures-4-scaled.jpg | kenya-safari-from-ireland
 2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/10/flamingos-wading-in-a-rift-valley-lake.jpg | kenya-safari-from-ireland
 2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2025/12/6000-x-4000divulge_adventures-340-scaled.jpg | kenya-safari-from-ireland
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/06/deadvlei-seen-from-above-a-white-clay-pan-among-the-sossusvlei-dunes.jpg | namibia-tour-from-germany
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/06/mother-and-young-zebra-on-dry-grass-in-the-early-morning-in-etosha-national-park.jpg | namibia-tour-from-germany
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/06/green-trees-on-red-sand-in-the-dry-damaraland-landscape-namibia.jpg | namibia-tour-from-germany
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/06/swakopmund-seafront-and-atlantic-waves-in-the-evening-light.jpg | namibia-tour-from-germany
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/01/cape-fur-seals-on-the-shore-near-walvis-bay-namibia.jpg | namibia-tour-from-germany
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/06/granite-peaks-of-spitzkoppe-rising-above-the-desert-plains-namibia.jpg | namibia-tour-from-germany

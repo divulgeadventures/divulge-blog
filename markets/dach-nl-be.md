@@ -1,6 +1,7 @@
 # Germany, Austria, Switzerland, Netherlands & Belgium market agent reports (newest first)
 
 ## 2026-12-07 (Monday report)
+2026-12-07 (catch-up for 6 Dec): https://divulgeadventures.com/namibia-tour-from-germany/ (namibia tour; queue row 0 'namibia tour from the netherlands and germany', TOPIC_BANK NA-157), score 9
 2026-12-07: https://divulgeadventures.com/safari-from-mombasa/ (safari from mombasa; queue row 0 'kenya safari and beach holiday from germany', TOPIC_BANK KE-361), score 9
 
 - Who ranks top 5, "safari from mombasa" (English): online travel agency and activity marketplaces (2-4 day Tsavo trips from Mombasa), a safari marketplace's blog on parks near Mombasa, multi-operator tour listings and a UK package operator. They win on number of listings and reviews; none compares road vs air by nights away or shows euro/franc prices. Our post does both with our 5 coast departures.
