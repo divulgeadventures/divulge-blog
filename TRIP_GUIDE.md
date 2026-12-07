@@ -90,3 +90,17 @@ Divulge targets mid-range clients and up (no budget tier). Every trip gets three
 - Climbs and Botswana/Namibia trips: use typical current market prices for each level.
 
 **Apply:** add a new file in `fixes/` (see `fixes/README.md`), one change per trip: `{ "type": "trip_tiers", "id": <trip id>, "source_trip": 8080, "mid": <x>, "luxury": <y>, "premium": <z> }`. In the trip's text use "from USD <mid> per adult sharing (low season, mid-range lodges)". Note it in the run log.
+
+## Rank Math 90+ pass (owner, 7 Dec 2026)
+
+The "Rank Math 90+ pass" rows at the top of TRIP_QUEUE.md come first. On 7 Dec 2026, 92 Kenya and Tanzania trips scored under 90. The October trips scored about 80 and the November trips 3-65. The tests they failed were: keyword not in the URL, no power word or sentiment word in the SEO title, keyword missing from image alt, long paragraphs, low keyword density, too few words, and on the newest trips no focus keyword, links or images at all. Target: 90+ (not 96). For each row:
+
+1. If the row has a file, update that file; otherwise create `trips/<country>-<id>-<slug>.json` from the model file. Keep `slug` exactly as the live URL and never set `force_slug`: these trips already have URLs and links.
+2. **Focus keyword:** the search the trip should win, using only words already in the slug (e.g. slug `7-day-luxury-mara-river-crossing-safari` → `luxury mara river crossing safari`, not "masai mara"). Never reuse a keyword that another trip, post or page already targets.
+3. **SEO title (60 characters or fewer):** starts with the focus keyword, and includes a number (the day count), one power word from rankmath_gate.py (e.g. best, unforgettable, exclusive, perfect, wild) and a positive sentiment word. Meta description includes the keyword and the "from" price if the page shows one.
+4. **Overview:** the keyword in the first sentence and in at least one H2/H3. Use 2-4 H2 sections (who it suits, the route day by day in brief, where you stay, best time to go), a price box using the page's real price, and paragraphs of 120 words or fewer. Add at least 1 internal link (a related post, destination page or trip) and at least 1 external official source (KWS, TANAPA, NCAA or Narok County for fees) with a "checked <Month YYYY>" date. Include the WhatsApp CTA with the official logo (TEMPLATE.md).
+5. **Images:** a featured image plus gallery, 4+ in total. Use owner photos from site-data/media.json, matched to the place. At least one alt text contains the focus keyword. No credits.
+6. **Length:** 1,000+ Rank Math words, counting the live itinerary in site-data/trips/<slug>.txt (usually 400-700 new overview words are enough). Keyword density of about 1%.
+7. **FAQs:** 4-6, each answer wrapped in `<p>` in the overview FAQ section if one is used.
+8. Run `python3 validate_trip.py <file>` AND `python3 trip_rankmath_check.py <file>`. Both must print PASS before committing.
+9. Day trips, short excursions and the 6 budget-trip price rules are unchanged. Budget trips keep their WordPress title, lodges and single price; only SEO fields and the overview change.

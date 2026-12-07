@@ -7,6 +7,107 @@ The first 10 Kenya rows are in the owner's priority order. Rwanda trips were opt
 
 **Budget trips (owner, 30 Nov 2026):** the 6 budget trips (rows C1-C6) stay budget trips: keep their titles, budget lodges, "Budget Safaris" category and single price. Do not give them price tiers.
 
+## Rank Math 90+ pass: Kenya and Tanzania (owner, 7 Dec 2026)
+
+Every trip below scored under 90 in Rank Math on 7 Dec 2026 (most 45-67). Work these rows top to bottom BEFORE anything else in this file, following "Rank Math 90+ pass" in TRIP_GUIDE.md. Day trips and short excursions are excluded (owner). Budget trips keep their WordPress title, budget lodges and single price; only the SEO fields and overview change.
+
+| # | Destination | Trip slug | ID | Status | Focus keyword | File |
+|---|---|---|---|---|---|---|
+| R1 | Kenya | 4-day-masai-mara-conservancy-walking-safari | 13756 | todo |  |  |
+| R2 | Kenya | 4-day-laikipia-walking-safari | 13754 | todo |  |  |
+| R3 | Kenya | 7-day-tsavo-watamu-bush-and-beach-safari | 13746 | todo |  |  |
+| R4 | Kenya | 3-day-tsavo-east-safari-from-mombasa-diani-watamu | 13744 | todo |  |  |
+| R5 | Kenya | 5-day-lamu-island-holiday | 13742 | todo |  |  |
+| R6 | Kenya | 7-day-kenya-tanzania-safari-amboseli-ngorongoro | 13700 | todo |  |  |
+| R7 | Kenya | 10-day-kenya-tanzania-safari-masai-mara-serengeti | 13698 | todo |  |  |
+| R8 | Kenya | 7-day-kenya-honeymoon-safari-masai-mara-diani | 13684 | todo |  |  |
+| R9 | Kenya | 5-day-budget-tanzania-camping-safari | 13678 | todo |  |  |
+| R10 | Kenya | 4-day-budget-kenya-safari-masai-mara-lake-nakuru | 13674 | todo |  |  |
+| R11 | Kenya | 9-day-tanzania-celebration-safari | 13083 | todo |  |  |
+| R12 | Kenya | 8-day-tanzania-student-study-tour | 13081 | todo |  |  |
+| R13 | Kenya | 8-day-tanzania-incentive-safari | 13079 | todo |  |  |
+| R14 | Kenya | 7-day-tanzania-golf-safari | 13094 | todo |  |  |
+| R15 | Kenya | 8-day-kenya-golf-safari | 13092 | todo |  |  |
+| R16 | Kenya | 7-day-kenya-incentive-safari | 13059 | todo |  |  |
+| R17 | Kenya | 7-day-kenya-camera-club-safari | 13057 | todo |  |  |
+| R18 | Kenya | 6-day-kenya-family-safari | 13055 | todo |  |  |
+| R19 | Kenya | 10-day-kenya-student-study-tour | 13053 | todo |  |  |
+| R20 | Kenya | 9-day-kenya-fly-in-safari | 12074 | todo |  |  |
+| R21 | Kenya | 7-day-luxury-kenya-fly-in-safari | 12072 | todo |  |  |
+| R22 | Kenya | 6-day-samburu-mara-fly-in-safari | 12069 | todo |  |  |
+| R23 | Kenya | 6-day-mara-amboseli-fly-in-safari | 12067 | todo |  |  |
+| R24 | Kenya | 5-day-fly-in-safari-from-diani | 12065 | todo |  |  |
+| R25 | Kenya | 4-day-masai-mara-flight-safari | 12063 | todo |  |  |
+| R26 | Kenya | 3-day-samburu-fly-in-safari | 12061 | todo |  |  |
+| R27 | Kenya | 3-day-masai-mara-safari-from-mombasa | 12059 | todo |  |  |
+| R28 | Kenya | 3-day-masai-mara-fly-in-safari | 12057 | todo |  |  |
+| R29 | Kenya | 3-day-lewa-fly-in-safari | 12055 | todo |  |  |
+| R30 | Kenya | 3-day-amboseli-fly-in-safari | 12053 | todo |  |  |
+| R31 | Kenya | kenya-and-tanzania-birding-safari | 11898 | todo |  |  |
+| R32 | Kenya | 9-day-lake-magadi-birding-safari | 11896 | todo |  |  |
+| R33 | Kenya | 5-day-masai-mara-birding-safari | 11893 | todo |  |  |
+| R34 | Kenya | 19-day-kenya-turaco-birding-safari | 11891 | todo |  |  |
+| R35 | Kenya | 19-day-kenya-highlands-birding-safari | 11889 | todo |  |  |
+| R36 | Kenya | 17-day-samburu-birding-safari | 11887 | todo |  |  |
+| R37 | Kenya | 17-day-kenya-birding-expedition | 11885 | todo |  |  |
+| R38 | Kenya | 16-day-kenya-migrant-birding-safari | 11883 | todo |  |  |
+| R39 | Kenya | 14-day-southern-kenya-birding-safari | 11881 | todo |  |  |
+| R40 | Kenya | 14-day-kenya-birding-tour | 11878 | todo |  |  |
+| R41 | Kenya | kenya-birding-and-wildlife-safari | 11861 | todo |  |  |
+| R42 | Kenya | 9-day-rift-valley-birding-safari | 11859 | todo |  |  |
+| R43 | Kenya | 9-day-kenya-coast-birding-safari | 11854 | todo |  |  |
+| R44 | Kenya | 8-day-calving-season-photo-safari | 11846 | todo |  |  |
+| R45 | Kenya | great-migration-photography-safari | 11835 | todo |  |  |
+| R46 | Kenya | 7-day-kenya-wildlife-photography-safari | 11827 | todo |  |  |
+| R47 | Kenya | 5-day-kenya-bird-photography-safari | 11820 | todo |  |  |
+| R48 | Kenya | 4-day-amboseli-photography-safari | 11813 | todo |  |  |
+| R49 | Kenya | 3-day-masai-mara-photography-safari | 11806 | todo |  |  |
+| R50 | Kenya | 8-day-great-migration-northern-tanzania | 9539 | todo |  | tanzania-9539-8-day-northern-tanzania-great-migration-safari.json |
+| R51 | Kenya | tanzania-luxury-safari | 9538 | todo |  | tanzania-9538-8-day-serengeti-ngorongoro-and-lake-eyasi-safari.json |
+| R52 | Kenya | 8-day-midrange-tanzania-safari | 9532 | todo |  | tanzania-9532-8-day-midrange-tanzania-safari.json |
+| R53 | Kenya | tanzania-safari-zanzibar-beach-safari | 9527 | todo |  | tanzania-9527-10-day-tanzania-safari-and-zanzibar-beach.json |
+| R54 | Kenya | 4-day-wildebeest-migration-safari | 9518 | todo |  | tanzania-9518-4-day-serengeti-wildebeest-migration-safari.json |
+| R55 | Kenya | tanzania-and-zanzibar-safari | 9511 | todo |  | tanzania-9511-8-day-family-tanzania-and-zanzibar-safari.json |
+| R56 | Kenya | tanzania-safari-zanzibar-beach-holiday | 9504 | todo |  | tanzania-9504-11-day-tanzania-safari-and-zanzibar-beach-holiday.json |
+| R57 | Kenya | tanzania-honeymoon-itinerary | 9499 | todo |  | tanzania-9499-9-day-tanzania-safari-and-zanzibar-honeymoon.json |
+| R58 | Kenya | 5-days-northern-tanzania-safari | 9493 | todo |  | tanzania-9493-5-day-lake-manyara-ngorongoro-and-serengeti-safari.json |
+| R59 | Kenya | northern-tanzania-safari | 9482 | todo |  | tanzania-9482-6-day-tarangire-serengeti-and-ngorongoro-safari.json |
+| R60 | Kenya | tarangire-ngorongoro-serengeti-safari | 9481 | todo |  | tanzania-9481-8-day-tarangire-ngorongoro-and-serengeti-safari.json |
+| R61 | Kenya | 11-day-kenya-special-five-and-big-five | 8130 | todo |  | kenya-8130-11-day-kenya-special-five-and-big-five-safari.json |
+| R62 | Kenya | 5-day-black-leopard-rhino-photo-safari | 8112 | todo |  | kenya-8112-5-day-black-leopard-and-rhino-photography-safari.json |
+| R63 | Kenya | 7-day-luxury-mara-river-crossing-safari | 8080 | todo |  | kenya-8080-7-day-masai-mara-river-crossing-safari.json |
+| R64 | Kenya | 8-day-tanzania-safari-premium-parks | 8068 | todo |  | tanzania-8068-8-day-tarangire-manyara-serengeti-and-ngorongoro-safari.json |
+| R65 | Kenya | 5-day-best-of-kenya-birding-safari | 7883 | todo |  | kenya-7883-5-day-kenya-birding-safari.json |
+| R66 | Kenya | 7-day-ol-pejeta-meru-and-samburu-safari | 7473 | todo |  | kenya-7473-7-day-ol-pejeta-meru-and-samburu-safari.json |
+| R67 | Kenya | 7-day-best-of-solio-game-reserve-naivasha-and-masai-mara-triangle | 7467 | todo |  | kenya-7467-7-day-solio-naivasha-and-masai-mara-safari.json |
+| R68 | Kenya | sopa-lodges-circuit-amboseli-to-mara | 7460 | todo |  | kenya-7460-7-day-kenya-sopa-lodges-safari.json |
+| R69 | Kenya | 12-days-magical-kenya-tanzania-safari | 7380 | todo |  | kenya-7380-12-day-kenya-and-tanzania-safari.json |
+| R70 | Kenya | 9-day-hells-gate-to-masai-mara-safari | 7371 | todo |  | kenya-7371-9-day-hells-gate-to-masai-mara-safari.json |
+| R71 | Kenya | best-of-amboseli-masai-mara-safari | 7364 | todo |  | kenya-7364-6-day-amboseli-and-masai-mara-safari.json |
+| R72 | Kenya | amboseli-nakuru-masai-mara-safari | 7356 | todo |  | kenya-7356-10-day-amboseli-nakuru-and-masai-mara-safari.json |
+| R73 | Kenya | full-day-corporate-team-building-at-burudani-adventure-park | 6861 | todo |  | kenya-6861-full-day-corporate-team-building-at-burudani-adventure-park.json |
+| R74 | Kenya | 8-days-tanzania-zanzibar-classic-safari-beach | 6840 | todo |  | tanzania-6840-8-day-serengeti-and-zanzibar-safari.json |
+| R75 | Kenya | 4-day-naivasha-nakuru-masai-mara-safari | 6824 | todo |  | kenya-6824-4-day-naivasha-nakuru-and-masai-mara-safari.json |
+| R76 | Kenya | 7-days-masai-mara-kenya-safari | 2762 | todo |  | kenya-2762-7-day-amboseli-nakuru-and-masai-mara-safari.json |
+| R77 | Kenya | 8-day-kilimanjaro-marangu-route | 12545 | todo |  |  |
+| R78 | Kenya | mount-kenya-north-face-climb-via-kamweti | 12529 | todo |  |  |
+| R79 | Kenya | 10-days-mount-kenya-trek-and-safari | 12527 | todo |  |  |
+| R80 | Kenya | 7-days-mt-kenya-north-face-climb-batian | 12535 | todo |  |  |
+| R81 | Kenya | 8-days-nelion-and-batian-climb-mount-kenya | 12539 | todo |  |  |
+| R82 | Kenya | 8-days-mount-kenya-climb-and-safari | 12537 | todo |  |  |
+| R83 | Kenya | 7-days-mt-kenya-lakes-trek-naro-moru-rutundu | 12533 | todo |  |  |
+| R84 | Kenya | 5-days-mt-kenya-burguret-chogoria-traverse | 12531 | todo |  |  |
+| R85 | Kenya | 8-day-kilimanjaro-machame-route | 12543 | todo |  |  |
+| R86 | Kenya | 9-day-kilimanjaro-lemosho-route | 12549 | todo |  |  |
+| R87 | Kenya | 9-day-kilimanjaro-machame-route | 12553 | todo |  |  |
+| R88 | Kenya | 10-day-kilimanjaro-lemosho-route | 12551 | todo |  |  |
+| R89 | Kenya | 9-day-kilimanjaro-rongai-route | 12555 | todo |  |  |
+| R90 | Kenya | 5-days-mt-kenya-sirimon-to-chogoria-traverse | 6806 | todo |  | kenya-6806-5-day-mount-kenya-sirimon-chogoria-traverse.json |
+| R91 | Kenya | 4-days-mt-kenya-sirimon-chogoria-route | 6804 | todo |  | kenya-6804-4-day-mount-kenya-sirimon-chogoria-trek.json |
+| R92 | Kenya | 5-day-mount-kenya-lakes-trek | 2957 | todo |  | kenya-2957-5-day-mount-kenya-lakes-trek.json |
+
+## Original queue
+
 | # | Destination | Trip slug (https://divulgeadventures.com/trip/<slug>/) | ID | Status | Focus keyword | File |
 |---|---|---|---|---|---|---|
 | C1 | Kenya | 4-day-budget-kenya-safari-masai-mara-lake-nakuru | 13674 | skip (owner keeps it as a budget trip, 30 Nov 2026) |  |  |
