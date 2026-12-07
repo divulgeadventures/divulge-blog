@@ -4,6 +4,20 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-07 10:55 Trip Optimiser (manual run requested by owner)
+- Done (Rank Math 90+ pass): 5 Day Lamu Island Escape: Old Town, Shela Beach and Dhow Sailing (13742, "5 day lamu island holiday", kenya-13742-5-day-lamu-island-holiday.json), 7 Day Kenya and Tanzania Safari: Amboseli, Tarangire and Ngorongoro (13700, "7 day amboseli and ngorongoro safari", kenya-13700-7-day-amboseli-and-ngorongoro-safari.json). Both pass validate_trip.py and trip_rankmath_check.py (about 2,280 and 2,220 words, density 0.92% and 0.99%). Slugs unchanged, no force_slug. "Lamu Island holiday" and "Kenya Tanzania safari 7 days" are already the keywords in the creation files trips/new-coast-lamu-5d.json and new-multi-ke-tz-7d.json, so the new keywords differ and only use slug words.
+- Why this run: the owner's 10:04 request asked for the next 2 todo rows; R3 and R4 were done in the 10:35 entry below, so this run took R5 and R6.
+- Photos: Lamu 1 owner + 4 Unsplash (the Media Library has only one Lamu photo; all four Unsplash photos are described as Lamu or Shela); Amboseli/Ngorongoro 6 owner + 0 Unsplash (old featured image kenya-family-reunion-safari.jpg is blog-named stock, replaced). No credits. WhatsApp CTA uses the official logo. External sources: UNESCO Lamu Old Town listing and Kenya eTA (Lamu); TANAPA, NCAA, KWS and Kenya eTA home pages (Amboseli/Ngorongoro), linked without fee figures.
+- Owner to fix by hand (the importer cannot change these):
+  - 5 Day Lamu: the itinerary names no hotel or guesthouse at all ("Swahili-style guesthouse or hotel" every night); name one per tier, since Luxury (USD 1,870) and Premium Luxury (3,160) tiers are shown.
+  - 5 Day Lamu: the tier note says prices are "based on a full vehicle of 6 guests", but the trip uses flights and boats, not a safari vehicle; reword the note for this trip.
+  - 5 Day Lamu: the title is "5 Day Lamu Island Escape..." while the slug and SEO keyword say "holiday" (fine, no change needed unless you want them to match).
+  - 7 Day Amboseli/Ngorongoro: Luxury (USD 3,780) and Premium Luxury (5,720) tiers are shown, but the itinerary only names mid-range lodges (Amboseli Sopa, Tarangire Sopa, Kitela Lodge, Mount Meru Hotel); name luxury lodges for those tiers.
+  - 7 Day Amboseli/Ngorongoro: the page is filed under Kenya only (breadcrumb "Trips > Kenya") although days 3 to 7 are in Tanzania; consider adding the Tanzania destination.
+  - 7 Day Amboseli/Ngorongoro: the page gives no best months; the new overview uses the usual dry seasons (late June to October, January to February).
+- Could not open: none (site copy from 6 Dec 19:01, under 2 days old).
+- Next: R7 10-day-kenya-tanzania-safari-masai-mara-serengeti (13698), R8 7-day-kenya-honeymoon-safari-masai-mara-diani (13684).
+
 ## 2026-12-07 10:35 Trip Optimiser
 - Done (Rank Math 90+ pass): 7 Day Tsavo and Watamu Bush and Beach Safari (13746, "tsavo watamu bush and beach safari", kenya-13746-tsavo-watamu-bush-and-beach-safari.json), 3 Day Tsavo East Safari from Mombasa, Diani or Watamu (13744, "3 day tsavo east safari", kenya-13744-3-day-tsavo-east-safari.json). Both pass validate_trip.py and trip_rankmath_check.py (about 2,540 and 2,260 words, density 0.87% and 0.89%). Slugs unchanged, no force_slug. The creation files trips/new-coast-tsavo-watamu-7d.json and new-coast-tsavo-east-3d.json already use "Kenya bush and beach safari Watamu" and "Tsavo East safari from Mombasa", so the new keywords differ and only use slug words.
 - Photos: Tsavo/Watamu 6 owner + 0 Unsplash (featured Malindi boat kept); Tsavo East 3 owner + 1 Unsplash (validator WARN: gallery 3 photos, featured + 3 + 1 inline image = 5 in total; no other owner photo is named for Tsavo East). No credits. WhatsApp CTA uses the official logo. External sources: Kenya Wildlife Service home page and Kenya eTA site, linked without fee figures (the KWS fee PDF did not open, so no "checked" fee date was added; fees quoted are only the trip page's own).
