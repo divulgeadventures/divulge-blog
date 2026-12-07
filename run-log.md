@@ -4,6 +4,17 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-07 09:30 Trip Optimiser
+- Done (Rank Math 90+ pass): 4 Day Masai Mara Conservancy Walking Safari (13756, "masai mara conservancy walking safari", kenya-13756-4-day-masai-mara-conservancy-walking-safari.json), 4 Day Laikipia Walking Safari with Samburu Guides (13754, "4 day laikipia walking safari", kenya-13754-4-day-laikipia-walking-safari.json). Both pass validate_trip.py and trip_rankmath_check.py (about 2,150 and 2,210 words, density 0.65% and 0.72%). Slugs unchanged, no force_slug. "Laikipia walking safari" and "Masai Mara walking safari" are already the keywords in the creation files trips/new-walking-*.json, so the new keywords differ and only use slug words.
+- Photos: Mara 6 owner + 0 Unsplash; Laikipia 6 owner + 0 Unsplash. No credits. WhatsApp CTA uses the official logo (whatsapp-logo-white.png). External sources: Narok County Government (Mara reserve fee USD 200 per non-resident adult per 24 h in the July to December peak, as checked in the 7 Dec blog run) and the Kenya eTA site (from USD 30).
+- Owner to fix by hand (the importer cannot change these):
+  - 4 Day Masai Mara Conservancy Walking Safari: the page offers Mid-range (USD 2,070), Luxury (2,690) and Premium Luxury (3,660) tiers but the itinerary names only Basecamp Eagle View for every night, which is not a mid-range camp; name a camp for each tier or check the mid-range price.
+  - 4 Day Laikipia Walking Safari: Luxury (USD 2,340) and Premium Luxury (3,310) tiers are shown, but the trip is a single simple Karisia mobile fly camp; there is no luxury option to match those tiers. The current featured image (guided-walking-safari-at-sunrise-in-kenya.jpg, a guide in grass) may have a person as the main subject, so it was replaced.
+  - Laikipia: title says "with Samburu Guides" but the slug is 4-day-laikipia-walking-safari (fine, no change needed). No itinerary typos found in either trip.
+  - Media Library: photo 9284 is Nashulai-Masai-Conservancy.jpg but its alt says "Mara Naboisho conservancy"; fix the alt.
+- Could not open: none (site copy from 6 Dec 19:01, under 2 days old).
+- Next: R3 7-day-tsavo-watamu-bush-and-beach-safari (13746), R4 3-day-tsavo-east-safari-from-mombasa-diani-watamu (13744).
+
 ## 2026-12-07 08:59 | New post 1
 - "Kenya Has No Truly Malaria Free Safari, but These Low-Risk Choices Come Close" https://divulgeadventures.com/malaria-free-safari-kenya/ (SEO title "Malaria Free Safari in Kenya? 5 Best Low-Risk Options"). Owner idea "Malaria-free safari areas in Kenya" (card sprint), Kenya with Tanzania and Namibia alternatives, Safari Planning Tips, new bank row KE-402. Keyword refined from "malaria free safari kenya" to "malaria free safari" (validate.py needs 1.05%+ density; a 4-word phrase would have meant stuffing). Status publish, review score 9, about 2,880 words, scheduled 2026-12-07 10:00 +03:00.
 - Facts checked Dec 2026: UK malaria guidelines 2026 (gov.uk, updated July 2026) for Kenya, Tanzania (no risk above 1,800 m), Namibia, Botswana, Rwanda, Uganda; CDC malaria tables for Kenya and Namibia; NHS Fit for Travel Kenya (updates paused since July 2025, said so in the post); KWS Aberdare page (150 km, gates 6am-6pm); Ngorongoro rim 2,286 m (Britannica). Mount Kenya camp altitudes and Nairobi NP half-day price from our own trip pages.
