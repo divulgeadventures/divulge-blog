@@ -1176,3 +1176,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-06 | https://divulgeadventures.com/wp-content/uploads/2026/12/zanzibar-holidays.jpg | mandatory-travel-insurance-kenya-tanzania
 2026-12-06 | https://divulgeadventures.com/wp-content/uploads/2026/07/ngorongoro-crater.jpg | mandatory-travel-insurance-kenya-tanzania
 2026-12-06 | https://divulgeadventures.com/wp-content/uploads/2026/10/luxury-kenya-fly-in-safari.jpg | mandatory-travel-insurance-kenya-tanzania
+2026-12-07 | https://images.unsplash.com/photo-1658486621789-93a619bbe048?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8M3x8TWFsaW5kaXxlbnwwfDB8fHwxNzk2NjAzMTE5fDI&ixlib=rb-4.1.0&q=80&w=1080 | malindi-travel-guide
+2026-12-07 | https://images.unsplash.com/photo-1658482782218-b0aaab8ffea3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8NHx8TWFsaW5kaXxlbnwwfDB8fHwxNzk2NjAzMTE5fDI&ixlib=rb-4.1.0&q=80&w=1080 | malindi-travel-guide
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/11/wooden-boat-on-the-beach-at-malindi-kenya-coast.jpg | malindi-travel-guide
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/10/fischers-turaco-a-coastal-forest-speciality.jpg | malindi-travel-guide
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/02/Tsavo-West-National-Park-8.jpg | malindi-travel-guide

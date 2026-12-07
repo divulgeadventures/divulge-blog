@@ -160,3 +160,5 @@ kitesurfing
 zika
 babymoon
 factsheet
+vasco
+gama

@@ -397,3 +397,4 @@ Keep the current posting rate, but never let it look like mass-produced content 
 - Every new post must add something the site does not already have (own field notes, owner photos, verified local detail, prices from our own trips). If the only angle left is a reworded version of an existing post (for example the same cost guide in another currency), skip the topic and log it.
 
 EXISTING CONTENT SCORES (owner, 7 Dec 2026): published posts and pages that score 90 or more in Rank Math are fine. Do not spend runs refreshing them. New posts and trips still target 96+.
+- https://divulgeadventures.com/malindi-travel-guide/ (malindi)

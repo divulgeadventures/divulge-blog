@@ -1,5 +1,18 @@
 # France, Italy & Spain market agent reports (newest first)
 
+## 2026-12-07 (Monday report)
+2026-12-07: https://divulgeadventures.com/malindi-travel-guide/ (malindi), score 9
+- Top 5 checked, "malindi travel guide" / "things to do in malindi": big online travel agencies' things-to-do pages (Expedia, Travelocity, Trip.com, several country versions each), a Culture Trip "top 10" listicle and Holidify. "watamu holiday guide": Agoda's Watamu hotel page, a South African safari operator's Watamu accommodation guide (one page per hotel), and Holidify's best-time page.
+- What they do better: sheer number of indexed pages (one per hotel or activity), bookable prices, reviews and photos on every page. What nobody covers well: KWS-verified marine park fees and gate times, tide timing, the FCDO Sabaki River line and Viaggiare Sicuri wording, flights from Italy, France and Spain, or a safari from the hotel with a euro price.
+- Our gaps for FR/IT/ES: still no translated pages, no euro "from" prices on trip pages, and no Malindi-based trip (our coast trips start from Watamu, Diani or Mombasa; Malindi guests are covered only by "pick-up from your hotel").
+- To-dos for the owner:
+  1. Add Malindi to the title or pick-up list of the 3-day Tsavo East trip ("from Mombasa, Diani, Watamu or Malindi"); the Italian search "malindi" is 5,400/mo and the trip page is our best money page for it.
+  2. Translate /malindi-travel-guide/ and /safari-and-watamu-beach/ into Italian first when translated pages launch, alongside /kenya-safari-from-italy/.
+  3. Add a EUR "from" price next to USD on the four coast trips (3-day Tsavo East, 7-day Tsavo and Watamu, 3-day Mara from Mombasa, 9-day coast birding).
+  4. Ask Malindi and Watamu hotels that host Italian guests to link our Tsavo East and Mara add-on trips from their excursions pages.
+  5. Upload a few owner photos of Malindi town, the marine park and Watamu beaches; the library has only one Malindi photo, so coast posts lean on stock images.
+- Next queue row: 0, "watamu holiday guide" (catch-up for 5 Dec was skipped this run, see run log).
+
 2026-12-02: https://divulgeadventures.com/kenya-safari-from-france/ (kenya safari from france), score 9
 2026-12-01: https://divulgeadventures.com/tanzania-safari-from-france/ (tanzania safari from france), score 9
 
@@ -29,6 +42,7 @@ GSC baseline Aug-Nov 2026: France 131 impressions, avg position 13.8; Italy 138 
 | kenia y tanzania | ES | /kenya-and-tanzania-safari/ | 3rd (ES) |
 | viaggio kenya safari | IT | /kenya-safari-from-italy/, /destinations/kenya-safari/ | 1st (IT): Italy guide now live |
 | safari e mare kenya | IT | /safari-and-watamu-beach/, /activities/bush-beach-safaris/ | 2nd (IT): now live, translate with the Italy guide |
+| malindi | IT | /malindi-travel-guide/ (new 2026-12-07) | With the Italy guide (IT 5,400/mo per Semrush) |
 | masai mara safari prezzi | IT | /masai-mara-safari-cost/ | 3rd (IT) |
 | safari kenya | FR | /kenya-safari-from-france/, /destinations/kenya-safari/ | 1st (FR): France guide now live |
 | circuit kenya | FR | /7-day-kenya-safari-itinerary/ | 2nd (FR) |
