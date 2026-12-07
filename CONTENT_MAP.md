@@ -389,6 +389,7 @@ The original 8 clusters were moved into TOPIC_BANK.csv on 2026-10-08 (their unwr
 - https://divulgeadventures.com/safari-while-pregnant/ (safari while pregnant)
 - https://divulgeadventures.com/safari-with-toddlers/ (safari with toddlers)
 - https://divulgeadventures.com/mandatory-travel-insurance-kenya-tanzania/ (mandatory travel insurance)
+- https://divulgeadventures.com/safari-from-mombasa/ (safari from mombasa)
 
 ## Indexing brake (owner rule, 30 Nov 2026)
 

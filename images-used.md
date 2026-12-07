@@ -1181,3 +1181,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/11/wooden-boat-on-the-beach-at-malindi-kenya-coast.jpg | malindi-travel-guide
 2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/10/fischers-turaco-a-coastal-forest-speciality.jpg | malindi-travel-guide
 2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/02/Tsavo-West-National-Park-8.jpg | malindi-travel-guide
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/05/lugard-Falls.jpg | safari-from-mombasa
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/10/masai-mara-and-amboseli-fly-in-safari-1.jpg | safari-from-mombasa
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2025/12/gerenuk-antelope-in-amboseli-national-park-kenya.jpg | safari-from-mombasa
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/10/pair-of-lions-lying-in-the-savannah-grass.jpg | safari-from-mombasa
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/10/lion-on-golden-grass-during-a-kenya-photography-safari.jpg | safari-from-mombasa

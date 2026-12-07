@@ -1,5 +1,21 @@
 # Germany, Austria, Switzerland, Netherlands & Belgium market agent reports (newest first)
 
+## 2026-12-07 (Monday report)
+2026-12-07: https://divulgeadventures.com/safari-from-mombasa/ (safari from mombasa; queue row 0 'kenya safari and beach holiday from germany', TOPIC_BANK KE-361), score 9
+
+- Who ranks top 5, "safari from mombasa" (English): online travel agency and activity marketplaces (2-4 day Tsavo trips from Mombasa), a safari marketplace's blog on parks near Mombasa, multi-operator tour listings and a UK package operator. They win on number of listings and reviews; none compares road vs air by nights away or shows euro/franc prices. Our post does both with our 5 coast departures.
+- Who ranks top 5, "kenia safari und baden mombasa" (German): German budget package-holiday sites selling beach hotel plus excursion bundles, German-language pages of international tour sellers and a German travel magazine guide to Mombasa. All in German; we still have no German page, the biggest gap for DACH.
+- Flights (checked 7 Dec 2026): Condor flies Frankfurt-Mombasa Tue/Fri/Sun in winter 2026-27 (about 8 h 30 min, from EUR 259.99 one way for April 2027; Christmas up to about EUR 960) with feeder fares from Basel, Berlin, Bremen and Dresden; in summer 2027 it routes via Zanzibar.
+- Our gaps for these markets: no German/Dutch pages; the Mara-from-Diani, Mara-from-Mombasa and Diani fly-in trip pages say "Price on request" in the body while the header shows a from-price (mixed signals); no field notes from coast safaris; no German-language reviews.
+- To-dos for the owner:
+  1. Fix the 3 coast fly-in trip pages (2 day Mara from Diani, 3 day Mara from Mombasa, 5 day Diani fly-in): replace "Price on request" with the from-price already shown in the header.
+  2. OWNER CHECK: /kenya-safari-from-germany/ says Discover Airlines flies Frankfurt-Mombasa nonstop; today only Condor's Frankfurt-Mombasa service was confirmed. Please confirm, or let the next refresh correct it.
+  3. Translation: add "kenia safari und baden" to the German list, served by /safari-from-mombasa/ (with /kenya-beach-and-safari-holiday/); translate it right after "kenia safari".
+  4. Partners/backlinks: offer Diani and Watamu beach hotels popular with German guests a commission or link swap for our coast pick-up safaris (2 day Tsavo West, 3 day Tsavo East).
+  5. Add 1-2 field notes from recent coast-to-Tsavo trips (drive times, road state) to FIELD_NOTES.md.
+- Catch-up: 5 and 6 Dec have no dach-nl-be run; the catch-up post was skipped this run (run ran long), so the next run can catch up 6 Dec.
+- Next queue row: 0, "namibia tour from the netherlands and germany". Overlap risk: /why-choose-guided-namibia-safaris/ covers guided vs self-drive and the money page owns "namibia safari"; refine to a NL/DE-specific keyword (e.g. "namibia tour from the netherlands") or skip.
+
 2026-12-01: https://divulgeadventures.com/tanzania-safari-from-germany/ (tanzania safari from germany; queue row 0 'tanzania safari and zanzibar from germany'), score 9
 
 ## 2026-11-30 (Monday report)
@@ -32,5 +48,6 @@
 | safari kenia und tansania | not yet measured | /kenya-and-tanzania-safari/ | 4th (DE) |
 | tansania safari / safari tansania (+ sansibar urlaub) | Semrush DE 4,400 / 2,900 / 22,200 a month | /tanzania-safari-from-germany/ | Yes: 5th (DE), first Tanzania page |
 | nachhaltige safari kenia | not yet measured (German top 5 led by Magical Kenya's own page, 30 Nov) | /sustainable-safari-in-kenya/ | 5th (DE) |
+| kenia safari und baden | Semrush DE 880 a month (queue row 0) | /safari-from-mombasa/, /kenya-beach-and-safari-holiday/ | 2nd (DE), right after "kenia safari" |
 | kenia rondreis | not yet measured | /kenya-safari-from-the-netherlands/, /7-day-kenya-safari-itinerary/ | 1st (NL): translate /kenya-safari-from-the-netherlands/ first |
 First 2026-11-25 check: top results for "kenya safari from germany" are airline fare pages (Etihad, Ethiopian, KLM, Kenya Airways) and booking/route sites; almost no planning guides, so a German-language version of the new post has a clear gap to fill.
