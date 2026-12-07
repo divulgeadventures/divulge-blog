@@ -218,3 +218,5 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-12-07 | MARKET fr-it-es | Destination Tips | malindi | malindi-travel-guide
 2026-12-07 | MARKET dach-nl-be | Safari Planning Tips | safari from mombasa | safari-from-mombasa
 2026-12-07 | MARKET uk-ie-au-nz | Safari Planning Tips | kenya safari from australia | kenya-safari-from-australia
+2026-12-07 | MARKET us-canada | Safari Planning Tips | african safari cost | african-safari-cost
+2026-12-07 | MARKET us-canada | Safari Planning Tips | tanzania safari cost | tanzania-safari-cost

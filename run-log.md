@@ -4,6 +4,19 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-07 07:45 | Market agent us-canada (catch-up for 5 Dec)
+- "Tanzania Safari Cost by Trip Length, From a 4-Day Fly-In to 11 Days With Zanzibar" https://divulgeadventures.com/tanzania-safari-cost/ (SEO title "Tanzania Safari Cost: Clear Prices for 4 to 11 Days"; queue row 0, Safari Planning Tips). Status publish, scheduled 2026-12-07 09:00 +03:00; review score 9; about 2,530 words. Prices from 6 Tanzania trip pages; south has no Divulge price, so the post says so.
+- Facts: Tanzania visa US$100 for Americans (us.tzembassy.go.tz) and Ngorongoro fees (ncaa.go.tz) reused from the 1 Dec check; Serengeti/Tarangire/Manyara fees from tanzaniaparks.go.tz as checked October 2026 in /tanzania-park-fees/; mainland insurance US$44 / US$22 (tanzaniatourism.uk, checked Dec 2026 in the 6 Dec post); KLM/Qatar routing (Dec 2026).
+- Images: featured + 6 body, all owner photos not used in the last 14 days or today, 0 Unsplash; no captions or credits.
+- Catch-up: 5 and 6 Dec both had no us-canada entry; this post covers 5 Dec. 6 Dec is still owed and stays in the next run's window.
+- Could not open: none.
+
+## 2026-12-07 07:40 | Market agent us-canada
+- "What Does an African Safari Cost? Six Countries Priced Day by Day for US Travelers" https://divulgeadventures.com/african-safari-cost/ (SEO title "African Safari Cost by Country: Honest Daily Prices"; queue row 0, Safari Planning Tips). Status publish, scheduled 2026-12-07 08:00 +03:00; review score 9; about 2,620 words. One week-long trip per country priced per day by tier from site-data/trips.
+- Facts checked Dec 2026: Rwanda gorilla permit US$1,500 (rdb.rw); Uganda permit US$800 with UWA's late-October cut to US$600 (allAfrica/Nile Post; OWNER CHECK, and one blog claims US$1,000 from Jan 2027); Mara US$200 per 24 h from July 2024 (Narok County, via news report); Namibia visa NAD 1,600 for US/Canada (mhaiss.gov.na fact sheet, May 2025 version); Ngorongoro and Tanzania visa reused from the 1 Dec check; eTA US$30 and New York fare US$1,205 reused from the November check. Botswana US$30 tourism levy left out (could not confirm it is still charged).
+- Images: featured + 5 body, all owner photos not used in the last 14 days or today, 0 Unsplash; no captions or credits. Credit check: no rule file or validate.py requires a credit and no posts/market-*.json has one. No field notes available. Indexing brake: research/gsc-weekly.md does not exist, no pause. Monday report with 5 to-dos in markets/us-canada.md.
+- Could not open: travelnews.co.za Botswana levy article (no article text).
+
 ## 2026-12-07 03:30 | Market agent uk-ie-au-nz
 - "Perth via Johannesburg or a Gulf Hub? Planning a Kenya Safari From Australia" https://divulgeadventures.com/kenya-safari-from-australia/ (SEO title "Kenya Safari From Australia: Best Routes, Costs and Timing"; queue row 8, Safari Planning Tips; TOPIC_BANK KE-175 marked done). Status publish, scheduled 2026-12-07 06:00 +03:00 (04:00 and 05:00 taken); review score 8; about 2,530 words. Monday report added to markets/uk-ie-au-nz.md.
 - Skipped: row 0 "botswana safari holidays" (written in full, but validate.py's overlap check treats it as the same keyword as /botswana-safari-guide/ "botswana safari", so it was not saved; owner to-do: refresh that guide with the UK angle instead); row 7 "kenya safari for uk half term and summer" (covered by /safari-holidays-2027/).

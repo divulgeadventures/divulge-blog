@@ -1191,3 +1191,15 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/10/flamingos-in-amboseli-national-park-kenya.jpg | kenya-safari-from-australia
 2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/05/masai-mara-accommodations-angama-mara-premium-lodge-3-scaled.jpg | kenya-safari-from-australia
 2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2025/12/4527-x-2741divulge_adventures_1-9-scaled.jpg | kenya-safari-from-australia
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/07/serengeti-migration.jpg | african-safari-cost
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/06/herd-of-elephants-walking-across-open-ground-in-chobe-national-park-botswana.jpg | african-safari-cost
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/10/mountain-gorilla-resting-in-the-forest-of-volcanoes-national-park-1.jpg | african-safari-cost
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/06/zebras-on-a-gravel-road-in-etosha-national-park-namibia.jpg | african-safari-cost
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/06/sunset-over-trees-and-water-in-the-okavango-delta-botswana.jpg | african-safari-cost
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/10/giraffe-feeding-on-tree-tops-in-samburu-scaled.webp | african-safari-cost
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/09/Tanzania-Serengeti-safari-best-national-parks-in-Tanzania.jpg | tanzania-safari-cost
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/11/wildebeest-serengeti_11zon.jpg | tanzania-safari-cost
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/09/Tarangire-National-park-best-national-parks-in-Tanzania-Divulge-Adventures.jpeg | tanzania-safari-cost
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2025/11/5502-x-3668divulge_adventures-scaled.jpg | tanzania-safari-cost
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/07/images-1.jpg | tanzania-safari-cost
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/02/Gravy-Zebra.jpg | tanzania-safari-cost

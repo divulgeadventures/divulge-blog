@@ -1,5 +1,14 @@
 # US & Canada market agent reports (newest first)
 
+## 2026-12-07 (Monday report)
+2026-12-07: https://divulgeadventures.com/african-safari-cost/ (african safari cost), score 9
+2026-12-07 (catch-up for 5 Dec): https://divulgeadventures.com/tanzania-safari-cost/ (tanzania safari cost), score 9
+- Top 5 for "african safari cost" (US search): inyourpocket.com (generic explainer), a large safari marketplace (country-by-tier grid in USD per day, private vs group, each cell linking to tour lists, plus an extras list: flights, visas, tips, insurance), discoverafrica.com (FAQ answers), africanbudgetsafaris.com (three tiers per day, East vs Southern Africa, seasonality, tailor-made argument), extraordinaryjourneys.com (luxury-end essay). For "tanzania safari cost": the same marketplace, discoverafrica, go2africa, Lonely Planet (budget angle) and a travel blog with a first-person "what I paid" breakdown.
+- What they do better: the marketplace's clickable country-by-tier grid with group vs private columns; first-person cost breakdowns from real travelers; per-country cost pages for every destination.
+- Our gaps for the US and Canada: no southern circuit Tanzania trip with tier prices; no real guest cost breakdown (with permission) on any cost post; no private-vs-shared price column on trip pages (all prices assume a full vehicle of six); no CAD guidance beyond "we quote in USD".
+- To-dos for the owner: (1) add a southern circuit Tanzania trip (Nyerere and/or Ruaha) with Mid-range / Luxury / Premium Luxury prices so the cost posts can quote it; (2) confirm the Uganda gorilla permit rate: UWA announced a cut from US$800 to US$600 in late October 2026 (Nile Post via allAfrica) and one operator blog claims US$1,000 from 1 Jan 2027, so check UWA and update trip pages that still say US$800; (3) fix trip-page inconsistencies: the 8 Days Tanzania and Zanzibar Classic page shows tier prices but its summary says "price on request", the 5- and 6-day northern Tanzania pages list a "flight to Zanzibar" in the includes text, and the 7-day Etosha page lists breakfast only; (4) ask one or two recent American guests if we may publish their full trip cost breakdown (anonymised) as a case study, which is what the ranking travel blogs do; (5) consider a "price for 2 travelers" line beside the six-guest starting price on trip pages, since most US enquiries are couples.
+- Next queue row: 5, luxury masai mara safari.
+
 2026-12-01: https://divulgeadventures.com/luxury-tanzania-safari/ (luxury tanzania safari), score 9
 
 ## 2026-11-30 (Monday report)
