@@ -4,7 +4,7 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
-## 2026-12-07 09:20 | New post 1
+## 2026-12-07 08:59 | New post 1
 - "Kenya Has No Truly Malaria Free Safari, but These Low-Risk Choices Come Close" https://divulgeadventures.com/malaria-free-safari-kenya/ (SEO title "Malaria Free Safari in Kenya? 5 Best Low-Risk Options"). Owner idea "Malaria-free safari areas in Kenya" (card sprint), Kenya with Tanzania and Namibia alternatives, Safari Planning Tips, new bank row KE-402. Keyword refined from "malaria free safari kenya" to "malaria free safari" (validate.py needs 1.05%+ density; a 4-word phrase would have meant stuffing). Status publish, review score 9, about 2,880 words, scheduled 2026-12-07 10:00 +03:00.
 - Facts checked Dec 2026: UK malaria guidelines 2026 (gov.uk, updated July 2026) for Kenya, Tanzania (no risk above 1,800 m), Namibia, Botswana, Rwanda, Uganda; CDC malaria tables for Kenya and Namibia; NHS Fit for Travel Kenya (updates paused since July 2025, said so in the post); KWS Aberdare page (150 km, gates 6am-6pm); Ngorongoro rim 2,286 m (Britannica). Mount Kenya camp altitudes and Nairobi NP half-day price from our own trip pages.
 - Images: featured + 4 body, all owner photos not used in the last 14 days or today, 0 Unsplash; no credits. No field notes available. No Aberdare photo in the Media Library, so that section has none.
