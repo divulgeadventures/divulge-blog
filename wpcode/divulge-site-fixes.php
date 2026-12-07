@@ -475,7 +475,7 @@ if ( ! function_exists( 'dvg_tiers_table' ) ) {
 			$h .= '<div class="dvg-tier" role="button" tabindex="0" data-style="' . esc_attr( $label ) . '" data-price="' . esc_attr( number_format( (int) $tiers[ $k ] ) ) . '" style="border:2px solid ' . $bd . ';border-radius:10px;padding:12px;cursor:pointer"><span style="display:block;font-size:13px;color:#555">' . $label . '</span>';
 			$h .= '<span style="display:block;font-size:22px;font-weight:600;color:' . $g . '">from $' . esc_html( number_format( (int) $tiers[ $k ] ) ) . '</span><span class="dvg-tier-pick">Select &rarr;</span></div>';
 		}
-		$h .= '</div><p style="margin:10px 0 0;font-size:13px;color:#555">Per adult sharing, low season (April to May), based on a full vehicle of 6 guests. Other seasons and smaller groups cost more; we confirm your exact price.</p></div>';
+		$h .= '</div><p style="margin:10px 0 0;font-size:13px;color:#555">' . ( in_array( (int) get_the_ID(), array( 13742 ), true ) ? 'Per adult sharing, low season (April to May), including return flights and boat transfers. Other seasons cost more; we confirm your exact price.' : 'Per adult sharing, low season (April to May), based on a full vehicle of 6 guests. Other seasons and smaller groups cost more; we confirm your exact price.' ) . '</p></div>';
 		return $h;
 	}
 }
