@@ -394,6 +394,7 @@ The original 8 clusters were moved into TOPIC_BANK.csv on 2026-10-08 (their unwr
 - https://divulgeadventures.com/african-safari-cost/ (african safari cost)
 - https://divulgeadventures.com/tanzania-safari-cost/ (tanzania safari cost)
 - https://divulgeadventures.com/malaria-free-safari-kenya/ (malaria free safari)
+- https://divulgeadventures.com/kenya-safari-from-ireland/ (kenya safari from ireland)
 
 ## Indexing brake (owner rule, 30 Nov 2026)
 

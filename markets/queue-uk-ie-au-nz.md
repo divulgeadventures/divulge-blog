@@ -20,7 +20,7 @@ Will be re-ranked with Semrush volumes in early Dec 2026.
 | 6 | kenya and zanzibar holiday | Combo itinerary | Popular UK combo | /zanzibar-beach-holidays-extension/: Kenya safari + Zanzibar routing | done 2026-11-30 https://divulgeadventures.com/kenya-and-zanzibar-holiday/ |
 | 7 | kenya safari for uk half term and summer | Seasonal | UK families plan around school terms | /best-time-to-visit-kenya/: UK half-terms and summer holidays | skip (overlaps /safari-holidays-2027/, which covers UK half terms, Easter and summer by month) |
 | 8 | kenya safari from australia | From-country guide | GSC: Australia 591 impr, pos 25.5 | UK guide: Perth/Sydney routes via the Gulf, AUD, Smartraveller | done 2026-12-07 https://divulgeadventures.com/kenya-safari-from-australia/ |
-| 9 | kenya safari from ireland | From-country guide | GSC: Ireland 106 impr, pos 20 | UK guide: Dublin routing, EUR prices, Irish travel advice | todo |
+| 9 | kenya safari from ireland | From-country guide | GSC: Ireland 106 impr, pos 20 | UK guide: Dublin routing, EUR prices, Irish travel advice | done 2026-12-07 https://divulgeadventures.com/kenya-safari-from-ireland/ |
 | 10 | kenya family safari holiday | Family guide | Family demand | /kenya-family-reunion-safari/: UK family holiday framing, ages, malaria | todo |
 | 11 | kenya safari from new zealand | From-country guide | GSC: NZ 61 impr, pos 15 | Australia guide: Auckland routing, NZD, SafeTravel | todo |
 | 12 | best kenya safari for first timers | Planning guide | Broad UK holiday intent | /7-day-kenya-safari-itinerary/: decision guide for first-timers | todo |

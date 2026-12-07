@@ -1,5 +1,7 @@
 # UK, Ireland, Australia & NZ market agent reports (newest first)
 
+2026-12-07: https://divulgeadventures.com/kenya-safari-from-ireland/ (kenya safari from ireland), score 8 (catch-up for 5 Dec)
+
 ## 2026-12-07 (Monday report)
 2026-12-07: https://divulgeadventures.com/kenya-safari-from-australia/ (kenya safari from australia), score 8
 - Top results for "botswana safari holidays" (UK search): UK tour operators and holiday marketplaces with package pages (a responsible-travel marketplace listing 100 Botswana holidays, specialist UK safari agents, an adventure-tour brand). What they do better: one GBP price with flights, many sample itineraries, review counts and financial protection on the page. Top results for "kenya safari from australia": airline fare pages (Kenya Airways, Qantas, Etihad) and route aggregators, so a planning guide has little direct competition.

@@ -1208,3 +1208,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2025/11/mount-kenya-seen-across-the-plains-from-nanyuki.jpg | malaria-free-safari-kenya
 2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2025/11/wgf_0489.jpg | malaria-free-safari-kenya
 2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/01/Namibia-Safari-Deadvlei.jpg | malaria-free-safari-kenya
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/10/kilimanjaro-routes.jpg | kenya-safari-from-ireland
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/01/Mara-Wildebeest-Migration.jpg | kenya-safari-from-ireland
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2025/12/6000-x-4000divulge_adventures-4-scaled.jpg | kenya-safari-from-ireland
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/10/flamingos-wading-in-a-rift-valley-lake.jpg | kenya-safari-from-ireland
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2025/12/6000-x-4000divulge_adventures-340-scaled.jpg | kenya-safari-from-ireland
