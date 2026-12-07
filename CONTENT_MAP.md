@@ -395,3 +395,5 @@ The original 8 clusters were moved into TOPIC_BANK.csv on 2026-10-08 (their unwr
 Keep the current posting rate, but never let it look like mass-produced content to Google:
 - Before writing a NEW post, read the top report in `research/gsc-weekly.md` (if the file exists). If that report is dated within the last 8 days and its warning says recent posts are "Crawled - currently not indexed" (the publishing-pace warning), write no new post this run: do the refresh if one is due, otherwise log "Paused: indexing warning in research/gsc-weekly.md" and stop. Refreshes are still allowed.
 - Every new post must add something the site does not already have (own field notes, owner photos, verified local detail, prices from our own trips). If the only angle left is a reworded version of an existing post (for example the same cost guide in another currency), skip the topic and log it.
+
+EXISTING CONTENT SCORES (owner, 7 Dec 2026): published posts and pages that score 90 or more in Rank Math are fine. Do not spend runs refreshing them. New posts and trips still target 96+.
