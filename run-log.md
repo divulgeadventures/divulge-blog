@@ -4,6 +4,11 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-07 03:40 | Market agent fr-it-es: nothing to do (duplicate run)
+- Manual re-run (requested 03:18) arrived after the 03:30 fr-it-es run had already published today's normal post (/malindi-travel-guide/, 04:00). No second normal post written.
+- Catch-up still owed: 5 Dec and 6 Dec have no fr-it-es entries. Not written in this run because the Watamu sources (KWS Watamu park page, Gede, Arabuko-Sokoke) could not be opened, and the post would have rested on unverified facts. The later scheduled run today should write ONE catch-up, for 5 Dec first (it leaves the 2-day window tomorrow), with next queue row "watamu holiday guide".
+- Could not open: kws.go.ke (Watamu and Arabuko-Sokoke pages), museums.or.ke Gede page, whc.unesco.org, naturekenya.org (fetch permission not answered).
+
 ## 2026-12-07 03:30 | Market agent fr-it-es
 - "Malindi Beyond the Beach: Coral Reefs, Swahili Ruins and Elephants Within Reach" https://divulgeadventures.com/malindi-travel-guide/ (SEO title "Malindi Travel Guide: Best Reefs, Ruins and Easy Safaris"). Queue row 0 "malindi travel guide"; focus keyword refined to "malindi" (the Semrush IT term, 5,400/mo; the 3-word phrase would have needed 28 forced repeats). TOPIC_BANK KE-355 marked done.
 - Status publish, scheduled 2026-12-07 04:00 +03:00, review score 9, about 2,550 words. Images: 3 owner (Malindi boat, Fischer's turaco, Tsavo red elephants) + 2 Unsplash (featured Malindi pier, Buntwani waterfront). The Malindi boat photo was last used 30 Nov (inside the preferred 14 days); it is the only Malindi photo in the library. No photo credits anywhere.
