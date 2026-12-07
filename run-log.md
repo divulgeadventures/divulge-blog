@@ -4,6 +4,12 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-07 11:07 | Weekly Search Console review
+- Claude in Chrome was not available, so Search Console was read through the Windsor.ai connector (read-only). Its trial covers 30 days only: compared 7-20 Nov with 21 Nov-4 Dec instead of two 28-day periods. Indexing report not read.
+- 28 days: 279 clicks, 25,627 impressions; second half 168 clicks (+51%) and 15,713 impressions (+58%). Best mover /ultimate-namibia-safari-guide/ (2 -> 9 clicks); worst /kenya-honeymoon-safari/ (impressions 363 -> 39).
+- Queued: 7 REFRESH_QUEUE Part 0 rows (kenya-honeymoon-safari, best-masai-mara-camps-by-budget, kenya-safari-cost, diani-beach, lake-naivasha-lodges, botswana-in-january, namibia-hiking-safari); 2 TRIP_QUEUE rows (G1 gorilla-and-chimpanzee-trekking-safari, G2 mount-bisoke-hike); no market rows.
+- Report with 5 destination/activity page fixes for the owner: research/gsc-weekly.md. Country lines added to the 5 markets/<group>.md files.
+
 ## 2026-12-07 10:55 Trip Optimiser (manual run requested by owner)
 - Done (Rank Math 90+ pass): 5 Day Lamu Island Escape: Old Town, Shela Beach and Dhow Sailing (13742, "5 day lamu island holiday", kenya-13742-5-day-lamu-island-holiday.json), 7 Day Kenya and Tanzania Safari: Amboseli, Tarangire and Ngorongoro (13700, "7 day amboseli and ngorongoro safari", kenya-13700-7-day-amboseli-and-ngorongoro-safari.json). Both pass validate_trip.py and trip_rankmath_check.py (about 2,280 and 2,220 words, density 0.92% and 0.99%). Slugs unchanged, no force_slug. "Lamu Island holiday" and "Kenya Tanzania safari 7 days" are already the keywords in the creation files trips/new-coast-lamu-5d.json and new-multi-ke-tz-7d.json, so the new keywords differ and only use slug words.
 - Why this run: the owner's 10:04 request asked for the next 2 todo rows; R3 and R4 were done in the 10:35 entry below, so this run took R5 and R6.

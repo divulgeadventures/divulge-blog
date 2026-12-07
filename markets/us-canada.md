@@ -21,3 +21,4 @@
 2026-11-29: https://divulgeadventures.com/kenya-safari-packages-from-usa/ (kenya safari packages from usa), score 9
 2026-11-26: https://divulgeadventures.com/kenya-safari-from-usa/ (kenya safari from usa), score 9
 2026-11-25: https://divulgeadventures.com/kenya-safari-cost-from-usa/ (kenya safari cost from usa), score 9
+2026-12-07 GSC 28d: United States 33/4827/pos 21.9; Canada 7/562/pos 19.8
