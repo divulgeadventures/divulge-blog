@@ -7,19 +7,6 @@ The first 10 Kenya rows are in the owner's priority order. Rwanda trips were opt
 
 **Budget trips (owner, 30 Nov 2026):** the 6 budget trips (rows C1-C6) stay budget trips: keep their titles, budget lodges, "Budget Safaris" category and single price. Do not give them price tiers.
 
-## Search Console fixes (GSC weekly review, 7 Dec 2026)
-
-Trip pages with impressions but no clicks in Google Search Console (28 days to 4 Dec 2026). Take these before the Rank Math rows below. Focus on the title, meta description, overview first sentence and an H2 for the search shown in the note, then the usual TRIP_GUIDE.md checks.
-
-| # | Destination | Trip slug | ID | Status | Focus keyword | File |
-|---|---|---|---|---|---|---|
-| G1 | Uganda | gorilla-and-chimpanzee-trekking-safari | 8738 | done 2026-12-07 | gorilla and chimpanzee trekking safari | uganda-8738-9-day-gorilla-and-chimpanzee-trekking-safari.json |
-| G2 | Rwanda | mount-bisoke-hike | 11533 | done 2026-12-07 | the mount bisoke hike | rwanda-11533-1-day-mount-bisoke-hike-crater-lake.json |
-
-- G1 note: GSC 2026-12-07: 65 impr, pos 8.4, 0 clicks (CTR 0%); fix: page 1 but no clicks, so rewrite the title and meta (days, gorillas + chimps in one trip, price from), and check the overview names Bwindi and Kibale in the first sentence.
-- G2 note: GSC 2026-12-07: 52 impr, pos 11.6, 0 clicks; "mount bisoke" 43 impr pos 12.2; fix: use "Mount Bisoke hike" in the title, first sentence and an H2; add hike time, distance, difficulty, permit fee (checked date) and the crater lake; a FAQ. It is a day trip: SEO fields and overview only.
-- Already `todo` in the Rank Math rows, so not added again: great-migration-photography-safari (R45: 67 impr, pos 17.3, 0 clicks), 7-day-kenya-wildlife-photography-safari (R46: 169 impr, pos 25.7, 0 clicks; "kenya safari for photographers" 55 impr pos 18.8), tanzania-safari-zanzibar-beach-safari (R53: 67 impr, pos 8.1, 0 clicks), 7-day-luxury-mara-river-crossing-safari (R63: 69 impr, pos 8.2, 0 clicks), 10-day-kilimanjaro-lemosho-route (R88: 31 impr, pos 13.6; "10 day lemosho route" 20 impr pos 15.7). Consider moving these up.
-
 ## Rank Math 90+ pass: Kenya and Tanzania (owner, 7 Dec 2026)
 
 Every trip below scored under 90 in Rank Math on 7 Dec 2026 (most 45-67). Work these rows top to bottom BEFORE anything else in this file, following "Rank Math 90+ pass" in TRIP_GUIDE.md. Day trips and short excursions are excluded (owner). Budget trips keep their WordPress title, budget lodges and single price; only the SEO fields and overview change.
@@ -118,6 +105,19 @@ Every trip below scored under 90 in Rank Math on 7 Dec 2026 (most 45-67). Work t
 | R90 | Kenya | 5-days-mt-kenya-sirimon-to-chogoria-traverse | 6806 | todo |  | kenya-6806-5-day-mount-kenya-sirimon-chogoria-traverse.json |
 | R91 | Kenya | 4-days-mt-kenya-sirimon-chogoria-route | 6804 | todo |  | kenya-6804-4-day-mount-kenya-sirimon-chogoria-trek.json |
 | R92 | Kenya | 5-day-mount-kenya-lakes-trek | 2957 | todo |  | kenya-2957-5-day-mount-kenya-lakes-trek.json |
+
+## Search Console fixes (GSC weekly review, 7 Dec 2026)
+
+Trip pages with impressions but no clicks in Google Search Console (28 days to 4 Dec 2026). Take these before the Rank Math rows below. Focus on the title, meta description, overview first sentence and an H2 for the search shown in the note, then the usual TRIP_GUIDE.md checks.
+
+| # | Destination | Trip slug | ID | Status | Focus keyword | File |
+|---|---|---|---|---|---|---|
+| G1 | Uganda | gorilla-and-chimpanzee-trekking-safari | 8738 | done 2026-12-07 | gorilla and chimpanzee trekking safari | uganda-8738-9-day-gorilla-and-chimpanzee-trekking-safari.json |
+| G2 | Rwanda | mount-bisoke-hike | 11533 | done 2026-12-07 | the mount bisoke hike | rwanda-11533-1-day-mount-bisoke-hike-crater-lake.json |
+
+- G1 note: GSC 2026-12-07: 65 impr, pos 8.4, 0 clicks (CTR 0%); fix: page 1 but no clicks, so rewrite the title and meta (days, gorillas + chimps in one trip, price from), and check the overview names Bwindi and Kibale in the first sentence.
+- G2 note: GSC 2026-12-07: 52 impr, pos 11.6, 0 clicks; "mount bisoke" 43 impr pos 12.2; fix: use "Mount Bisoke hike" in the title, first sentence and an H2; add hike time, distance, difficulty, permit fee (checked date) and the crater lake; a FAQ. It is a day trip: SEO fields and overview only.
+- Already `todo` in the Rank Math rows, so not added again: great-migration-photography-safari (R45: 67 impr, pos 17.3, 0 clicks), 7-day-kenya-wildlife-photography-safari (R46: 169 impr, pos 25.7, 0 clicks; "kenya safari for photographers" 55 impr pos 18.8), tanzania-safari-zanzibar-beach-safari (R53: 67 impr, pos 8.1, 0 clicks), 7-day-luxury-mara-river-crossing-safari (R63: 69 impr, pos 8.2, 0 clicks), 10-day-kilimanjaro-lemosho-route (R88: 31 impr, pos 13.6; "10 day lemosho route" 20 impr pos 15.7). Consider moving these up.
 
 ## Original queue
 
