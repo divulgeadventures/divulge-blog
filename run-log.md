@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-07 09:20 | New post 1
+- "Kenya Has No Truly Malaria Free Safari, but These Low-Risk Choices Come Close" https://divulgeadventures.com/malaria-free-safari-kenya/ (SEO title "Malaria Free Safari in Kenya? 5 Best Low-Risk Options"). Owner idea "Malaria-free safari areas in Kenya" (card sprint), Kenya with Tanzania and Namibia alternatives, Safari Planning Tips, new bank row KE-402. Keyword refined from "malaria free safari kenya" to "malaria free safari" (validate.py needs 1.05%+ density; a 4-word phrase would have meant stuffing). Status publish, review score 9, about 2,880 words, scheduled 2026-12-07 10:00 +03:00.
+- Facts checked Dec 2026: UK malaria guidelines 2026 (gov.uk, updated July 2026) for Kenya, Tanzania (no risk above 1,800 m), Namibia, Botswana, Rwanda, Uganda; CDC malaria tables for Kenya and Namibia; NHS Fit for Travel Kenya (updates paused since July 2025, said so in the post); KWS Aberdare page (150 km, gates 6am-6pm); Ngorongoro rim 2,286 m (Britannica). Mount Kenya camp altitudes and Nairobi NP half-day price from our own trip pages.
+- Images: featured + 4 body, all owner photos not used in the last 14 days or today, 0 Unsplash; no credits. No field notes available. No Aberdare photo in the Media Library, so that section has none.
+- Card sprint still on (target 4 today). Catch-up: 5 Dec has no daily post and no "(catch-up for 5 Dec)" heading, so up to 2 catch-up posts are still owed today (5 Dec leaves the window tomorrow); 6 Dec had 4 posts, nothing owed.
+- Could not open: en.wikipedia.org Nairobi National Park and kws.go.ke Mount Kenya park page (fetch permission timed out).
+
 ## 2026-12-07 07:45 | Market agent us-canada (catch-up for 5 Dec)
 - "Tanzania Safari Cost by Trip Length, From a 4-Day Fly-In to 11 Days With Zanzibar" https://divulgeadventures.com/tanzania-safari-cost/ (SEO title "Tanzania Safari Cost: Clear Prices for 4 to 11 Days"; queue row 0, Safari Planning Tips). Status publish, scheduled 2026-12-07 09:00 +03:00; review score 9; about 2,530 words. Prices from 6 Tanzania trip pages; south has no Divulge price, so the post says so.
 - Facts: Tanzania visa US$100 for Americans (us.tzembassy.go.tz) and Ngorongoro fees (ncaa.go.tz) reused from the 1 Dec check; Serengeti/Tarangire/Manyara fees from tanzaniaparks.go.tz as checked October 2026 in /tanzania-park-fees/; mainland insurance US$44 / US$22 (tanzaniatourism.uk, checked Dec 2026 in the 6 Dec post); KLM/Qatar routing (Dec 2026).
@@ -702,46 +709,3 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 - Images: 2 from the owner's Media Library (Chobe; Moremi, Khwai and Savuti) and 3 from Unsplash in the body; featured image from Unsplash (elephants crossing the Chobe River). No credits. Park fees and the tourism levy left out (levy status unclear in sources).
 - Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left). Skipped topics: none.
 - Could not open: tourismupdate.com "Botswana cancels tourism development levy" article (page loaded without article text).
-
-## 2026-11-17 09:55 | New post 4
-- "Jinja Rafting With a Group, From Grade 5 Thrill-Seekers to Nervous Swimmers" – https://divulgeadventures.com/jinja-rafting-for-groups/
-- Uganda, Safari Themes; group sprint row UG-318 (keyword refined to "jinja rafting"; written for clubs and friends, differentiated from the corporate Jinja team building post, which it links). Scheduled for 13:00 Nairobi time today.
-- Images: 1 from the owner's Media Library (lion in Queen Elizabeth National Park) and 4 from Unsplash in the body; featured image from Unsplash (raft on a river). No credits. Rafting prices left out because no recent official rate could be confirmed.
-- Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left). Skipped topics: none.
-- Could not open: none.
-
-## 2026-11-17 08:55 | New post 3
-- "Zanzibar Destination Wedding Plans That Begin With a Few Days in the Serengeti" – https://divulgeadventures.com/zanzibar-destination-wedding/
-- Tanzania (Zanzibar), Safari Themes; group sprint row TZ-332 (Tanzania's last group row). Scheduled for 12:00 Nairobi time today.
-- Images: 0 from the owner's Media Library (no unused Zanzibar or wedding photos outside the 14-day window) and 4 from Unsplash in the body; featured image from Unsplash (wedding arch on a beach). No credits.
-- Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left). Skipped topics: none.
-- Could not open: Tanzania embassy marriage page (mw.tzembassy.go.tz, stuck on a verification screen); Swiss FDFA "Marriage performed in Tanzania" PDF (page not available). Used the US Embassy Tanzania and other sources instead.
-
-## 2026-11-17 08:33 Trip Optimiser
-- Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run).
-
-## 2026-11-17 07:58 | New post 2
-- "Planning a Girls Trip to Rwanda? Gorillas, Kigali Cafés and a Lazy Lake Kivu Finish" – https://divulgeadventures.com/girls-trip-to-rwanda/
-- Rwanda, Safari Themes; group sprint row RW-313. Scheduled for 11:00 Nairobi time today.
-- Images: 2 from the owner's Media Library and 2 from Unsplash in the body; featured image from Unsplash (Kigali at sunset). No credits.
-- Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left). Skipped topics: none.
-- Could not open: none.
-
-## 2026-11-17 06:49 | New post 1
-- "What a Kenya Incentive Travel DMC Handles When Your Winners Land in Nairobi, and Again in Kigali" – https://divulgeadventures.com/kenya-incentive-travel-dmc/
-- Kenya (with Rwanda leg), Safari Planning Tips; owner idea from TOPIC_IDEAS.md (agent post, added to the bank as KE-394). Scheduled for 10:00 Nairobi time today.
-- Images: 4 from the owner's Media Library and 1 from Unsplash in the body; featured image from Unsplash (Nairobi skyline). No credits.
-- Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left). Skipped topics: none.
-- Could not open: flightsfrom.com Nairobi–Kigali route page (site error); used other sources.
-
-## 2026-11-16 19:49 | Nothing to do
-- Today's 9 group-sprint posts are already written and scheduled; refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left). No changes made.
-- Could not open: none.
-
-## 2026-11-16 18:50 | Nothing to do
-- Today's 9 group-sprint posts are already written and scheduled; refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left). No changes made.
-- Could not open: none.
-
-## 2026-11-16 18:33 Trip Optimiser
-- Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run).
-

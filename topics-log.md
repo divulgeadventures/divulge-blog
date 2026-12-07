@@ -220,3 +220,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-12-07 | MARKET uk-ie-au-nz | Safari Planning Tips | kenya safari from australia | kenya-safari-from-australia
 2026-12-07 | MARKET us-canada | Safari Planning Tips | african safari cost | african-safari-cost
 2026-12-07 | MARKET us-canada | Safari Planning Tips | tanzania safari cost | tanzania-safari-cost
+2026-12-07 | Kenya KE-402 | Safari Planning Tips | malaria free safari | malaria-free-safari-kenya

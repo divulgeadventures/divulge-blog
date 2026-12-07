@@ -1203,3 +1203,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2025/11/5502-x-3668divulge_adventures-scaled.jpg | tanzania-safari-cost
 2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/07/images-1.jpg | tanzania-safari-cost
 2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/02/Gravy-Zebra.jpg | tanzania-safari-cost
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/07/nairobi-national-park-photography-scaled.jpg | malaria-free-safari-kenya
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/07/nairobi-national-park-safari-scaled.jpg | malaria-free-safari-kenya
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2025/11/mount-kenya-seen-across-the-plains-from-nanyuki.jpg | malaria-free-safari-kenya
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2025/11/wgf_0489.jpg | malaria-free-safari-kenya
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/01/Namibia-Safari-Deadvlei.jpg | malaria-free-safari-kenya
