@@ -1186,3 +1186,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2025/12/gerenuk-antelope-in-amboseli-national-park-kenya.jpg | safari-from-mombasa
 2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/10/pair-of-lions-lying-in-the-savannah-grass.jpg | safari-from-mombasa
 2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/10/lion-on-golden-grass-during-a-kenya-photography-safari.jpg | safari-from-mombasa
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/10/masai-mara-and-amboseli-fly-in-safari-1.jpg | kenya-safari-from-australia
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/10/lion-on-golden-grass-during-a-kenya-photography-safari.jpg | kenya-safari-from-australia
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/10/flamingos-in-amboseli-national-park-kenya.jpg | kenya-safari-from-australia
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2025/12/gerenuk-antelope-in-amboseli-national-park-kenya.jpg | kenya-safari-from-australia
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2025/12/4527-x-2741divulge_adventures_1-9-scaled.jpg | kenya-safari-from-australia

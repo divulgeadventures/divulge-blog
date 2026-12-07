@@ -1,5 +1,13 @@
 # UK, Ireland, Australia & NZ market agent reports (newest first)
 
+## 2026-12-07 (Monday report)
+2026-12-07: https://divulgeadventures.com/kenya-safari-from-australia/ (kenya safari from australia), score 8
+- Top results for "botswana safari holidays" (UK search): UK tour operators and holiday marketplaces with package pages (a responsible-travel marketplace listing 100 Botswana holidays, specialist UK safari agents, an adventure-tour brand). What they do better: one GBP price with flights, many sample itineraries, review counts and financial protection on the page. Top results for "kenya safari from australia": airline fare pages (Kenya Airways, Qantas, Etihad) and route aggregators, so a planning guide has little direct competition.
+- Our gaps for these markets: no GBP/AUD prices on trip pages; the only Botswana page we can rank for UK "safari holidays" searches is /botswana-safari-guide/, which has no UK flights, GBP prices or school-holiday timing; no page for New Zealand or Ireland yet.
+- To-dos for the owner: (1) refresh /botswana-safari-guide/ with a UK section (flights Heathrow-Johannesburg-Maun/Kasane, our seven trips in GBP, school holidays, FCDO child birth-certificate rule) instead of a new post, which the overlap check blocks; (2) add "prices in GBP, EUR or AUD on request" near the price on trip pages; (3) ask Australian or NZ past guests for a TripAdvisor review mentioning the trip length and route; (4) confirm whether we can book Qantas/Kenya Airways flights or only advise, so posts can say so; (5) Smartraveller lists Lamu County as "reconsider your need to travel", so steer Australian beach add-ons to Watamu or Diani.
+- Queue: row 0 (botswana safari holidays) skipped as an overlap with /botswana-safari-guide/; row 7 (half term and summer) skipped as an overlap with /safari-holidays-2027/. 4 todo rows left.
+- Next queue row: 9, kenya safari from ireland.
+
 2026-12-02: https://divulgeadventures.com/zanzibar-holidays/ (zanzibar holidays), score 9
 2026-12-01: https://divulgeadventures.com/tanzania-safari-holidays/ (tanzania safari holidays), score 9 (catch-up for 28 Nov)
 2026-12-01: https://divulgeadventures.com/safari-holidays-2027/ (safari holidays 2027), score 9

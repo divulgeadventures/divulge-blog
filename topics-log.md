@@ -217,3 +217,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-12-06 | Kenya KE-401 | Safari Planning Tips | mandatory travel insurance | mandatory-travel-insurance-kenya-tanzania
 2026-12-07 | MARKET fr-it-es | Destination Tips | malindi | malindi-travel-guide
 2026-12-07 | MARKET dach-nl-be | Safari Planning Tips | safari from mombasa | safari-from-mombasa
+2026-12-07 | MARKET uk-ie-au-nz | Safari Planning Tips | kenya safari from australia | kenya-safari-from-australia
