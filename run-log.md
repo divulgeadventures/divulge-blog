@@ -12,6 +12,7 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 - Manual re-run requested by Erick (7 Dec 03:18): this entry is today's normal post. A second delivery of the same request found this entry already written, so no extra post was made.
 - Catch-up: 5 and 6 Dec have no uk-ie-au-nz entry (3-6 Dec all missing). Catch-up post SKIPPED because the run ran long (web fetches timing out on permission prompts); 6 Dec stays in the next run's window, 5 Dec drops out.
 - Could not open: flightconnections.com Johannesburg/Perth/Dubai/Doha-Nairobi pages (fetch permission timed out); travelnews.co.za Botswana levy article (no article text); safetravel.govt.nz/print/kenya (page not found; post links safetravel.govt.nz/kenya).
+
 ## 2026-12-07 03:45 | Market agent dach-nl-be: nothing to do (duplicate run)
 - Manual re-run (requested 03:18) arrived after today's dach-nl-be post was already pushed (https://divulgeadventures.com/safari-from-mombasa/, 05:00 +03:00, entry "2026-12-07 03:30 | Market agent dach-nl-be" below). That entry is today's normal post, so no second post was written.
 - Catch-up still owed: 6 Dec has no dach-nl-be entry (5 Dec drops out of the 2-day window today). The scheduled run later today should write it ("Market agent dach-nl-be (catch-up for 6 Dec)", next `todo` row: 0, namibia tour from the netherlands and germany; see the overlap note in markets/dach-nl-be.md).
