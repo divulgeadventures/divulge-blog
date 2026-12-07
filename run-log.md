@@ -4,6 +4,11 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-07 03:45 | Market agent dach-nl-be: nothing to do (duplicate run)
+- Manual re-run (requested 03:18) arrived after today's dach-nl-be post was already pushed (https://divulgeadventures.com/safari-from-mombasa/, 05:00 +03:00, entry "2026-12-07 03:30 | Market agent dach-nl-be" below). That entry is today's normal post, so no second post was written.
+- Catch-up still owed: 6 Dec has no dach-nl-be entry (5 Dec drops out of the 2-day window today). The scheduled run later today should write it ("Market agent dach-nl-be (catch-up for 6 Dec)", next `todo` row: 0, namibia tour from the netherlands and germany; see the overlap note in markets/dach-nl-be.md).
+- Could not open: none (no research this run).
+
 ## 2026-12-07 03:40 | Market agent fr-it-es: nothing to do (duplicate run)
 - Manual re-run (requested 03:18) arrived after the 03:30 fr-it-es run had already published today's normal post (/malindi-travel-guide/, 04:00). No second normal post written.
 - Catch-up still owed: 5 Dec and 6 Dec have no fr-it-es entries. Not written in this run because the Watamu sources (KWS Watamu park page, Gede, Arabuko-Sokoke) could not be opened, and the post would have rested on unverified facts. The later scheduled run today should write ONE catch-up, for 5 Dec first (it leaves the 2-day window tomorrow), with next queue row "watamu holiday guide".
