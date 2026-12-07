@@ -1,5 +1,155 @@
 [
  {
+  "id": 14877,
+  "slug": "shimba-hills-day-trip-from-diani",
+  "url": "https://divulgeadventures.com/trip/shimba-hills-day-trip-from-diani/",
+  "title": "Shimba Hills Day Trip from Diani: Sable Antelope and Waterfall",
+  "destination": [
+   19
+  ],
+  "modified": "2026-12-07T01:54:06",
+  "featured_image": {
+   "id": 13237,
+   "url": "https://divulgeadventures.com/wp-content/uploads/2026/11/kenya-family-reunion-safari.jpg",
+   "alt": "Shimba hills day trip from Diani: an elephant family in Kenya"
+  }
+ },
+ {
+  "id": 14874,
+  "slug": "wasini-island-and-kisite-dolphin-tour",
+  "url": "https://divulgeadventures.com/trip/wasini-island-and-kisite-dolphin-tour/",
+  "title": "Wasini Island and Kisite Dolphin Tour from Diani",
+  "destination": [
+   19
+  ],
+  "modified": "2026-12-07T01:43:24",
+  "featured_image": {
+   "id": 13283,
+   "url": "https://divulgeadventures.com/wp-content/uploads/2026/11/girls-trip-to-kenya.jpg",
+   "alt": "Wasini island and kisite dolphin tour: clear blue water on the south coast of Kenya"
+  }
+ },
+ {
+  "id": 14871,
+  "slug": "tsavo-east-day-trip-from-mombasa",
+  "url": "https://divulgeadventures.com/trip/tsavo-east-day-trip-from-mombasa/",
+  "title": "Tsavo East Day Trip from Mombasa: Red Elephants Safari",
+  "destination": [
+   19
+  ],
+  "modified": "2026-12-07T01:54:04",
+  "featured_image": {
+   "id": 8134,
+   "url": "https://divulgeadventures.com/wp-content/uploads/2026/02/Tsavo-West-National-Park-8.jpg",
+   "alt": "Red-dust elephants in Tsavo East National Park, Kenya"
+  }
+ },
+ {
+  "id": 14868,
+  "slug": "mombasa-old-town-and-fort-jesus-tour",
+  "url": "https://divulgeadventures.com/trip/mombasa-old-town-and-fort-jesus-tour/",
+  "title": "Mombasa Old Town and Fort Jesus Tour: Half-Day History Walk",
+  "destination": [
+   19
+  ],
+  "modified": "2026-12-07T01:43:22",
+  "featured_image": {
+   "id": 13738,
+   "url": "https://divulgeadventures.com/wp-content/uploads/2026/11/traditional-dhow-sailing-off-lamu-island-kenya.jpg",
+   "alt": "5 day lamu island holiday: traditional dhow sailing off Lamu Island, Kenya"
+  }
+ },
+ {
+  "id": 14862,
+  "slug": "solio-game-reserve-day-trip",
+  "url": "https://divulgeadventures.com/trip/solio-game-reserve-day-trip/",
+  "title": "Solio Game Reserve Day Trip from Nairobi: Rhinos Up Close",
+  "destination": [
+   19
+  ],
+  "modified": "2026-12-07T01:54:03",
+  "featured_image": {
+   "id": 8137,
+   "url": "https://divulgeadventures.com/wp-content/uploads/2026/02/solio.jpg",
+   "alt": "Solio game reserve day trip: rhinos in Solio Game Reserve, central Kenya"
+  }
+ },
+ {
+  "id": 14859,
+  "slug": "ol-pejeta-day-trip-from-nairobi",
+  "url": "https://divulgeadventures.com/trip/ol-pejeta-day-trip-from-nairobi/",
+  "title": "Ol Pejeta Day Trip from Nairobi: Rhinos and Chimpanzees",
+  "destination": [
+   19
+  ],
+  "modified": "2026-12-07T01:43:20",
+  "featured_image": {
+   "id": 7485,
+   "url": "https://divulgeadventures.com/wp-content/uploads/2025/12/4527-x-2741divulge_adventures_1-49-scaled.jpg",
+   "alt": "Ol Pejeta day trip from Nairobi: wildlife in Ol Pejeta Conservancy"
+  }
+ },
+ {
+  "id": 14856,
+  "slug": "amboseli-day-trip-from-nairobi",
+  "url": "https://divulgeadventures.com/trip/amboseli-day-trip-from-nairobi/",
+  "title": "Amboseli Day Trip from Nairobi: Elephants and Kilimanjaro",
+  "destination": [
+   19
+  ],
+  "modified": "2026-12-07T01:43:19",
+  "featured_image": {
+   "id": 13237,
+   "url": "https://divulgeadventures.com/wp-content/uploads/2026/11/kenya-family-reunion-safari.jpg",
+   "alt": "Shimba hills day trip from Diani: an elephant family in Kenya"
+  }
+ },
+ {
+  "id": 14853,
+  "slug": "lake-nakuru-day-tour-from-nairobi",
+  "url": "https://divulgeadventures.com/trip/lake-nakuru-day-tour-from-nairobi/",
+  "title": "Lake Nakuru Day Tour from Nairobi: Rhinos and Rift Valley",
+  "destination": [
+   19
+  ],
+  "modified": "2026-12-07T01:43:18",
+  "featured_image": {
+   "id": 13761,
+   "url": "https://divulgeadventures.com/wp-content/uploads/2026/11/lake-nakuru-safari-guide.jpg",
+   "alt": "Lake Nakuru day tour from Nairobi: grassland on the shores of Lake Nakuru"
+  }
+ },
+ {
+  "id": 14850,
+  "slug": "lake-naivasha-day-trip-from-nairobi",
+  "url": "https://divulgeadventures.com/trip/lake-naivasha-day-trip-from-nairobi/",
+  "title": "Lake Naivasha Day Trip from Nairobi with Hell’s Gate",
+  "destination": [
+   19
+  ],
+  "modified": "2026-12-07T01:43:18",
+  "featured_image": {
+   "id": 7375,
+   "url": "https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_safari-340-scaled.jpg",
+   "alt": "Lake Naivasha day trip from Nairobi: Crescent Island on Lake Naivasha"
+  }
+ },
+ {
+  "id": 14847,
+  "slug": "giraffe-elephant-orphanage-tour",
+  "url": "https://divulgeadventures.com/trip/giraffe-elephant-orphanage-tour/",
+  "title": "Giraffe Centre and Elephant Orphanage Tour from Nairobi",
+  "destination": [
+   19
+  ],
+  "modified": "2026-12-07T01:43:17",
+  "featured_image": {
+   "id": 12881,
+   "url": "https://divulgeadventures.com/wp-content/uploads/2026/11/elephant-orphanage-and-giraffe-centre.jpg",
+   "alt": "Giraffe centre and elephant orphanage tour: a Rothschild's giraffe in Nairobi"
+  }
+ },
+ {
   "id": 14742,
   "slug": "nairobi-layover-safari",
   "url": "https://divulgeadventures.com/trip/nairobi-layover-safari/",
@@ -7,7 +157,7 @@
   "destination": [
    19
   ],
-  "modified": "2026-12-06T15:13:49",
+  "modified": "2026-12-07T12:53:23",
   "featured_image": {
    "id": 10995,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/08/gamedrive_nairobi_national_park-scaled.jpg",
@@ -22,11 +172,11 @@
   "destination": [
    19
   ],
-  "modified": "2026-11-24T23:27:22",
+  "modified": "2026-12-07T10:53:21",
   "featured_image": {
    "id": 9294,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/05/Mara-Naboisho-Conservancy.2.jpg",
-   "alt": "Mara-Naboisho-Conservancy"
+   "alt": "Masai Mara conservancy walking safari: the plains of Mara Naboisho Conservancy, Kenya"
   }
  },
  {
@@ -37,11 +187,11 @@
   "destination": [
    19
   ],
-  "modified": "2026-11-30T06:33:38",
+  "modified": "2026-12-07T10:53:20",
   "featured_image": {
-   "id": 13741,
-   "url": "https://divulgeadventures.com/wp-content/uploads/2026/11/guided-walking-safari-at-sunrise-in-kenya.jpg",
-   "alt": "Guide leading a walking safari through tall grass at sunrise in Kenya"
+   "id": 7213,
+   "url": "https://divulgeadventures.com/wp-content/uploads/2025/11/6000-x-4000divulge_adventures-64-scaled.jpg",
+   "alt": "4 day Laikipia walking safari: Ol Pejeta Conservancy on the Laikipia plateau, Kenya"
   }
  },
  {
@@ -57,7 +207,7 @@
   "featured_image": {
    "id": 12868,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/05/close-up-of-a-mountain-gorilla-face-in-bwindi-impenetrable-forest.jpg",
-   "alt": "Close-up of a mountain gorilla face in Bwindi Impenetrable Forest"
+   "alt": "Close-up of a mountain gorilla face in Bwindi Impenetrable Forest, Uganda"
   }
  },
  {
@@ -99,11 +249,11 @@
   "destination": [
    19
   ],
-  "modified": "2026-11-30T06:33:37",
+  "modified": "2026-12-07T10:53:19",
   "featured_image": {
    "id": 13739,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/11/wooden-boat-on-the-beach-at-malindi-kenya-coast.jpg",
-   "alt": "Wooden boat on the beach at Malindi on the Kenya coast"
+   "alt": "tsavo watamu bush and beach safari: wooden boat on the beach at Malindi on the Kenya coast"
   }
  },
  {
@@ -114,11 +264,11 @@
   "destination": [
    19
   ],
-  "modified": "2026-11-30T06:33:35",
+  "modified": "2026-12-07T10:53:17",
   "featured_image": {
-   "id": 7745,
-   "url": "https://divulgeadventures.com/wp-content/uploads/2026/01/Tsavo-West-National-Park.jpg",
-   "alt": "Landscape of Tsavo West National Park on a safari from Diani"
+   "id": 8134,
+   "url": "https://divulgeadventures.com/wp-content/uploads/2026/02/Tsavo-West-National-Park-8.jpg",
+   "alt": "Red-dust elephants in Tsavo East National Park, Kenya"
   }
  },
  {
@@ -129,11 +279,11 @@
   "destination": [
    19
   ],
-  "modified": "2026-11-24T23:27:14",
+  "modified": "2026-12-07T10:53:16",
   "featured_image": {
    "id": 13738,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/11/traditional-dhow-sailing-off-lamu-island-kenya.jpg",
-   "alt": "Traditional dhow sailing off Lamu Island, Kenya"
+   "alt": "5 day lamu island holiday: traditional dhow sailing off Lamu Island, Kenya"
   }
  },
  {
@@ -145,11 +295,11 @@
    19,
    31
   ],
-  "modified": "2026-11-25T13:34:07",
+  "modified": "2026-12-07T10:53:15",
   "featured_image": {
-   "id": 13237,
-   "url": "https://divulgeadventures.com/wp-content/uploads/2026/11/kenya-family-reunion-safari.jpg",
-   "alt": "Family reunion safari in Kenya – an elephant family walking along a trail in Amboseli, with the shoulder of Kilimanjaro on the right"
+   "id": 11815,
+   "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/elephants-grazing-below-mount-kilimanjaro-in-amboseli.jpg",
+   "alt": "7 day kenya tanzania safari: elephants grazing below Mount Kilimanjaro in Amboseli"
   }
  },
  {
@@ -375,7 +525,7 @@
   "featured_image": {
    "id": 12865,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/05/chimpanzee-resting-in-a-tree-in-kibale-national-park-uganda.jpg",
-   "alt": "7 day uganda family gorilla safari: chimpanzee resting in a tree in Kibale National Park"
+   "alt": "Chimpanzee resting in a tree in Kibale National Park, Uganda"
   }
  },
  {
@@ -495,7 +645,7 @@
   "featured_image": {
    "id": 11679,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/golden-monkey-in-the-bamboo-forest-of-volcanoes-national-park.jpg",
-   "alt": "5 day rwanda incentive safari: golden monkey in Volcanoes National Park"
+   "alt": "Golden monkey in the bamboo forest of Volcanoes National Park, Rwanda"
   }
  },
  {
@@ -585,7 +735,7 @@
   "featured_image": {
    "id": 7485,
    "url": "https://divulgeadventures.com/wp-content/uploads/2025/12/4527-x-2741divulge_adventures_1-49-scaled.jpg",
-   "alt": "7 day kenya camera club safari: wildlife in Ol Pejeta and Samburu, northern Kenya"
+   "alt": "Ol Pejeta day trip from Nairobi: wildlife in Ol Pejeta Conservancy"
   }
  },
  {
@@ -615,7 +765,7 @@
   "featured_image": {
    "id": 7376,
    "url": "https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_8_days_safari_edited-19-scaled.jpg",
-   "alt": "10 day kenya student study tour: the gorges of Hell's Gate National Park near Lake Naivasha"
+   "alt": "The gorges of Hell's Gate National Park, Kenya"
   }
  },
  {
@@ -905,7 +1055,7 @@
   "featured_image": {
    "id": 11815,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/elephants-grazing-below-mount-kilimanjaro-in-amboseli.jpg",
-   "alt": "Elephants grazing below Mount Kilimanjaro"
+   "alt": "7 day kenya tanzania safari: elephants grazing below Mount Kilimanjaro in Amboseli"
   }
  },
  {
@@ -980,7 +1130,7 @@
   "featured_image": {
    "id": 11830,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/reticulated-giraffe-in-the-shade-of-an-acacia-tree-in-northern-kenya.jpg",
-   "alt": "Reticulated giraffe in northern Kenya"
+   "alt": "Reticulated giraffe in the shade of an acacia tree in northern Kenya"
   }
  },
  {
@@ -995,7 +1145,7 @@
   "featured_image": {
    "id": 11815,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/elephants-grazing-below-mount-kilimanjaro-in-amboseli.jpg",
-   "alt": "Elephants grazing below Mount Kilimanjaro"
+   "alt": "7 day kenya tanzania safari: elephants grazing below Mount Kilimanjaro in Amboseli"
   }
  },
  {
@@ -1416,7 +1566,7 @@
   "featured_image": {
    "id": 11815,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/elephants-grazing-below-mount-kilimanjaro-in-amboseli.jpg",
-   "alt": "Elephants grazing below Mount Kilimanjaro"
+   "alt": "7 day kenya tanzania safari: elephants grazing below Mount Kilimanjaro in Amboseli"
   }
  },
  {
@@ -1506,7 +1656,7 @@
   "featured_image": {
    "id": 11675,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/mountain-gorilla-resting-in-the-forest-of-volcanoes-national-park-1.jpg",
-   "alt": "Mountain gorilla resting in the forest of Volcanoes National Park"
+   "alt": "Mountain gorilla resting in the forest of Volcanoes National Park, Rwanda"
   }
  },
  {
@@ -1667,11 +1817,11 @@
   "destination": [
    33
   ],
-  "modified": "2026-10-19T12:15:55",
+  "modified": "2026-12-07T12:13:16",
   "featured_image": {
    "id": 11676,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/virunga-volcano-above-volcanoes-national-park-in-rwanda.jpg",
-   "alt": "Virunga volcano above Volcanoes National Park in Rwanda"
+   "alt": "The Mount Bisoke hike: Virunga volcano above Volcanoes National Park in Rwanda"
   }
  },
  {
@@ -2042,7 +2192,7 @@
   "destination": [
    31
   ],
-  "modified": "2026-10-28T08:40:36",
+  "modified": "2026-12-07T00:08:39",
   "featured_image": {
    "id": 10289,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/07/wildebeest-serengeti_11zon-scaled.jpg",
@@ -2087,11 +2237,11 @@
   "destination": [
    31
   ],
-  "modified": "2026-11-25T13:22:58",
+  "modified": "2026-12-07T00:08:38",
   "featured_image": {
    "id": 11069,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/09/Tarangire-National-park-best-national-parks-in-Tanzania-Divulge-Adventures.jpeg",
-   "alt": "10 day Tanzania safari and Zanzibar beach trip: Tarangire National Park in northern Tanzania"
+   "alt": "Tarangire National Park in northern Tanzania"
   }
  },
  {
@@ -2132,7 +2282,7 @@
   "destination": [
    31
   ],
-  "modified": "2026-11-25T13:23:03",
+  "modified": "2026-12-07T00:08:37",
   "featured_image": {
    "id": 6854,
    "url": "https://divulgeadventures.com/wp-content/uploads/2025/11/6000-x-4000divulge_adventures-2-1-scaled.jpg",
@@ -2147,7 +2297,7 @@
   "destination": [
    31
   ],
-  "modified": "2026-11-30T12:48:03",
+  "modified": "2026-12-07T00:08:36",
   "featured_image": {
    "id": 9508,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/05/zanzibar_island_boat.jpg",
@@ -2252,11 +2402,11 @@
   "destination": [
    27
   ],
-  "modified": "2026-11-06T09:35:34",
+  "modified": "2026-12-07T12:13:18",
   "featured_image": {
    "id": 12863,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/05/9-day-gorilla-and-chimpanzee-trekking-safari-mountain-gorilla-in-bwindi-impenetr.jpg",
-   "alt": "9 day gorilla and chimpanzee trekking safari: mountain gorilla in Bwindi Impenetrable Forest, Uganda"
+   "alt": "Gorilla and chimpanzee trekking safari: mountain gorilla in Bwindi Impenetrable Forest, Uganda"
   }
  },
  {
@@ -2316,7 +2466,7 @@
   "featured_image": {
    "id": 8124,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/02/wild-dog-2.jpg",
-   "alt": "African wild dog in Laikipia Wilderness, Kenya"
+   "alt": "African wild dog in Laikipia, northern Kenya"
   }
  },
  {
@@ -2406,7 +2556,7 @@
   "featured_image": {
    "id": 7742,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/01/tsavo-west-national-park-kenya.jpg",
-   "alt": "2 day Tsavo West safari from Diani: Tsavo West National Park, Kenya"
+   "alt": "Landscape of Tsavo West National Park, Kenya"
   }
  },
  {
@@ -2421,7 +2571,7 @@
   "featured_image": {
    "id": 6352,
    "url": "https://divulgeadventures.com/wp-content/uploads/2025/11/Divulge-Adventures-Olpejeta-Conservancy.jpeg",
-   "alt": "7 day Ol Pejeta Meru and Samburu safari: Ol Pejeta Conservancy, Kenya"
+   "alt": "Ol Pejeta Conservancy, Kenya"
   }
  },
  {
@@ -2482,7 +2632,7 @@
   "featured_image": {
    "id": 7378,
    "url": "https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_8_days_safari_edited-21-scaled.jpg",
-   "alt": "9 day Hells Gate to Masai Mara safari: Hell's Gate National Park, Kenya"
+   "alt": "Hell's Gate National Park, Kenya"
   }
  },
  {
@@ -2542,7 +2692,7 @@
   "featured_image": {
    "id": 11849,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/wildebeest-and-zebras-grazing-on-the-serengeti-plains.jpg",
-   "alt": "8 day Serengeti and Zanzibar safari: wildebeest and zebras grazing on the Serengeti plains"
+   "alt": "Wildebeest and zebras grazing on the Serengeti plains"
   }
  },
  {
@@ -2557,7 +2707,7 @@
   "featured_image": {
    "id": 7375,
    "url": "https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_safari-340-scaled.jpg",
-   "alt": "Crescent Island on Lake Naivasha, Kenya"
+   "alt": "Lake Naivasha day trip from Nairobi: Crescent Island on Lake Naivasha"
   }
  },
  {
