@@ -21,8 +21,8 @@ Every trip below scored under 90 in Rank Math on 7 Dec 2026 (most 45-67). Work t
 | R6 | Kenya | 7-day-kenya-tanzania-safari-amboseli-ngorongoro | 13700 | done 2026-12-07 | 7 day kenya tanzania safari | kenya-13700-7-day-amboseli-and-ngorongoro-safari.json |
 | R7 | Kenya | 10-day-kenya-tanzania-safari-masai-mara-serengeti | 13698 | done 2026-12-07 | 10 day masai mara serengeti safari | kenya-13698-10-day-masai-mara-serengeti-safari.json |
 | R8 | Kenya | 7-day-kenya-honeymoon-safari-masai-mara-diani | 13684 | done 2026-12-07 | 7 day kenya honeymoon safari | kenya-13684-7-day-kenya-honeymoon-safari.json |
-| R9 | Kenya | 5-day-budget-tanzania-camping-safari | 13678 | todo |  |  |
-| R10 | Kenya | 4-day-budget-kenya-safari-masai-mara-lake-nakuru | 13674 | todo |  |  |
+| R9 | Kenya | 5-day-budget-tanzania-camping-safari | 13678 | done 2026-12-07 | budget tanzania camping safari | tanzania-13678-5-day-budget-tanzania-camping-safari.json |
+| R10 | Kenya | 4-day-budget-kenya-safari-masai-mara-lake-nakuru | 13674 | done 2026-12-07 | 4 day budget kenya safari | kenya-13674-4-day-budget-kenya-safari.json |
 | R11 | Kenya | 9-day-tanzania-celebration-safari | 13083 | todo |  |  |
 | R12 | Kenya | 8-day-tanzania-student-study-tour | 13081 | todo |  |  |
 | R13 | Kenya | 8-day-tanzania-incentive-safari | 13079 | todo |  |  |

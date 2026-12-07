@@ -4,6 +4,21 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-07 20:30 Trip Optimiser
+- Done (Rank Math 90+ pass, budget trips: WordPress title, budget camps and single price kept, no tiers): 5 Day Budget Tanzania Camping Safari: Tarangire, Serengeti and Ngorongoro (13678, "budget tanzania camping safari", tanzania-13678-5-day-budget-tanzania-camping-safari.json), 4 Day Budget Kenya Safari: Masai Mara and Lake Nakuru (13674, "4 day budget kenya safari", kenya-13674-4-day-budget-kenya-safari.json). Both pass validate_trip.py and trip_rankmath_check.py (about 2,270 and 2,340 words, density 1.10% and 1.07%). Slugs unchanged, no force_slug.
+- Keywords: the creation files trips/new-budget-tanzania-5d.json and new-budget-kenya-4d.json already use "budget Tanzania safari" and "budget Kenya safari", so the new keywords differ and only use slug words. Prices as shown on the pages: from USD 1,280 and USD 880 per adult sharing (low season estimate). External links: TANAPA, NCAA, KWS and Narok County home pages; no fee figures quoted and no "checked" date (not fetched this run, as the last run's fetches of these sites timed out).
+- Photos: Tanzania 7 owner + 0 Unsplash (featured Serengeti sunset kept with new alt; Tarangire elephants, Serengeti wildebeest and zebras, cheetah, elephants, Ngorongoro Crater view and crater rhinos; Serengeti lion in the overview). Kenya 7 owner + 0 Unsplash (featured changed to the Mara savanna photo best-masai-mara-camps-by-budget.jpg; the old featured safari-vehicle photo moves to the gallery; Mara elephant, Lake Naivasha, Nakuru flamingos, Rothschild's giraffes, Nakuru shore; Mara lion in the overview). No credits. WhatsApp CTA uses the official logo.
+- Owner to fix by hand (the importer cannot change these):
+  - TRIP_QUEUE.md lists 5 Day Budget Tanzania Camping Safari (R9) under "Kenya", but the trip's destination is Tanzania (term 31), so the file is named tanzania-13678-...
+  - 5 Day Budget Tanzania: USD 1,280 is labelled a "low season estimate" yet includes park, camping and crater fees for 2 Serengeti nights, 2 Ngorongoro Conservation Area entries (Day 2 transit and Days 4-5) and the crater descent; please check it against current TANAPA and NCAA fees.
+  - 5 Day Budget Tanzania: the featured image alt on the page still reads "Serengeti photography tour ..." (copied from a blog post); the new file fixes it.
+  - 4 Day Budget Kenya: Day 4 is titled "Lake Nakuru to Nairobi" but the night before is at Punda Milia Camp, Lake Naivasha; "Lake Naivasha to Lake Nakuru and Nairobi" would be accurate.
+  - 4 Day Budget Kenya: USD 880 includes Masai Mara fees for at least 2 days (3 calendar days in the reserve); Narok County fees are higher from July, so please confirm the price still holds outside the low season.
+  - 4 Day Budget Kenya: the old featured image alt reads "Kenya safari for seniors ..." (blog post alt); the new file fixes it.
+  - No itinerary typos, lodge conflicts, "Luxury" titles or slug typos found on either page.
+- Could not open: none (site copy from 7 Dec 12:23 UTC was used; live pages and official fee sites not opened).
+- Next: R11 9-day-tanzania-celebration-safari (13083), R12 8-day-tanzania-student-study-tour (13081).
+
 ## 2026-12-07 19:50 | New post 5 (catch-up for 5 Dec)
 - "Tanzania Safari Vaccinations Depend on Your Route, Especially if You Cross From Kenya" https://divulgeadventures.com/tanzania-safari-vaccinations/ (SEO title "Tanzania Safari Vaccinations: Honest Advice on Malaria"). Owner idea (card sprint), Tanzania, Safari Planning Tips, new bank row TZ-336. Status publish, review score 8 (voice docked for the keyword repetition validate.py's density rule needs), about 3,000 words, scheduled 2026-12-07 21:00 +03:00.
 - Differs from /kenya-safari-vaccinations/ and /yellow-fever-requirements-ke-tz/: yellow fever rule by route (direct flights, Addis transit, Kenya leg via Namanga), CDC vs UK vaccine table, 1,800 m malaria table with the Ngorongoro rim, clinic timeline. Links /trip/7-day-kenya-tanzania-safari-amboseli-ngorongoro/ and /trip/tarangire-ngorongoro-serengeti-safari/. Official sources: CDC, TravelHealthPro, UK malaria guidelines 2026, FCDO, Tanzanian Embassy, WHO.
