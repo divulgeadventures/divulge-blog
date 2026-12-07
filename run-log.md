@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-07 12:10 | New post 2
+- "The Masai Mara With Kids, Age by Age: Camps, Game Drives and the Right Months" https://divulgeadventures.com/masai-mara-with-kids/ (SEO title "Masai Mara With Kids: Best Ages, Camps and Months"). Owner idea "Masai Mara with kids" (card sprint), Kenya, Safari Themes, new bank row KE-403. Status publish, review score 9, about 2,700 words, scheduled 2026-12-07 13:00 +03:00.
+- Facts checked Dec 2026: Mara reserve fees (adults USD 100 Jan-Jun / 200 Jul-Dec, children 9-17 USD 50, 8 and under free, 12-hour 6am-6pm ticket) from Angama Mara's rates page and the Mara Triangle fee page (age bands; its fee figures are images); balloon minimum age 8 and 1.2 m (Governors' Balloon Safaris FAQ, Angama balloon page); child policies from Mara Serena, Angama and Mahali Mzuri sites (re-checked today) plus Sopa, Porini and Kempinski policies as checked by the 6 Dec toddler post. Malaria/yellow fever wording uses the CDC, UK guidelines and NHS links checked in today's malaria post.
+- Images: featured + 5 body; 2 owner photos (lion at sunset, elephant in green grass), 4 Unsplash (Mara vehicle and wildebeest as featured; elephants at Little Governors waterhole, elephant by a dining table at Little Governors, balloon over zebras). No credits. No field notes available.
+- Card sprint still on: 6 when-to-go-on-safari lines left; today 2 of 4. Owner to fix: the live /safari-with-toddlers/ post shows raw template code "{a(U + '/masai-mara-entrance-fee/', 'Masai Mara entrance fee guide')}" in its Masai Mara section instead of a link.
+- Could not open: cdc.gov malaria Kenya table and CDC Yellow Book family page (permission timed out), thekenyatimes.com Mara fees article (client error).
+
 ## 2026-12-07 11:55 | Market agent dach-nl-be (catch-up for 6 Dec)
 - "Flying to Windhoek From Frankfurt or Amsterdam? Plan Your Namibia Tour Around the Connection" https://divulgeadventures.com/namibia-tour-from-germany/ (SEO title "Namibia Tour From Germany: 8 Trips, Clear Euro Prices"). Queue row 0 "namibia tour from the netherlands and germany"; focus keyword refined to "namibia tour" (the 4-word phrase would have needed about 30 forced repeats; the money page keeps "namibia safari"). TOPIC_BANK NA-157 marked done. Safari Planning Tips. Status publish, scheduled 2026-12-07 12:00 +03:00, review score 9, about 2,850 words.
 - Today's normal dach-nl-be post is the 03:30 entry (/safari-from-mombasa/); this scheduled run wrote only the owed catch-up for 6 Dec. Differs from /why-choose-guided-namibia-safaris/ and /ultimate-namibia-safari-guide/: flights from DE/NL/AT/CH/BE, visa, park fees and 8 trips in EUR/CHF.
@@ -728,44 +735,3 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 - Today's 9 sprint posts are already written and scheduled; refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left). No post changes.
 - Could not open: none.
 
-## 2026-11-17 15:50 | Nothing to do
-- Today's 9 sprint posts are already written and scheduled; refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left). No post changes.
-- Could not open: none.
-
-## 2026-11-17 15:20 | New post 9
-- "A Uganda Volunteer Trip That Ends on Safari, Planned From the Group Leader's Side" – https://divulgeadventures.com/uganda-volunteer-trip/
-- Uganda, Safari Themes; group sprint row UG-319 (focus keyword refined to "uganda volunteer trip", written for school, university, church and charity group leaders; differentiated from the Tanzania mission trip post). Scheduled for 18:00 Nairobi time today.
-- Images: 2 from the owner's Media Library (Kazinga Channel hippo, Bwindi gorillas) and 2 from Unsplash in the body; featured image from Unsplash (rainbow at Murchison Falls). No credits. Special Pass fee and tourist visa taken from the Uganda immigration portal; permits from published UWA July 2026 rates; no package prices quoted.
-- Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left). Today's 9 posts are done. Skipped topics: none.
-- Could not open: ugandawildlife.org/uwa-rates/ (permission request timed out); The EastAfrican yellow fever article (site error).
-
-## 2026-11-17 14:20 | New post 8
-- "An Okavango Horse Riding Safari Lets Your Riding Club Canter Through the Floods With Zebra" – https://divulgeadventures.com/okavango-horse-riding-safari/
-- Botswana, Safari Themes; group sprint row BW-318 (focus keyword refined to "okavango horse riding safari", written for riding club organisers). Scheduled for 17:00 Nairobi time today.
-- Images: 1 from the owner's Media Library (Botswana Horse Safari) and 4 from Unsplash in the body; featured image from Unsplash (zebras running across a Botswana savanna). No credits. Camp rates left out; rider rules taken from the two riding camps' own published information.
-- Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left). Skipped topics: none.
-- Could not open: none.
-
-## 2026-11-17 13:33 Trip Optimiser
-- Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run).
-
-## 2026-11-17 12:53 | New post 7
-- "How to Plan an Iten Running Camp for Your Club, Then Finish on Safari" – https://divulgeadventures.com/iten-running-camp/
-- Kenya, Safari Themes; group sprint row KE-382 (Kenya has the most group rows left; focus keyword refined to "iten running camp", written for running club organisers). Scheduled for 16:00 Nairobi time today.
-- Images: 1 from the owner's Media Library (Lake Naivasha) and 3 from Unsplash in the body; featured image from Unsplash (Masai Mara wildlife). No credits. No camp or guesthouse prices quoted (none verified); safari price taken from the 4-day Naivasha, Nakuru and Masai Mara trip page.
-- Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left). Skipped topics: none.
-- Could not open: Standard Media "Athletics and stunning views pride of Iten" (paywalled, no article text).
-
-## 2026-11-17 11:54 | New post 6
-- "Which Swakopmund Adventure Activities Work for a Whole Group of Friends?" – https://divulgeadventures.com/swakopmund-adventure-activities/
-- Namibia, Safari Themes; group sprint row NA-321 (focus keyword refined to "swakopmund adventure activities", written for organisers of friends' groups). Scheduled for 15:00 Nairobi time today.
-- Images: 3 from the owner's Media Library (two Namibia trip scenery photos, Sandwich Harbour) and 2 from Unsplash in the body; featured image from Unsplash (Swakopmund coastline at evening). No credits. Activity prices left out (only 2024 rates found); group pricing taken from the trip pages.
-- Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left). Skipped topics: none. Added "snowboarding" and "freefall" to spelling-allowlist.txt.
-- Could not open: none.
-
-## 2026-11-17 11:20 | New post 5
-- "Botswana Safari for Seniors: How a Fly-In Trip Keeps Every Day Comfortable" – https://divulgeadventures.com/botswana-safari-for-seniors/
-- Botswana, Safari Themes; group sprint row BW-317 (written for organisers of senior and multi-generation groups; differentiated from the Namibia and Tanzania seniors posts, which it links). Scheduled for 14:00 Nairobi time today.
-- Images: 2 from the owner's Media Library (Chobe; Moremi, Khwai and Savuti) and 3 from Unsplash in the body; featured image from Unsplash (elephants crossing the Chobe River). No credits. Park fees and the tourism levy left out (levy status unclear in sources).
-- Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left). Skipped topics: none.
-- Could not open: tourismupdate.com "Botswana cancels tourism development levy" article (page loaded without article text).

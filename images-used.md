@@ -1219,3 +1219,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/06/swakopmund-seafront-and-atlantic-waves-in-the-evening-light.jpg | namibia-tour-from-germany
 2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/01/cape-fur-seals-on-the-shore-near-walvis-bay-namibia.jpg | namibia-tour-from-germany
 2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/06/granite-peaks-of-spitzkoppe-rising-above-the-desert-plains-namibia.jpg | namibia-tour-from-germany
+2026-12-07 | https://images.unsplash.com/photo-1535082623926-b39352a03fb7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8OHx8TWFzYWklMjBNYXJhfGVufDB8MHx8fDE3OTY2MzM3Mzh8Mg&ixlib=rb-4.1.0&q=80&w=1080 | masai-mara-with-kids
+2026-12-07 | https://images.unsplash.com/photo-1535759554012-8cbbc491f0b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8c2FmYXJpJTIwdGVudCUyMGtlbnlhfGVufDB8MHx8fDE3OTY2MzM3NDB8Mg&ixlib=rb-4.1.0&q=80&w=1080 | masai-mara-with-kids
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/10/lion-resting-in-the-grass-at-sunset-on-a-photography-safari.jpg | masai-mara-with-kids
+2026-12-07 | https://images.unsplash.com/photo-1535758180808-99b1752d8522?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8NXx8c2FmYXJpJTIwdGVudCUyMGtlbnlhfGVufDB8MHx8fDE3OTY2MzM3NDB8Mg&ixlib=rb-4.1.0&q=80&w=1080 | masai-mara-with-kids
+2026-12-07 | https://images.unsplash.com/photo-1519659528534-7fd733a832a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8TWFzYWklMjBNYXJhfGVufDB8MHx8fDE3OTY2MzM3Mzh8Mg&ixlib=rb-4.1.0&q=80&w=1080 | masai-mara-with-kids
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/05/elephant-walking-through-green-grassland-on-safari.jpg | masai-mara-with-kids
