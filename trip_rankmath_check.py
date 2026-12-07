@@ -21,7 +21,7 @@ def main(path):
     site = ""
     p = f"site-data/trips/{t.get('slug') or ''}.txt"
     if os.path.exists(p): site = open(p, encoding="utf-8", errors="ignore").read()
-    words_kw = [w for w in re.findall(r"[a-z0-9]+", kw) if w not in ("and","the","of","to","in","a","from")]
+    words_kw = [w for w in re.findall(r"[a-z0-9]+", kw) if w not in ("the","of","to","in","a")]
     if not all(w in slug for w in words_kw): fails.append(f"keyword words {words_kw} not all in the slug '{slug}' (pick a keyword the existing URL already contains; do not change URLs)")
     if not title.lower().startswith(kw): fails.append("SEO title must start with the focus keyword")
     if len(title) > 60: fails.append(f"SEO title {len(title)} chars, keep 60 or fewer")
@@ -50,6 +50,7 @@ def main(path):
     if dens < 0.6: fails.append(f"keyword density about {dens:.2f}%, need 0.6-2.0% (aim for about 1%) (count {allt.count(kw)})")
     if dens > 2.5: fails.append(f"keyword density about {dens:.2f}%, too high")
     if not (4 <= len(t.get("faq") or []) <= 6): fails.append("need 4-6 FAQs")
+    if any(not (f.get("a") or "").strip().startswith("<p>") for f in (t.get("faq") or [])): fails.append("wrap every FAQ answer in <p>...</p> (Rank Math short-paragraph test)")
     if fails:
         for f in fails: print("FAIL", f)
         return 1
