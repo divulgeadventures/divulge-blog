@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-07 18:05 | New post 4
+- "Safari Lodges That Accept Toddlers in Kenya and Tanzania, Policy by Policy" https://divulgeadventures.com/safari-lodges-that-accept-toddlers/ (SEO title "Safari Lodges That Accept Toddlers: 11 Best Family Picks"). Owner idea (card sprint), Kenya and Tanzania, Accommodation Guide, new bank row KE-405. Focus keyword refined to "lodges that accept toddlers" (contained in the owner's phrase; validate.py's density rule would have meant stuffing the 5-word version). Status publish, review score 9, about 2,970 words, scheduled 2026-12-07 19:00 +03:00.
+- Differs from /safari-with-toddlers/ and /masai-mara-with-kids/ (5-6 lodges each): 11 lodges' own child policies with links (Governors' Camp, Mara Serena, Angama, Sopa, Amboseli Serena, Elewana Tortilis, Sweetwaters Serena, Four Seasons Serengeti, Serengeti Serena, Ngorongoro Serena, &Beyond Ngorongoro Crater Lodge), 4 camps with higher minimum ages, private-vehicle and fence rules, toddler costs. Links /trip/6-day-kenya-family-safari/ (US$2,380 from the trip page) and /trip/7-day-kenya-tanzania-safari-amboseli-ngorongoro/. Official sources: KWS fee PDF, CDC, NHS Fit for Travel. Elewana's family page is from 2019 and Sopa's child rates from an earlier rate sheet; both are labelled as such in the post.
+- Images: featured + 6 body; 3 owner photos (Mara wildebeest, Serengeti, Meru game drive) and 4 Unsplash (Ngorongoro rhinos, elephants at sunset, lodge pool at dusk, Ngorongoro Crater view). No credits. No field notes available.
+- Card sprint still on: 4 of today's 4 sprint posts done; the 2 catch-up posts for 5 Dec are still owed today and 5 Dec leaves the window tomorrow. Today's refresh is already done. Next owner idea: Tanzania safari vaccinations and malaria.
+- Could not open: governorscamp.com/stay/little-governors-camp (redirects to another site, not followed); andbeyond.com family-safari-in-tanzania page (no body text returned). Four Seasons family package URL returned the general offers page.
+
 ## 2026-12-07 16:40 Trip Optimiser
 - Done (Rank Math 90+ pass): 10 Day Kenya and Tanzania Safari: Masai Mara, Serengeti and Ngorongoro (13698, "10 day masai mara serengeti safari", kenya-13698-10-day-masai-mara-serengeti-safari.json), 7 Day Kenya Honeymoon Safari: Masai Mara and Diani Beach (13684, "7 day kenya honeymoon safari", kenya-13684-7-day-kenya-honeymoon-safari.json). Both pass validate_trip.py and trip_rankmath_check.py (about 2,470 and 2,340 words, density 0.97% and 1.02%). Slugs unchanged, no force_slug.
 - Keywords: 13698 avoids "10 day kenya and tanzania safari" (already the market post /10-day-kenya-and-tanzania-safari/), so it targets the Mara-Serengeti search with words from the slug. 13684 uses the 7-day variant; the broad "kenya honeymoon safari" stays with the blog post, which already links to this trip.
@@ -764,13 +771,3 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 - Skipped topics: none. Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left).
 - Could not open: nation.africa Masai Mara planning guide (blocked), thekenyatimes.com KCAA drone explainer (error), flysafarilink.com terms (bot protection; luggage weight not stated in the post).
 
-## 2026-11-18 06:54 | New post 1
-- "Taking Your Riding Club on a Namibia Motorbike Tour? Plan Around the Parks Bikes Cannot Enter" – https://divulgeadventures.com/namibia-motorbike-tour/
-- Namibia, Safari Themes; group sprint row NA-322 (written for motorcycle club organisers). Scheduled for 10:00 Nairobi time today.
-- Images: 3 from the owner's Media Library (Namibia scenery, Deadvlei, Southern Skeleton Coast) and 2 from Unsplash in the body; featured image from Unsplash (gravel road in Namibia). No credits. Motorcycle ban in all national parks taken from the Ministry of Environment, Forestry and Tourism FAQ; visa fee from GOV.UK; Etosha fee (N$280 from April 2026) from a Namibian news report. No bike hire prices quoted.
-- Skipped topics: none. Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left).
-- Could not open: tourismupdate.com park fee article (page had no article text).
-
-## 2026-11-17 19:49 | Nothing to do
-- Today's 9 sprint posts are already written and scheduled; refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left). No post changes.
-- Could not open: none.

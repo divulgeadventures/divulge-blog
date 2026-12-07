@@ -226,3 +226,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-12-07 | Kenya KE-403 | Safari Themes | masai mara with kids | masai-mara-with-kids
 2026-12-07 | MARKET fr-it-es | Destination Tips | watamu | watamu-holiday-guide
 2026-12-07 | Kenya KE-404 | Safari Planning Tips | jkia to nairobi national park | jkia-to-nairobi-national-park
+2026-12-07 | Kenya KE-405 | Accommodation Guide | lodges that accept toddlers | safari-lodges-that-accept-toddlers
