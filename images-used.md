@@ -1251,3 +1251,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/02/neptune-serengeti-national-park.jpg | safari-lodges-that-accept-toddlers
 2026-12-07 | https://images.unsplash.com/photo-1600637468460-1fa84e8eddea?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Nnx8bmdvcm9uZ29ybyUyMGNyYXRlcnxlbnwwfDB8fHwxNzk2NjU1MTE0fDI&ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | safari-lodges-that-accept-toddlers
 2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2025/12/divulge-adventures-safari-meru-national-park.jpg | safari-lodges-that-accept-toddlers
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/11/zanzibar-yoga-retreat-safari.jpg | winter-sun-safari
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/06/lion-standing-in-open-grassland-at-sunset.jpg | winter-sun-safari
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/10/wildebeest-herd-kicking-up-dust-on-the-dry-savanna.jpg | winter-sun-safari
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/11/tanzania-ground-handler.jpg | winter-sun-safari
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/12/malindi-travel-guide.jpg | winter-sun-safari
