@@ -55,7 +55,7 @@ See `trips/kenya-8080-7-day-masai-mara-river-crossing-safari.json` as the model.
   Answers are 40-80 words each, start with a direct answer and repeat the trip's subject. For Mt Kenya treks, cover the route, altitude, fitness and the best months instead.
 - **Images:** a featured image plus 4-6 gallery photos. The import REPLACES the trip's whole gallery, so:
   - Include every good owner photo already in the trip's gallery, with corrected alt text. Drop only photos that show the wrong place.
-  - Then add owner photos from the Media Library for the parks in the itinerary. Search `site-data/media.json` for the park or animal (match url, alt and title). Owner photos have file names like `divulge_adventures…`, `Divulge-Adventures-…`, `IMG_…` or `DSC_…`. Files named after blog posts (e.g. `kenya-safari-cost.jpg`) came from Unsplash, so skip them.
+  - Then add owner photos from the Media Library for the parks in the itinerary. Search `site-data/media.json` for the park or animal (match url, alt and title). Every photo in the Media Library counts as an owner photo (owner, 7 Dec 2026), including files named after blog posts (e.g. `kenya-safari-cost.jpg`); the place must still match.
   - Use the full `source_url`, not a resized `-600x810` copy.
   - Fill any gaps with the Unsplash connector (search_photos, `plus: "none"`, landscape, `premium: false` only, urls.regular as the url). Only use photos whose description matches the place.
   - No photo where a person is the main subject.

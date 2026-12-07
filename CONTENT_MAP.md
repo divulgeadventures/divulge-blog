@@ -49,7 +49,7 @@ When you refine a focus keyword (step 4), prefer the phrase with real searches; 
 
 ## Images (4+ per post)
 
-- The owner's WordPress Media Library has a few hundred real Divulge photos. Use them first. Search `site-data/media.json` (see "Site data copy" above) using short words: the park or place (e.g. "Amboseli", "Okavango", "Nyungwe"), the animal ("lion", "elephant", "gorilla"), and the country or trip name ("Botswana safari", "Moremi").
+- The owner's WordPress Media Library has a few hundred real Divulge photos. Use them first. Every photo in the Media Library counts as an owner photo (owner, 7 Dec 2026), including files named after blog posts; the place must still match. Search `site-data/media.json` (see "Site data copy" above) using short words: the park or place (e.g. "Amboseli", "Okavango", "Nyungwe"), the animal ("lion", "elephant", "gorilla"), and the country or trip name ("Botswana safari", "Moremi").
 - An item is usable when its title or alt text names the post's place, animal, lodge or a Divulge trip in the same destination (e.g. "Moremi Khwai and Savuti" for a Botswana post). Write alt text from what the title says; for a trip-named photo say e.g. "on safari in Botswana" rather than guessing details.
 - Never use items titled "image" or similar, screenshots, logos, icons, maps, or anything whose title suggests people are the subject (guests, clients, team, staff, group, family, couple, wedding, names).
 - Owner photos may appear in different posts, but not in two posts on the same day and preferably not within 14 days (images-used.md).
