@@ -4,11 +4,12 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
-## 2026-12-07 04:20 | Market agent uk-ie-au-nz
+## 2026-12-07 03:30 | Market agent uk-ie-au-nz
 - "Perth via Johannesburg or a Gulf Hub? Planning a Kenya Safari From Australia" https://divulgeadventures.com/kenya-safari-from-australia/ (SEO title "Kenya Safari From Australia: Best Routes, Costs and Timing"; queue row 8, Safari Planning Tips; TOPIC_BANK KE-175 marked done). Status publish, scheduled 2026-12-07 06:00 +03:00 (04:00 and 05:00 taken); review score 8; about 2,530 words. Monday report added to markets/uk-ie-au-nz.md.
 - Skipped: row 0 "botswana safari holidays" (written in full, but validate.py's overlap check treats it as the same keyword as /botswana-safari-guide/ "botswana safari", so it was not saved; owner to-do: refresh that guide with the UK angle instead); row 7 "kenya safari for uk half term and summer" (covered by /safari-holidays-2027/).
 - Facts checked Dec 2026: Qantas Perth-Johannesburg 3 a week, about 11h15, Perth-Auckland about 6h45 (Qantas agency news, Dec 2025); Qantas Perth-Nairobi about 35h25 via Johannesburg; Kenya Airways Perth-Nairobi from AUD 3,222 economy / AUD 8,106 business return for 10 Jan-1 Feb 2027; Smartraveller Kenya levels and zones; Kenya eTA from US$30 (official FAQs, reused from 6 Dec check). Gulf-hub flight times and AUD conversions of trip prices left out (could not verify). OWNER CHECK: the post says we can check flights when we quote; confirm that is right.
 - Images: featured + 5 body, all owner photos not used in the last 14 days or by another post today (3 swapped after the rebase), 0 Unsplash; no captions or credits. Credit check: no rule file or validate.py requires a credit and no posts/market-*.json has one. No field notes available. No indexing brake (research/gsc-weekly.md does not exist).
+- Manual re-run requested by Erick (7 Dec 03:18): this entry is today's normal post. A second delivery of the same request found this entry already written, so no extra post was made.
 - Catch-up: 5 and 6 Dec have no uk-ie-au-nz entry (3-6 Dec all missing). Catch-up post SKIPPED because the run ran long (web fetches timing out on permission prompts); 6 Dec stays in the next run's window, 5 Dec drops out.
 - Could not open: flightconnections.com Johannesburg/Perth/Dubai/Doha-Nairobi pages (fetch permission timed out); travelnews.co.za Botswana levy article (no article text); safetravel.govt.nz/print/kenya (page not found; post links safetravel.govt.nz/kenya).
 ## 2026-12-07 03:45 | Market agent dach-nl-be: nothing to do (duplicate run)
