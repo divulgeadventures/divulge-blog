@@ -4,6 +4,24 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-07 16:40 Trip Optimiser
+- Done (Rank Math 90+ pass): 10 Day Kenya and Tanzania Safari: Masai Mara, Serengeti and Ngorongoro (13698, "10 day masai mara serengeti safari", kenya-13698-10-day-masai-mara-serengeti-safari.json), 7 Day Kenya Honeymoon Safari: Masai Mara and Diani Beach (13684, "7 day kenya honeymoon safari", kenya-13684-7-day-kenya-honeymoon-safari.json). Both pass validate_trip.py and trip_rankmath_check.py (about 2,470 and 2,340 words, density 0.97% and 1.02%). Slugs unchanged, no force_slug.
+- Keywords: 13698 avoids "10 day kenya and tanzania safari" (already the market post /10-day-kenya-and-tanzania-safari/), so it targets the Mara-Serengeti search with words from the slug. 13684 uses the 7-day variant; the broad "kenya honeymoon safari" stays with the blog post, which already links to this trip.
+- Prices used as shown on the pages: 13698 from USD 4,030 (Luxury 5,880, Premium 8,800); 13684 from USD 2,850 (Luxury 4,090, Premium 6,030). External links: TANAPA, NCAA, KWS and Kenya eTA home pages; no fee figures quoted.
+- Photos: 13698 7 owner + 0 Unsplash (featured Serengeti wildebeest and zebras; Mara game drive, Mara River crossing, Serengeti lion and sunset, Ngorongoro crater and rhinos, Tarangire elephants; the old featured sunset photo is kept in the gallery). 13684 6 owner + 1 Unsplash (featured kept; Mara game viewing, leopard, elephant, balloons, Diani Beach x2). Unsplash only for Diani, as the Media Library has just one Diani photo. No credits. WhatsApp CTA uses the official logo.
+- Bookkeeping: R6 row keyword corrected to "7 day kenya tanzania safari" to match its file (changed in the R1-R6 fix commit); that file's post_content still uses the old keyword, which is harmless.
+- Owner to fix by hand (the importer cannot change these):
+  - 10 Day Kenya and Tanzania: Cost Includes says "Park entry and Ngorongoro crater fees" but does not name Masai Mara reserve fees; please confirm they are included and say so.
+  - 10 Day Kenya and Tanzania: Cost Excludes lists both "International flights, visa and travel insurance" and "Kenya eTA and Tanzania visa" (duplicate visa line).
+  - 10 Day Kenya and Tanzania: breadcrumb shows "Trips > Kenya" only, although the trip has both Kenya and Tanzania destinations.
+  - 10 Day Kenya and Tanzania: Luxury (USD 5,880) and Premium Luxury (8,800) tiers are shown but only mid-range Sopa lodges are named; no Luxury lodges listed.
+  - 7 Day Kenya Honeymoon: the tier note says prices are "based on a full vehicle of 6 guests", but this is a fly-in trip with shared camp game drives; the note does not fit.
+  - 7 Day Kenya Honeymoon: Luxury (USD 4,090) and Premium Luxury (6,030) tiers have no named lodges; only Ashnil Mara Camp and The Sands at Nomad appear.
+  - 7 Day Kenya Honeymoon: the Media Library has only one Diani Beach photo (kenya-yoga-retreat.jpg); please upload a few Diani and The Sands at Nomad photos.
+  - No itinerary typos, lodge conflicts or slug typos found on either page.
+- Could not open: tanzaniaparks.go.tz, ncaa.go.tz, kws.go.ke, narok.go.ke (fetch permission timed out, not retried), so no "checked" date and no fee figures on these pages. Site copy from 7 Dec 12:23 UTC, so the live trip pages were not needed.
+- Next: R9 5-day-budget-tanzania-camping-safari (13678), R10 4-day-budget-kenya-safari-masai-mara-lake-nakuru (13674).
+
 ## 2026-12-07 15:25 | New post 3
 - "How to Get From JKIA to Nairobi National Park, Gate by Gate and Hour by Hour" https://divulgeadventures.com/jkia-to-nairobi-national-park/ (SEO title "JKIA to Nairobi National Park: 3 Gates and the Best Route"). Owner idea "JKIA to Nairobi National Park" (card sprint), Kenya, Safari Planning Tips, new bank row KE-404. Status publish, review score 8, about 2,450 words, scheduled 2026-12-07 16:00 +03:00.
 - Differs from /nairobi-layover/ (that post plans by layover length): this one is the route itself, comparing East Gate (off Mombasa Road), Main Gate and Mbagathi Gate with drive times by traffic, transport options (private 4x4, KAA-licensed taxi, self-drive) and how to pay. Main link /trip/nairobi-layover-safari/, plus the half-day trip, /nairobi-national-park/, /nairobi-layover/, /kenya-eta/, /kenya-park-fees/ and /elephant-orphanage-and-giraffe-centre/. Gate drive times for Main and Mbagathi gates are labelled as planning estimates.

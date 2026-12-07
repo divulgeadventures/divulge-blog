@@ -31,9 +31,9 @@ Every trip below scored under 90 in Rank Math on 7 Dec 2026 (most 45-67). Work t
 | R3 | Kenya | 7-day-tsavo-watamu-bush-and-beach-safari | 13746 | done 2026-12-07 | tsavo watamu bush and beach safari | kenya-13746-tsavo-watamu-bush-and-beach-safari.json |
 | R4 | Kenya | 3-day-tsavo-east-safari-from-mombasa-diani-watamu | 13744 | done 2026-12-07 | 3 day tsavo east safari | kenya-13744-3-day-tsavo-east-safari.json |
 | R5 | Kenya | 5-day-lamu-island-holiday | 13742 | done 2026-12-07 | 5 day lamu island holiday | kenya-13742-5-day-lamu-island-holiday.json |
-| R6 | Kenya | 7-day-kenya-tanzania-safari-amboseli-ngorongoro | 13700 | done 2026-12-07 | 7 day amboseli and ngorongoro safari | kenya-13700-7-day-amboseli-and-ngorongoro-safari.json |
-| R7 | Kenya | 10-day-kenya-tanzania-safari-masai-mara-serengeti | 13698 | todo |  |  |
-| R8 | Kenya | 7-day-kenya-honeymoon-safari-masai-mara-diani | 13684 | todo |  |  |
+| R6 | Kenya | 7-day-kenya-tanzania-safari-amboseli-ngorongoro | 13700 | done 2026-12-07 | 7 day kenya tanzania safari | kenya-13700-7-day-amboseli-and-ngorongoro-safari.json |
+| R7 | Kenya | 10-day-kenya-tanzania-safari-masai-mara-serengeti | 13698 | done 2026-12-07 | 10 day masai mara serengeti safari | kenya-13698-10-day-masai-mara-serengeti-safari.json |
+| R8 | Kenya | 7-day-kenya-honeymoon-safari-masai-mara-diani | 13684 | done 2026-12-07 | 7 day kenya honeymoon safari | kenya-13684-7-day-kenya-honeymoon-safari.json |
 | R9 | Kenya | 5-day-budget-tanzania-camping-safari | 13678 | todo |  |  |
 | R10 | Kenya | 4-day-budget-kenya-safari-masai-mara-lake-nakuru | 13674 | todo |  |  |
 | R11 | Kenya | 9-day-tanzania-celebration-safari | 13083 | todo |  |  |
