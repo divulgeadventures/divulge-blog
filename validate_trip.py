@@ -150,6 +150,8 @@ def check(path):
         fails.append("photo credit or Unsplash/photographer link found in the overview (owner's no-credits rule, 6 Nov 2026)")
     if t["status"] not in ("publish", "draft"):
         fails.append('status must be "publish" or "draft"')
+    import image_quality
+    fails += image_quality.check(t)  # owner rule 7 Dec 2026: clearest, full-size images only
     return fails, warns
 
 

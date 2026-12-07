@@ -149,6 +149,8 @@ def check(path):
     except Exception as e:  # noqa
         return [f"invalid JSON: {e}"]
     refresh = bool(p.get("update_slug"))
+    import image_quality
+    errs += image_quality.check(p)  # owner rule 7 Dec 2026: clearest, full-size images only
     required = ["title", "slug", "category", "tags", "focus_keyword", "meta_title",
                 "meta_description", "excerpt", "content", "faq", "featured_image_alt"]
     if not refresh:

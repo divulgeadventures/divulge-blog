@@ -28,7 +28,7 @@ Divulge Adventures content only: never mention any other business.
 ## 4. Write the post
 - Exactly to the daily blog standard: TEMPLATE.md structure and box/table HTML; CONTENT_MAP.md rules
   for internal links (incl. 1-2 matching trip pages from site-data/trips.json), images (4+: owner
-  photos from site-data/media.json first, then the Unsplash connector with premium:false only; never
+  photos from site-data/media.json first, then the Unsplash connector with premium:false only (urls.raw + "&w=2000&q=85&fm=jpg&fit=max", 3000px+ wide results, sharp and well composed; full-size owner files only; see IMAGE QUALITY in CONTENT_MAP.md and BLOCKED_IMAGES.md); never
   any photo credit, photographer name or Unsplash link; alt text only from the photo's description),
   1,800-2,300 words. Spelling per your brief (British English unless the brief says US).
 - Research 6-10 searches. Every fee, visa, flight, health or distance figure is verified on an

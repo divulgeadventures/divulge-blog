@@ -57,7 +57,7 @@ See `trips/kenya-8080-7-day-masai-mara-river-crossing-safari.json` as the model.
   - Include every good owner photo already in the trip's gallery, with corrected alt text. Drop only photos that show the wrong place.
   - Then add owner photos from the Media Library for the parks in the itinerary. Search `site-data/media.json` for the park or animal (match url, alt and title). Every photo in the Media Library counts as an owner photo (owner, 7 Dec 2026), including files named after blog posts (e.g. `kenya-safari-cost.jpg`); the place must still match.
   - Use the full `source_url`, not a resized `-600x810` copy.
-  - Fill any gaps with the Unsplash connector (search_photos, `plus: "none"`, landscape, `premium: false` only, urls.regular as the url). Only use photos whose description matches the place.
+  - Fill any gaps with the Unsplash connector (search_photos, `plus: "none"`, landscape, `premium: false` only, urls.raw + "&w=2000&q=85&fm=jpg&fit=max" as the url, 3000px+ wide results only; see IMAGE QUALITY in CONTENT_MAP.md). Only use photos whose description matches the place.
   - No photo where a person is the main subject.
   - No photo credits (owner's rule, 6 Nov 2026): never add a credit line, photographer name, "Photo by"/"via Unsplash" text, or any Unsplash or photographer profile link. The validator fails a file that has one.
   - Wherever an image gets a file name or title, name it after its subject (e.g. `elephant-amboseli.jpg`).
