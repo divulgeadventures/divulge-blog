@@ -4,6 +4,21 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-07 10:35 Trip Optimiser
+- Done (Rank Math 90+ pass): 7 Day Tsavo and Watamu Bush and Beach Safari (13746, "tsavo watamu bush and beach safari", kenya-13746-tsavo-watamu-bush-and-beach-safari.json), 3 Day Tsavo East Safari from Mombasa, Diani or Watamu (13744, "3 day tsavo east safari", kenya-13744-3-day-tsavo-east-safari.json). Both pass validate_trip.py and trip_rankmath_check.py (about 2,540 and 2,260 words, density 0.87% and 0.89%). Slugs unchanged, no force_slug. The creation files trips/new-coast-tsavo-watamu-7d.json and new-coast-tsavo-east-3d.json already use "Kenya bush and beach safari Watamu" and "Tsavo East safari from Mombasa", so the new keywords differ and only use slug words.
+- Photos: Tsavo/Watamu 6 owner + 0 Unsplash (featured Malindi boat kept); Tsavo East 3 owner + 1 Unsplash (validator WARN: gallery 3 photos, featured + 3 + 1 inline image = 5 in total; no other owner photo is named for Tsavo East). No credits. WhatsApp CTA uses the official logo. External sources: Kenya Wildlife Service home page and Kenya eTA site, linked without fee figures (the KWS fee PDF did not open, so no "checked" fee date was added; fees quoted are only the trip page's own).
+- Owner to fix by hand (the importer cannot change these):
+  - 7 Day Tsavo and Watamu: Luxury (USD 2,850) and Premium Luxury (4,790) tiers are shown, but the itinerary names only Kilaguni Serena, Voi Wildlife Lodge and Turtle Bay Beach Club (mid-range); name luxury lodges for those tiers or check them.
+  - 7 Day Tsavo and Watamu: price conflict. posts/market-2026-11-29-kenya-beach-and-safari-holiday.json says "USD 1,970 per adult sharing for seven days by road through Tsavo to Watamu", but the trip page now shows from USD 1,610. Update the post or the trip.
+  - 3 Day Tsavo East: "Cost Includes" says "Park fees at Tsavo East and Tsavo West" but the trip only visits Tsavo East; remove Tsavo West.
+  - 3 Day Tsavo East: Day 1 says "the Buchuma or Bachuma gate"; use one spelling (Buchuma gate).
+  - 3 Day Tsavo East: the FAQ says the USD 660 price is "with two people in a private vehicle", but the price box says "based on a full vehicle of 6 guests"; make them match.
+  - 3 Day Tsavo East: Luxury (USD 1,080) and Premium Luxury (1,720) tiers are shown, but only Voi Wildlife Lodge is named; no luxury lodge matches those tiers.
+  - 3 Day Tsavo East: the old featured image was a Tsavo West landscape (wrong park); replaced with the Tsavo red elephants photo. Media Library photo 8134 is named Tsavo-West-National-Park-8.jpg but titled "Red Elephants of Tsavo East"; rename or fix the title.
+  - Media Library: photo 8819 alt says "Tasvo East" (typo for Tsavo).
+- Could not open: KWS conservation fee PDF (kws.go.ke, fetch permission timed out; not retried).
+- Next: R5 5-day-lamu-island-holiday (13742), R6 7-day-kenya-tanzania-safari-amboseli-ngorongoro (13700).
+
 ## 2026-12-07 09:45 | Market agent uk-ie-au-nz (catch-up for 5 Dec)
 - "How to Plan a Kenya Safari From Ireland Around One Connection and the School Calendar" https://divulgeadventures.com/kenya-safari-from-ireland/ (SEO title "Kenya Safari From Ireland: 6 Easy Trips Priced in Euro"; queue row 9, Safari Planning Tips; no TOPIC_BANK match). Status publish, scheduled 2026-12-07 11:00 +03:00 (04:00-10:00 taken); review score 8; about 2,670 words.
 - Why a catch-up only: today's normal post is the 03:30 entry (/kenya-safari-from-australia/). 5 and 6 Dec both have no uk-ie-au-nz entry; this covers 5 Dec (it leaves the 2-day window tomorrow). 6 Dec is still owed for the next run.
