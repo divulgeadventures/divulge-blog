@@ -1233,3 +1233,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2025/11/5501-x-3667divulge_adventures-scaled.jpg | kenya-honeymoon-safari
 2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/11/masai-mara-balloon-safari.jpg | kenya-honeymoon-safari
 2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/11/traditional-dhow-sailing-off-lamu-island-kenya.jpg | kenya-honeymoon-safari
+2026-12-07 | https://images.unsplash.com/photo-1721011794324-087ac0078792?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MTN8fFdhdGFtdXxlbnwwfDB8fHwxNzk2NjM5MTMxfDI&ixlib=rb-4.1.0&q=80&w=1080 | watamu-holiday-guide
+2026-12-07 | https://images.unsplash.com/photo-1690305530718-9a89aa186560?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8NXx8V2F0YW11fGVufDB8MHx8fDE3OTY2MzkxMzF8Mg&ixlib=rb-4.1.0&q=80&w=1080 | watamu-holiday-guide
+2026-12-07 | https://images.unsplash.com/photo-1589556183130-530470785fab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8S2VueWElMjBtYW5ncm92ZXN8ZW58MHwwfHx8MTc5NjYzOTE0NHwy&ixlib=rb-4.1.0&q=80&w=1080 | watamu-holiday-guide
+2026-12-07 | https://divulgeadventures.com/wp-content/uploads/2026/10/sunbird-feeding-on-nectar-from-blossoms.jpg | watamu-holiday-guide
+2026-12-07 | https://images.unsplash.com/photo-1673883749932-e07c7a47bbc8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Mnx8R2VkZSUyMHJ1aW5zJTIwS2VueWF8ZW58MHwwfHx8MTc5NjYzOTEzMXwy&ixlib=rb-4.1.0&q=80&w=1080 | watamu-holiday-guide

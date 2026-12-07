@@ -396,6 +396,7 @@ The original 8 clusters were moved into TOPIC_BANK.csv on 2026-10-08 (their unwr
 - https://divulgeadventures.com/malaria-free-safari-kenya/ (malaria free safari)
 - https://divulgeadventures.com/kenya-safari-from-ireland/ (kenya safari from ireland)
 - https://divulgeadventures.com/namibia-tour-from-germany/ (namibia tour)
+- https://divulgeadventures.com/watamu-holiday-guide/ (watamu)
 
 ## Indexing brake (owner rule, 30 Nov 2026)
 

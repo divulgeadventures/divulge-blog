@@ -1,6 +1,7 @@
 # France, Italy & Spain market agent reports (newest first)
 
 ## 2026-12-07 (Monday report)
+2026-12-07 (catch-up for 5 Dec): https://divulgeadventures.com/watamu-holiday-guide/ (watamu), score 9
 2026-12-07: https://divulgeadventures.com/malindi-travel-guide/ (malindi), score 9
 - Top 5 checked, "malindi travel guide" / "things to do in malindi": big online travel agencies' things-to-do pages (Expedia, Travelocity, Trip.com, several country versions each), a Culture Trip "top 10" listicle and Holidify. "watamu holiday guide": Agoda's Watamu hotel page, a South African safari operator's Watamu accommodation guide (one page per hotel), and Holidify's best-time page.
 - What they do better: sheer number of indexed pages (one per hotel or activity), bookable prices, reviews and photos on every page. What nobody covers well: KWS-verified marine park fees and gate times, tide timing, the FCDO Sabaki River line and Viaggiare Sicuri wording, flights from Italy, France and Spain, or a safari from the hotel with a euro price.
@@ -11,7 +12,7 @@
   3. Add a EUR "from" price next to USD on the four coast trips (3-day Tsavo East, 7-day Tsavo and Watamu, 3-day Mara from Mombasa, 9-day coast birding).
   4. Ask Malindi and Watamu hotels that host Italian guests to link our Tsavo East and Mara add-on trips from their excursions pages.
   5. Upload a few owner photos of Malindi town, the marine park and Watamu beaches; the library has only one Malindi photo, so coast posts lean on stock images.
-- Next queue row: 0, "watamu holiday guide" (catch-up for 5 Dec was skipped this run, see run log).
+- Next queue row: 0, "tanzania safari from spain" ("watamu holiday guide" was written as the 5 Dec catch-up in the 13:29 run).
 
 2026-12-02: https://divulgeadventures.com/kenya-safari-from-france/ (kenya safari from france), score 9
 2026-12-01: https://divulgeadventures.com/tanzania-safari-from-france/ (tanzania safari from france), score 9

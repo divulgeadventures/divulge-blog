@@ -224,3 +224,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-12-07 | MARKET uk-ie-au-nz | Safari Planning Tips | kenya safari from ireland | kenya-safari-from-ireland
 2026-12-07 | MARKET dach-nl-be | Safari Planning Tips | namibia tour | namibia-tour-from-germany
 2026-12-07 | Kenya KE-403 | Safari Themes | masai mara with kids | masai-mara-with-kids
+2026-12-07 | MARKET fr-it-es | Destination Tips | watamu | watamu-holiday-guide
