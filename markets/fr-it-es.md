@@ -1,5 +1,7 @@
 # France, Italy & Spain market agent reports (newest first)
 
+2026-12-08: https://divulgeadventures.com/tanzania-safari-from-spain/ (tanzania safari from spain), score 9
+
 ## 2026-12-07 (Monday report)
 2026-12-07 (catch-up for 5 Dec): https://divulgeadventures.com/watamu-holiday-guide/ (watamu), score 9
 2026-12-07: https://divulgeadventures.com/malindi-travel-guide/ (malindi), score 9

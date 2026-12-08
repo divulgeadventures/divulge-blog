@@ -7,3 +7,7 @@ Paste each into GTranslate's editor on the /fr/ page, then change "to paste" to 
 2. New Kenya and Tanzania posts below, oldest first.
 3. Everything marked "priority: low" last.
 
+
+### /fr/tanzania-safari-from-spain/ (2026-12-08) | status: to paste
+- Title (max 60 characters): Safari Tanzanie depuis l'Espagne : vols, prix et Zanzibar
+- Meta description (max 155 characters): Safari en Tanzanie depuis l'Espagne : vol direct Madrid-Zanzibar, escale vers le Kilimandjaro, prix en euros, visa et assurance. Devis depuis Nairobi.

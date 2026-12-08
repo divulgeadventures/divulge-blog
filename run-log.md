@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-08 13:40 | Market agent fr-it-es
+- "How to Plan a Tanzania Safari From Spain When the Madrid Flight Lands in Zanzibar" https://divulgeadventures.com/tanzania-safari-from-spain/ (SEO title "Tanzania Safari From Spain: Fly to Zanzibar, 5 Easy Trips"). Queue row 0 "tanzania safari from spain". Safari Planning Tips. Status publish, scheduled 2026-12-08 15:00 +03:00 (09:00-14:00 taken); review score 9; about 2,900 words.
+- Angle: plans the trip around the weekly World2Fly Madrid-Zanzibar nonstop (beach first) or a one-stop flight to Kilimanjaro (safari first); five Divulge trips in euros (ECB rate 30 Nov 2026); visa, insurance and Mtwara advice from the Spanish foreign ministry (updated 20 Oct 2026). Images: 5 owner photos (featured + 4 in body), 0 Unsplash, no credits.
+- Translation blocks added to translations/fr.md, it.md and es.md. Indexing brake: top report in research/gsc-weekly.md (7 Dec) has no indexing warning, no pause.
+- Could not open: FlightConnections MAD-JRO page and the ECB rate page (permission prompt not answered); rate kept at the 30 Nov figure used in the other market posts.
+- Catch-up: 6 Dec has no fr-it-es entry (7 Dec does). See the catch-up entry above if written.
+
 ## 2026-12-08 12:20 Trip Optimiser
 - Done (Rank Math 90+ pass): 8 Day Tanzania Incentive Safari: Tarangire, Manyara, Serengeti and Ngorongoro (13079, "8 day incentive safari", tanzania-13079-8-day-incentive-safari.json), 7 Day Tanzania Golf Safari: Kilimanjaro Golf Estate, Serengeti Golf Course and Ngorongoro (13094, "7 day golf safari", tanzania-13094-7-day-golf-safari.json). Both pass validate_trip.py and trip_rankmath_check.py (about 3,175 and 3,100 words, density 0.82% and 0.81%). Slugs unchanged, no force_slug. No catch-up owed (previous day 7 Dec is before the 8 Dec start of the rule).
 - Keywords: the creation files group-tanzania-8-day-tanzania-incentive-safari.json and group-tanzania-7-day-tanzania-golf-safari.json already hold the full slug phrases, so (as in the last run) the new keywords drop "tanzania" and use only slug words.

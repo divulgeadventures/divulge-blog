@@ -1296,3 +1296,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-08 | https://images.unsplash.com/photo-1571567009295-edc3206e7cce?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Mnx8TWFzYWklMjBNYXJhJTIwc2F2YW5uYXxlbnwwfDB8fHwxNzk2NzIwMTYwfDI&ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | solo-safari-single-supplement
 2026-12-08 | https://images.unsplash.com/photo-1774013710285-1456e49581f7?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8M3x8c2FmYXJpJTIwdGVudCUyMGludGVyaW9yfGVufDB8MHx8fDE3OTY3MjAxNjB8Mg&ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | solo-safari-single-supplement
 2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2025/12/5563-x-3708divulge_adventures-2-scaled.jpg | solo-safari-single-supplement
+2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2026/10/wildebeest-and-zebras-grazing-on-the-serengeti-plains.jpg | tanzania-safari-from-spain
+2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2026/05/elephant-family-on-green-grass-in-serengeti-national-park.jpg | tanzania-safari-from-spain
+2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2026/05/silhouette-of-a-sailing-boat-at-sunset-off-zanzibar.jpg | tanzania-safari-from-spain
+2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2026/10/serengeti-vs-ngorongoro.jpg | tanzania-safari-from-spain
+2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2026/05/old-building-with-a-palm-tree-in-stone-town-zanzibar.jpg | tanzania-safari-from-spain
