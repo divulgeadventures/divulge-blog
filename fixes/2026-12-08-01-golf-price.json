@@ -1,0 +1,13 @@
+{
+ "note": "Owner, 8 Dec 2026: 7 Day Tanzania Golf Safari (13094) Mid-range price changed from USD 2,890 to USD 3,890 per adult sharing (safari only, green fees extra). Luxury and Premium Luxury kept as they were.",
+ "changes": [
+  {
+   "type": "trip_tiers",
+   "id": 13094,
+   "source_trip": 8080,
+   "mid": 3890,
+   "luxury": 4130,
+   "premium": 6070
+  }
+ ]
+}
