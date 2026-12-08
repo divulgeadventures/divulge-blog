@@ -2,3 +2,8 @@
 
 Paste each into GTranslate's editor on the /es/ page, then change "to paste" to "pasted". Newest at the bottom.
 
+## Paste order (owner, 8 Dec 2026): Kenya and Tanzania first
+1. Core Kenya and Tanzania pages (native titles to be drafted in the owner session): /, /destinations/kenya-safari/, /destinations/tanzania-safari/, /kenya-national-parks/, /tanzania-national-parks/, /when-to-go-on-safari/, /kenya-safari-cost/, /masai-mara-safari-cost/, /serengeti-safari-cost/, /best-masai-mara-camps-by-budget/, /great-migration-month-by-month/, /zanzibar-holidays/, /winter-sun-safari/, the top Kenya and Tanzania trip pages.
+2. New Kenya and Tanzania posts below, oldest first.
+3. Everything marked "priority: low" last.
+

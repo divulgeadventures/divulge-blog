@@ -18,6 +18,7 @@ GTranslate Pro now serves indexed translations of every page at /es/, /de/, /fr/
   ### /<lang>/<slug>/ (YYYY-MM-DD) | status: to paste
   - Title (max 60 characters): ...
   - Meta description (max 155 characters): ...
+- Kenya and Tanzania first (owner, 8 Dec 2026): write translation blocks for every Kenya or Tanzania post (incl. Zanzibar, Kilimanjaro, Mount Kenya, the Kenya coast); for posts about other countries, add them only after the post's own Kenya and Tanzania work is done, and mark their blocks "priority: low".
 - Never translate prices, trip names in links or URLs. The owner (or an owner session) pastes these into GTranslate's editor and changes the status to "pasted".
 
 ## 2. Pick the topic (from the queue, in priority order)
