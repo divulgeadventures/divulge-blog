@@ -10,6 +10,16 @@ Divulge Adventures content only: never mention any other business.
   markets/queue-<GROUP>.md, markets/<GROUP>.md (your past reports, if it exists), REFRESH_QUEUE.md,
   topics-log.md, images-used.md. Load TOPIC_BANK.csv and site-data/posts.json with Python.
 
+## Language subfolders (owner, 8 Dec 2026)
+GTranslate Pro now serves indexed translations of every page at /es/, /de/, /fr/, /it/ and /nl/ (server-side, with hreflang). Your English post is the source; the translated pages rank in local Google. Support them like this:
+- Write plain, translatable English: short sentences, no idioms or puns, consistent place names (Masai Mara, Serengeti, Zanzibar), numbers as digits.
+- GROUP dach-nl-be: after the post passes validate.py, append one block to translations/de.md and one to translations/nl.md. GROUP fr-it-es: append to translations/fr.md, translations/it.md and translations/es.md. Other groups: nothing to add.
+- Block format (native, natural wording, using the terms locals actually search, e.g. DE "kenia safari", "kenia rundreise", "safari kenia und tansania"; NL "kenia safari", "kenia rondreis"; FR "safari kenya", "circuit kenya"; IT "safari kenya", "viaggio kenya safari"; ES "safari kenia", "viaje a kenia"):
+  ### /<lang>/<slug>/ (YYYY-MM-DD) | status: to paste
+  - Title (max 60 characters): ...
+  - Meta description (max 155 characters): ...
+- Never translate prices, trip names in links or URLs. The owner (or an owner session) pastes these into GTranslate's editor and changes the status to "pasted".
+
 ## 2. Pick the topic (from the queue, in priority order)
 - KENYA AND TANZANIA FIRST (owner, 8 Dec 2026): take the first row with status `todo` in markets/queue-<GROUP>.md whose topic is about Kenya or Tanzania (including Zanzibar, Kilimanjaro, Mount Kenya, the Kenya coast and Kenya-Tanzania combinations). Only when no such row is left, take the first other `todo` row (Uganda, Rwanda, Botswana, Namibia, general Africa).
 - If it overlaps a published post (same search intent) or a REFRESH_QUEUE.md row, set its status to
