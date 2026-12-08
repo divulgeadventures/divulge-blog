@@ -231,3 +231,5 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-12-07 | Tanzania TZ-336 | Safari Planning Tips | tanzania safari vaccinations | tanzania-safari-vaccinations
 2026-12-08 | MARKET us-canada | Safari Themes | luxury masai mara safari | luxury-masai-mara-safari
 2026-12-08 | Kenya KE-406 | Safari Planning Tips | special diets | special-diets-on-safari
+2026-12-08 | MARKET uk-ie-au-nz | Safari Planning Tips | kenya christmas safari | kenya-christmas-safari
+2026-12-08 | MARKET uk-ie-au-nz | Safari Planning Tips | february half term safari | february-half-term-safari

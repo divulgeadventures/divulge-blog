@@ -4,6 +4,17 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-08 09:50 | Market agent uk-ie-au-nz (catch-up for 6 Dec)
+- "A February Half Term Safari in Kenya Fits Into Nine Days, Flights Included" https://divulgeadventures.com/february-half-term-safari/ (SEO title "February Half Term Safari: Best Short Kenya Trips"; queue row 0, Safari Planning Tips). Status publish, scheduled 2026-12-08 12:00 +03:00; review score 8; about 2,350 words.
+- Why: 6 Dec had no uk-ie-au-nz entry and drops out of the 2-day window tomorrow; 7 Dec has its entry. No dates still owed.
+- Images: 1 owner (Lake Nakuru giraffe), 4 Unsplash; no captions or credits.
+- Could not open: etakenya.go.ke, gov.uk (FCDO) and narok.go.ke (fetch permission timeouts); eTA, FCDO and Mara fee figures reused from the 1 and 7 Dec posts with their original "checked" dates.
+
+## 2026-12-08 09:45 | Market agent uk-ie-au-nz
+- "Spending Christmas in the Bush? How to Book a Kenya Christmas Safari Before It Sells Out" https://divulgeadventures.com/kenya-christmas-safari/ (SEO title "Kenya Christmas Safari: Best Festive Dates and Prices"; queue row 0, focus keyword refined from "christmas safari kenya" to "kenya christmas safari" so it reads naturally; TOPIC_BANK KE-343 marked done). Status publish, scheduled 2026-12-08 11:00 +03:00 (09:00 and 10:00 taken); review score 8; about 2,640 words.
+- Images: 2 owner (Tsavo East elephant, Diani Beach), 3 Unsplash; no captions or credits. No credit captions found in existing market posts or required by the docs/validate.py.
+- Could not open: etakenya.go.ke, gov.uk (FCDO), narok.go.ke (permission timeouts; figures reused from earlier verified posts). Flights (FlightConnections), Kenyan holidays (Office Holidays) and malaria (NHS Fit for Travel) checked December 2026.
+
 ## 2026-12-08 09:10 Trip Optimiser
 - Done (Rank Math 90+ pass): 9 Day Tanzania Celebration Safari with Zanzibar (13083, "9 day celebration safari", tanzania-13083-9-day-celebration-safari.json), 8 Day Tanzania Student Study Tour: Tarangire, Serengeti, Ngorongoro and Lake Eyasi (13081, "tanzania student study tour", tanzania-13081-tanzania-student-study-tour.json). Both pass validate_trip.py and trip_rankmath_check.py (about 3,470 and 3,170 words, density 0.81% and 0.85%). Slugs unchanged, no force_slug. No catch-up owed (rule starts with 8 Dec).
 - Keywords: the creation files trips/group-tanzania-9-day-tanzania-celebration-safari.json and group-tanzania-8-day-tanzania-student-study-tour.json already hold "9 day tanzania celebration safari" and "8 day tanzania student study tour", so (as in the budget-trip run) the new files use other phrases built only from slug words.
