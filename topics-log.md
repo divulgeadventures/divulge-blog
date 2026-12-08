@@ -233,3 +233,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-12-08 | Kenya KE-406 | Safari Planning Tips | special diets | special-diets-on-safari
 2026-12-08 | MARKET uk-ie-au-nz | Safari Planning Tips | kenya christmas safari | kenya-christmas-safari
 2026-12-08 | MARKET uk-ie-au-nz | Safari Planning Tips | february half term safari | february-half-term-safari
+2026-12-08 | MARKET dach-nl-be | Safari Planning Tips | botswana safari from germany | botswana-safari-from-germany

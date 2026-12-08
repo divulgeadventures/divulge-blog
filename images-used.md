@@ -1284,3 +1284,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2025/12/IMG_7362-scaled.jpg | february-half-term-safari
 2026-12-08 | https://images.unsplash.com/photo-1645432456049-e7afc3df61da?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MTB8fG1hc2FpJTIwbWFyYXxlbnwwfDB8fHwxNzk2NzExNDczfDI&ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | february-half-term-safari
 2026-12-08 | https://images.unsplash.com/photo-1667935837291-1dc178866251?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8ZGlhbmklMjBiZWFjaCUyMGtlbnlhfGVufDB8MHx8fDE3OTY3MTE3MjF8Mg&ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | february-half-term-safari
+2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2026/10/botswana-safari-guide.jpg | botswana-safari-from-germany
+2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2026/11/botswana-mobile-safari.jpg | botswana-safari-from-germany
+2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2026/11/etosha-vs-okavango.jpg | botswana-safari-from-germany
+2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2026/11/botswana-photography-safari-groups.jpg | botswana-safari-from-germany
+2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2026/11/womens-safari-botswana.jpg | botswana-safari-from-germany
+2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2026/06/kudu-bull-beside-a-tree-in-moremi-game-reserve-botswana.jpg | botswana-safari-from-germany

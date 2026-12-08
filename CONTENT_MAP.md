@@ -404,6 +404,7 @@ The original 8 clusters were moved into TOPIC_BANK.csv on 2026-10-08 (their unwr
 - https://divulgeadventures.com/namibia-tour-from-germany/ (namibia tour)
 - https://divulgeadventures.com/watamu-holiday-guide/ (watamu)
 - https://divulgeadventures.com/luxury-masai-mara-safari/ (luxury masai mara safari)
+- https://divulgeadventures.com/botswana-safari-from-germany/ (botswana safari from germany)
 
 ## Indexing brake (owner rule, 30 Nov 2026)
 

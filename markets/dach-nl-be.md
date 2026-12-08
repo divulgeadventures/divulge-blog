@@ -1,5 +1,7 @@
 # Germany, Austria, Switzerland, Netherlands & Belgium market agent reports (newest first)
 
+2026-12-08: https://divulgeadventures.com/botswana-safari-from-germany/ (botswana safari from germany; queue row 0, TOPIC_BANK BW-103), score 9
+
 ## 2026-12-07 (Monday report)
 2026-12-07 (catch-up for 6 Dec): https://divulgeadventures.com/namibia-tour-from-germany/ (namibia tour; queue row 0 'namibia tour from the netherlands and germany', TOPIC_BANK NA-157), score 9
 2026-12-07: https://divulgeadventures.com/safari-from-mombasa/ (safari from mombasa; queue row 0 'kenya safari and beach holiday from germany', TOPIC_BANK KE-361), score 9

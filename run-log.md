@@ -4,6 +4,12 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-08 11:55 | Market agent dach-nl-be
+- "Frankfurt to the Okavango With One Change of Plane, and What a Botswana Safari From Germany Costs" https://divulgeadventures.com/botswana-safari-from-germany/ (SEO title "Botswana Safari From Germany: 10 Best Trips in Euros"; queue row 0, TOPIC_BANK BW-103). Status publish, scheduled 2026-12-08 13:00 +03:00; review score 9.
+- Facts (checked December 2026): Condor Frankfurt-Johannesburg with Airlink to Maun, about 15 h 30 min, from EUR 457.99 per leg on a return; Ethiopian FRA-Maun from EUR 1,096 and AMS-Maun from EUR 1,194 return; German Foreign Office: free entry permit, 90 days per calendar year, 6 months passport validity, 4 free pages, child documents, yellow fever and malaria zones. Park-fee review (Botswana Daily News, Feb 2026) described as postponed, no fee figure quoted. EUR/CHF from 10 Divulge trips at the ECB 30 Nov / 27 Nov 2026 rates.
+- Images: featured + 5 body, all owner photos (Chobe elephants, Okavango elephant, Okavango aerial, vehicles and mokoros, Chobe elephants drinking, Moremi kudu), 0 Unsplash; no captions or credits. Credit check: no rule file or validate.py requires a credit and no posts/market-*.json has one, so nothing to strip. No field notes available. Indexing brake: research/gsc-weekly.md (7 Dec) gives no indexing warning, no pause. Catch-up: 6 Dec (catch-up entry 7 Dec) and 7 Dec both covered, none owed.
+- Could not open: lufthansa.com and swiss.com Maun pages (client error), fitfortravel.nhs.uk (robots unreachable); gov.bw visitor's visa page did not list visa-exempt countries, so the German Foreign Office page was used.
+
 ## 2026-12-08 09:50 | Market agent uk-ie-au-nz (catch-up for 6 Dec)
 - "A February Half Term Safari in Kenya Fits Into Nine Days, Flights Included" https://divulgeadventures.com/february-half-term-safari/ (SEO title "February Half Term Safari: Best Short Kenya Trips"; queue row 0, Safari Planning Tips). Status publish, scheduled 2026-12-08 12:00 +03:00; review score 8; about 2,350 words.
 - Why: 6 Dec had no uk-ie-au-nz entry and drops out of the 2-day window tomorrow; 7 Dec has its entry. No dates still owed.
