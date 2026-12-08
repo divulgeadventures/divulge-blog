@@ -38,6 +38,7 @@ See `trips/kenya-8080-7-day-masai-mara-river-crossing-safari.json` as the model.
     - How much does the [keyword] cost? (the green price box)
   - Paragraphs stay under 110 words and open by naming the subject. No bold inside paragraphs; bold labels in lists are fine.
 - **Price box:** copy it exactly from the model files.
+  - Owner's rule (8 Dec 2026): when the page shows a price, the price box says "budget friendly": "From USD [x] per adult sharing (budget friendly, low season, mid-range lodges)". Never write "Price on request" on a trip that shows a price; the new overview replaces any old "Price on request" text.
   - Page shows a price: "From USD [sale price] per adult (regular price USD [x])".
   - Page shows no price: the "Price on request" box from the Rwanda files.
   - The box always includes the WhatsApp link (wa.me/254706223888 with the trip title in the text), the email address and the quote form link https://divulgeadventures.com/safari-proposal-request/.
@@ -45,6 +46,7 @@ See `trips/kenya-8080-7-day-masai-mara-river-crossing-safari.json` as the model.
   - 2-3 links to related Divulge Diaries guides from CONTENT_MAP.md "Existing posts", for example great-migration-month-by-month, best-masai-mara-camps-by-budget, kenya-safari-cost, best-time-to-visit-masai-mara, or a park guide. Make sure each guide exists on the list.
   - Plus the quote form, and optionally one related trip page (`/trip/<slug>/`).
   - All links are hyperlinked text, never raw URLs.
+- **One lodge per night (owner's rule, 8 Dec 2026):** when the page offers two lodges for a night ("Lodge A or Lodge B"), keep only the first one; it is the mid-range lodge. Add an `itinerary` field to the file (`[{"label":"Day 1","title":"...","content":"<p>...</p>"}]`, see trips/tanzania-13079-8-day-incentive-safari.json) that copies the page's days word for word except for removing the second lodge, use only the first lodge in the overview and FAQ, and note it in the run log. Do not change anything else in the itinerary. This is the one exception to "the importer never changes the itinerary".
 - **Highlights:** 4-6 short, concrete lines from the itinerary.
 - **FAQ:** 4-5 questions specific to the trip. Cover:
   - best months
