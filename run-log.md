@@ -20,6 +20,7 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
   - No itinerary typos, "Luxury" titles or slug typos found on either page.
 - Could not open: none (site copy from 8 Dec 00:13 UTC used; live pages and official fee sites not opened).
 - Next: R15 8-day-kenya-golf-safari (13092), R16 7-day-kenya-incentive-safari (13059).
+- Owner follow-up (8 Dec): the owner says the Day 2 Manyara Secret Lodge night is correct (transfer to Karatu after the Tarangire drive). Incentive itinerary now imported with one lodge per night (the first option, as the mid-range lodges); second options (Escarpment, Melia Serengeti, Melia Ngorongoro) removed. Both price boxes now say "budget friendly" and the old "Price on request" text is replaced by the new overviews. Golf: USD 2,890 covers the safari only, so green fees moved to excludes (includes/excludes imported). R13 and R14 relisted under Tanzania in TRIP_QUEUE.md. Golf lodge names still to come from the owner.
 
 ## 2026-12-08 12:25 | New post 2
 - "How to Shrink the Single Supplement on a Solo Safari in Kenya and Tanzania" https://divulgeadventures.com/solo-safari-single-supplement/ (SEO title "Single Supplement Savings: 6 Honest Ways to Go Solo"). Owner idea (card sprint), Kenya and Tanzania, Safari Planning Tips, new bank row KE-407. Status publish, review score 9, about 3,080 words, scheduled 2026-12-08 14:00 +03:00 (09:00-13:00 taken).
