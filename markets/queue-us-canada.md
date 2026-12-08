@@ -15,7 +15,7 @@ Will be re-ranked with Semrush volumes in early Dec 2026.
 | 2 | kenya safari from usa | From-country guide | Bing: kenya safari US 327 impr | /kenya-eta/: cover flights, routing, jet lag, trip length for US vacation days | done 2026-11-26 https://divulgeadventures.com/kenya-safari-from-usa/ |
 | 3 | kenya safari packages from usa | Packages comparison | Money keyword; links trip pages | /kenya-safari-cost/: compare 5/7/10-day Divulge itineraries for US travellers | done 2026-11-29 https://divulgeadventures.com/kenya-safari-packages-from-usa/ |
 | 4 | kenya and tanzania safari 10 days | Itinerary | High-intent combo search | /kenya-and-tanzania-safari/: a specific 10-day day-by-day plan | done 2026-11-30 https://divulgeadventures.com/10-day-kenya-and-tanzania-safari/ (keyword refined to "10 day kenya and tanzania safari") |
-| 5 | luxury masai mara safari | Luxury guide | US travellers skew luxury | /best-masai-mara-camps-by-budget/: focus on the luxury experience end to end | todo |
+| 5 | luxury masai mara safari | Luxury guide | US travellers skew luxury | /best-masai-mara-camps-by-budget/: focus on the luxury experience end to end | done 2026-12-08 https://divulgeadventures.com/luxury-masai-mara-safari/ |
 | 6 | is kenya safe for american tourists | Safety FAQ | Common US question; State Dept advisory | /is-kenya-safe-for-safari/: US advisory levels, insurance, US embassy | todo |
 | 7 | kenya family safari from usa | Family guide | Family = high US demand | /kenya-family-reunion-safari/: ages, flights with kids from US, school breaks | todo |
 | 8 | kenya safari from canada | From-country guide | GSC: Canada 603 impr, pos 24.8 | US guide: Toronto/Vancouver routes, CAD costs, Canadian travel advice | todo |

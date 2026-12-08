@@ -1262,3 +1262,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-07 | https://images.unsplash.com/photo-1747056032562-1c73b853a79d?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8c2FmYXJpJTIwdGVudCUyMG1vc3F1aXRvJTIwbmV0fGVufDB8MHx8fDE3OTY2NjIyNTh8Mg&ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | tanzania-safari-vaccinations
 2026-12-07 | https://images.unsplash.com/photo-1634646350433-fe03ad698448?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8NXx8WmFuemliYXIlMjBiZWFjaHxlbnwwfDB8fHwxNzk2NjYyMjU5fDI&ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | tanzania-safari-vaccinations
 2026-12-07 | https://images.unsplash.com/photo-1586398001760-068b32569e00?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8OHx8U2VyZW5nZXRpJTIwYWNhY2lhJTIwc3Vuc2V0fGVufDB8MHx8fDE3OTY2NjIyNjB8Mg&ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | tanzania-safari-vaccinations
+2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2025/12/6-day-amboseli-and-masai-mara-safari-wildebeest-migration-herds-in-kenya.jpg | luxury-masai-mara-safari
+2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2025/11/divulge-adventures.jpg | luxury-masai-mara-safari
+2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2026/05/olare-motorogi-.jpg | luxury-masai-mara-safari
+2026-12-08 | https://images.unsplash.com/photo-1535940587896-3a4e0ce292f4?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8NHx8c2FmYXJpJTIwdGVudGVkJTIwY2FtcCUyMGtlbnlhfGVufDB8MHx8fDE3OTY3MDM5ODF8Mg&ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | luxury-masai-mara-safari
+2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2026/10/great-migration-month-by-month.jpg | luxury-masai-mara-safari
+2026-12-08 | https://images.unsplash.com/photo-1535683658347-f1a78e164b40?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8bWFzYWklMjBtYXJhJTIwaG90JTIwYWlyJTIwYmFsbG9vbnxlbnwwfDB8fHwxNzk2NzAzOTgwfDI&ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | luxury-masai-mara-safari

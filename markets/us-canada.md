@@ -1,5 +1,7 @@
 # US & Canada market agent reports (newest first)
 
+2026-12-08: https://divulgeadventures.com/luxury-masai-mara-safari/ (luxury masai mara safari), score 9
+
 ## 2026-12-07 (Monday report)
 2026-12-07: https://divulgeadventures.com/african-safari-cost/ (african safari cost), score 9
 2026-12-07 (catch-up for 5 Dec): https://divulgeadventures.com/tanzania-safari-cost/ (tanzania safari cost), score 9
