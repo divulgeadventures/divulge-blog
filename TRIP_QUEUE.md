@@ -23,8 +23,8 @@ Every trip below scored under 90 in Rank Math on 7 Dec 2026 (most 45-67). Work t
 | R8 | Kenya | 7-day-kenya-honeymoon-safari-masai-mara-diani | 13684 | done 2026-12-07 | 7 day kenya honeymoon safari | kenya-13684-7-day-kenya-honeymoon-safari.json |
 | R9 | Kenya | 5-day-budget-tanzania-camping-safari | 13678 | done 2026-12-07 | budget tanzania camping safari | tanzania-13678-5-day-budget-tanzania-camping-safari.json |
 | R10 | Kenya | 4-day-budget-kenya-safari-masai-mara-lake-nakuru | 13674 | done 2026-12-07 | 4 day budget kenya safari | kenya-13674-4-day-budget-kenya-safari.json |
-| R11 | Kenya | 9-day-tanzania-celebration-safari | 13083 | todo |  |  |
-| R12 | Kenya | 8-day-tanzania-student-study-tour | 13081 | todo |  |  |
+| R11 | Kenya | 9-day-tanzania-celebration-safari | 13083 | done 2026-12-08 | 9 day celebration safari | tanzania-13083-9-day-celebration-safari.json |
+| R12 | Kenya | 8-day-tanzania-student-study-tour | 13081 | done 2026-12-08 | tanzania student study tour | tanzania-13081-tanzania-student-study-tour.json |
 | R13 | Kenya | 8-day-tanzania-incentive-safari | 13079 | todo |  |  |
 | R14 | Kenya | 7-day-tanzania-golf-safari | 13094 | todo |  |  |
 | R15 | Kenya | 8-day-kenya-golf-safari | 13092 | todo |  |  |
