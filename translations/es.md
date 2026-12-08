@@ -11,3 +11,7 @@ Paste each into GTranslate's editor on the /es/ page, then change "to paste" to 
 ### /es/tanzania-safari-from-spain/ (2026-12-08) | status: to paste
 - Title (max 60 characters): Safari Tanzania desde España: vuelos, precios y Zanzíbar
 - Meta description (max 155 characters): Viaje a Tanzania con safari desde España: vuelo directo Madrid-Zanzíbar, escala al Kilimanjaro, precios en euros, visado y seguro. Presupuesto a medida.
+
+### /es/tanzania-safari-from-italy/ (2026-12-08) | status: to paste
+- Title (max 60 characters): Safari Tanzania desde Italia: vuelos de Milán y Zanzíbar
+- Meta description (max 155 characters): Safari en Tanzania desde Italia: vuelos Neos de Milán a Zanzíbar y Kilimanjaro, precios en euros, visado, seguro y mejor época. Presupuesto a medida.

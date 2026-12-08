@@ -406,6 +406,7 @@ The original 8 clusters were moved into TOPIC_BANK.csv on 2026-10-08 (their unwr
 - https://divulgeadventures.com/luxury-masai-mara-safari/ (luxury masai mara safari)
 - https://divulgeadventures.com/botswana-safari-from-germany/ (botswana safari from germany)
 - https://divulgeadventures.com/tanzania-safari-from-spain/ (tanzania safari from spain)
+- https://divulgeadventures.com/tanzania-safari-from-italy/ (tanzania safari from italy)
 
 ## Indexing brake (owner rule, 30 Nov 2026)
 

@@ -1301,3 +1301,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2026/05/silhouette-of-a-sailing-boat-at-sunset-off-zanzibar.jpg | tanzania-safari-from-spain
 2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2026/10/serengeti-vs-ngorongoro.jpg | tanzania-safari-from-spain
 2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2026/05/old-building-with-a-palm-tree-in-stone-town-zanzibar.jpg | tanzania-safari-from-spain
+2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2026/11/serengeti-photography-tour.jpg | tanzania-safari-from-italy
+2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2026/11/tanzania-family-safari.jpg | tanzania-safari-from-italy
+2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2026/10/lemosho-vs-machame.jpg | tanzania-safari-from-italy
+2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2026/11/tanzania-school-trip.jpg | tanzania-safari-from-italy
+2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2026/05/white-sand-beach-with-palm-trees-and-a-wooden-pier-in-zanzibar.jpg | tanzania-safari-from-italy

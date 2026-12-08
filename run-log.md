@@ -4,12 +4,18 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-08 14:10 | Market agent fr-it-es (catch-up for 6 Dec)
+- "Already Know Zanzibar? A Tanzania Safari From Italy Adds the Serengeti in a Few Days" https://divulgeadventures.com/tanzania-safari-from-italy/ (SEO title "Tanzania Safari From Italy: Easy Milan Flights, Euro Prices"). Safari Planning Tips. Status publish, scheduled 2026-12-08 16:00 +03:00 (next free hour); review score 9; about 2,500 words. TOPIC_BANK TZ-142 marked done.
+- Queue: rows 5-12 (all Kenya) set to skip as overlaps (kenya-and-tanzania-safari, kenya-and-zanzibar-holiday, kenya-honeymoon-safari refresh, kenya-safari-cost, kenya-beach-and-safari-holiday, safari-from-mombasa, the owner's 'Kenya safari in August' idea, best-time-to-visit-kenya). Only 1 todo row was left, so 6 new rows added (13-18: tanzania safari from italy, lamu island guide, mombasa travel guide, mafia island, pemba island, kilimanjaro climb from france); row 13 used here.
+- Flights: Neos Milan-Zanzibar nonstop (about 3 a week, Dec 2026) and the summer 2026 Milan-Kilimanjaro-Zanzibar weekly (14 Jul-20 Oct 2026). Images: 5 owner photos, 0 Unsplash, no credits. Translation blocks added to fr/it/es.
+- Could not open: viaggiaresicuri.it Tanzania page (permission prompt not answered); linked as a site to check, no figures quoted from it. Owner check: trip page 8-days-tanzania-zanzibar-classic-safari-beach shows "Mid-range from $4,275" in the tier box but "Price on request" in its text; the post uses the tier box price.
+
 ## 2026-12-08 13:40 | Market agent fr-it-es
 - "How to Plan a Tanzania Safari From Spain When the Madrid Flight Lands in Zanzibar" https://divulgeadventures.com/tanzania-safari-from-spain/ (SEO title "Tanzania Safari From Spain: Fly to Zanzibar, 5 Easy Trips"). Queue row 0 "tanzania safari from spain". Safari Planning Tips. Status publish, scheduled 2026-12-08 15:00 +03:00 (09:00-14:00 taken); review score 9; about 2,900 words.
 - Angle: plans the trip around the weekly World2Fly Madrid-Zanzibar nonstop (beach first) or a one-stop flight to Kilimanjaro (safari first); five Divulge trips in euros (ECB rate 30 Nov 2026); visa, insurance and Mtwara advice from the Spanish foreign ministry (updated 20 Oct 2026). Images: 5 owner photos (featured + 4 in body), 0 Unsplash, no credits.
 - Translation blocks added to translations/fr.md, it.md and es.md. Indexing brake: top report in research/gsc-weekly.md (7 Dec) has no indexing warning, no pause.
 - Could not open: FlightConnections MAD-JRO page and the ECB rate page (permission prompt not answered); rate kept at the 30 Nov figure used in the other market posts.
-- Catch-up: 6 Dec has no fr-it-es entry (7 Dec does). See the catch-up entry above if written.
+- Catch-up: 6 Dec had no fr-it-es entry (7 Dec does), so this run also wrote the catch-up post (entry above).
 
 ## 2026-12-08 12:20 Trip Optimiser
 - Done (Rank Math 90+ pass): 8 Day Tanzania Incentive Safari: Tarangire, Manyara, Serengeti and Ngorongoro (13079, "8 day incentive safari", tanzania-13079-8-day-incentive-safari.json), 7 Day Tanzania Golf Safari: Kilimanjaro Golf Estate, Serengeti Golf Course and Ngorongoro (13094, "7 day golf safari", tanzania-13094-7-day-golf-safari.json). Both pass validate_trip.py and trip_rankmath_check.py (about 3,175 and 3,100 words, density 0.82% and 0.81%). Slugs unchanged, no force_slug. No catch-up owed (previous day 7 Dec is before the 8 Dec start of the rule).
