@@ -414,3 +414,4 @@ EXISTING CONTENT SCORES (owner, 7 Dec 2026): published posts and pages that scor
 - https://divulgeadventures.com/masai-mara-with-kids/ (masai mara with kids)
 - https://divulgeadventures.com/jkia-to-nairobi-national-park/ (jkia to nairobi national park)
 - https://divulgeadventures.com/safari-lodges-that-accept-toddlers/ (lodges that accept toddlers)
+- https://divulgeadventures.com/special-diets-on-safari/ (special diets)

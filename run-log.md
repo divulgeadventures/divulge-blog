@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-08 08:48 | New post 1
+- "Can Safari Lodges Cope With Special Diets? Vegan, Gluten-Free, Halal and Allergy Planning in Kenya and Tanzania" https://divulgeadventures.com/special-diets-on-safari/ (SEO title "Special Diets on Safari: 5 Honest Steps to Better Meals"). Owner idea (card sprint), Kenya and Tanzania, Safari Planning Tips, new bank row KE-406. Status publish, review score 9, about 2,800 words, scheduled 2026-12-08 10:00 +03:00.
+- Focus keyword refined to "special diets" (in the owner's phrase; the 4-word version would have needed about 30 repeats for validate.py's density rule). Kept apart from /vegetarian-food-on-kenya-safari/ (linked) and the asia-gulf market row "halal food on safari kenya" (halal gets one short section only). Sources: CDC allergy and food-water pages, NEMA plastic bag ban, Tanzanian embassy plastic notice, Safarilink 15 kg limit, Angama Mara and Amboseli Serena dining pages, Allergy UK. Links /trip/7-day-kenya-tanzania-safari-amboseli-ngorongoro/ and /trip/2-day-masai-mara-flying-safari/.
+- Images: featured + 5 body; 1 owner photo (Mara bush breakfast, last used 25 Nov, the only food photo in the Media Library) and 5 Unsplash (fruit bowl, vegan bowl, Mara elephants at sunrise, fruit tray, Serengeti plains). No credits. No field notes available. Added fodmap, nyama, choma, maharage to spelling-allowlist.txt.
+- Card sprint still on (target 4 today). Next owner idea: Solo safari and the single supplement. No catch-up owed for 6 or 7 Dec.
+- Could not open: none.
+
 ## 2026-12-08 08:05 | Market agent us-canada
 - "Planning a Luxury Masai Mara Safari From the US? Choose the Area Before the Camp" https://divulgeadventures.com/luxury-masai-mara-safari/ (SEO title "Luxury Masai Mara Safari: 4 Best Areas and Real Prices"; queue row 5, Safari Themes). Status publish, scheduled 2026-12-08 09:00 +03:00; review score 9; about 2,880 words. Tier prices from 5 Mara trip pages (2-day to 7-day).
 - Facts: Kenya Airways KQ 3 JFK-Nairobi nonstop six times a week, about 13.5 h (flightconnections.com, checked Dec 2026); JFK-NBO fares from US$1,109 economy / US$4,736 business (kenya-airways.com US page, Dec 2026); Mara fees US$100/US$200 (maratriangle.org); Angama rates and eTA reused from November checks. Advisory: travel.state.gov still showed Level 2 (28 Jul 2026) to our fetch while several October 2026 news reports say Level 3, so the post links the live page and states the news report. OWNER CHECK: confirm the live level and correct older US posts that say Level 2.
@@ -776,19 +783,3 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 - Skipped topics: none. Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left).
 - Could not open: okavangosafari.co.bw mokoro page (redirected to another site, not followed).
 
-## 2026-11-18 10:05 | New post 4
-- "A Uganda Family Safari for Several Households Works Best When the Ages Set the Plan" – https://divulgeadventures.com/uganda-family-safari/
-- Uganda, Safari Themes; group sprint row UG-320 (focus keyword refined to "uganda family safari", written for the organiser of a multi-family trip). Scheduled for 13:00 Nairobi time today.
-- Images: 3 from the owner's Media Library in the body (Queen Elizabeth wildlife, chimpanzee in Kibale, Queen Elizabeth game drive) and 2 from Unsplash in the body (tree-climbing lion in Ishasha, lodge on a hill in Bwindi); featured image from Unsplash (young mountain gorilla in Bwindi). No credits. Permit, park entry and child fees plus age limits from UWA's Jan 2027-June 2028 tariff PDF; yellow fever entry change from an October 2026 ATTA report of the Ministry of Internal Affairs statement. No package prices quoted.
-- Skipped topics: none. Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left).
-- Could not open: fitfortravel.nhs.uk Uganda malaria map (page had no risk details; updates paused).
-
-## 2026-11-18 09:20 | New post 3
-- "How to Lead a Parish Group on a Kibeho Pilgrimage in Rwanda" – https://divulgeadventures.com/kibeho-pilgrimage/
-- Rwanda, Safari Themes; group sprint row RW-314 (focus keyword refined to "kibeho pilgrimage", written for parish and faith group leaders). Scheduled for 12:00 Nairobi time today.
-- Images: 3 from the owner's Media Library in the body (Kigali at sunset, colobus monkey in Nyungwe, gorilla and golden monkey trekking) and 1 from Unsplash in the body (Kigali wetlands); featured image from Unsplash (hill on Lake Kivu). No credits. Feast-day programme and shrine rules from the Diocese of Butare; visa fees from Irembo; Murambi UNESCO listing from KT Press; gorilla permit figure as checked October 2026. No package prices quoted.
-- Skipped topics: none. Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left).
-- Could not open: en.wikipedia.org Our Lady of Kibeho (permission request timed out).
-
-## 2026-11-18 08:33 Trip Optimiser
-- Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run).

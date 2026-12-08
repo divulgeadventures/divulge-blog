@@ -230,3 +230,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-12-07 | OWNER | Safari Planning Tips | winter sun safari | winter-sun-safari
 2026-12-07 | Tanzania TZ-336 | Safari Planning Tips | tanzania safari vaccinations | tanzania-safari-vaccinations
 2026-12-08 | MARKET us-canada | Safari Themes | luxury masai mara safari | luxury-masai-mara-safari
+2026-12-08 | Kenya KE-406 | Safari Planning Tips | special diets | special-diets-on-safari
