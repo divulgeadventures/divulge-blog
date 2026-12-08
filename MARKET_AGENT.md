@@ -11,7 +11,7 @@ Divulge Adventures content only: never mention any other business.
   topics-log.md, images-used.md. Load TOPIC_BANK.csv and site-data/posts.json with Python.
 
 ## 2. Pick the topic (from the queue, in priority order)
-- Take the first row with status `todo` in markets/queue-<GROUP>.md.
+- KENYA AND TANZANIA FIRST (owner, 8 Dec 2026): take the first row with status `todo` in markets/queue-<GROUP>.md whose topic is about Kenya or Tanzania (including Zanzibar, Kilimanjaro, Mount Kenya, the Kenya coast and Kenya-Tanzania combinations). Only when no such row is left, take the first other `todo` row (Uganda, Rwanda, Botswana, Namibia, general Africa).
 - If it overlaps a published post (same search intent) or a REFRESH_QUEUE.md row, set its status to
   `skip (overlaps /<slug>/)` and take the next row. Follow the row's "Differentiate from" note.
 - Keep the queue topped up: if 3 or fewer `todo` rows are left (before taking today's), first add
