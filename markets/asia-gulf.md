@@ -1,5 +1,6 @@
 # India, Malaysia, Sri Lanka & Gulf market agent reports (newest first)
 
+2026-12-08: https://divulgeadventures.com/halal-safari-kenya/ (halal safari), score 9
 2026-12-06: https://divulgeadventures.com/kenya-safari-for-indian-families/ (kenya safari for indian families), score 9
 2026-12-02: https://divulgeadventures.com/kenya-visa-for-uae-residents/ (kenya visa for uae residents), score 9
 2026-12-01: https://divulgeadventures.com/kenya-visa-for-indians/ (kenya visa for indians), score 9

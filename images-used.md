@@ -1312,3 +1312,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2026/05/Mara-Naboisho-Conservancy.jpg | kenya-safari-cost
 2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2026/10/kenya-safari-in-january.jpg | kenya-safari-cost
 2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2026/11/lake-nakuru-safari-guide.jpg | kenya-safari-cost
+2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2026/12/masai-mara-with-kids.jpg | halal-safari-kenya
+2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2026/11/lamu-town-seen-across-the-water-kenya.jpg | halal-safari-kenya
+2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2026/08/soroi-lions-bluff-divulge-adventures.jpg | halal-safari-kenya
+2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2026/11/traditional-dhow-under-sail-off-lamu-kenya.jpg | halal-safari-kenya
+2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2026/11/waterfront-house-at-sunset-in-lamu-kenya.jpg | halal-safari-kenya
+2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2026/11/beach-and-sand-dunes-at-shela-village-lamu.jpg | halal-safari-kenya

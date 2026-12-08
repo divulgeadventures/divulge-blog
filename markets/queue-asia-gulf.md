@@ -18,7 +18,7 @@ Will be re-ranked with Semrush volumes in early Dec 2026.
 | 5 | kenya visa eta for indians | Visa FAQ | Pre-booking question | /kenya-eta/: Indian passport steps and documents | skip (overlaps /kenya-visa-for-indians/) |
 | 6 | kenya safari for indian families | Family guide | Family/group travel common | family posts: multi-generation Indian families, food, pace | done 2026-12-06 https://divulgeadventures.com/kenya-safari-for-indian-families/ |
 | 7 | kenya safari from dubai | From-country guide | GSC: UAE 123 impr, pos 14.9 | India guide: short Gulf-resident trips, long weekends | skip (overlaps /kenya-visa-for-uae-residents/: it already covers Dubai flights, UAE long-weekend safaris, food and prayer) |
-| 8 | halal food on safari kenya | Practical | Malaysian and Gulf travellers | None: halal options, prayer times, Ramadan travel | todo |
+| 8 | halal food on safari kenya | Practical | Malaysian and Gulf travellers | None: halal options, prayer times, Ramadan travel | done 2026-12-08 https://divulgeadventures.com/halal-safari-kenya/ |
 | 9 | kenya safari package from malaysia | From-country guide | GSC: Malaysia 37 impr, pos 14.5 | India guide: KL routing, MYR, halal notes | todo |
 | 10 | kenya tour package from sri lanka | From-country guide | GSC: Sri Lanka 16 impr, pos 8.2 | Malaysia guide: Colombo routing, LKR | todo |
 | 11 | kenya safari cost from india | Cost guide (INR) | Cost intent | package post: INR line-by-line budget | todo |
