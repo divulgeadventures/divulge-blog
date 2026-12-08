@@ -418,3 +418,4 @@ EXISTING CONTENT SCORES (owner, 7 Dec 2026): published posts and pages that scor
 - https://divulgeadventures.com/jkia-to-nairobi-national-park/ (jkia to nairobi national park)
 - https://divulgeadventures.com/safari-lodges-that-accept-toddlers/ (lodges that accept toddlers)
 - https://divulgeadventures.com/special-diets-on-safari/ (special diets)
+- https://divulgeadventures.com/solo-safari-single-supplement/ (single supplement)

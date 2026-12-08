@@ -1290,3 +1290,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2026/11/botswana-photography-safari-groups.jpg | botswana-safari-from-germany
 2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2026/11/womens-safari-botswana.jpg | botswana-safari-from-germany
 2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2026/06/kudu-bull-beside-a-tree-in-moremi-game-reserve-botswana.jpg | botswana-safari-from-germany
+2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2025/12/5340-x-3463divulge_adventures-scaled.jpg | solo-safari-single-supplement
+2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2025/12/6000-x-4000divulge_adventures-scaled.jpg | solo-safari-single-supplement
+2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2026/10/divulge-adventures-fleet.jpeg | solo-safari-single-supplement
+2026-12-08 | https://images.unsplash.com/photo-1571567009295-edc3206e7cce?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Mnx8TWFzYWklMjBNYXJhJTIwc2F2YW5uYXxlbnwwfDB8fHwxNzk2NzIwMTYwfDI&ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | solo-safari-single-supplement
+2026-12-08 | https://images.unsplash.com/photo-1774013710285-1456e49581f7?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8M3x8c2FmYXJpJTIwdGVudCUyMGludGVyaW9yfGVufDB8MHx8fDE3OTY3MjAxNjB8Mg&ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | solo-safari-single-supplement
+2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2025/12/5563-x-3708divulge_adventures-2-scaled.jpg | solo-safari-single-supplement

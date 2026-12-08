@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-08 12:25 | New post 2
+- "How to Shrink the Single Supplement on a Solo Safari in Kenya and Tanzania" https://divulgeadventures.com/solo-safari-single-supplement/ (SEO title "Single Supplement Savings: 6 Honest Ways to Go Solo"). Owner idea (card sprint), Kenya and Tanzania, Safari Planning Tips, new bank row KE-407. Status publish, review score 9, about 3,080 words, scheduled 2026-12-08 14:00 +03:00 (09:00-13:00 taken).
+- Focus keyword refined from "solo safari single supplement" to "single supplement" (the 4-word phrase would need about 33 repeats for validate.py's density rule). Kept apart from /solo-female-safari/ (linked once). Facts checked December 2026 on official pages: Angama Mara 2026 single terms (no supplement for the first two singles 5 Jan-May and Nov-22 Dec, 50% Jun-Oct and festive), Wilderness solo offer (low/shoulder season 2026-2027, Kenya/Tanzania camps not named), Elewana 2026 offer (closed for new bookings, travel to 15 Dec 2026). Fees reused from earlier checks: KWS PDF (Oct 2026), Mara Triangle (Dec 2026), NCAA crater fee US$295 per vehicle (Oct 2026). Divulge prices only from trip pages: Nairobi NP US$75 shared / US$300 private, 4 day budget Kenya from US$880, 5 day budget Tanzania from US$1,280.
+- Images: featured + 5 body; 3 owner photos (Kenya game drive, Divulge fleet, Kenya and Tanzania wildlife; featured Kenya and Tanzania safari scene, none used before) and 2 Unsplash (Masai Mara plains, bedside table in a guest room). No credits. No field notes available.
+- Card sprint still on (target 4 today). Next owner idea: Wheelchair-accessible safari in Kenya. No catch-up owed for 6 or 7 Dec.
+- Could not open: maratriangle.org conservation fees (permission request timed out; December 2026 figure reused from today's luxury Mara post). Older 2024 news articles on solo waivers were read but not used, as they were out of date.
+
 ## 2026-12-08 11:55 | Market agent dach-nl-be
 - "Frankfurt to the Okavango With One Change of Plane, and What a Botswana Safari From Germany Costs" https://divulgeadventures.com/botswana-safari-from-germany/ (SEO title "Botswana Safari From Germany: 10 Best Trips in Euros"; queue row 0, TOPIC_BANK BW-103). Status publish, scheduled 2026-12-08 13:00 +03:00; review score 9.
 - Facts (checked December 2026): Condor Frankfurt-Johannesburg with Airlink to Maun, about 15 h 30 min, from EUR 457.99 per leg on a return; Ethiopian FRA-Maun from EUR 1,096 and AMS-Maun from EUR 1,194 return; German Foreign Office: free entry permit, 90 days per calendar year, 6 months passport validity, 4 free pages, child documents, yellow fever and malaria zones. Park-fee review (Botswana Daily News, Feb 2026) described as postponed, no fee figure quoted. EUR/CHF from 10 Divulge trips at the ECB 30 Nov / 27 Nov 2026 rates.
@@ -784,35 +791,4 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 - Images: featured image from Unsplash; 5 body images (3 from the owner's Media Library: Deadvlei from above, Etosha, Swakopmund seafront; 2 from Unsplash: desert elephant bull, Deadvlei at night). No credits. Fees from the Government Gazette notice of 1 April 2026 (N$280 per foreign adult for parks such as Etosha and Namib-Naukluft) and the UK visa rules on gov.uk (N$1,600), both checked November 2026. No package prices quoted.
 - Skipped topics: none. Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left).
 - Could not open: none (the NWR Sesriem page still shows the old pre-April 2026 fees, so the official gazette figures were used instead).
-
-## 2026-11-18 13:54 | New post 8
-- "A Rwenzori Trek Your Whole Club Can Finish, With or Without the Summit" – https://divulgeadventures.com/rwenzori-group-trek/
-- Uganda, Safari Themes; group sprint row UG-321 (focus keyword refined from "rwenzori group trek" to "rwenzori trek", the phrase people search, still written for club and group organisers; Tanzania has no group rows left and Kenya already had 2 posts today). Scheduled for 17:00 Nairobi time today.
-- Images: 5 from the owner's Media Library (featured + 4 body, the "rwenzori magherita peak climb" photos), 0 from Unsplash (no Unsplash result was described as the Rwenzori). No credits. Park entry (US$35 per 24 h) from the UWA tariffs July 2024-June 2026 and January 2027-June 2028; route and camp details from Divulge's 10-day Rwenzori trip page and Rwenzori route sources. No package prices quoted. Added "kilembe" to spelling-allowlist.txt.
-- Skipped topics: none. Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left).
-- Could not open: divulgeadventures.com image files (blocked from this workspace, so owner photos were chosen by title only).
-
-## 2026-11-18 13:33 Trip Optimiser
-- Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run).
-
-## 2026-11-18 12:55 | New post 7
-- "Rwanda Family Gorilla Trekking When Not Everyone Is Old Enough to Go" – https://divulgeadventures.com/rwanda-family-gorilla-trekking/
-- Rwanda, Safari Themes; group sprint row RW-315 (focus keyword refined to "family gorilla trekking", written for parents organising a one- or multi-family trip; Kenya already had 2 posts today and Tanzania has no group rows left). Scheduled for 16:00 Nairobi time today.
-- Images: 2 from the owner's Media Library in the body (lion in Akagera, colobus monkey in Nyungwe) and 3 from Unsplash in the body (mountain gorilla in Volcanoes NP, Virunga-area peak in cloud, Akagera landscape); featured image from Unsplash (mountain gorilla in Rwanda). No credits. Gorilla, golden monkey and Dian Fossey tomb fees and age limits from the RDB booking portal; Nyungwe fees from the park's 2025-2026 price sheet; Akagera fees from its 2025 price list; group terms from Divulge's 6 day Rwanda family safari page. No package prices quoted.
-- Skipped topics: none. Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left).
-- Could not open: divulgeadventures.com image files (blocked from this workspace, so owner photos were chosen by title only).
-
-## 2026-11-18 12:25 | New post 6
-- "Kenya Birding Tours for Groups, Planned Around Scopes, Seats and the Migrant Months" – https://divulgeadventures.com/kenya-birding-tours-for-groups/
-- Kenya, Safari Themes; group sprint row KE-384 (focus keyword refined to "kenya birding tours", written for bird club organisers; differentiated from the /kenya-birding-safari/ site guide, which it links). Scheduled for 15:00 Nairobi time today.
-- Images: 4 from the owner's Media Library in the body (lilac-breasted roller, water birds over a Kenyan lake, African fish eagle, white-cheeked turaco) and 1 from Unsplash in the body (European roller in Tsavo West); featured image from Unsplash (violet-eared starling in the Masai Mara). No credits. Park fees from the KWS conservation fee schedule; migrant arrival timing from Kenya Birds Net records; group terms and route details from Divulge's own trip pages. No package prices quoted.
-- Skipped topics: none. Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left).
-- Could not open: BirdLife DataZone Kenya species page (figures did not load, so no exact species count is stated).
-
-## 2026-11-18 10:54 | New post 5
-- "Is a Mokoro Trip in the Okavango Right for Your Club? How Canoes, Polers and Island Camps Work for a Group" – https://divulgeadventures.com/okavango-mokoro-trip-for-groups/
-- Botswana, Safari Themes; group sprint row BW-319 (focus keyword refined to "mokoro trip", written for club and society organisers; Tanzania has no group rows left). Scheduled for 14:00 Nairobi time today.
-- Images: 4 from the owner's Media Library in the body (Okavango Delta from the mokoro trip page, Delta scenery, Delta sunset, hippos in shallow water) and 1 from Unsplash in the body (water lily); featured image from Unsplash (yellow water lily). No credits. Two passengers per mokoro from Lonely Planet; flood timing from okavango.com; P380 to P500 fee proposal from Botswana Daily News and its July 2026 postponement from a MICE Travel Advisor report; malaria from NHS Fit for Travel. Only the trip page's own "from USD 715" price quoted.
-- Skipped topics: none. Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left).
-- Could not open: okavangosafari.co.bw mokoro page (redirected to another site, not followed).
 
