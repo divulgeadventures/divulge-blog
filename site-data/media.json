@@ -1,8 +1,29 @@
 [
  {
+  "id": 15005,
+  "url": "https://divulgeadventures.com/wp-content/uploads/2026/12/kenya-christmas-safari.jpg",
+  "alt": "Kenya Christmas safari – a herd of elephants walking across a grassy plain below Mount Kilimanjaro",
+  "title": "Kenya Christmas safari – a herd of elephants walking across a grassy plain below Mount Kilimanjaro",
+  "date": "2026-12-08"
+ },
+ {
+  "id": 15003,
+  "url": "https://divulgeadventures.com/wp-content/uploads/2026/12/february-half-term-safari.jpg",
+  "alt": "February half term safari – a group of giraffes walking across a grassy field",
+  "title": "February half term safari – a group of giraffes walking across a grassy field",
+  "date": "2026-12-08"
+ },
+ {
+  "id": 14998,
+  "url": "https://divulgeadventures.com/wp-content/uploads/2026/12/special-diets-on-safari.jpg",
+  "alt": "",
+  "title": "Special diets on safari – a bowl of mixed tropical fruit",
+  "date": "2026-12-08"
+ },
+ {
   "id": 14985,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/12/safari-lodges-that-accept-toddlers.jpg",
-  "alt": "Safari lodges that accept toddlers – two rhinos standing in the grass in Ngorongoro Crater",
+  "alt": "Two rhinos standing in the grass in the Ngorongoro Crater",
   "title": "Safari lodges that accept toddlers – two rhinos standing in the grass in Ngorongoro Crater",
   "date": "2026-12-07"
  },
@@ -387,7 +408,7 @@
  {
   "id": 13291,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/11/kenya-golf-safari.jpg",
-  "alt": "Kenya golf safari – a golf club resting on a green fairway",
+  "alt": "Golf club resting on a green fairway",
   "title": "Kenya golf safari – a golf club resting on a green fairway",
   "date": "2026-11-16"
  },
@@ -905,7 +926,7 @@
  {
   "id": 12963,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/11/wildebeest-serengeti_11zon.jpg",
-  "alt": "wildebeest serengeti",
+  "alt": "Wildebeest in the Serengeti, seen on the 7 day golf safari",
   "title": "wildebeest serengeti",
   "date": "2026-11-07"
  },
@@ -1507,7 +1528,7 @@
  {
   "id": 12580,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/05/elephant-family-on-green-grass-in-serengeti-national-park.jpg",
-  "alt": "8 day tanzania student study tour: elephant family on green grass in Serengeti National Park",
+  "alt": "Tanzania student study tour: elephant family on green grass in Serengeti National Park",
   "title": "Elephant family on green grass in Serengeti National Park",
   "date": "2026-11-04"
  },
@@ -1962,7 +1983,7 @@
  {
   "id": 12076,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/divulge-adventures-kenya-safari-4-scaled.jpg",
-  "alt": "7 day tanzania golf safari: elephant herd walking in front of Mount Kilimanjaro",
+  "alt": "7 day golf safari: elephant herd walking in front of Mount Kilimanjaro",
   "title": "Elephant herd walking in front of Kilimanjaro",
   "date": "2026-10-21"
  },
@@ -2137,7 +2158,7 @@
  {
   "id": 11848,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/wildebeest-herd-heading-across-the-serengeti-during-the-migration.jpg",
-  "alt": "8 day family Tanzania and Zanzibar safari: wildebeest herd heading across the Serengeti during the migration",
+  "alt": "Wildebeest herd heading across the Serengeti during the migration",
   "title": "Wildebeest herd heading across the Serengeti during the migration",
   "date": "2026-10-19"
  },
@@ -3250,7 +3271,7 @@
  {
   "id": 11069,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/09/Tarangire-National-park-best-national-parks-in-Tanzania-Divulge-Adventures.jpeg",
-  "alt": "Tarangire National Park in northern Tanzania",
+  "alt": "Tarangire National Park in northern Tanzania, the first park on the 8 day incentive safari",
   "title": "Tarangire National park best national parks in Tanzania Divulge Adventures",
   "date": "2026-09-11"
  },
@@ -3607,7 +3628,7 @@
  {
   "id": 10095,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/07/serengeti-migration.jpg",
-  "alt": "8 day tanzania incentive safari: Great Migration herds on the Serengeti plains",
+  "alt": "8 day incentive safari: Great Migration herds on the Serengeti plains",
   "title": "Ngorongoro & Serengeti Safari",
   "date": "2026-07-01"
  },
@@ -3866,7 +3887,7 @@
  {
   "id": 9550,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/05/Tanzania-Luxury-Safari.avif",
-  "alt": "8 day Serengeti Ngorongoro and Lake Eyasi safari: elephants in Tarangire National Park",
+  "alt": "Elephants in Tarangire National Park, Tanzania",
   "title": "Tarangire National Park Elephant Walking Safari",
   "date": "2026-05-28"
  },
@@ -5217,7 +5238,7 @@
  {
   "id": 6857,
   "url": "https://divulgeadventures.com/wp-content/uploads/2025/11/5502-x-3668divulge_adventures-scaled.jpg",
-  "alt": "9 day tanzania celebration safari: on safari in northern Tanzania",
+  "alt": "9 day celebration safari: on safari in northern Tanzania with Divulge Adventures",
   "title": "divulge_adventures Tanzania & Zanzibar Classic Safari & Beach",
   "date": "2025-11-24"
  },
@@ -5238,7 +5259,7 @@
  {
   "id": 6853,
   "url": "https://divulgeadventures.com/wp-content/uploads/2025/11/5563-x-3708divulge_adventures-scaled.jpg",
-  "alt": "5 day Lake Manyara Ngorongoro and Serengeti safari: northern Tanzania safari scenery",
+  "alt": "Northern Tanzania safari scenery on the drive to the Ngorongoro Crater",
   "title": "Northern Tanzania Safari",
   "date": "2025-11-24"
  },
