@@ -1306,3 +1306,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2026/10/lemosho-vs-machame.jpg | tanzania-safari-from-italy
 2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2026/11/tanzania-school-trip.jpg | tanzania-safari-from-italy
 2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2026/05/white-sand-beach-with-palm-trees-and-a-wooden-pier-in-zanzibar.jpg | tanzania-safari-from-italy
+2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2026/02/6000-x-4000divulge_adventures-147-scaled.jpg | kenya-safari-cost
+2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2026/10/male-lion-walking-across-the-plains-of-the-masai-mara.jpg | kenya-safari-cost
+2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2026/10/elephant-herd-walking-in-front-of-kilimanjaro.jpg | kenya-safari-cost
+2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2026/05/Mara-Naboisho-Conservancy.jpg | kenya-safari-cost
+2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2026/10/kenya-safari-in-january.jpg | kenya-safari-cost
+2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2026/11/lake-nakuru-safari-guide.jpg | kenya-safari-cost

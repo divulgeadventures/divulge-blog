@@ -237,3 +237,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-12-08 | Kenya KE-407 | Safari Planning Tips | single supplement | solo-safari-single-supplement
 2026-12-08 | MARKET fr-it-es | Safari Planning Tips | tanzania safari from spain | tanzania-safari-from-spain
 2026-12-08 | MARKET fr-it-es (catch-up for 6 Dec) | Safari Planning Tips | tanzania safari from italy | tanzania-safari-from-italy
+2026-12-08 | REFRESH | Safari Planning Tips | kenya safari cost | kenya-safari-cost

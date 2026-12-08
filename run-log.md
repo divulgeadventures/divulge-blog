@@ -4,6 +4,12 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-08 14:48 | Refresh
+- "Kenya Safari Cost per Person, From Shared Budget Trips to Conservancy Camps" https://divulgeadventures.com/kenya-safari-cost/ (SEO title "Kenya Safari Cost: Honest Prices From $220 a Day"). Safari Planning Tips, REFRESH_QUEUE Part 0 row (GSC quick win). Review score 9; about 2,900 words. Today's 2 new posts were already written, so this 14:48 run did the daily refresh; the 18:48 run should find today's work complete.
+- New angle: daily rates by tier worked out from 5 published Divulge trip prices (4-day budget from US$880, 4/6/7-day road and 6/9-day fly-in, Mid-range/Luxury/Premium Luxury), with the caveat that the tier boxes assume low season and a full vehicle of 6. Park fees from the KWS fee PDF and Narok County 2026 Mara rates (checked December 2026); inbound health insurance US$44 from an October 2026 report. Dropped unverified figures from the old post (conservancy fees, light-aircraft fares, eTA fee, US$20-30 tip). Links /private-kenya-safari-cost/, /kenya-safari-cost-from-usa/ and /african-safari-cost/ once each.
+- Images: 6 owner photos from the Media Library, 0 Unsplash, no credits; featured image unchanged.
+- Could not open: etakenya.go.ke/faqs, insurance.ecitizen.go.ke and maratriangle.org/conservation-fees-1 (permission prompt not answered); nation.africa insurance article (robots blocked). The eTA fee is therefore not stated as a figure.
+
 ## 2026-12-08 14:10 | Market agent fr-it-es (catch-up for 6 Dec)
 - "Already Know Zanzibar? A Tanzania Safari From Italy Adds the Serengeti in a Few Days" https://divulgeadventures.com/tanzania-safari-from-italy/ (SEO title "Tanzania Safari From Italy: Easy Milan Flights, Euro Prices"). Safari Planning Tips. Status publish, scheduled 2026-12-08 16:00 +03:00 (next free hour); review score 9; about 2,500 words. TOPIC_BANK TZ-142 marked done.
 - Queue: rows 5-12 (all Kenya) set to skip as overlaps (kenya-and-tanzania-safari, kenya-and-zanzibar-holiday, kenya-honeymoon-safari refresh, kenya-safari-cost, kenya-beach-and-safari-holiday, safari-from-mombasa, the owner's 'Kenya safari in August' idea, best-time-to-visit-kenya). Only 1 todo row was left, so 6 new rows added (13-18: tanzania safari from italy, lamu island guide, mombasa travel guide, mafia island, pemba island, kilimanjaro climb from france); row 13 used here.
@@ -802,26 +808,3 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ## 2026-11-18 18:33 Trip Optimiser
 - Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run).
-
-## 2026-11-18 17:50 | Nothing to do
-- Today's 9 group sprint posts are all written and scheduled, so no new post this run.
-- Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left).
-- Could not open: none
-
-## 2026-11-18 16:50 | Nothing to do
-- Today's 9 group sprint posts are all written and scheduled, so no new post this run.
-- Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left).
-- Could not open: none
-
-## 2026-11-18 15:51 | Nothing to do
-- Today's 9 group sprint posts are all written and scheduled, so no new post this run.
-- Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left).
-- Could not open: none
-
-## 2026-11-18 14:54 | New post 9
-- "How to Plan a Women's Trip to Namibia, From Dune Sunrises to Desert Elephants" – https://divulgeadventures.com/womens-trip-to-namibia/
-- Namibia, Safari Themes; group sprint row NA-323 (focus keyword "womens trip to namibia" written with its apostrophe, "women's trip to namibia"; Tanzania has no group rows left, and Kenya, Rwanda and Uganda already had 2 posts today). Scheduled for 18:00 Nairobi time today. This completes today's 9 sprint posts.
-- Images: featured image from Unsplash; 5 body images (3 from the owner's Media Library: Deadvlei from above, Etosha, Swakopmund seafront; 2 from Unsplash: desert elephant bull, Deadvlei at night). No credits. Fees from the Government Gazette notice of 1 April 2026 (N$280 per foreign adult for parks such as Etosha and Namib-Naukluft) and the UK visa rules on gov.uk (N$1,600), both checked November 2026. No package prices quoted.
-- Skipped topics: none. Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left).
-- Could not open: none (the NWR Sesriem page still shows the old pre-April 2026 fees, so the official gazette figures were used instead).
-
