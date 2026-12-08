@@ -1,5 +1,5 @@
 {
- "checked_at_utc": "2026-12-07 12:23",
+ "checked_at_utc": "2026-12-08 00:13",
  "feeds": {
   "divulge": [
    {
@@ -10,8 +10,23 @@
     "xml_ok": true,
     "items": 9,
     "items_with_image": 8,
-    "newest": "Mon, 07 Dec 2026 11:24:31 +0000",
+    "newest": "Mon, 07 Dec 2026 17:00:00 +0000",
     "sample": [
+     {
+      "title": "Swap the British Winter for a Kenya and Tanzania Safari in the Sun",
+      "date": "Mon, 07 Dec 2026 17:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/11/zanzibar-yoga-retreat-safari-1024x767.jpg"
+     },
+     {
+      "title": "Safari Lodges That Accept Toddlers in Kenya and Tanzania, Policy by Policy",
+      "date": "Mon, 07 Dec 2026 16:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/12/safari-lodges-that-accept-toddlers-1024x682.jpg"
+     },
+     {
+      "title": "How to Get From JKIA to Nairobi National Park, Gate by Gate and Hour by Hour",
+      "date": "Mon, 07 Dec 2026 13:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/08/gamedrive_nairobi_national_park-1024x683.jpg"
+     },
      {
       "title": "Watamu Works Best When You Plan Around the Tide, From the Reef to Mida Creek",
       "date": "Mon, 07 Dec 2026 11:24:31 +0000",
@@ -21,21 +36,6 @@
       "title": "The Masai Mara With Kids, Age by Age: Camps, Game Drives and the Right Months",
       "date": "Mon, 07 Dec 2026 10:00:00 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2026/12/masai-mara-with-kids-1024x667.jpg"
-     },
-     {
-      "title": "Flying to Windhoek From Frankfurt or Amsterdam? Plan Your Namibia Tour Around the Connecti",
-      "date": "Mon, 07 Dec 2026 09:24:32 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/06/deadvlei-seen-from-above-a-white-clay-pan-among-the-sossusvlei-dunes-1024x675.jpg"
-     },
-     {
-      "title": "How to Plan a Kenya Safari From Ireland Around One Connection and the School Calendar",
-      "date": "Mon, 07 Dec 2026 08:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/kilimanjaro-routes-1024x686.jpg"
-     },
-     {
-      "title": "Kenya Has No Truly Malaria Free Safari, but These Low-Risk Choices Come Close",
-      "date": "Mon, 07 Dec 2026 07:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/07/nairobi-national-park-photography-scaled.jpg"
      }
     ]
    },
@@ -47,8 +47,13 @@
     "xml_ok": true,
     "items": 9,
     "items_with_image": 9,
-    "newest": "Tue, 01 Dec 2026 11:00:00 +0000",
+    "newest": "Mon, 07 Dec 2026 16:00:00 +0000",
     "sample": [
+     {
+      "title": "Safari Lodges That Accept Toddlers in Kenya and Tanzania, Policy by Policy",
+      "date": "Mon, 07 Dec 2026 16:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/12/safari-lodges-that-accept-toddlers-1024x682.jpg"
+     },
      {
       "title": "Is Mara Sopa Lodge the Right Base for Your Masai Mara Safari?",
       "date": "Tue, 01 Dec 2026 11:00:00 +0000",
@@ -68,11 +73,6 @@
       "title": "Ashnil Mara Camp Review, From the Riverside Tents to the Crossing Season",
       "date": "Thu, 26 Nov 2026 07:00:00 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_safari-12-1024x683.jpg"
-     },
-     {
-      "title": "Serengeti Sopa Lodge Is Now Serengeti Explorer, and the Hilltop View Is Still the Point",
-      "date": "Wed, 25 Nov 2026 10:24:40 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/wildebeest-herd-heading-across-the-serengeti-during-the-migration-1024x683.jpg"
      }
     ]
    },
@@ -158,8 +158,23 @@
     "xml_ok": true,
     "items": 9,
     "items_with_image": 9,
-    "newest": "Mon, 07 Dec 2026 09:24:32 +0000",
+    "newest": "Mon, 07 Dec 2026 18:00:00 +0000",
     "sample": [
+     {
+      "title": "Tanzania Safari Vaccinations Depend on Your Route, Especially if You Cross From Kenya",
+      "date": "Mon, 07 Dec 2026 18:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2025/12/Tanzania-Serengeti-safari-1024x576.jpg"
+     },
+     {
+      "title": "Swap the British Winter for a Kenya and Tanzania Safari in the Sun",
+      "date": "Mon, 07 Dec 2026 17:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/11/zanzibar-yoga-retreat-safari-1024x767.jpg"
+     },
+     {
+      "title": "How to Get From JKIA to Nairobi National Park, Gate by Gate and Hour by Hour",
+      "date": "Mon, 07 Dec 2026 13:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/08/gamedrive_nairobi_national_park-1024x683.jpg"
+     },
      {
       "title": "Flying to Windhoek From Frankfurt or Amsterdam? Plan Your Namibia Tour Around the Connecti",
       "date": "Mon, 07 Dec 2026 09:24:32 +0000",
@@ -169,21 +184,6 @@
       "title": "How to Plan a Kenya Safari From Ireland Around One Connection and the School Calendar",
       "date": "Mon, 07 Dec 2026 08:00:00 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/kilimanjaro-routes-1024x686.jpg"
-     },
-     {
-      "title": "Kenya Has No Truly Malaria Free Safari, but These Low-Risk Choices Come Close",
-      "date": "Mon, 07 Dec 2026 07:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/07/nairobi-national-park-photography-scaled.jpg"
-     },
-     {
-      "title": "Tanzania Safari Cost by Trip Length, From a 4-Day Fly-In to 11 Days With Zanzibar",
-      "date": "Mon, 07 Dec 2026 06:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/09/Tanzania-Serengeti-safari-best-national-parks-in-Tanzania-1024x576.jpg"
-     },
-     {
-      "title": "Perth via Johannesburg or a Gulf Hub? Planning a Kenya Safari From Australia",
-      "date": "Mon, 07 Dec 2026 03:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2025/12/4527-x-2741divulge_adventures_1-42-1024x683.jpg"
      }
     ]
    },
@@ -377,32 +377,32 @@
     "xml_ok": true,
     "items": 9,
     "items_with_image": 8,
-    "newest": "Mon, 07 Dec 2026 11:24:31 +0000",
+    "newest": "Mon, 07 Dec 2026 18:00:00 +0000",
     "sample": [
+     {
+      "title": "Tanzania Safari Vaccinations Depend on Your Route, Especially if You Cross From Kenya",
+      "date": "Mon, 07 Dec 2026 18:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2025/12/Tanzania-Serengeti-safari-1024x576.jpg"
+     },
+     {
+      "title": "Swap the British Winter for a Kenya and Tanzania Safari in the Sun",
+      "date": "Mon, 07 Dec 2026 17:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/11/zanzibar-yoga-retreat-safari-1024x767.jpg"
+     },
+     {
+      "title": "Safari Lodges That Accept Toddlers in Kenya and Tanzania, Policy by Policy",
+      "date": "Mon, 07 Dec 2026 16:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/12/safari-lodges-that-accept-toddlers-1024x682.jpg"
+     },
+     {
+      "title": "How to Get From JKIA to Nairobi National Park, Gate by Gate and Hour by Hour",
+      "date": "Mon, 07 Dec 2026 13:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/08/gamedrive_nairobi_national_park-1024x683.jpg"
+     },
      {
       "title": "Watamu Works Best When You Plan Around the Tide, From the Reef to Mida Creek",
       "date": "Mon, 07 Dec 2026 11:24:31 +0000",
       "image": null
-     },
-     {
-      "title": "The Masai Mara With Kids, Age by Age: Camps, Game Drives and the Right Months",
-      "date": "Mon, 07 Dec 2026 10:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/12/masai-mara-with-kids-1024x667.jpg"
-     },
-     {
-      "title": "How to Plan a Kenya Safari From Ireland Around One Connection and the School Calendar",
-      "date": "Mon, 07 Dec 2026 08:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/kilimanjaro-routes-1024x686.jpg"
-     },
-     {
-      "title": "Kenya Has No Truly Malaria Free Safari, but These Low-Risk Choices Come Close",
-      "date": "Mon, 07 Dec 2026 07:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/07/nairobi-national-park-photography-scaled.jpg"
-     },
-     {
-      "title": "Perth via Johannesburg or a Gulf Hub? Planning a Kenya Safari From Australia",
-      "date": "Mon, 07 Dec 2026 03:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2025/12/4527-x-2741divulge_adventures_1-42-1024x683.jpg"
      }
     ]
    },
@@ -670,8 +670,13 @@
     "xml_ok": true,
     "items": 9,
     "items_with_image": 9,
-    "newest": "Mon, 07 Dec 2026 10:00:00 +0000",
+    "newest": "Mon, 07 Dec 2026 13:00:00 +0000",
     "sample": [
+     {
+      "title": "How to Get From JKIA to Nairobi National Park, Gate by Gate and Hour by Hour",
+      "date": "Mon, 07 Dec 2026 13:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/08/gamedrive_nairobi_national_park-1024x683.jpg"
+     },
      {
       "title": "The Masai Mara With Kids, Age by Age: Camps, Game Drives and the Right Months",
       "date": "Mon, 07 Dec 2026 10:00:00 +0000",
@@ -691,11 +696,6 @@
       "title": "How to Add a Safari From Mombasa to Your Kenya Beach Holiday",
       "date": "Mon, 07 Dec 2026 02:00:00 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2026/05/lugard-Falls-1024x524.jpg"
-     },
-     {
-      "title": "Nairobi Layover Plans for Every Gap Between Flights, From Six Hours to Three Days",
-      "date": "Sun, 06 Dec 2026 14:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/day-trips-from-nairobi-1024x683.jpg"
      }
     ]
    },
@@ -1349,8 +1349,23 @@
     "xml_ok": true,
     "items": 9,
     "items_with_image": 9,
-    "newest": "Mon, 07 Dec 2026 07:00:00 +0000",
+    "newest": "Mon, 07 Dec 2026 18:00:00 +0000",
     "sample": [
+     {
+      "title": "Tanzania Safari Vaccinations Depend on Your Route, Especially if You Cross From Kenya",
+      "date": "Mon, 07 Dec 2026 18:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2025/12/Tanzania-Serengeti-safari-1024x576.jpg"
+     },
+     {
+      "title": "Swap the British Winter for a Kenya and Tanzania Safari in the Sun",
+      "date": "Mon, 07 Dec 2026 17:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/11/zanzibar-yoga-retreat-safari-1024x767.jpg"
+     },
+     {
+      "title": "Safari Lodges That Accept Toddlers in Kenya and Tanzania, Policy by Policy",
+      "date": "Mon, 07 Dec 2026 16:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/12/safari-lodges-that-accept-toddlers-1024x682.jpg"
+     },
      {
       "title": "Kenya Has No Truly Malaria Free Safari, but These Low-Risk Choices Come Close",
       "date": "Mon, 07 Dec 2026 07:00:00 +0000",
@@ -1360,21 +1375,6 @@
       "title": "Tanzania Safari Cost by Trip Length, From a 4-Day Fly-In to 11 Days With Zanzibar",
       "date": "Mon, 07 Dec 2026 06:00:00 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2026/09/Tanzania-Serengeti-safari-best-national-parks-in-Tanzania-1024x576.jpg"
-     },
-     {
-      "title": "Which Mandatory Travel Insurance Do You Need for Kenya, Tanzania and Zanzibar?",
-      "date": "Sun, 06 Dec 2026 18:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/divulge-adventures-kenya-safari-4-1024x533.jpg"
-     },
-     {
-      "title": "Safari With Toddlers in Kenya and Tanzania Works When the Drives Are Short and the Lodge S",
-      "date": "Sun, 06 Dec 2026 15:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/herd-of-elephants-crossing-the-plains-below-kilimanjaro-1024x683.jpg"
-     },
-     {
-      "title": "Planning Zanzibar Holidays From the UK? Pick the Coast Before the Hotel",
-      "date": "Wed, 02 Dec 2026 17:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/12/zanzibar-holidays-1024x683.jpg"
      }
     ]
    },
@@ -1514,6 +1514,23 @@
       "title": "How Much Does a Serengeti Safari Cost Once Fees, Camps and Flights Are Counted?",
       "date": "Mon, 02 Nov 2026 15:00:00 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/tanzania-park-fees-1024x683.jpg"
+     }
+    ]
+   },
+   {
+    "url": "https://divulgeadventures.com/tag/tanzania-safari-vaccinations/feed/",
+    "status": 200,
+    "content_type": "application/rss+xml; charset=UTF-8",
+    "starts_with": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\"\n\txmlns:content=\"http://purl.org/rss/1.0/modules/content/\"\n\txmln",
+    "xml_ok": true,
+    "items": 1,
+    "items_with_image": 1,
+    "newest": "Mon, 07 Dec 2026 18:00:00 +0000",
+    "sample": [
+     {
+      "title": "Tanzania Safari Vaccinations Depend on Your Route, Especially if You Cross From Kenya",
+      "date": "Mon, 07 Dec 2026 18:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2025/12/Tanzania-Serengeti-safari-1024x576.jpg"
      }
     ]
    },
@@ -2292,6 +2309,7 @@
    "murchison-falls-national-park",
    "naboisho",
    "nairobi",
+   "nairobi-layover",
    "nairobi-national-park",
    "naivasha",
    "namanga-border",
@@ -2344,6 +2362,7 @@
    "rwanda-school-trip",
    "rwanda-study-tour",
    "rwenzori-mountains",
+   "safari-and-beach",
    "safari-budget",
    "safari-camps",
    "safari-clothing",
@@ -2403,6 +2422,7 @@
    "tanzania-mission-trip",
    "tanzania-safari",
    "tanzania-safari-cost",
+   "tanzania-safari-vaccinations",
    "tanzania-school-trip",
    "tanzania-visa",
    "team-building",
@@ -2447,8 +2467,10 @@
    "where-to-stay-in-kenya",
    "white-water-rafting",
    "wildlife-photography",
+   "winter-sun",
    "womens-travel",
    "yellow-fever",
+   "yellow-fever-certificate",
    "yoga-retreat",
    "zanzibar",
    "zanzibar-holidays",
