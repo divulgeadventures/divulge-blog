@@ -1,12 +1,10 @@
 {
- "made_at_utc": "2026-12-08 22:16",
+ "made_at_utc": "2026-12-09 15:42",
  "counts": {
   "media": 843,
   "posts": 290,
   "pages": 45,
   "trips": 187
  },
- "errors": [
-  "https://divulgeadventures.com/trip/5-days-mt-kenya-burguret-chogoria-traverse/: HTTP 503"
- ]
+ "errors": []
 }
