@@ -410,6 +410,7 @@ The original 8 clusters were moved into TOPIC_BANK.csv on 2026-10-08 (their unwr
 - https://divulgeadventures.com/halal-safari-kenya/ (halal safari)
 - https://divulgeadventures.com/kenya-safari-from-belgium/ (kenya safari from belgium)
 - https://divulgeadventures.com/kenya-travel-advisory/ (kenya travel advisory)
+- https://divulgeadventures.com/kenya-safari-from-malaysia/ (safari from malaysia)
 
 ## Indexing brake (owner rule, 30 Nov 2026)
 

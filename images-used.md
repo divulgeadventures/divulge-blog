@@ -1329,3 +1329,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2025/11/IMG_5895-scaled.jpg | kenya-travel-advisory
 2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2026/11/kenya-incentive-travel-dmc.jpg | kenya-travel-advisory
 2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2025/11/Divulge-Adventures-Olpejeta-Conservancy.jpeg | kenya-travel-advisory
+2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2026/01/mara-wildebeest-migration-1.jpg | kenya-safari-from-malaysia
+2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2026/10/masai-mara-and-amboseli-fly-in-safari-5.jpg | kenya-safari-from-malaysia
+2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2026/11/lake-bogoria-geysers-flamingos-rift-valley.jpg | kenya-safari-from-malaysia
+2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2026/10/herd-of-wildebeest-walking-across-a-river.jpg | kenya-safari-from-malaysia
+2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_8_days_safari_edited-21-scaled.jpg | kenya-safari-from-malaysia

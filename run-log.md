@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-13 14:55 | Market agent asia-gulf
+- "Flying From Kuala Lumpur to the Masai Mara? How to Plan a Kenya Safari From Malaysia" https://divulgeadventures.com/kenya-safari-from-malaysia/ (SEO title "Kenya Safari From Malaysia: Honest Prices in Ringgit"; queue row 9, Safari Planning Tips; TOPIC_BANK KE-180 marked done). Status publish, scheduled 2026-12-13 17:00 +03:00 (15:00 and 16:00 taken by today's dach-nl-be and us-canada posts); review score 9; about 2,600 words. Focus keyword refined to "safari from malaysia" (the 5-word queue phrase could not meet validate.py's density rule).
+- Facts checked December 2026: no non-stop KUL-NBO flight, Qatar Airways via Doha, one-stop options via Gulf, Jeddah, Bangkok, Istanbul and Europe (FlightConnections); Kenya eTA from USD 30, 3 business days, +USD 100 expedited (etakenya.go.ke); Malaysia's yellow fever advisory lists Kenya, vaccinate 10 days before departure, up to 6 days quarantine without a certificate, 12-hour transit rule (kln.gov.my); TravelHealthPro Kenya malaria and yellow fever; 2027 Malaysian school session 4 Jan to 2/3 Dec (The Vibes, RTM). Ringgit prices at the Bank of England rate USD 1 = RM 4.163 (7 Dec) from 4 Divulge trips (USD 880, 1,627, 2,620, 2,850).
+- Images: featured + 4 body, all owner photos not used in the last 14 days (2 swapped or dropped after the rebase because today's other market posts used them), 0 Unsplash; no captions or credits. Credit check: validate.py and CONTENT_MAP.md only forbid credits; no posts/market-*.json has one, so nothing to strip. No field notes available. Indexing brake: research/gsc-weekly.md (7 Dec) has no indexing warning.
+- Catch-up: 11 and 12 Dec have no asia-gulf entry (no runs since 8 Dec). Catch-up post SKIPPED: the run was already long, and the next row (10, Sri Lanka) needs its own angle so it is not a reworded copy of today's Malaysia post. The next run should write the catch-up for 12 Dec (11 Dec drops out of the window). Only 3 `todo` rows remain (10-12), so the next run must first add 6 new queue rows.
+- Could not open: nothing blocked; the Ethiopian Airlines KUL-Kenya page showed no route detail, so Ethiopian is not named in the post.
+
 ## 2026-12-13 14:45 | Market agent dach-nl-be
 - "Planning a Kenya Safari From Belgium? Brussels Now Flies Nonstop to Nairobi" https://divulgeadventures.com/kenya-safari-from-belgium/ (queue row 7). Safari Planning Tips; status publish, scheduled 2026-12-13 15:00 +03:00; review score 9; 2,699 words, validate.py PASS.
 - New vs the NL/DE/CH guides: Brussels Airlines nonstop BRU-NBO (8 h 50, airline lists about 4 a week, from EUR 581; FlightConnections shows 1 a week in Dec, so the post gives the airline's figure and says to check days), Belgian FPS Foreign Affairs advice area by area (updated 27 Nov 2026, incl. Ebola notice), Flemish and French-speaking school holidays 2026-27 (FWB dates from a secondary news overview, flagged in the post), 3 Divulge trips in EUR at the ECB 10 Dec 2026 rate (US$1.0855).
@@ -16,7 +23,6 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 - OWNER NOTE: /is-kenya-safe-for-safari/, /kenya-safari-from-usa/ and /kenya-safari-cost-from-usa/ still say the US advisory is Level 2 (July 2026). It has been Level 3 since 19 Oct 2026; these need a correction refresh.
 - Images: featured + 5 body, all owner photos not used since 26 Nov, 0 Unsplash; no captions or credits. Credit check: no rule file or validate.py requires a credit, no posts/market-*.json has one. No field notes available. Indexing brake: research/gsc-weekly.md (7 Dec) has no indexing warning.
 - Catch-up: 11 and 12 Dec have no us-canada entry. Catch-up post SKIPPED because the run ran long; 12 Dec stays in the next run's window (11 Dec drops out). Row 7 (kenya family safari from usa) set to skip: overlaps the REFRESH_QUEUE row "family safari in kenya". Next row: 8, kenya safari from canada.
-
 ## 2026-12-08 15:55 | Market agent asia-gulf
 - "Halal Safari in Kenya, From Certified Lodge Kitchens to Fajr Before the Game Drive" https://divulgeadventures.com/halal-safari-kenya/ (SEO title "Halal Safari in Kenya: Best Meals and 5 Daily Prayers"; queue row 8, Safari Planning Tips; no TOPIC_BANK row matched). Status publish, scheduled 2026-12-08 17:00 +03:00 (09:00-16:00 taken); review score 9; about 2,900 words. Focus keyword refined from "halal food on safari kenya" to "halal safari" (the 5-word phrase could not meet validate.py's density rule). Kept apart from /special-diets-on-safari/ and /vegetarian-food-on-kenya-safari/ (both linked once).
 - Facts checked December 2026: KENAS halal scheme (GSO 1 and GSO 2055-2, assessor training Sept 2024); Kenya Airways Muslim meal MOML, request 24 h before departure; Nairobi prayer times 8 Dec 2026 (Edarabia, MWL method); Ramadan 2027 expected 8 Feb, Eid al-Fitr 9 or 10 Mar, Eid al-Adha 16 or 17 May (UAE Astronomy Centre via Khaleej Times). Prices from 4 Divulge trips (4 day budget Kenya USD 880, Lamu USD 1,040, Mara from Mombasa USD 1,510, Tsavo-Watamu USD 1,610), AED at the fixed 3.6725. Added fajr, biryani to spelling-allowlist.txt.
@@ -652,7 +658,6 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 - Could not open: etakenya.go.ke/faqs and ECB rate page (fetch permission timeout); Kenya Airways Madrid page served Bristol content, so no KQ Madrid claim made.
 ## 2026-11-25 13:33 Trip Optimiser
 - Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run).
-
 
 ## 2026-11-25 12:48 | New post 2
 - "Serengeti Sopa Lodge Is Now Serengeti Explorer, and the Hilltop View Is Still the Point" – https://divulgeadventures.com/serengeti-sopa-lodge/
