@@ -1382,3 +1382,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-13 | https://images.unsplash.com/photo-1738508798495-32d5de3f2eda?ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | kenya-safari-from-canada
 2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2025/11/6000-x-4000divulge_adventures-12-scaled.jpg | kenya-safari-from-canada
 2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2026/02/solio.jpg | kenya-safari-from-canada
+2026-12-13 | https://images.unsplash.com/photo-1721990251282-973d6004beb2?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8NHx8TWFzYWklMjBNYXJhJTIwc2F2YW5uYXxlbnwwfDB8fHwxNzk3MTk0NDY0fDI&ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | kenya-safari-vacation
+2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_safari-17.jpg | kenya-safari-vacation
+2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2025/12/4527-x-2741divulge_adventures_1-2-scaled.jpg | kenya-safari-vacation
+2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_safari-12.jpg | kenya-safari-vacation
+2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2026/11/kenya-birding-tours-for-groups.jpg | kenya-safari-vacation
+2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2026/05/masai-mara-accommodations-angama-mara-premium-lodge-3-1-scaled.jpg | kenya-safari-vacation

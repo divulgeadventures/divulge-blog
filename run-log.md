@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-13 23:50 | Market agent us-canada (catch-up for 12 Dec)
+- "Thanksgiving, Spring Break or Summer? Timing a Kenya Safari Vacation Around US Holidays" https://divulgeadventures.com/kenya-safari-vacation/ (SEO title "Kenya Safari Vacation: 7 Best US Holiday Windows"; queue row 9, focus keyword refined from "best time for kenya safari from usa" to "kenya safari vacation" so it does not compete with /best-time-to-visit-kenya/). Safari Planning Tips; status publish, scheduled 2026-12-14 05:00 +03:00 (00:00-04:00 taken); review score 9; about 2,810 words, validate.py PASS. No TOPIC_BANK row matched.
+- Why only a catch-up: today's normal us-canada post (14:25 run) and the 11 Dec catch-up were already done; 12 Dec had no entry, so this run caught it up. No us-canada dates are owed now.
+- Facts: KMD March-May forecast (main rains, April peak) and the KWS conservation fee PDF (Amboseli/Nakuru US$90 adult, US$45 child) read this run; 2027 holiday dates worked out from the federal rules (OPM page linked; its 2027 table was not in the fetched text). Mara fee (US$100 Jan-Jun, US$200 Jul-Dec), eTA (from US$30, up to 72 h), State Dept Level 3 and Kenya Airways JFK nonstop cited from the December 2026 checks in today's canada/advisory posts and the 8 Dec luxury Mara post. Prices from 5 Divulge trips (April-May "from" prices). Added mlk, juneteenth to spelling-allowlist.txt.
+- Images: featured Unsplash elephant + 5 owner photos in the body (none used since 26 Nov); no captions or credits. Credit check: no rule file or validate.py requires a credit; no posts/market-*.json has one. No field notes available. Indexing brake: gsc-weekly 7 Dec report has no indexing warning.
+- Queue: 3 `todo` rows left (10-12); the next run must add 6 rows before taking one. Could not open: maratriangle.org fee page and etakenya.go.ke FAQs (fetch permission not answered in this unattended run).
+
 ## 2026-12-13 23:58 | Market agent us-canada (catch-up for 11 Dec)
 - "A Kenya Safari From Canada, Priced in Canadian Dollars and Timed Around March Break" https://divulgeadventures.com/kenya-safari-from-canada/ (SEO title "Kenya Safari From Canada: 3 Best Routes and CAD Prices"; queue row 8; TOPIC_BANK KE-176 marked done). Safari Planning Tips; status publish, scheduled 2026-12-14 04:00 +03:00 (21:00-03:00 taken); review score 9; about 3,020 words, validate.py PASS.
 - Why a catch-up: today's normal us-canada post (kenya-travel-advisory, 14:25 run) was already done; 11 and 12 Dec had no us-canada entry, so this run caught up 11 Dec (leaves the window tomorrow). 12 Dec stays in the next run's window.

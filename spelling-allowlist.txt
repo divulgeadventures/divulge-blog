@@ -181,3 +181,5 @@ middot
 innsbruck
 klagenfurt
 edmonton
+mlk
+juneteenth
