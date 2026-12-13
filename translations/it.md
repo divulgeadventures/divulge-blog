@@ -19,3 +19,7 @@ Paste each into GTranslate's editor on the /it/ page, then change "to paste" to 
 ### /it/lamu-island-guide/ (2026-12-13) | status: to paste
 - Title (max 60 characters): Isola di Lamu, Kenya: voli, sicurezza e safari e mare
 - Meta description (max 155 characters): Guida all'isola di Lamu in Kenya: voli via Nairobi, sicurezza, dove dormire, periodo migliore e prezzi in euro. Unisci safari e mare in Kenya.
+
+### /it/mombasa-old-town/ (2026-12-13) | status: to paste
+- Title (max 60 characters): Mombasa città vecchia: Fort Jesus e safari e mare Kenya
+- Meta description (max 155 characters): Guida alla città vecchia di Mombasa e a Fort Jesus: voli Neos dall'Italia, treno da Nairobi, spiagge, escursioni e prezzi in euro. Safari e mare in Kenya.

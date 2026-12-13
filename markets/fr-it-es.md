@@ -1,5 +1,6 @@
 # France, Italy & Spain market agent reports (newest first)
 
+2026-12-13 (catch-up for 11 Dec): https://divulgeadventures.com/mombasa-old-town/ (mombasa old town), score 9
 2026-12-13: https://divulgeadventures.com/lamu-island-guide/ (lamu island), score 9
 2026-12-08 (catch-up for 6 Dec): https://divulgeadventures.com/tanzania-safari-from-italy/ (tanzania safari from italy), score 9
 2026-12-08: https://divulgeadventures.com/tanzania-safari-from-spain/ (tanzania safari from spain), score 9

@@ -1350,3 +1350,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2026/05/Mara-Naboisho-Conservancy.2.jpg | kenya-safari-from-sri-lanka
 2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2025/12/DSC_1619-2-scaled.jpg | kenya-safari-from-sri-lanka
 2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2026/01/mara-wildebeest-migration-2.jpg | kenya-safari-from-sri-lanka
+2026-12-13 | https://images.unsplash.com/photo-1673902275677-eb4785aee1c3?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8NHx8TW9tYmFzYSUyMEtlbnlhfGVufDB8MHx8fDE3OTcxOTA0NDV8Mg&ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | mombasa-old-town
+2026-12-13 | https://images.unsplash.com/photo-1673902274292-36d5732dd3a4?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Nnx8TW9tYmFzYSUyMEtlbnlhfGVufDB8MHx8fDE3OTcxOTA0NDV8Mg&ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | mombasa-old-town
+2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2026/11/girls-trip-to-kenya.jpg | mombasa-old-town
+2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2026/11/group-safari-cost-per-person.jpg | mombasa-old-town
+2026-12-13 | https://images.unsplash.com/photo-1568732437336-3c55c3cd272f?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MTF8fE1vbWJhc2ElMjBLZW55YXxlbnwwfDB8fHwxNzk3MTkwNDQ1fDI&ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | mombasa-old-town
