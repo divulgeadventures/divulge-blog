@@ -240,3 +240,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-12-08 | REFRESH | Safari Planning Tips | kenya safari cost | kenya-safari-cost
 2026-12-08 | MARKET asia-gulf | Safari Planning Tips | halal safari | halal-safari-kenya
 2026-12-13 | MARKET dach-nl-be | Safari Planning Tips | kenya safari from belgium | kenya-safari-from-belgium
+2026-12-13 | MARKET us-canada | Safari Planning Tips | kenya travel advisory | kenya-travel-advisory

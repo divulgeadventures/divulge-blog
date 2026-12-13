@@ -1,5 +1,6 @@
 # US & Canada market agent reports (newest first)
 
+2026-12-13: https://divulgeadventures.com/kenya-travel-advisory/ (kenya travel advisory), score 9
 2026-12-08: https://divulgeadventures.com/luxury-masai-mara-safari/ (luxury masai mara safari), score 9
 
 ## 2026-12-07 (Monday report)
