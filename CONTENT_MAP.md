@@ -416,6 +416,7 @@ The original 8 clusters were moved into TOPIC_BANK.csv on 2026-10-08 (their unwr
 - https://divulgeadventures.com/kenya-safari-from-austria/ (kenya safari from austria)
 - https://divulgeadventures.com/last-minute-safari/ (last minute safari)
 - https://divulgeadventures.com/kenya-family-safari/ (kenya family safari)
+- https://divulgeadventures.com/kenya-safari-from-canada/ (kenya safari from canada)
 
 ## Indexing brake (owner rule, 30 Nov 2026)
 

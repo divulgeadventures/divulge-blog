@@ -250,3 +250,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-12-13 | Kenya KE-334 | Safari Planning Tips | wilson airport | jkia-to-wilson-airport-transfer
 2026-12-13 | MARKET uk-ie-au-nz | Safari Planning Tips | last minute safari | last-minute-safari
 2026-12-13 | MARKET uk-ie-au-nz | Safari Themes | kenya family safari | kenya-family-safari
+2026-12-13 | MARKET us-canada | Safari Planning Tips | kenya safari from canada | kenya-safari-from-canada

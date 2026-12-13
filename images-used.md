@@ -1377,3 +1377,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2025/11/mount-kenya-seen-from-the-mweiga-to-naro-moru-road.jpg | kenya-family-safari
 2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2026/10/grey-crowned-crane-in-kenya-scaled.jpg | kenya-family-safari
 2026-12-13 | https://images.unsplash.com/photo-1651860282131-e3257674ccd1?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Mnx8RGlhbmklMjBiZWFjaCUyMEtlbnlhfGVufDB8MHx8fDE3OTcxOTI3MTh8Mg&ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | kenya-family-safari
+2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2025/11/divulge_adventures_safari-169-scaled.jpg | kenya-safari-from-canada
+2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_safari-36.jpg | kenya-safari-from-canada
+2026-12-13 | https://images.unsplash.com/photo-1738508798495-32d5de3f2eda?ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | kenya-safari-from-canada
+2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2025/11/6000-x-4000divulge_adventures-12-scaled.jpg | kenya-safari-from-canada
+2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2026/02/solio.jpg | kenya-safari-from-canada
