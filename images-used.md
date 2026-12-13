@@ -1334,3 +1334,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2026/11/lake-bogoria-geysers-flamingos-rift-valley.jpg | kenya-safari-from-malaysia
 2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2026/10/herd-of-wildebeest-walking-across-a-river.jpg | kenya-safari-from-malaysia
 2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_8_days_safari_edited-21-scaled.jpg | kenya-safari-from-malaysia
+2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2026/11/lamu-town-seen-across-the-water-kenya.jpg | lamu-island-guide
+2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2026/11/traditional-dhow-under-sail-off-lamu-kenya.jpg | lamu-island-guide
+2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2026/11/waterfront-house-at-sunset-in-lamu-kenya.jpg | lamu-island-guide
+2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2026/11/traditional-dhow-sailing-off-lamu-island-kenya.jpg | lamu-island-guide
+2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2026/11/beach-and-sand-dunes-at-shela-village-lamu.jpg | lamu-island-guide

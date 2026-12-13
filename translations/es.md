@@ -15,3 +15,7 @@ Paste each into GTranslate's editor on the /es/ page, then change "to paste" to 
 ### /es/tanzania-safari-from-italy/ (2026-12-08) | status: to paste
 - Title (max 60 characters): Safari Tanzania desde Italia: vuelos de Milán y Zanzíbar
 - Meta description (max 155 characters): Safari en Tanzania desde Italia: vuelos Neos de Milán a Zanzíbar y Kilimanjaro, precios en euros, visado, seguro y mejor época. Presupuesto a medida.
+
+### /es/lamu-island-guide/ (2026-12-13) | status: to paste
+- Title (max 60 characters): Isla de Lamu, Kenia: vuelos, seguridad y safari
+- Meta description (max 155 characters): Guía de la isla de Lamu en Kenia: vuelos vía Nairobi, seguridad, dónde dormir, mejor época y precios en euros. Combina tu viaje a Kenia con un safari.

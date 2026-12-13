@@ -242,3 +242,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-12-13 | MARKET dach-nl-be | Safari Planning Tips | kenya safari from belgium | kenya-safari-from-belgium
 2026-12-13 | MARKET us-canada | Safari Planning Tips | kenya travel advisory | kenya-travel-advisory
 2026-12-13 | MARKET asia-gulf | Safari Planning Tips | safari from malaysia | kenya-safari-from-malaysia
+2026-12-13 | MARKET fr-it-es | Destination Tips | lamu island | lamu-island-guide
