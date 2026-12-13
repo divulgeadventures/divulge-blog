@@ -36,7 +36,7 @@ Add one idea per line as `- [ ] your idea`. The daily task writes the oldest unc
 - [x] Special diets on safari — written 2026-12-08: https://divulgeadventures.com/special-diets-on-safari/
 - [x] Solo safari and the single supplement — written 2026-12-08: https://divulgeadventures.com/solo-safari-single-supplement/
 - [x] Wheelchair-accessible safari in Kenya — written 2026-12-13: https://divulgeadventures.com/wheelchair-accessible-safari-kenya/
-- [ ] JKIA to Wilson Airport transfer (keyword "jkia to wilson airport transfer"; Kenya, Safari Planning Tips; topic bank KE-334). Distance, drive time and traffic, connecting to fly-in safaris, luggage limits on light aircraft. Link /trip/2-day-masai-mara-flying-safari/ and /trip/nairobi-layover-safari/. After publishing it is linked from the "Layovers and short stays" card on /when-to-go-on-safari/ (owner adds the link).
+- [x] JKIA to Wilson Airport transfer — written 2026-12-13: https://divulgeadventures.com/jkia-to-wilson-airport-transfer/
 - [ ] Arusha National Park guide (keyword "arusha national park"; canoeing on Momella Lakes, walking safari, colobus monkeys, day trip from Arusha). After publishing it is linked from the Arusha card on /tanzania-national-parks/
 - [ ] Lake Natron guide (keyword "lake natron"; flamingo breeding, Ol Doinyo Lengai, Engare Sero footprints and waterfall). After publishing it is linked from the Lake Natron card on /tanzania-national-parks/
 - [ ] Mikumi National Park guide (keyword "mikumi national park"; short safari from Dar es Salaam, Mkata floodplain). After publishing it is linked from the Mikumi card on /tanzania-national-parks/

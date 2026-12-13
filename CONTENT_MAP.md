@@ -430,3 +430,4 @@ EXISTING CONTENT SCORES (owner, 7 Dec 2026): published posts and pages that scor
 - https://divulgeadventures.com/solo-safari-single-supplement/ (single supplement)
 - https://divulgeadventures.com/wheelchair-accessible-safari-kenya/ (accessible safari)
 - https://divulgeadventures.com/kenya-safari-from-sri-lanka/ (safari from sri lanka)
+- https://divulgeadventures.com/jkia-to-wilson-airport-transfer/ (wilson airport)

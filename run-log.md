@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-13 23:40 | New post 2 (catch-up for 11 Dec)
+- "Wilson Airport Is 18 km From JKIA, and the Drive Decides Which Safari Flight You Catch" https://divulgeadventures.com/jkia-to-wilson-airport-transfer/ (SEO title "Wilson Airport From JKIA: 18 km, Best Timing and Luggage"). Kenya, Safari Planning Tips; owner idea from TOPIC_IDEAS.md (bank row KE-334). Focus keyword refined to "wilson airport" so validate.py's 1.05-1.3% density rule could be met without stuffing the 5-word phrase. Status publish, review score 9, scheduled 2026-12-14 01:00 +03:00 (21:00-00:00 already taken); about 2,700 words, validate.py PASS.
+- Facts checked December 2026: KAA Wilson Airport page (5 km from city centre, south of Langata Road, borders Nairobi National Park, mostly domestic); Safarilink baggage page (15 kg incl. hand baggage, soft bags, free store at its Wilson office) and Mara page (Wilson only; departures about 07:30, 10:00, 14:15, 16:00); Airkenya baggage policy (15 kg soft bags, 5 kg carry-on within it, excess US$5/kg in advance, free storage for return passengers) and check-in 1 hour before departure; etakenya.go.ke (transit exemption only if you stay in the airport, standard eTA US$30, about 3 working days). JKIA-Wilson road distance about 18 km. No taxi or transfer prices quoted.
+- Images: featured + 5 body; 3 owner Media Library photos (vehicle beside light aircraft, Samburu and Mara fly-in, Mara migration herds; none used in the last 14 days) and 3 Unsplash (featured Cessna Caravan at Wilson, expressway, Nairobi skyline from the park); no credits. No field notes available.
+- Day status: card sprint still active; 2 general posts today, both catch-ups for 11 Dec. 12 Dec is still 2 posts short and stays in the catch-up window until 14 Dec; 11 Dec is now covered. The 13 Dec refresh (lake-naivasha-lodges) was not started because a catch-up post was owed.
+- Could not open: airkenya.com Baggage-Policy-1.pdf (client error; used airkenya.com/baggage-policy/ instead).
+
 ## 2026-12-13 23:05 | Market agent dach-nl-be (catch-up for 11 Dec)
 - "Why the February Semester Break Suits a Kenya Safari From Austria" https://divulgeadventures.com/kenya-safari-from-austria/ (SEO title "Kenya Safari From Austria: Perfect Timing for School Breaks"; queue row 8). Safari Planning Tips; status publish, scheduled 2026-12-14 00:00 +03:00 (every hour from 15:00 to 23:00 today was taken or already past); review score 9; about 2,750 words, validate.py PASS.
 - Why a catch-up: manual run; 13 Dec already had its normal dach-nl-be post (14:45 run, Belgium). 11 and 12 Dec have no dach-nl-be entry; this run caught up 11 Dec because it leaves the 2-day window tomorrow, so the next run can still catch up 12 Dec.
@@ -820,38 +827,3 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 - Skipped topics: none. Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left).
 - Could not open: https://thekenyatimes.com/lifestyle/travel-tourism/masai-mara-entrance-fees-and-park-charges-2026-updated-for-tourists/ (site error); Media Library photos could not be downloaded for a visual check (proxy 403), so their alt text follows the Media Library titles.
 
-## 2026-11-24 06:59 | New post 1
-- "Planning a Uganda Photography Tour for Your Camera Club? Start With the Gorilla Permits" – https://divulgeadventures.com/uganda-photography-tour/
-- Uganda, Safari Themes; group sprint row UG-322 (focus keyword refined to "uganda photography tour", the phrase people search). Scheduled for 10:00 Nairobi time today.
-- Images: 6 from the owner's Media Library (featured: mountain gorilla eating leaves in Bwindi; body: gorilla face in Bwindi, chimpanzee in Kibale, rainbow over Murchison Falls, shoebill, Nile crocodile in the Kazinga Channel), 0 from Unsplash. No credits. Gorilla permit US$800 stated (checked November 2026); the Kibale chimp permit price is not stated because sources disagree (US$250 vs US$300 under the new UWA tariff) and the UWA rates page could not be opened. No package prices quoted.
-- Skipped topics: none. Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left).
-- Could not open: https://ugandawildlife.org/uwa-rates/ (permission request timed out).
-
-## 2026-11-23 19:55 | New post 2
-- "How to Organise a Group Safari in East Africa, From the First Headcount to the Final Payment" – https://divulgeadventures.com/how-to-organise-a-group-safari/
-- Kenya (organiser guide covering all six countries), Safari Planning Tips; group sprint row KE-387 (focus keyword refined to "organise a group safari" so it reads naturally). Scheduled for 21:00 Nairobi time today (the 11:00 slot had passed; 21:00 keeps it an hour after today's post 1).
-- Images: 6 from the owner's Media Library (featured: wildebeest herds on a Kenya safari; body: Masai Mara wildlife, Mara wildebeest, Ol Pejeta, northern Kenya game drive, safari vehicle beside a light aircraft), 0 from Unsplash. No credits. Group policies (7th place free per 6 paying, split payments, different flights, 30-40% deposit, balance 2-4 weeks before) taken from the trip pages in site-data; Mara fees, Kenya eTA timing and Rwanda permit price as checked November 2026. No package prices quoted.
-- Skipped topics: none. Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left).
-- Could not open: none (WebFetch was not available this run, so no pages were opened; figures came from searches and posts checked this month).
-
-## 2026-11-23 16:06 Trip Optimiser
-- Queue extended at the owner's request: rows 55-57 added for the 3 Rwanda trips that had no optimised file (11535, 11543, 11529).
-- Done: 1 Day Gorilla Trekking Safari in Rwanda (11535, "1 day gorilla trekking rwanda", rwanda-11535-1-day-gorilla-trekking-rwanda.json), 3 Days Nyungwe Chimpanzee Trekking and Lake Kivu Adventure (11543, "3 day nyungwe and lake kivu tour", rwanda-11543-3-day-nyungwe-and-lake-kivu-tour.json)
-- Photos: 11535: 5 owner + 1 Unsplash; 11543: 7 owner + 0 Unsplash. No credits.
-- Owner to fix by hand (the importer cannot change these):
-  - 11535: current gallery alt text is wrong ("Mountain gorilla on a budget Rwanda safari", "Mountain gorilla on an 8 days Rwanda safari", "Virunga volcano near the Mount Bisoke hike"); the new gallery replaces these, but fix the Media Library alts too. Single price only (From $2,066, no regular price) – confirm it still covers the USD 1,500 permit.
-  - 11543: stray H4 "Here is how your 3-day Nyungwe and Lake Kivu tour unfolds." sits above the overview tabs (duplicate of the Day by Day intro). Day 3 ends with a fragment and no full stop ("Marking the end of your Nyungwe and Lake Kivu tour in Rwanda"). Lodges are given as alternatives on each day (Nyungwe Top View Hill Hotel | Gisakura Guest House; Cormoran Lodge | Rwiza Village), not conflicting. Single price only (From $1,520). Media Library typos: "Nyngwe" (11575), "colobus mokey" (11617), "colombus monkey" (11615); several Nyungwe photos have empty alt text (11576, 11579, 11580).
-  - Both pages and the site template: "Accomodation" typo in the Safari Info box.
-  - Slug mismatches found while checking coverage: 12547 is live at /trip/10-days-rwenzori-margherita-peak-climb/ but its file uses slug 10-days-rwenzori-mountains-climb-margherita-peak; 12529 is live at /trip/mount-kenya-north-face-climb-via-kamweti/ but its file uses 10-days-mt-kenya-north-face-climb-kamweti-route. Check which slug is meant and that no duplicate trip was created.
-- Could not open: none (worked from the 2026-11-23 11:31 site snapshot).
-- Next: 1 Day Akagera National Park Safari from Kigali (11529); then the queue is empty again.
-
-## 2026-11-23 18:59 | New post 1
-- "Gorilla Trekking for Seniors Works in Rwanda When the Group Plans Around Its Slowest Walker" – https://divulgeadventures.com/gorilla-trekking-for-seniors-rwanda/
-- Rwanda, Safari Themes; group sprint row RW-316 (focus keyword refined to "gorilla trekking for seniors", the phrase people search). Scheduled for 20:00 Nairobi time today (this was the first run to write a post today; the 10:00-19:00 slots had passed).
-- Images: featured image from Unsplash (mountain gorilla in Rwanda); 5 body images (3 from the owner's Media Library: gorilla on grass in Rwanda, giraffe in Akagera, leopard in Akagera; 2 from Unsplash: Virunga volcano in cloud, Lake Kivu island). No credits. Permit price, age limit and 30% low-season discount (RDB) checked November 2026; no package prices quoted; no porter fee stated because no current official figure was found.
-- Skipped topics: none. Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left).
-- Could not open: RDB mountain gorilla tracking page and NHS Fit for Travel Rwanda page (permission requests timed out); Lonely Planet Rwanda gorilla guide (no article text returned); New Times promotional-rates article (body missing).
-
-## 2026-11-23 15:33 Trip Optimiser
-- Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run).

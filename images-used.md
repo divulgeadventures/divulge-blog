@@ -1361,3 +1361,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2026/10/flock-of-birds-flying-over-a-lake-in-kenya.jpg | kenya-safari-from-austria
 2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2025/11/divulge_adventures_safari-31-4-scaled.jpg | kenya-safari-from-austria
 2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2026/10/lilac-breasted-roller-perched-on-a-branch-in-kenya.jpg | kenya-safari-from-austria
+2026-12-13 | https://images.unsplash.com/photo-1764705639498-7d982f668c38 | jkia-to-wilson-airport-transfer
+2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2026/10/divulge-adventures-safari-jeep-beside-light-aircraft-fly-in-safari-scaled.jpg | jkia-to-wilson-airport-transfer
+2026-12-13 | https://images.unsplash.com/photo-1669127300649-940337f1487e | jkia-to-wilson-airport-transfer
+2026-12-13 | https://images.unsplash.com/photo-1735837836882-559fd3ab1a8e | jkia-to-wilson-airport-transfer
+2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2026/10/1-samburu-and-masai-mara-fly-in-safari.jpg | jkia-to-wilson-airport-transfer
+2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2025/12/Divulge-Adventures-Copy2-116-scaled.jpg | jkia-to-wilson-airport-transfer
