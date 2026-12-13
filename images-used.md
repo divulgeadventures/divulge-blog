@@ -1339,3 +1339,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2026/11/waterfront-house-at-sunset-in-lamu-kenya.jpg | lamu-island-guide
 2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2026/11/traditional-dhow-sailing-off-lamu-island-kenya.jpg | lamu-island-guide
 2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2026/11/beach-and-sand-dunes-at-shela-village-lamu.jpg | lamu-island-guide
+2026-12-13 | https://images.unsplash.com/photo-1791714776588-33ac6685de30?ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | wheelchair-accessible-safari-kenya
+2026-12-13 | https://images.unsplash.com/photo-1719820702448-4d7028aa8ee5?ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | wheelchair-accessible-safari-kenya
+2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2025/11/6000-x-4000divulge_adventures-36-scaled.jpg | wheelchair-accessible-safari-kenya
+2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2025/11/4527-x-2741divulge_adventures_1-19-scaled.jpg | wheelchair-accessible-safari-kenya
+2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2026/10/masai-mara-and-amboseli-fly-in-safari-4.jpg | wheelchair-accessible-safari-kenya
+2026-12-13 | https://images.unsplash.com/photo-1792824413401-d2921f9c2bc6?ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | wheelchair-accessible-safari-kenya

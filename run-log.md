@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-13 19:55 | New post 1 (catch-up for 11 Dec)
+- "Wheelchair Accessible Safari in Kenya: The Parks, Rooms and Transfers That Work From a Chair" https://divulgeadventures.com/wheelchair-accessible-safari-kenya/ (SEO title "Accessible Safari in Kenya: Best Parks for Wheelchair Users"). Kenya, Safari Themes; owner idea from TOPIC_IDEAS.md (bank row KE-367). Focus keyword refined to "accessible safari" so validate.py's density rule could be met without stuffing the 4-word phrase. Status publish, review score 9, scheduled 2026-12-13 21:00 +03:00; about 3,150 words, validate.py PASS.
+- Facts checked December 2026: KWS fee schedule and guidelines (Oct 2025 PDFs) list a person with disability as exempt from conservation fees (proof not specified; Mara and conservancies not covered); Kenya Airways reduced-mobility rules (free service, 48 h notice LHR/LGW/CDG, own chair 48 h, companion rule); Nairobi Serena Accessible Deluxe Room on the hotel's own site; Persons with Disabilities Act assent 8 May 2025 (State House). No safari lodge accessibility claims made: the only source naming accessible bush lodges was a 2019 third-party review, so the post gives a question checklist instead. Never claims Divulge has adapted vehicles.
+- Images: featured + 5 body; 3 owner Media Library photos (Ol Pejeta rhino, vehicle at bush airstrip, Amboseli game drive), 3 Unsplash (featured + 2 body); no credits. No field notes available.
+- Day status: no general posts dated 11, 12 or 13 Dec existed before this run (those runs left no log, likely the usage limit). Card sprint still active (target 4 a day + up to 2 catch-up); this is the only new post today, and the 13 Dec refresh (lake-naivasha-lodges) was not started because catch-up posts are still owed.
+- Could not open: tourismupdate.com accessible-room article (page shell only), kenyalaw.org Persons with Disabilities Act page (empty).
+
 ## 2026-12-13 14:55 | Market agent asia-gulf
 - "Flying From Kuala Lumpur to the Masai Mara? How to Plan a Kenya Safari From Malaysia" https://divulgeadventures.com/kenya-safari-from-malaysia/ (SEO title "Kenya Safari From Malaysia: Honest Prices in Ringgit"; queue row 9, Safari Planning Tips; TOPIC_BANK KE-180 marked done). Status publish, scheduled 2026-12-13 17:00 +03:00 (15:00 and 16:00 taken by today's dach-nl-be and us-canada posts); review score 9; about 2,600 words. Focus keyword refined to "safari from malaysia" (the 5-word queue phrase could not meet validate.py's density rule).
 - Facts checked December 2026: no non-stop KUL-NBO flight, Qatar Airways via Doha, one-stop options via Gulf, Jeddah, Bangkok, Istanbul and Europe (FlightConnections); Kenya eTA from USD 30, 3 business days, +USD 100 expedited (etakenya.go.ke); Malaysia's yellow fever advisory lists Kenya, vaccinate 10 days before departure, up to 6 days quarantine without a certificate, 12-hour transit rule (kln.gov.my); TravelHealthPro Kenya malaria and yellow fever; 2027 Malaysian school session 4 Jan to 2/3 Dec (The Vibes, RTM). Ringgit prices at the Bank of England rate USD 1 = RM 4.163 (7 Dec) from 4 Divulge trips (USD 880, 1,627, 2,620, 2,850).
@@ -809,34 +816,4 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 - Could not open: RDB mountain gorilla tracking page and NHS Fit for Travel Rwanda page (permission requests timed out); Lonely Planet Rwanda gorilla guide (no article text returned); New Times promotional-rates article (body missing).
 
 ## 2026-11-23 15:33 Trip Optimiser
-- Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run).
-
-## 2026-11-19 08:33 Trip Optimiser
-- Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run).
-
-## 2026-11-19 08:15 | New post 2
-- "Kenya Safari for Seniors: Shorter Drives, Two-Night Stops and a Group That Sets Its Own Pace" – https://divulgeadventures.com/kenya-safari-for-seniors/
-- Kenya, Safari Themes; group sprint row KE-385 (focus keyword refined from "senior group safari kenya" to "kenya safari for seniors", the natural search phrase that matches the Tanzania, Botswana and Namibia seniors posts). Scheduled for 11:00 Nairobi time today.
-- Images: featured image from Unsplash; 5 body images (4 from the owner's Media Library: Amboseli elephants below Kilimanjaro, Mara–Amboseli fly-in safari, Amboseli flamingos, Mara leopard; 1 from Unsplash: hippos in Lake Naivasha). No credits. Park fees (KWS, Masai Mara), eTA rules, Airkenya 15 kg bag limit and NHS malaria advice checked November 2026; no package prices quoted.
-- Skipped topics: none. Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left).
-- Could not open: flysafarilink.com baggage page (bot-protection page); thekenyatimes.com Mara fees article (site error).
-
-## 2026-11-19 06:58 | New post 1
-- "Can Your Group Take On the Fish River Canyon Hike? Permits, Water and Fitness for Clubs" – https://divulgeadventures.com/fish-river-canyon-hike-for-groups/
-- Namibia, Safari Themes; group sprint row NA-324 (focus keyword refined to "fish river canyon hike", the phrase people search). Scheduled for 10:00 Nairobi time today.
-- Images: featured image from Unsplash; 5 body images (1 from the owner's Media Library: Fish River Canyon sunset; 4 from Unsplash, all described as the Fish River Canyon). No credits. Season and 2026 closures from NWR notices (checked November 2026); no permit fee or package prices quoted because no current official fee could be confirmed.
-- Skipped topics: none. Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left).
-- Could not open: NWR rack-rates PDF (redirected to the NWR homepage); the viatu.com Fish River guide (redirect, not followed).
-
-## 2026-11-18 19:49 | Nothing to do
-- Today's 9 group sprint posts are all written and scheduled, so no new post this run.
-- Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left).
-- Could not open: none
-
-## 2026-11-18 18:49 | Nothing to do
-- Today's 9 group sprint posts are all written and scheduled, so no new post this run.
-- Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left).
-- Could not open: none
-
-## 2026-11-18 18:33 Trip Optimiser
 - Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run).
