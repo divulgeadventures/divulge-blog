@@ -7,3 +7,7 @@ Paste each into GTranslate's editor on the /nl/ page, then change "to paste" to 
 2. New Kenya and Tanzania posts below, oldest first.
 3. Everything marked "priority: low" last.
 
+
+### /nl/kenya-safari-from-belgium/ (2026-12-13) | status: to paste
+- Title (max 60 characters): Kenia safari vanuit België: rechtstreeks naar Nairobi
+- Meta description (max 155 characters): Kenia safari vanuit België plannen: rechtstreekse vlucht Brussel-Nairobi, prijzen in euro, eTA, reisadvies en schoolvakanties. Kenia rondreis vanaf €2.300.

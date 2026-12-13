@@ -1318,3 +1318,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2026/11/traditional-dhow-under-sail-off-lamu-kenya.jpg | halal-safari-kenya
 2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2026/11/waterfront-house-at-sunset-in-lamu-kenya.jpg | halal-safari-kenya
 2026-12-08 | https://divulgeadventures.com/wp-content/uploads/2026/11/beach-and-sand-dunes-at-shela-village-lamu.jpg | halal-safari-kenya
+2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2025/12/5057-x-3023divulge_adventures-scaled.jpg | kenya-safari-from-belgium
+2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2026/10/elephants-grazing-below-mount-kilimanjaro-in-amboseli.jpg | kenya-safari-from-belgium
+2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2025/11/Divulge-Adventures-Masai-Mara-Safari-14-scaled.jpg | kenya-safari-from-belgium
+2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2026/10/young-giraffe-in-a-misty-clearing-at-sunrise-in-samburu.jpg | kenya-safari-from-belgium
+2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_safari-340-scaled.jpg | kenya-safari-from-belgium

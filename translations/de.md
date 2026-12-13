@@ -7,3 +7,7 @@ Paste each into GTranslate's editor on the /de/ page, then change "to paste" to 
 2. New Kenya and Tanzania posts below, oldest first.
 3. Everything marked "priority: low" last.
 
+
+### /de/kenya-safari-from-belgium/ (2026-12-13) | status: to paste
+- Title (max 60 characters): Kenia Safari ab Belgien: Nonstop-Flug und Preise in Euro
+- Meta description (max 155 characters): Kenia Safari ab Brüssel planen: Nonstop-Flug nach Nairobi, Preise in Euro, eTA, belgische Reisehinweise und Schulferien. Kenia Rundreise ab ca. 2.300 €.

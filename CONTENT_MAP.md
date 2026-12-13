@@ -408,6 +408,7 @@ The original 8 clusters were moved into TOPIC_BANK.csv on 2026-10-08 (their unwr
 - https://divulgeadventures.com/tanzania-safari-from-spain/ (tanzania safari from spain)
 - https://divulgeadventures.com/tanzania-safari-from-italy/ (tanzania safari from italy)
 - https://divulgeadventures.com/halal-safari-kenya/ (halal safari)
+- https://divulgeadventures.com/kenya-safari-from-belgium/ (kenya safari from belgium)
 
 ## Indexing brake (owner rule, 30 Nov 2026)
 
