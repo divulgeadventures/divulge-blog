@@ -1355,3 +1355,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2026/11/girls-trip-to-kenya.jpg | mombasa-old-town
 2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2026/11/group-safari-cost-per-person.jpg | mombasa-old-town
 2026-12-13 | https://images.unsplash.com/photo-1568732437336-3c55c3cd272f?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MTF8fE1vbWJhc2ElMjBLZW55YXxlbnwwfDB8fHwxNzk3MTkwNDQ1fDI&ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | mombasa-old-town
+2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2025/12/divulge-adventures-leopard-scaled.jpg | kenya-safari-from-austria
+2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2026/11/guided-walking-safari-at-sunrise-in-kenya.jpg | kenya-safari-from-austria
+2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_8_days_safari_edited-19-scaled.jpg | kenya-safari-from-austria
+2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2026/10/flock-of-birds-flying-over-a-lake-in-kenya.jpg | kenya-safari-from-austria
+2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2025/11/divulge_adventures_safari-31-4-scaled.jpg | kenya-safari-from-austria
+2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2026/10/lilac-breasted-roller-perched-on-a-branch-in-kenya.jpg | kenya-safari-from-austria

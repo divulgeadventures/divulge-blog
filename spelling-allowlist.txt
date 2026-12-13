@@ -178,3 +178,5 @@ yala
 poya
 wilpattu
 middot
+innsbruck
+klagenfurt

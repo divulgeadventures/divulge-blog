@@ -1,5 +1,6 @@
 # Germany, Austria, Switzerland, Netherlands & Belgium market agent reports (newest first)
 
+2026-12-13 (catch-up for 11 Dec): https://divulgeadventures.com/kenya-safari-from-austria/ (kenya safari from austria; queue row 8), score 9
 2026-12-13: https://divulgeadventures.com/kenya-safari-from-belgium/ (kenya safari from belgium; queue row 7), score 9
 2026-12-08: https://divulgeadventures.com/botswana-safari-from-germany/ (botswana safari from germany; queue row 0, TOPIC_BANK BW-103), score 9
 

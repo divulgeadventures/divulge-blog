@@ -413,6 +413,7 @@ The original 8 clusters were moved into TOPIC_BANK.csv on 2026-10-08 (their unwr
 - https://divulgeadventures.com/kenya-safari-from-malaysia/ (safari from malaysia)
 - https://divulgeadventures.com/lamu-island-guide/ (lamu island)
 - https://divulgeadventures.com/mombasa-old-town/ (mombasa old town)
+- https://divulgeadventures.com/kenya-safari-from-austria/ (kenya safari from austria)
 
 ## Indexing brake (owner rule, 30 Nov 2026)
 

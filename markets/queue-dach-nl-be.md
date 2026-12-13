@@ -19,7 +19,7 @@ Will be re-ranked with Semrush volumes in early Dec 2026.
 | 5 | kenya safari from switzerland | From-country guide | GSC: Switzerland 117 impr, pos 17.9 | Germany guide: Zurich/Geneva routes, CHF | done 2026-11-29 https://divulgeadventures.com/kenya-safari-from-switzerland/ |
 | 6 | sustainable safari kenya | Ethics guide | Strong European interest | /masai-mara-sustainable-tourism/: conservancies, community, carbon, across Kenya | done 2026-11-30 https://divulgeadventures.com/sustainable-safari-in-kenya/ |
 | 7 | kenya safari from belgium | From-country guide | GSC: Belgium 88 impr, pos 9.7 | NL guide: Brussels routing | done 2026-12-13 https://divulgeadventures.com/kenya-safari-from-belgium/ |
-| 8 | kenya safari from austria | From-country guide | GSC: Austria 53 impr, pos 8.7 | Germany guide: Vienna routing | todo |
+| 8 | kenya safari from austria | From-country guide | GSC: Austria 53 impr, pos 8.7 | Germany guide: Vienna routing | done 2026-12-13 https://divulgeadventures.com/kenya-safari-from-austria/ (catch-up for 11 Dec) |
 | 9 | small group safari kenya | Format guide | Europeans prefer small private groups | group posts: small-group (not club) framing | todo |
 | 10 | self drive vs guided safari kenya | Decision guide | Common European question | None: honest pros/cons, why guided suits most | todo |
 | 11 | kenya safari in february from europe | Seasonal | European winter escape | /kenya-safari-in-january/: February calving + winter sun | todo |

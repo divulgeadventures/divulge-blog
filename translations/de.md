@@ -11,3 +11,8 @@ Paste each into GTranslate's editor on the /de/ page, then change "to paste" to 
 ### /de/kenya-safari-from-belgium/ (2026-12-13) | status: to paste
 - Title (max 60 characters): Kenia Safari ab Belgien: Nonstop-Flug und Preise in Euro
 - Meta description (max 155 characters): Kenia Safari ab Brüssel planen: Nonstop-Flug nach Nairobi, Preise in Euro, eTA, belgische Reisehinweise und Schulferien. Kenia Rundreise ab ca. 2.300 €.
+
+
+### /de/kenya-safari-from-austria/ (2026-12-13) | status: to paste
+- Title (max 60 characters): Kenia Safari ab Österreich: Semesterferien perfekt nutzen
+- Meta description (max 155 characters): Kenia Safari ab Wien, Salzburg oder Graz: Flüge, Preise in Euro, eTA, Sicherheitsstufen und Semesterferien 2027. Kenia Rundreise ab ca. 2.300 €.
