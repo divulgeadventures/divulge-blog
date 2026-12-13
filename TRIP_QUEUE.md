@@ -30,8 +30,8 @@ Every trip below scored under 90 in Rank Math on 7 Dec 2026 (most 45-67). Work t
 | R15 | Kenya | 8-day-kenya-golf-safari | 13092 | done 2026-12-13 | 8 day golf safari | kenya-13092-8-day-golf-safari.json |
 | R16 | Kenya | 7-day-kenya-incentive-safari | 13059 | done 2026-12-13 | 7 day incentive safari | kenya-13059-7-day-incentive-safari.json |
 | R17 | Kenya | 7-day-kenya-camera-club-safari | 13057 | done 2026-12-13 | 7 day camera club safari | kenya-13057-7-day-camera-club-safari.json |
-| R18 | Kenya | 6-day-kenya-family-safari | 13055 | todo |  |  |
-| R19 | Kenya | 10-day-kenya-student-study-tour | 13053 | todo |  |  |
+| R18 | Kenya | 6-day-kenya-family-safari | 13055 | done 2026-12-13 | 6 day family safari | kenya-13055-6-day-family-safari.json |
+| R19 | Kenya | 10-day-kenya-student-study-tour | 13053 | done 2026-12-13 | 10 day student study tour | kenya-13053-10-day-student-study-tour.json |
 | R20 | Kenya | 9-day-kenya-fly-in-safari | 12074 | todo |  |  |
 | R21 | Kenya | 7-day-luxury-kenya-fly-in-safari | 12072 | todo |  |  |
 | R22 | Kenya | 6-day-samburu-mara-fly-in-safari | 12069 | todo |  |  |

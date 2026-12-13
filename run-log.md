@@ -4,6 +4,20 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-13 23:21 Trip Optimiser
+- Done (Rank Math 90+ pass): 6 Day Kenya Family Safari: Amboseli, Nakuru and the Masai Mara (13055, "6 day family safari", kenya-13055-6-day-family-safari.json), 10 Day Kenya Student Study Tour: Nairobi, Amboseli, Rift Valley and Masai Mara (13053, "10 day student study tour", kenya-13053-10-day-student-study-tour.json). Both pass validate_trip.py and trip_rankmath_check.py (about 3,380 and 3,390 words, density 0.74%). Slugs unchanged, no force_slug. Keywords drop "kenya" because the group-kenya-*.json creation files and the /kenya-family-safari/ market post already hold those phrases. No catch-up owed (12 Dec was caught up by the 20:25 run).
+- Prices as shown on the pages: family from USD 2,380 (tier box: Luxury 3,410, Premium Luxury 5,030); student tour from USD 3,980 (sidebar "From" price only, no tier box). Price boxes say "budget friendly". External sources: Narok County (Mara fee USD 200 per non-resident adult per 24 h, July to December, figure from the December 2026 check in earlier trip files, not re-fetched) and the KWS home page (no KWS figure quoted).
+- Photos: family 8 owner + 0 Unsplash (featured kept with new alt; kept Mara migration, Crescent Island and Mara 45; added Amboseli elephant family, Lake Naivasha, Nakuru giraffes and Nakuru flamingos). Student 9 owner + 0 Unsplash (featured and second Hell's Gate photo kept; kept Mara migration and Mara game drive; added Giraffe Centre, Nairobi National Park, Amboseli elephants, Naivasha pelican and Nakuru shore). Both dropped the gallery photo WhatsApp-Image-2025-11-03-at-19.29.18 (a guest photo "on safari with Divulge Adventures" that can't be checked for people as the main subject; the incentive run dropped it too); re-add it if no person is the main subject. No credits; WhatsApp CTA uses the official logo.
+- Owner to fix by hand (the importer cannot change these):
+  - Both trips: the page overview still says "Price on request" under "How do I get a group quote?" while the page shows a "From" price. The new overviews use the shown prices; please check the old text is gone after import.
+  - Both trips: the itinerary uses the lowercase keyword stuffing from the earlier pass ("Your 6 day kenya family safari begins today", "This is the end of your 6 day kenya family safari"; same on the student tour, Day 1 and Day 10). Please capitalise "Kenya" in those lines.
+  - Family (13055): the page's HTML title reads "6 Day Kenya Family Safari: Amazing Amboseli and Masai Mara" while the trip title is "...Amboseli, Nakuru and the Masai Mara"; the new SEO title replaces it.
+  - Family (13055): Day 3 includes a Crescent Island walk, but the includes list names only the boat ride and Maasai village. Please confirm the Crescent Island entry is included.
+  - Student (13053): no tier box on the page (only "From $3,980"); the family trip has one. Please add Mid-range/Luxury/Premium Luxury tiers or confirm a single price.
+  - No conflicting lodge names across days, "Luxury" titles without luxury lodges, two-lodge nights or slug typos found.
+- Could not open: none (site copy from 13 Dec 16:50 UTC used; live pages and official fee sites not opened). Price tiers step for untiered trips not done (needs the live wp-json endpoint).
+- Next: R20 9-day-kenya-fly-in-safari (12074), R21 7-day-luxury-kenya-fly-in-safari (12072).
+
 ## 2026-12-13 23:55 | Market agent uk-ie-au-nz (catch-up for 11 Dec)
 - "Which Kenya Family Safari Suits Your Children? A Guide Built Around UK School Holidays" https://divulgeadventures.com/kenya-family-safari/ (SEO title "Kenya Family Safari: 5 Best Trips for UK School Holidays"; queue row 10, focus keyword refined from "kenya family safari holiday" to "kenya family safari"). Safari Themes; status publish, scheduled 2026-12-14 03:00 +03:00; review score 8; about 2,540 words, validate.py PASS.
 - Why a catch-up: 11 and 12 Dec had no uk-ie-au-nz entry; this run caught up 11 Dec because it leaves the 2-day window tomorrow, so the next run can still catch up 12 Dec.
