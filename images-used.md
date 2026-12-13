@@ -1345,3 +1345,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2025/11/4527-x-2741divulge_adventures_1-19-scaled.jpg | wheelchair-accessible-safari-kenya
 2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2026/10/masai-mara-and-amboseli-fly-in-safari-4.jpg | wheelchair-accessible-safari-kenya
 2026-12-13 | https://images.unsplash.com/photo-1792824413401-d2921f9c2bc6?ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | wheelchair-accessible-safari-kenya
+2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2026/02/The-Jump-black-leopard11.jpg | kenya-safari-from-sri-lanka
+2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2026/10/masai-mara-and-amboseli-fly-in-safari-3.jpg | kenya-safari-from-sri-lanka
+2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2026/05/Mara-Naboisho-Conservancy.2.jpg | kenya-safari-from-sri-lanka
+2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2025/12/DSC_1619-2-scaled.jpg | kenya-safari-from-sri-lanka
+2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2026/01/mara-wildebeest-migration-2.jpg | kenya-safari-from-sri-lanka
