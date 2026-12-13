@@ -1367,3 +1367,13 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-13 | https://images.unsplash.com/photo-1735837836882-559fd3ab1a8e | jkia-to-wilson-airport-transfer
 2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2026/10/1-samburu-and-masai-mara-fly-in-safari.jpg | jkia-to-wilson-airport-transfer
 2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2025/12/Divulge-Adventures-Copy2-116-scaled.jpg | jkia-to-wilson-airport-transfer
+2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2026/11/iten-running-camp.jpg | last-minute-safari
+2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2026/05/Nashulai-Masai-Conservancy.jpg | last-minute-safari
+2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2026/07/1736492159336_IK-5392.jpg | last-minute-safari
+2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2026/11/safari-net-rates-for-travel-agents.jpg | last-minute-safari
+2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2025/12/divulge-adventures-leopard_11zon-1-scaled.jpg | last-minute-safari
+2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2025/11/divulge-adventures-solio-game-reserve-2.jpeg | kenya-family-safari
+2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2025/11/Divulge-Adventures-565-scaled.jpg | kenya-family-safari
+2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2025/11/mount-kenya-seen-from-the-mweiga-to-naro-moru-road.jpg | kenya-family-safari
+2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2026/10/grey-crowned-crane-in-kenya-scaled.jpg | kenya-family-safari
+2026-12-13 | https://images.unsplash.com/photo-1651860282131-e3257674ccd1?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Mnx8RGlhbmklMjBiZWFjaCUyMEtlbnlhfGVufDB8MHx8fDE3OTcxOTI3MTh8Mg&ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | kenya-family-safari

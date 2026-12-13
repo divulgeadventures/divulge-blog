@@ -248,3 +248,5 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-12-13 | MARKET fr-it-es | Destination Tips | mombasa old town | mombasa-old-town
 2026-12-13 | MARKET dach-nl-be | Safari Planning Tips | kenya safari from austria | kenya-safari-from-austria
 2026-12-13 | Kenya KE-334 | Safari Planning Tips | wilson airport | jkia-to-wilson-airport-transfer
+2026-12-13 | MARKET uk-ie-au-nz | Safari Planning Tips | last minute safari | last-minute-safari
+2026-12-13 | MARKET uk-ie-au-nz | Safari Themes | kenya family safari | kenya-family-safari
