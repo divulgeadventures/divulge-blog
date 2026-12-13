@@ -1,5 +1,5 @@
 {
- "checked_at_utc": "2026-12-13 02:27",
+ "checked_at_utc": "2026-12-13 16:50",
  "feeds": {
   "divulge": [
    {
@@ -9,33 +9,33 @@
     "starts_with": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\"\n\txmlns:content=\"http://purl.org/rss/1.0/modules/content/\"\n\txmln",
     "xml_ok": true,
     "items": 9,
-    "items_with_image": 8,
-    "newest": "Tue, 08 Dec 2026 14:00:00 +0000",
+    "items_with_image": 9,
+    "newest": "Sun, 13 Dec 2026 15:00:00 +0000",
     "sample": [
+     {
+      "title": "How Lamu Island Works for a First Visit From Paris, Rome or Madrid",
+      "date": "Sun, 13 Dec 2026 15:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/11/lamu-town-seen-across-the-water-kenya-1024x647.jpg"
+     },
+     {
+      "title": "Flying From Kuala Lumpur to the Masai Mara? How to Plan a Kenya Safari From Malaysia",
+      "date": "Sun, 13 Dec 2026 14:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/01/mara-wildebeest-migration-1-1024x683.jpg"
+     },
+     {
+      "title": "The Kenya Travel Advisory at Level 3, Explained for American Safari Travelers",
+      "date": "Sun, 13 Dec 2026 13:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/01/tsavo-west-national-park-kenya-1024x683.jpg"
+     },
+     {
+      "title": "Planning a Kenya Safari From Belgium? Brussels Now Flies Nonstop to Nairobi",
+      "date": "Sun, 13 Dec 2026 12:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2025/12/5057-x-3023divulge_adventures-1024x612.jpg"
+     },
      {
       "title": "Halal Safari in Kenya, From Certified Lodge Kitchens to Fajr Before the Game Drive",
       "date": "Tue, 08 Dec 2026 14:00:00 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2026/12/masai-mara-with-kids-1024x667.jpg"
-     },
-     {
-      "title": "Already Know Zanzibar? A Tanzania Safari From Italy Adds the Serengeti in a Few Days",
-      "date": "Tue, 08 Dec 2026 13:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/11/serengeti-photography-tour-1024x576.jpg"
-     },
-     {
-      "title": "How to Plan a Tanzania Safari From Spain When the Madrid Flight Lands in Zanzibar",
-      "date": "Tue, 08 Dec 2026 12:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/wildebeest-and-zebras-grazing-on-the-serengeti-plains-1024x683.jpg"
-     },
-     {
-      "title": "How to Shrink the Single Supplement on a Solo Safari in Kenya and Tanzania",
-      "date": "Tue, 08 Dec 2026 11:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2025/12/5340-x-3463divulge_adventures-1024x664.jpg"
-     },
-     {
-      "title": "Frankfurt to the Okavango With One Change of Plane, and What a Botswana Safari From German",
-      "date": "Tue, 08 Dec 2026 10:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/botswana-safari-guide-1024x683.jpg"
      }
     ]
    },
@@ -84,8 +84,13 @@
     "xml_ok": true,
     "items": 9,
     "items_with_image": 8,
-    "newest": "Mon, 07 Dec 2026 11:24:31 +0000",
+    "newest": "Sun, 13 Dec 2026 15:00:00 +0000",
     "sample": [
+     {
+      "title": "How Lamu Island Works for a First Visit From Paris, Rome or Madrid",
+      "date": "Sun, 13 Dec 2026 15:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/11/lamu-town-seen-across-the-water-kenya-1024x647.jpg"
+     },
      {
       "title": "Watamu Works Best When You Plan Around the Tide, From the Reef to Mida Creek",
       "date": "Mon, 07 Dec 2026 11:24:31 +0000",
@@ -105,11 +110,6 @@
       "title": "How to Plan Sossusvlei Around the Sunrise Gate, Deadvlei and Big Daddy",
       "date": "Tue, 01 Dec 2026 07:00:00 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2026/12/sossusvlei-guide-1024x684.jpg"
-     },
-     {
-      "title": "Queen Elizabeth vs Murchison Falls, or Both? How to Choose Your Uganda Savannah Park",
-      "date": "Thu, 26 Nov 2026 11:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/11/uganda-volunteer-trip-1024x685.jpg"
      }
     ]
    },
@@ -157,9 +157,24 @@
     "starts_with": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\"\n\txmlns:content=\"http://purl.org/rss/1.0/modules/content/\"\n\txmln",
     "xml_ok": true,
     "items": 9,
-    "items_with_image": 8,
-    "newest": "Tue, 08 Dec 2026 14:00:00 +0000",
+    "items_with_image": 9,
+    "newest": "Sun, 13 Dec 2026 14:00:00 +0000",
     "sample": [
+     {
+      "title": "Flying From Kuala Lumpur to the Masai Mara? How to Plan a Kenya Safari From Malaysia",
+      "date": "Sun, 13 Dec 2026 14:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/01/mara-wildebeest-migration-1-1024x683.jpg"
+     },
+     {
+      "title": "The Kenya Travel Advisory at Level 3, Explained for American Safari Travelers",
+      "date": "Sun, 13 Dec 2026 13:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/01/tsavo-west-national-park-kenya-1024x683.jpg"
+     },
+     {
+      "title": "Planning a Kenya Safari From Belgium? Brussels Now Flies Nonstop to Nairobi",
+      "date": "Sun, 13 Dec 2026 12:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2025/12/5057-x-3023divulge_adventures-1024x612.jpg"
+     },
      {
       "title": "Halal Safari in Kenya, From Certified Lodge Kitchens to Fajr Before the Game Drive",
       "date": "Tue, 08 Dec 2026 14:00:00 +0000",
@@ -169,21 +184,6 @@
       "title": "Already Know Zanzibar? A Tanzania Safari From Italy Adds the Serengeti in a Few Days",
       "date": "Tue, 08 Dec 2026 13:00:00 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2026/11/serengeti-photography-tour-1024x576.jpg"
-     },
-     {
-      "title": "How to Plan a Tanzania Safari From Spain When the Madrid Flight Lands in Zanzibar",
-      "date": "Tue, 08 Dec 2026 12:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/wildebeest-and-zebras-grazing-on-the-serengeti-plains-1024x683.jpg"
-     },
-     {
-      "title": "How to Shrink the Single Supplement on a Solo Safari in Kenya and Tanzania",
-      "date": "Tue, 08 Dec 2026 11:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2025/12/5340-x-3463divulge_adventures-1024x664.jpg"
-     },
-     {
-      "title": "Frankfurt to the Okavango With One Change of Plane, and What a Botswana Safari From German",
-      "date": "Tue, 08 Dec 2026 10:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/botswana-safari-guide-1024x683.jpg"
      }
     ]
    },
@@ -377,32 +377,32 @@
     "xml_ok": true,
     "items": 9,
     "items_with_image": 8,
-    "newest": "Tue, 08 Dec 2026 14:00:00 +0000",
+    "newest": "Sun, 13 Dec 2026 15:00:00 +0000",
     "sample": [
+     {
+      "title": "How Lamu Island Works for a First Visit From Paris, Rome or Madrid",
+      "date": "Sun, 13 Dec 2026 15:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/11/lamu-town-seen-across-the-water-kenya-1024x647.jpg"
+     },
+     {
+      "title": "Flying From Kuala Lumpur to the Masai Mara? How to Plan a Kenya Safari From Malaysia",
+      "date": "Sun, 13 Dec 2026 14:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/01/mara-wildebeest-migration-1-1024x683.jpg"
+     },
+     {
+      "title": "The Kenya Travel Advisory at Level 3, Explained for American Safari Travelers",
+      "date": "Sun, 13 Dec 2026 13:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/01/tsavo-west-national-park-kenya-1024x683.jpg"
+     },
+     {
+      "title": "Planning a Kenya Safari From Belgium? Brussels Now Flies Nonstop to Nairobi",
+      "date": "Sun, 13 Dec 2026 12:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2025/12/5057-x-3023divulge_adventures-1024x612.jpg"
+     },
      {
       "title": "Halal Safari in Kenya, From Certified Lodge Kitchens to Fajr Before the Game Drive",
       "date": "Tue, 08 Dec 2026 14:00:00 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2026/12/masai-mara-with-kids-1024x667.jpg"
-     },
-     {
-      "title": "How to Shrink the Single Supplement on a Solo Safari in Kenya and Tanzania",
-      "date": "Tue, 08 Dec 2026 11:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2025/12/5340-x-3463divulge_adventures-1024x664.jpg"
-     },
-     {
-      "title": "A February Half Term Safari in Kenya Fits Into Nine Days, Flights Included",
-      "date": "Tue, 08 Dec 2026 09:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/12/february-half-term-safari-1024x682.jpg"
-     },
-     {
-      "title": "Spending Christmas in the Bush? How to Book a Kenya Christmas Safari Before It Sells Out",
-      "date": "Tue, 08 Dec 2026 08:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/12/kenya-christmas-safari-1024x682.jpg"
-     },
-     {
-      "title": "Can Safari Lodges Cope With Special Diets? Vegan, Gluten-Free, Halal and Allergy Planning ",
-      "date": "Tue, 08 Dec 2026 07:00:00 +0000",
-      "image": null
      }
     ]
    },
@@ -425,6 +425,23 @@
       "title": "A Kenya and Tanzania Safari Works Best When You Plan the Border First",
       "date": "Fri, 23 Oct 2026 07:00:00 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/male-lion-on-a-rock-in-the-serengeti-1024x683.jpg"
+     }
+    ]
+   },
+   {
+    "url": "https://divulgeadventures.com/tag/kenya-beach-holiday/feed/",
+    "status": 200,
+    "content_type": "application/rss+xml; charset=UTF-8",
+    "starts_with": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\"\n\txmlns:content=\"http://purl.org/rss/1.0/modules/content/\"\n\txmln",
+    "xml_ok": true,
+    "items": 1,
+    "items_with_image": 1,
+    "newest": "Sun, 13 Dec 2026 15:00:00 +0000",
+    "sample": [
+     {
+      "title": "How Lamu Island Works for a First Visit From Paris, Rome or Madrid",
+      "date": "Sun, 13 Dec 2026 15:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/11/lamu-town-seen-across-the-water-kenya-1024x647.jpg"
      }
     ]
    },
@@ -485,10 +502,15 @@
     "content_type": "application/rss+xml; charset=UTF-8",
     "starts_with": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\"\n\txmlns:content=\"http://purl.org/rss/1.0/modules/content/\"\n\txmln",
     "xml_ok": true,
-    "items": 2,
-    "items_with_image": 1,
-    "newest": "Mon, 07 Dec 2026 11:24:31 +0000",
+    "items": 3,
+    "items_with_image": 2,
+    "newest": "Sun, 13 Dec 2026 15:00:00 +0000",
     "sample": [
+     {
+      "title": "How Lamu Island Works for a First Visit From Paris, Rome or Madrid",
+      "date": "Sun, 13 Dec 2026 15:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/11/lamu-town-seen-across-the-water-kenya-1024x647.jpg"
+     },
      {
       "title": "Watamu Works Best When You Plan Around the Tide, From the Reef to Mida Creek",
       "date": "Mon, 07 Dec 2026 11:24:31 +0000",
@@ -563,10 +585,15 @@
     "content_type": "application/rss+xml; charset=UTF-8",
     "starts_with": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\"\n\txmlns:content=\"http://purl.org/rss/1.0/modules/content/\"\n\txmln",
     "xml_ok": true,
-    "items": 8,
-    "items_with_image": 8,
-    "newest": "Wed, 02 Dec 2026 16:24:37 +0000",
+    "items": 9,
+    "items_with_image": 9,
+    "newest": "Sun, 13 Dec 2026 12:00:00 +0000",
     "sample": [
+     {
+      "title": "Planning a Kenya Safari From Belgium? Brussels Now Flies Nonstop to Nairobi",
+      "date": "Sun, 13 Dec 2026 12:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2025/12/5057-x-3023divulge_adventures-1024x612.jpg"
+     },
      {
       "title": "Living in Dubai or Abu Dhabi? Your Kenya Visa Depends on the Passport, Not the Emirates ID",
       "date": "Wed, 02 Dec 2026 16:24:37 +0000",
@@ -586,11 +613,6 @@
       "title": "A Kenya Safari From the Netherlands Begins With Two Nonstop Flights a Day From Schiphol",
       "date": "Thu, 26 Nov 2026 09:24:28 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2026/05/Mara-Naboisho-Conservancy.jpg"
-     },
-     {
-      "title": "Kenya Tour Package From India, Costed in Rupees From the Mumbai Flight to the Masai Mara",
-      "date": "Wed, 25 Nov 2026 13:24:28 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2025/11/5501-x-3667divulge_adventures-1024x683.jpg"
      }
     ]
    },
@@ -670,8 +692,23 @@
     "xml_ok": true,
     "items": 9,
     "items_with_image": 9,
-    "newest": "Tue, 08 Dec 2026 14:00:00 +0000",
+    "newest": "Sun, 13 Dec 2026 14:00:00 +0000",
     "sample": [
+     {
+      "title": "Flying From Kuala Lumpur to the Masai Mara? How to Plan a Kenya Safari From Malaysia",
+      "date": "Sun, 13 Dec 2026 14:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/01/mara-wildebeest-migration-1-1024x683.jpg"
+     },
+     {
+      "title": "The Kenya Travel Advisory at Level 3, Explained for American Safari Travelers",
+      "date": "Sun, 13 Dec 2026 13:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/01/tsavo-west-national-park-kenya-1024x683.jpg"
+     },
+     {
+      "title": "Planning a Kenya Safari From Belgium? Brussels Now Flies Nonstop to Nairobi",
+      "date": "Sun, 13 Dec 2026 12:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2025/12/5057-x-3023divulge_adventures-1024x612.jpg"
+     },
      {
       "title": "Halal Safari in Kenya, From Certified Lodge Kitchens to Fajr Before the Game Drive",
       "date": "Tue, 08 Dec 2026 14:00:00 +0000",
@@ -681,21 +718,6 @@
       "title": "A February Half Term Safari in Kenya Fits Into Nine Days, Flights Included",
       "date": "Tue, 08 Dec 2026 09:00:00 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2026/12/february-half-term-safari-1024x682.jpg"
-     },
-     {
-      "title": "Spending Christmas in the Bush? How to Book a Kenya Christmas Safari Before It Sells Out",
-      "date": "Tue, 08 Dec 2026 08:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/12/kenya-christmas-safari-1024x682.jpg"
-     },
-     {
-      "title": "Planning a Luxury Masai Mara Safari From the US? Choose the Area Before the Camp",
-      "date": "Tue, 08 Dec 2026 06:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2025/12/6-day-amboseli-and-masai-mara-safari-wildebeest-migration-herds-in-kenya-1024x683.jpg"
-     },
-     {
-      "title": "How to Get From JKIA to Nairobi National Park, Gate by Gate and Hour by Hour",
-      "date": "Mon, 07 Dec 2026 13:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/08/gamedrive_nairobi_national_park-1024x683.jpg"
      }
     ]
    },
@@ -942,6 +964,23 @@
       "title": "Is Kenya Safe for Safari? An Honest Guide From Nairobi",
       "date": "Sat, 17 Oct 2026 07:00:00 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2026/02/6000-x-4000divulge_adventures-147-1024x683.jpg"
+     }
+    ]
+   },
+   {
+    "url": "https://divulgeadventures.com/tag/kenya-travel-advisory/feed/",
+    "status": 200,
+    "content_type": "application/rss+xml; charset=UTF-8",
+    "starts_with": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\"\n\txmlns:content=\"http://purl.org/rss/1.0/modules/content/\"\n\txmln",
+    "xml_ok": true,
+    "items": 1,
+    "items_with_image": 1,
+    "newest": "Sun, 13 Dec 2026 13:00:00 +0000",
+    "sample": [
+     {
+      "title": "The Kenya Travel Advisory at Level 3, Explained for American Safari Travelers",
+      "date": "Sun, 13 Dec 2026 13:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/01/tsavo-west-national-park-kenya-1024x683.jpg"
      }
     ]
    },
@@ -2232,6 +2271,7 @@
    "karatu",
    "kenya",
    "kenya-and-tanzania-safari",
+   "kenya-beach-holiday",
    "kenya-birding",
    "kenya-birding-tours",
    "kenya-bush-and-beach",
@@ -2258,6 +2298,7 @@
    "kenya-school-trip",
    "kenya-travel",
    "kenya-travel-advice",
+   "kenya-travel-advisory",
    "kenya-travel-insurance",
    "kenya-travel-planning",
    "kenya-weather",
@@ -2286,6 +2327,7 @@
    "madaraka-express",
    "malaria",
    "malaria-free-safari",
+   "malaysia-travellers",
    "malindi",
    "mara-conservancies",
    "mara-river",
@@ -2379,6 +2421,7 @@
    "safari-etiquette",
    "safari-fitness",
    "safari-food",
+   "safari-from-belgium",
    "safari-from-germany",
    "safari-from-india",
    "safari-from-italy",
@@ -2393,6 +2436,7 @@
    "safari-lodges",
    "safari-packages",
    "safari-planning",
+   "safari-safety",
    "safari-seasons",
    "safari-visas",
    "safari-with-children",
@@ -2466,6 +2510,7 @@
    "university-field-trip",
    "university-study-tour",
    "university-study-tours",
+   "us-travelers",
    "vegetarian-safari",
    "victoria-falls",
    "volcanoes-national-park",
