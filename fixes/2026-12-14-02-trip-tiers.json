@@ -1,0 +1,53 @@
+{
+ "note": "Owner, 14 Dec 2026: tiers for the 3 student study tours, 2 Mount Kenya trek-and-safari combos and the 3 day golden monkey and Bisoke hike. Mid-range = current from price; Luxury adds USD 190 and Premium Luxury USD 490 per person per lodge night (mountain huts and camps not counted), plus 8%, rounded up to USD 10. Lodge nights: 13053 9, 13081 7, 13085 9, 12527 6, 12537 4, 11542 2. 11535 (1 day gorilla trek) has no overnight, so no tiers.",
+ "changes": [
+  {
+   "type": "trip_tiers",
+   "id": 13053,
+   "source_trip": 8080,
+   "mid": 3980,
+   "luxury": 5830,
+   "premium": 8750
+  },
+  {
+   "type": "trip_tiers",
+   "id": 13081,
+   "source_trip": 8080,
+   "mid": 3390,
+   "luxury": 4830,
+   "premium": 7100
+  },
+  {
+   "type": "trip_tiers",
+   "id": 13085,
+   "source_trip": 8080,
+   "mid": 4440,
+   "luxury": 6290,
+   "premium": 9210
+  },
+  {
+   "type": "trip_tiers",
+   "id": 12527,
+   "source_trip": 8080,
+   "mid": 2750,
+   "luxury": 3990,
+   "premium": 5930
+  },
+  {
+   "type": "trip_tiers",
+   "id": 12537,
+   "source_trip": 8080,
+   "mid": 1950,
+   "luxury": 2780,
+   "premium": 4070
+  },
+  {
+   "type": "trip_tiers",
+   "id": 11542,
+   "source_trip": 8080,
+   "mid": 2480,
+   "luxury": 2900,
+   "premium": 3540
+  }
+ ]
+}
