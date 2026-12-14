@@ -65,6 +65,17 @@ See `trips/kenya-8080-7-day-masai-mara-river-crossing-safari.json` as the model.
   - Wherever an image gets a file name or title, name it after its subject (e.g. `elephant-amboseli.jpg`).
 - **Alt text:** every image needs accurate alt text, and the featured image alt starts with the keyword. You cannot see owner photos, so describe them from their file name, Media Library title and existing alt. Name a place only if one of those names it, and never copy obviously wrong alt text (e.g. "B2B Agent Rates", "Safar").
 
+## Fix it yourself (owner, 14 Dec 2026)
+
+Problems you find on a trip page are fixed in the same run, not only listed. List for the owner only what needs his decision or cannot be done from the repo.
+
+- **Itinerary typos, missing lodge names, conflicting lodge names across days:** add the `itinerary` field and copy the page's days word for word, changing only the fix (e.g. add "Overnight at <lodge>" when a day names none and the trip's other days or FAQ say which lodge it is). If the right lodge is unclear, keep the page text and list it for the owner. Log each change.
+- **Wrong facts in the old overview** (a lodge on the wrong river, a park the trip does not visit, "Price on request" on a priced trip): the new overview replaces the old one. Check the fact against our own posts or the lodge's or park's official site and write it correctly.
+- **Wrong tags or categories on any trip you see** (e.g. on a Related Trips card): add a `fixes/` file with one `remove_term` change per wrong term (see fixes/README.md), and add the right existing tag through the trip file's `"terms"`.
+- **A trip showing another trip's FAQ or overview:** if its file exists in `trips/`, make a small real change to that file (e.g. add `"terms"`) so the importer runs it again; otherwise list it.
+- **Title typos:** a `fixes/` `post` change with `expect_title` and the new `title`. Never `new_slug`: slug typos are listed for the owner, because URLs never change.
+- **Still for the owner (list, do not fix):** missing or conflicting prices, "Luxury" titles without luxury lodges, slug typos, anything that needs a business decision.
+
 ## Run log entry (newest first, under the "---" line in run-log.md)
 
 ```
@@ -81,7 +92,9 @@ See `trips/kenya-8080-7-day-masai-mara-river-crossing-safari.json` as the model.
 
 Divulge targets mid-range clients and up (no budget tier). Every trip gets three low-season "from" prices per adult sharing: **Mid-range**, **Luxury** and **Premium Luxury**. Mid-range is the trip's "From" price.
 
-**Each run:** after the queued trips, also give tiers to the next 2 published trips that have none (`tiers` is null in https://divulgeadventures.com/wp-json/dvg/v1/trip-prices; skip team building, day trips, excursions, hikes/climbs and trips in the "Budget Safaris" category, which keep a single price).
+**Each run:** after the queued trips, also give tiers to the next 2 published trips that have none. Open https://divulgeadventures.com/wp-json/dvg/v1/trip-prices with WebFetch every run (this is allowed even when the site copy is fresh) and take trips whose `tiers` is null. Skip team building, day trips, excursions, pure hikes/climbs, trips with no overnight stay and trips in the "Budget Safaris" category (tier "budget"), which keep a single price. Owner, 14 Dec 2026: student study tours, Mount Kenya trek-and-safari combos and short multi-day Rwanda trips DO get tiers. If no trip is left to tier, write "no untiered trips left" in the run log.
+
+**Quick method (used since 30 Nov 2026, fixes/2026-11-30-12 and 2026-12-14-02):** when the trip already has an owner-set price for mid-range lodges, Mid-range = that price; Luxury = Mid-range + USD 190 per person per lodge night x 1.08; Premium Luxury = Mid-range + USD 490 per person per lodge night x 1.08; round both up to USD 10. Count only lodge, camp and hotel nights (not mountain huts or trek camps). If the named lodges are clearly above mid-range, note it for the owner.
 
 **Calculation (owner's inputs, same in all six countries):**
 - Vehicle: private Land Cruiser USD 250 per vehicle per day, divided by a full vehicle of 6 guests, for each day the vehicle is used.
