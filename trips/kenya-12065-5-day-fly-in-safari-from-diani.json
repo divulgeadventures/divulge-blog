@@ -66,6 +66,33 @@
         "alt": "Wildebeest crossing the Mara River during the Great Migration"
       }
     ],
-    "status": "publish"
+    "status": "publish",
+    "itinerary": [
+      {
+        "label": "Day 1",
+        "title": "Fly from Diani to Amboseli",
+        "content": "<p>Transfer from your hotel to Ukunda airstrip and fly to Amboseli. Afternoon game drive. Overnight at Ol Tukai Lodge.</p>"
+      },
+      {
+        "label": "Day 2",
+        "title": "Full day in Amboseli",
+        "content": "<p>Sunrise game drive for Kilimanjaro views and elephant herds, with a second drive in the afternoon. Overnight at Ol Tukai Lodge.</p>"
+      },
+      {
+        "label": "Day 3",
+        "title": "Fly from Amboseli to the Masai Mara",
+        "content": "<p>Morning game drive, then fly to the Mara via Nairobi. Afternoon game drive. Overnight at Mara Serena Safari Lodge.</p>"
+      },
+      {
+        "label": "Day 4",
+        "title": "Full day in the Masai Mara",
+        "content": "<p>Game drives with a picnic lunch. Optional balloon flight or Maasai visit. Overnight at Mara Serena Safari Lodge.</p>"
+      },
+      {
+        "label": "Day 5",
+        "title": "Fly back to Diani",
+        "content": "<p>Early game drive, then fly back to the coast and transfer to your hotel.</p>"
+      }
+    ]
   }
 ]

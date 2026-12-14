@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-14 20:40 Trip Optimiser (owner follow-up fixes)
+- Checked live: 12063 and 12065 imported; "Price on request", "Talek River" and "Mara Triangle" are gone from both pages.
+- 12065 Diani: added the itinerary field (page text word for word) with "Overnight at Ol Tukai Lodge" on Day 2 and "Overnight at Mara Serena Safari Lodge" on Day 4 (owner asked for it, 14 Dec).
+- 12063 Mara flight: Ashnil Mara Camp now described as "on the Mara River" (African Pride and Travel Butlers both put it on the Mara River; our /ashnil-mara-camp/ review was right).
+- 14877 Shimba Hills: the live FAQ showed 7 Nairobi National Park half-day questions instead of the file's Shimba Hills FAQs. Added "terms": trip_tag "From the coast" so the file re-imports and the Shimba FAQs replace them. fixes/2026-12-14-01-shimba-hills-tags.json removes the tags "nairobi national park", "nairobi national park half day safari" and "nairobi national park safari" from 14877.
+- Price tiers: the live endpoint lists 43 trips with no tiers; all are day trips, excursions, climbs/hikes, team building or budget trips, except 3 student study tours (13085, 13081, 13053), 2 Mount Kenya trek-and-safari combos (12527, 12537) and 2 Rwanda short trips (11535, 11542). Waiting for the owner to say whether those get tiers.
+
 ## 2026-12-14 20:10 Trip Optimiser
 - Done (Rank Math 90+ pass): 5 Day Diani to Amboseli and Masai Mara Fly-in Safari (12065, "5 day fly-in safari from diani", kenya-12065-5-day-fly-in-safari-from-diani.json), 4 Day Masai Mara Flight Safari (12063, "4 day masai mara flight safari", kenya-12063-4-day-masai-mara-flight-safari.json). Both pass validate_trip.py and trip_rankmath_check.py (about 2,570 and 2,520 words, density 0.93% and 0.99%). Slugs unchanged, no force_slug. Keywords use only slug words and add the day count because the fly-kenya-*.json creation files already hold "fly-in safari from Diani" and "Masai Mara flight safari". No catch-up (rule starts 15 Dec). No two-lodge nights, so no itinerary field.
 - Prices as shown on the pages (tier box): Diani fly-in from USD 2,420 (Luxury 3,250, Premium Luxury 4,540); Mara flight from USD 1,930 (Luxury 2,550, Premium Luxury 3,520). Price boxes say "budget friendly". External sources: KWS home page (no KWS figure quoted) and Narok County (Mara fee USD 200 per non-resident adult per 24 h, July to December, figure from the December 2026 check in earlier trip files, not re-fetched). Related trip links: 12065 links the 6 day Mara Amboseli fly-in (12067), 12063 links the 3 day Masai Mara fly-in (12057).
