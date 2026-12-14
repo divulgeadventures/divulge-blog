@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-14 11:10 | Weekly Search Console review
+- Not done: no data source worked, so no report, queue rows or market lines this week (research/gsc-weekly.md unchanged; latest report is 7 Dec).
+- (a) Claude in Chrome: not available to this cloud scheduled run (no Chrome tools in the session).
+- (b) Windsor.ai: reads paused. Free plan allows 1 account but 3 Search Console properties are connected (https://www.divulgeadventures.com/, sc-domain:divulgeadventures.com, https://divulgeadventures.com/). OWNER: in Windsor, disconnect the two URL-prefix properties and keep sc-domain:divulgeadventures.com (or upgrade to Basic); reads resume about 1 minute later.
+- (c) Supermetrics: Google Search Console source is not signed in (NOT_AUTHENTICATED). OWNER: connect Search Console in Supermetrics if you want it as the fallback.
+- Nothing changed in Search Console, Windsor, Supermetrics or WordPress.
+
 ## 2026-12-14 09:10 Trip Optimiser
 - Done (Rank Math 90+ pass): 9 Day Kenya Fly-in Safari: Samburu, Ol Pejeta, Mara and Amboseli (12074, "9 day kenya fly-in safari", kenya-12074-9-day-kenya-fly-in-safari.json), 7 Day Luxury Kenya Fly-in Safari (12072, "7 day luxury kenya fly-in safari", kenya-12072-7-day-luxury-kenya-fly-in-safari.json). Both pass validate_trip.py and trip_rankmath_check.py (about 2,770 and 2,650 words, density 0.87% and 0.90%). Slugs unchanged, no force_slug. Keywords add the day count because the fly-kenya-*.json creation files already hold "Kenya fly-in safari" and "luxury Kenya fly-in safari". "Luxury" kept in the keyword because the page's camps (Sasaab, Angama Mara, Tortilis Camp) are genuine luxury camps. No catch-up (rule starts 15 Dec).
 - Prices as shown on the pages (tier box): 9 day from USD 4,260 (Luxury 5,910, Premium Luxury 8,500); 7 day luxury from USD 3,320 (Luxury 4,550, Premium Luxury 6,500). Price boxes say "budget friendly". External sources: KWS and Narok County home pages (Mara fee USD 200 per non-resident adult per 24 h, July to December, figure from the December 2026 check in earlier trip files, not re-fetched); 9 day also links Ol Pejeta Conservancy's site (no figure quoted). Each trip links the other as the related trip.
