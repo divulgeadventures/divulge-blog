@@ -1,5 +1,12 @@
 [
  {
+  "id": 15088,
+  "url": "https://divulgeadventures.com/wp-content/uploads/2026/12/arusha-national-park.jpg",
+  "alt": "Arusha National Park area – Mount Meru at sunset, Arusha, Tanzania",
+  "title": "Arusha National Park area – Mount Meru at sunset, Arusha, Tanzania",
+  "date": "2026-12-14"
+ },
+ {
   "id": 15079,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/12/kenya-safari-vacation.jpg",
   "alt": "Kenya safari vacation – an elephant standing in a field of tall grass",
@@ -394,7 +401,7 @@
  {
   "id": 13308,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/11/kenya-yoga-retreat.jpg",
-  "alt": "Diani Beach on Kenya's south coast",
+  "alt": "Shimba hills day trip from Diani starts at Diani Beach on the south coast",
   "title": "Kenya yoga retreat by the ocean: sunrise at Diani Beach, Kenya",
   "date": "2026-11-16"
  },
@@ -1059,7 +1066,7 @@
  {
   "id": 12875,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/masai-mara-and-amboseli-fly-in-safari-4.jpg",
-  "alt": "Amboseli day trip from Nairobi: game drive in Amboseli",
+  "alt": "Game drive in Amboseli National Park, Kenya",
   "title": "masai mara and amboseli fly- in safari (4)",
   "date": "2026-11-06"
  },
@@ -1801,7 +1808,7 @@
  {
   "id": 12224,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/samburu-lodges.jpg",
-  "alt": "Samburu lodges – a curious zebra in Samburu National Reserve",
+  "alt": "Zebra in Samburu National Reserve, Kenya",
   "title": "Samburu lodges – a curious zebra in Samburu National Reserve",
   "date": "2026-10-28"
  },
@@ -1864,7 +1871,7 @@
  {
   "id": 12164,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/grey-crowned-crane-in-kenya-scaled.jpg",
-  "alt": "grey-crowned-crane-in-kenya",
+  "alt": "Grey crowned crane in Kenya",
   "title": "grey-crowned-crane-in-kenya",
   "date": "2026-10-26"
  },
@@ -1885,14 +1892,14 @@
  {
   "id": 12160,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/elephants-grazing-below-mount-kilimanjaro-in-amboseli-1-scaled.jpg",
-  "alt": "elephants-grazing-below-mount-kilimanjaro-in-amboseli",
+  "alt": "Elephants grazing below Mount Kilimanjaro in Amboseli",
   "title": "elephants-grazing-below-mount-kilimanjaro-in-amboseli",
   "date": "2026-10-26"
  },
  {
   "id": 12159,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/giraffe-feeding-on-tree-tops-in-samburu-scaled.jpg",
-  "alt": "giraffe-feeding-on-tree-tops-in-samburu-scaled",
+  "alt": "Giraffe feeding on treetops in Samburu National Reserve",
   "title": "giraffe-feeding-on-tree-tops-in-samburu",
   "date": "2026-10-26"
  },
@@ -2263,7 +2270,7 @@
  {
   "id": 11829,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/young-giraffe-in-a-misty-clearing-at-sunrise-in-samburu.jpg",
-  "alt": "Giraffe at sunrise in Samburu",
+  "alt": "6 day Samburu Mara fly-in safari: young giraffe in a misty clearing at sunrise in Samburu",
   "title": "Young giraffe in a misty clearing at sunrise in Samburu",
   "date": "2026-10-19"
  },
@@ -2284,7 +2291,7 @@
  {
   "id": 11824,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/lilac-breasted-roller-perched-on-a-branch-in-kenya.jpg",
-  "alt": "Lilac-breasted roller on a branch in Kenya",
+  "alt": "Lilac-breasted roller perched on a branch in Kenya",
   "title": "Lilac-breasted roller perched on a branch in Kenya",
   "date": "2026-10-19"
  },
@@ -2326,14 +2333,14 @@
  {
   "id": 11816,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/elephant-herd-walking-in-front-of-kilimanjaro.jpg",
-  "alt": "Elephant herd walking in front of Kilimanjaro",
+  "alt": "6 day Mara Amboseli fly-in safari: elephant herd walking in front of Kilimanjaro",
   "title": "Elephant herd walking in front of Kilimanjaro",
   "date": "2026-10-19"
  },
  {
   "id": 11815,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/elephants-grazing-below-mount-kilimanjaro-in-amboseli.jpg",
-  "alt": "Elephants grazing below Mount Kilimanjaro in Amboseli",
+  "alt": "5 day fly-in safari from Diani: elephants grazing below Mount Kilimanjaro in Amboseli",
   "title": "Elephants grazing below Mount Kilimanjaro in Amboseli",
   "date": "2026-10-19"
  },
@@ -2361,7 +2368,7 @@
  {
   "id": 11809,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/male-lion-walking-across-the-plains-of-the-masai-mara.jpg",
-  "alt": "Male lion walking across the Masai Mara plains",
+  "alt": "Male lion walking across the plains of the Masai Mara",
   "title": "Male lion walking across the plains of the Masai Mara",
   "date": "2026-10-19"
  },
@@ -2641,7 +2648,7 @@
  {
   "id": 11649,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/kenya-honeymoon-safari.jpg",
-  "alt": "7 day kenya honeymoon safari: acacia tree silhouetted at sunset in the Masai Mara",
+  "alt": "Acacia tree silhouetted at sunset in the Masai Mara",
   "title": "Kenya honeymoon safari – acacia tree silhouetted at sunset in the Masai Mara",
   "date": "2026-10-13"
  },
@@ -4643,7 +4650,7 @@
  {
   "id": 7497,
   "url": "https://divulgeadventures.com/wp-content/uploads/2025/12/4527-x-2741divulge_adventures_1-42-scaled.jpg",
-  "alt": "divulge adventures samburu game reserve",
+  "alt": "Samburu National Reserve in northern Kenya",
   "title": "divulge adventures samburu game reserve",
   "date": "2025-12-06"
  },
@@ -5133,7 +5140,7 @@
  {
   "id": 7202,
   "url": "https://divulgeadventures.com/wp-content/uploads/2025/11/6000-x-4000divulge_adventures-36-scaled.jpg",
-  "alt": "baraka the blind rhino at Ol Pejeta Conservancy",
+  "alt": "Baraka the blind black rhino at Ol Pejeta Conservancy",
   "title": "6000 x 4000divulge_adventures-36",
   "date": "2025-11-25"
  },
