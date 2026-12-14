@@ -34,8 +34,8 @@ Every trip below scored under 90 in Rank Math on 7 Dec 2026 (most 45-67). Work t
 | R19 | Kenya | 10-day-kenya-student-study-tour | 13053 | done 2026-12-13 | 10 day student study tour | kenya-13053-10-day-student-study-tour.json |
 | R20 | Kenya | 9-day-kenya-fly-in-safari | 12074 | done 2026-12-14 | 9 day kenya fly-in safari | kenya-12074-9-day-kenya-fly-in-safari.json |
 | R21 | Kenya | 7-day-luxury-kenya-fly-in-safari | 12072 | done 2026-12-14 | 7 day luxury kenya fly-in safari | kenya-12072-7-day-luxury-kenya-fly-in-safari.json |
-| R22 | Kenya | 6-day-samburu-mara-fly-in-safari | 12069 | todo |  |  |
-| R23 | Kenya | 6-day-mara-amboseli-fly-in-safari | 12067 | todo |  |  |
+| R22 | Kenya | 6-day-samburu-mara-fly-in-safari | 12069 | done 2026-12-14 | 6 day samburu mara fly-in safari | kenya-12069-6-day-samburu-mara-fly-in-safari.json |
+| R23 | Kenya | 6-day-mara-amboseli-fly-in-safari | 12067 | done 2026-12-14 | 6 day mara amboseli fly-in safari | kenya-12067-6-day-mara-amboseli-fly-in-safari.json |
 | R24 | Kenya | 5-day-fly-in-safari-from-diani | 12065 | todo |  |  |
 | R25 | Kenya | 4-day-masai-mara-flight-safari | 12063 | todo |  |  |
 | R26 | Kenya | 3-day-samburu-fly-in-safari | 12061 | todo |  |  |
