@@ -1388,3 +1388,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_safari-12.jpg | kenya-safari-vacation
 2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2026/11/kenya-birding-tours-for-groups.jpg | kenya-safari-vacation
 2026-12-13 | https://divulgeadventures.com/wp-content/uploads/2026/05/masai-mara-accommodations-angama-mara-premium-lodge-3-1-scaled.jpg | kenya-safari-vacation
+2026-12-14 | https://images.unsplash.com/photo-1624805539790-5baa0b8c66a0?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8QXJ1c2hhJTIwTmF0aW9uYWwlMjBQYXJrfGVufDB8MHx8fDE3OTcyMjc3Nzl8Mg&ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | arusha-national-park
+2026-12-14 | https://divulgeadventures.com/wp-content/uploads/2026/11/tanzania-mission-trip.jpg | arusha-national-park
+2026-12-14 | https://images.unsplash.com/photo-1634801441479-51f502e4c2e0?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Mnx8QXJ1c2hhJTIwTmF0aW9uYWwlMjBQYXJrfGVufDB8MHx8fDE3OTcyMjc3Nzl8Mg&ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | arusha-national-park
+2026-12-14 | https://divulgeadventures.com/wp-content/uploads/2026/10/black-and-white-colobus-monkey-in-the-forest.jpg | arusha-national-park
+2026-12-14 | https://images.unsplash.com/photo-1634662058948-a57e356c6935?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8NXx8QXJ1c2hhJTIwTmF0aW9uYWwlMjBQYXJrfGVufDB8MHx8fDE3OTcyMjc3Nzl8Mg&ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | arusha-national-park

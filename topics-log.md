@@ -252,3 +252,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-12-13 | MARKET uk-ie-au-nz | Safari Themes | kenya family safari | kenya-family-safari
 2026-12-13 | MARKET us-canada | Safari Planning Tips | kenya safari from canada | kenya-safari-from-canada
 2026-12-13 | MARKET us-canada | Safari Planning Tips | kenya safari vacation | kenya-safari-vacation
+2026-12-14 | Tanzania TZ-073 | Destination Tips | arusha national park | arusha-national-park

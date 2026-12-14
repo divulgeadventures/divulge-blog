@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-14 08:48 | New post 1 (catch-up for 12 Dec)
+- "Is Arusha National Park Worth a Day Before Your Serengeti Safari?" https://divulgeadventures.com/arusha-national-park/ (SEO title "Arusha National Park in 1 Day: Best Walks and Canoeing"). Tanzania, Destination Tips; owner idea from TOPIC_IDEAS.md (bank row TZ-073 done; TZ-096, TZ-069 and TZ-012 marked covered). Status publish, review score 9, scheduled 2026-12-14 10:00 +03:00; about 3,040 words, validate.py PASS.
+- Why a catch-up: 12 Dec had no general posts and leaves the 2-day window tomorrow; 13 Dec has its 2. Today's target is therefore 2 + 2 catch-up (sprint is 2 a day).
+- Facts: TANAPA tariff page (still shows the 2023/24 schedule as the latest, checked Dec 2026) and the 2023/24 tariff PDF: US$50 peak / US$45 low (15 Mar-15 May) + 18% VAT, child US$15, walks, canoeing, Meru hut and rescue fees; TANAPA Arusha NP brochure (32 km from Arusha, 40 km from KIA, Meru 3-4 days, Miriakamba 2,500 m, under-10s not above 3,700 m, best months); TravelHealthPro (malaria below 1,800 m, yellow fever certificate rule, altitude from 2,500 m). The post says plainly that the published tariff is 2023/24 and readers should confirm. OWNER: please link the new post from the Arusha card on /tanzania-national-parks/ (the idea line asked for it; the task cannot edit pages).
+- Images: featured Unsplash (Mount Meru at sunset, Arusha) + 4 body: 2 owner photos (Mount Meru at sunset above Arusha, black-and-white colobus) and 2 Unsplash (giraffe, zebra herd; no place named in alt). No credits. No field notes available.
+- Could not open: en.wikivoyage.org Arusha National Park (not found); en.wikipedia.org Arusha National Park on the first try (permission not answered; read later from a search link); tanzaniaparks.go.tz home page (permission not answered); CDC Yellow Book Tanzania page (robots refused).
+
 ## 2026-12-13 23:50 | Market agent us-canada (catch-up for 12 Dec)
 - "Thanksgiving, Spring Break or Summer? Timing a Kenya Safari Vacation Around US Holidays" https://divulgeadventures.com/kenya-safari-vacation/ (SEO title "Kenya Safari Vacation: 7 Best US Holiday Windows"; queue row 9, focus keyword refined from "best time for kenya safari from usa" to "kenya safari vacation" so it does not compete with /best-time-to-visit-kenya/). Safari Planning Tips; status publish, scheduled 2026-12-14 05:00 +03:00 (00:00-04:00 taken); review score 9; about 2,810 words, validate.py PASS. No TOPIC_BANK row matched.
 - Why only a catch-up: today's normal us-canada post (14:25 run) and the 11 Dec catch-up were already done; 12 Dec had no entry, so this run caught it up. No us-canada dates are owed now.
@@ -821,50 +828,3 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 - Images: 5 in the body (2 from the owner's Media Library: Bwindi silverback, Kibale chimpanzee; 3 from Unsplash: lake and trees, forest road, green hillside) plus an Unsplash featured image (green mountain road); no credits. The Kibale chimpanzee photo was last used 13 Nov (no unused Uganda chimp photo outside 14 days).
 - Facts: eVisa US$50 from immigration.go.ug; gorilla permit US$800 to 31 Dec 2026 and reported US$1,000 from 1 Jan 2027, chimp US$300 from July 2026 (recent reports; UWA's own site could not be opened, linked as the issuer); yellow fever certificate dropped for entry Oct 2026 (The EastAfrican, NCIC notice title). Package price quoted only from the 7 day primate trip page (from US$4,537). Skipped topics: none. Refresh paused. 2 group rows remain (Kenya KE-390, Botswana BW-321).
 - Could not open: ugandawildlife.org and immigration.go.ug/node/254 (permission request timed out); gov.uk Uganda safety advice (permission request timed out).
-
-## 2026-11-24 12:05 | New post 6
-- "Group Safari Payments, Rooming Lists and Free Places, Sorted Before Anyone Flies" – https://divulgeadventures.com/group-safari-payments/
-- Kenya (KE-389, group sprint; organiser guide for all six countries), Safari Planning Tips; focus keyword refined from "group safari rooming and payments" to "group safari payments"; scheduled for 15:00 Nairobi time. Kenya picked as it has the most group rows left (Tanzania has none).
-- Images: 5 in the body (4 from the owner's Media Library: Mara/Amboseli fly-in, Masai Mara safari, Samburu/Mara fly-in, Ol Pejeta/Samburu; 1 from Unsplash: safari vehicle by a river) plus an Unsplash featured image (two safari vehicles on a dirt road); no credits.
-- Payment, free-place and arrival rules taken from the group trip pages in site-data (deposit 30-40%, balance 2-4 weeks, 7th place free per 6 paying); eTA facts from etakenya.go.ke FAQs. Skipped topics: none. Refresh paused. 3 group rows remain (Kenya KE-390, Uganda UG-323, Botswana BW-321).
-- Could not open: divulgeadventures.com/terms-and-conditions/ and /group-safaris/organise-a-group-safari/ (permission request timed out); gov.uk Kenya entry requirements (permission request timed out).
-
-## 2026-11-24 11:20 | New post 5
-- "Gorilla Permits for Groups in Rwanda Come in Blocks of Eight, and That Shapes the Whole Trip" – https://divulgeadventures.com/gorilla-permits-for-groups-rwanda/
-- Rwanda (RW-317, group sprint), Safari Planning Tips; focus keyword refined from "booking gorilla permits for a large group" to "gorilla permits for groups"; scheduled for 14:00 Nairobi time.
-- Images: 4 in the body (2 from the owner's Media Library: Virunga volcano peak, Akagera day trip; 2 from Unsplash: Volcanoes NP gorilla, Lake Kivu) plus an Unsplash featured image; no credits. The two gorilla Unsplash photos were last used 18 Nov (no unused Rwanda gorilla photo was available).
-- Facts from visitrwanda.com and the RDB booking portal (permit US$1,500, 8 per family, 12 families, 30% Nov-May discount, 40-99% advance deposit, 20% rescheduling fee) and KT Press (Jan 2026 promotional rates). Skipped topics: none. Refresh paused. 4 group rows remain (Kenya 2, Uganda, Botswana).
-- Could not open: newtimes.co.rw promotional-rates article (only the header loaded).
-
-## 2026-11-24 10:05 | New post 4
-- "How to Run a Namibia Birding Trip for Your Club, From Walvis Bay's Flamingos to Etosha's Raptors" – https://divulgeadventures.com/namibia-birding-for-groups/
-- Namibia (NA-325, group sprint), Safari Themes; focus keyword refined to "namibia birding"; scheduled for 13:00 Nairobi time.
-- Images: 5 in the body (2 from the owner's Media Library, 3 from Unsplash) plus an Unsplash featured image; no credits. The Walvis Bay flamingo owner photo was last used 16 Nov (under 14 days) because no other owner bird photo of Namibia exists.
-- Skipped topics: none. Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left). 5 group rows remain (Kenya 2, Uganda, Rwanda, Botswana).
-- Could not open: BirdLife DataZone factsheets for Namibia, Walvis Bay, Sandwich Harbour, Etosha and Hobatere (pages load without data); tourismupdate.com park-fee article (no article text); travelnewsnamibia.com Zambezi birding article (redirects to another site).
-
-## 2026-11-24 09:20 | New post 3
-- "A Women's Safari in Botswana, Planned Around Small Camps, Quiet Water and Good Company" – https://divulgeadventures.com/womens-safari-botswana/
-- Botswana, Safari Themes; group sprint row BW-320 (focus keyword refined to "women's safari in botswana"). Scheduled for 12:00 Nairobi time today.
-- Images: 2 from the owner's Media Library (Boteti Tented Safari Lodge, baobab at sunset), 4 from Unsplash (featured: elephants drinking in Chobe; body: hippos in the Okavango, Chobe River sunset, aerial Okavango River). No credits. Park fee stated as P380 with the proposed P500 rise reported on hold (Botswana Daily News, checked Nov 2026); camp costs are labelled estimates; the only package price is the 7 day Moremi, Khwai and Savuti trip page price.
-- Skipped topics: none. Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left).
-- Could not open: https://www.gov.uk/foreign-travel-advice/botswana and https://fitfortravel.nhs.uk/destinations/africa/botswana (permission not granted); https://www.tourismupdate.com/article/botswana-increases-park-and-licence-fees (article text did not load).
-
-## 2026-11-24 08:34 Trip Optimiser
-- Done: 1 Day Akagera National Park Safari from Kigali (11529, "1 day akagera safari from kigali", rwanda-11529-1-day-akagera-safari-from-kigali.json). Only 1 `todo` row was left, so this run did one trip; the queue is now finished.
-- Photos: 11529: 6 owner + 0 Unsplash (the page's existing gallery plus the lion photo 11571). No credits. Media Library photos could not be downloaded for a visual check (proxy 403), so alt text follows the file names and titles; please confirm 11566, 11567, 11568 and 11570 do not have a person as the main subject.
-- Owner to fix by hand (the importer cannot change these):
-  - 11529: wrong alt text in the Media Library: 11568 (featured image) and 11570 say "Akagera and Nyungwe safari", but this is a one-day Akagera trip with no Nyungwe. Empty alt on 11567 and 11571; 11569 alt is the raw file name "Leopard-at-Akagera-National-Park". File/title capitalisation: "Akagera Day Trip from kigali" (11567).
-  - 11529: itinerary has no typos; no lodges (day trip, "Accommodation: None"). Price From $425 / $310 (27% off) is consistent. Not a "Luxury" title. Slug is correct.
-  - Site template: "Accomodation" typo in the Safari Info box (still present).
-  - site-data still holds an old copy at site-data/trips/2-days-akagera-safari-boat-cruise.txt although 11536 now lives at /trip/2-days-akagera-safari/; check that the old URL redirects.
-- Could not open: none (worked from the 2026-11-23 22:28 site snapshot).
-- Next: none, the trip queue is finished.
-
-## 2026-11-24 07:58 | New post 2
-- "Group Safari Cost, Worked Out Per Person for Groups of 2, 4, 6 and 12" – https://divulgeadventures.com/group-safari-cost-per-person/
-- Kenya (organiser guide covering all six countries), Safari Planning Tips; group sprint row KE-388 (focus keyword refined to "group safari cost" so it reads naturally; "per person" kept in the titles). Scheduled for 11:00 Nairobi time today.
-- Images: 2 from the owner's Media Library (Masai Mara and Amboseli fly-in safari photos), 3 from Unsplash (featured: safari vehicles in Tsavo East; body: lion beside a safari vehicle, elephants at sunset). No credits. Cost examples are labelled estimates built from park fees (Mara, Amboseli, Tanzania, gorilla permits, Botswana, Namibia, checked Oct/Nov 2026) and typical vehicle and lodge bands; group policies from the trip pages. No package prices quoted.
-- Skipped topics: none. Refresh paused (no FIX FIRST / LINK FIX / TEXT FIX rows left).
-- Could not open: https://thekenyatimes.com/lifestyle/travel-tourism/masai-mara-entrance-fees-and-park-charges-2026-updated-for-tourists/ (site error); Media Library photos could not be downloaded for a visual check (proxy 403), so their alt text follows the Media Library titles.
-

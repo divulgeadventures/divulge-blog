@@ -37,7 +37,7 @@ Add one idea per line as `- [ ] your idea`. The daily task writes the oldest unc
 - [x] Solo safari and the single supplement — written 2026-12-08: https://divulgeadventures.com/solo-safari-single-supplement/
 - [x] Wheelchair-accessible safari in Kenya — written 2026-12-13: https://divulgeadventures.com/wheelchair-accessible-safari-kenya/
 - [x] JKIA to Wilson Airport transfer — written 2026-12-13: https://divulgeadventures.com/jkia-to-wilson-airport-transfer/
-- [ ] Arusha National Park guide (keyword "arusha national park"; canoeing on Momella Lakes, walking safari, colobus monkeys, day trip from Arusha). After publishing it is linked from the Arusha card on /tanzania-national-parks/
+- [x] Arusha National Park guide — written 2026-12-14: https://divulgeadventures.com/arusha-national-park/
 - [ ] Lake Natron guide (keyword "lake natron"; flamingo breeding, Ol Doinyo Lengai, Engare Sero footprints and waterfall). After publishing it is linked from the Lake Natron card on /tanzania-national-parks/
 - [ ] Mikumi National Park guide (keyword "mikumi national park"; short safari from Dar es Salaam, Mkata floodplain). After publishing it is linked from the Mikumi card on /tanzania-national-parks/
 - [ ] Katavi National Park guide (keyword "katavi national park"; remote dry-season hippo and buffalo gatherings, fly-in only). After publishing it is linked from the Katavi card on /tanzania-national-parks/
