@@ -1399,3 +1399,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-14 | https://divulgeadventures.com/wp-content/uploads/2025/11/IMG_5622-scaled.jpg | kenya-safari-in-july
 2026-12-14 | https://images.unsplash.com/photo-1535338881181-3646e5ab2ee2?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8M3x8U2FtYnVydSUyMEtlbnlhfGVufDB8MHx8fDE3OTcyNDE4NzV8Mg&ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | kenya-safari-in-july
 2026-12-14 | https://images.unsplash.com/photo-1651860282131-e3257674ccd1?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Mnx8RGlhbmklMjBiZWFjaCUyMEtlbnlhfGVufDB8MHx8fDE3OTcyNDE4NzR8Mg&ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | kenya-safari-in-july
+2026-12-14 | https://divulgeadventures.com/wp-content/uploads/2025/12/lake-naivasha-in-kenyas-great-rift-valley.jpg | lake-naivasha-lodges
+2026-12-14 | https://images.unsplash.com/photo-1592670129678-a7a754229253?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MTN8fExha2UlMjBOYWl2YXNoYXxlbnwwfDB8fHwxNzk3MjYzNDg0fDI&ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | lake-naivasha-lodges
+2026-12-14 | https://divulgeadventures.com/wp-content/uploads/2025/12/6000-x-4000divulge_adventures-340-scaled.jpg | lake-naivasha-lodges
+2026-12-14 | https://images.unsplash.com/photo-1521762695480-fc8d4b6c3e63?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MTJ8fExha2UlMjBOYWl2YXNoYXxlbnwwfDB8fHwxNzk3MjYzNDg0fDI&ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | lake-naivasha-lodges
+2026-12-14 | https://images.unsplash.com/photo-1691221890379-b9e028f3aada?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MTR8fExha2UlMjBOYWl2YXNoYXxlbnwwfDB8fHwxNzk3MjYzNDg0fDI&ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | lake-naivasha-lodges

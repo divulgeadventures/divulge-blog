@@ -4,6 +4,12 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-14 18:48 | Refresh
+- "Lake Naivasha Lodges Compared by Shore, Budget and Length of Stay" https://divulgeadventures.com/lake-naivasha-lodges/ (SEO title "Lake Naivasha Lodges: 5 Best Naivasha Stays by Budget"). Kenya, Accommodation Guide; review score 9; about 2,960 words, validate.py PASS. Uses both "Naivasha lodges" and "Lake Naivasha lodges" as the queue row asked.
+- New: tier table by area (lakeshore, north-western ranch, Eburru hills) with price-from where the property publishes one (Loldia House 2027 rate sheet, US$437-964 per person sharing full board, plus a US$80 conservation levy); a Loldia season table; KWS fees re-checked against the October 2025 KWS fee PDF (Hell's Gate/Longonot US$50, Lake Nakuru US$90); links to the 9 day Hell's Gate to Mara, 4 day Naivasha-Nakuru-Mara and Naivasha day trip pages, plus /naivasha-corporate-retreat/. Other lodges say "quoted on request" because they publish no rates. Crater Lake Camp is mentioned only as a place (no current official site found to confirm it operates).
+- Images: 5 body images, 2 owner (Lake Naivasha, Hell's Gate) + 3 Unsplash (waterbuck, hippo, Goliath heron, all described as Lake Naivasha). Featured image kept. No credits.
+- Could not open: BirdLife IBA factsheet for Lake Naivasha (data loads by script only, so no figures used; linked as a reference) and its /details page (error). No catch-up owed; today's 2 new posts were done earlier.
+
 ## 2026-12-14 14:09 Trip Optimiser
 - Done (Rank Math 90+ pass): 6 Day Samburu and Masai Mara Fly-in Safari (12069, "6 day samburu mara fly-in safari", kenya-12069-6-day-samburu-mara-fly-in-safari.json), 6 Day Masai Mara and Amboseli Fly-in Safari (12067, "6 day mara amboseli fly-in safari", kenya-12067-6-day-mara-amboseli-fly-in-safari.json). Both pass validate_trip.py and trip_rankmath_check.py (about 2,810 and 2,690 words, density 0.82% and 0.89%). Slugs unchanged, no force_slug. Keywords use only slug words (no "masai", no "and") and add the day count because the fly-kenya-*.json creation files already hold "Samburu and Masai Mara fly-in safari" and "Masai Mara and Amboseli fly-in safari". No catch-up (rule starts 15 Dec). No two-lodge nights, so no itinerary field.
 - Prices as shown on the pages (tier box): Samburu-Mara from USD 2,820 (Luxury 3,850, Premium Luxury 5,470); Mara-Amboseli from USD 2,830 (Luxury 3,860, Premium Luxury 5,480). Price boxes say "budget friendly". External sources: Narok County (Mara fee USD 200 per non-resident adult per 24 h, July to December, figure from the December 2026 check in earlier trip files, not re-fetched) and the KWS home page (no KWS figure quoted). Related trip links: 12069 links the 9 day Kenya fly-in safari, 12067 links 12069.
@@ -847,9 +853,3 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 - Airfare figures are 12-month NY-Kenya averages from fare-tracker data (not linked: booking sites are banned links)
 - Could not open: CDC Kenya traveler page (fetch permission timed out), so no CDC vaccine claims were made
 
-## 2026-11-24 18:48 | Nothing to do
-- Today's work is complete: 7 new posts already dated 2026-11-24 (target 3) and the daily refresh is done (masai-mara-safari-cost). No post changes this run.
-- Could not open: none
-
-## 2026-11-24 15:33 Trip Optimiser
-- Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run).
