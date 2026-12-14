@@ -253,3 +253,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-12-13 | MARKET us-canada | Safari Planning Tips | kenya safari from canada | kenya-safari-from-canada
 2026-12-13 | MARKET us-canada | Safari Planning Tips | kenya safari vacation | kenya-safari-vacation
 2026-12-14 | Tanzania TZ-073 | Destination Tips | arusha national park | arusha-national-park
+2026-12-14 | Kenya KE-097 | Destination Tips | kenya safari in july | kenya-safari-in-july

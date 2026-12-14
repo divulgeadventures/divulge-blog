@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-14 12:48 | New post 2 (catch-up for 12 Dec)
+- "Kenya Safari in July: Where the Migration Herds, the Crowds and the Cold Mornings Are" https://divulgeadventures.com/kenya-safari-in-july/ (SEO title "Kenya Safari in July: Migration Herds and 5 Best Parks"). Kenya, Destination Tips; owner sprint idea from TOPIC_IDEAS.md (bank row KE-097 done). Status publish, review score 8, scheduled 2026-12-14 14:00 +03:00; about 2,970 words, validate.py PASS.
+- Why this idea: the oldest unchecked idea is the Lake Natron guide (Tanzania), but today's first post was already Tanzania (Arusha NP), so I took the next sprint line for Kenya to keep today's destinations different. Lake Natron stays next in line. Catch-up: 12 Dec is now fully caught up (2 catch-up posts today), so today's target is met; the 18:48 run should do the refresh.
+- Facts: KMD June-August and July 2026 outlooks (July = peak cold season in Nairobi/highlands, Narok below-average rain, Kajiado dry, coast rain and strong winds); Mara Triangle migration page and July 2025 report (herds in on 6 July, first Triangle crossing 25 July); Standard 30 Jun 2026 (herds over the Sand River, Sh20,000 fine and one-year ban for off-road driving); Daily Nation July 2026 (Mara fee US$200 per adult per 12-hour ticket July-Dec, US$100 Jan-Jun); KWS Oct 2025 fee PDF; eTA FAQs (from US$30, up to 72 h). Lodge-cost ranges are labelled estimates. No field notes available.
+- Images: featured owner photo (wildebeest herds in Kenya) + 5 body: 3 owner photos (Mara wildebeest herds, migration game drive, Amboseli elephants) and 2 Unsplash (hills towards Samburu from Lewa, Diani Beach). No credits.
+- Could not open: Mara Triangle fee figures (shown only as images on maratriangle.org/conservation-fees-1; the age bands and cashless rule were read, the US$200 figure came from the Daily Nation instead).
+
 ## 2026-12-14 11:10 | Weekly Search Console review
 - Not done: no data source worked, so no report, queue rows or market lines this week (research/gsc-weekly.md unchanged; latest report is 7 Dec).
 - (a) Claude in Chrome: not available to this cloud scheduled run (no Chrome tools in the session).
@@ -832,20 +839,3 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ## 2026-11-24 15:33 Trip Optimiser
 - Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run).
-
-## 2026-11-24 14:55 | Refresh
-- "Masai Mara Safari Cost, Line by Line From Gate Fees to Fly-In Camps" – https://divulgeadventures.com/masai-mara-safari-cost/ (rewritten in place; SEO title "Masai Mara Safari Cost: Prices by Budget and Season").
-- Kenya, Safari Planning Tips; focus keyword "masai mara safari cost", with "Masai Mara Safari Prices Per Person", "Masai Mara cost" and "Masai Mara prices/price" in headings and FAQ as the queue note asked; links /kenya-safari-cost/ and keeps the post Mara-specific. Today's 3 new posts were already done, so this run did the daily refresh.
-- Removed the "2026" headings, unverified figures (conservancy fee ranges, vehicle day rates, tipping by role) and the old masaimara.com link. Fees checked November 2026: reserve US$100/200 adult by season, US$50 child 9-17, 12-hour ticket (Mara Triangle official page); Angama Mara rates from its own site; package price only from the 4 day Naivasha/Nakuru/Mara trip page (from US$1,627).
-- Images: 5 in the body (4 from the owner's Media Library, 1 from Unsplash: elephants with balloons, Masai Mara); no credits; featured image kept.
-- Could not open: none (maratriangle.org fee amounts are shown as images, so the figures were cross-checked on angama.com and masaimara.travel).
-
-## 2026-11-24 13:33 Trip Optimiser
-- Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run).
-
-## 2026-11-24 12:59 | New post 7
-- "Is a Women's Trip to Uganda Right for Your Group? Gorillas, Craft Villages and Slow Days on Lake Bunyonyi" – https://divulgeadventures.com/womens-trip-to-uganda/
-- Uganda (UG-323, group sprint), Safari Themes; focus keyword refined from "womens group trip uganda" to "women's trip to uganda"; scheduled for 16:00 Nairobi time. Uganda chosen as Tanzania has no group rows and Kenya already has 2 posts today.
-- Images: 5 in the body (2 from the owner's Media Library: Bwindi silverback, Kibale chimpanzee; 3 from Unsplash: lake and trees, forest road, green hillside) plus an Unsplash featured image (green mountain road); no credits. The Kibale chimpanzee photo was last used 13 Nov (no unused Uganda chimp photo outside 14 days).
-- Facts: eVisa US$50 from immigration.go.ug; gorilla permit US$800 to 31 Dec 2026 and reported US$1,000 from 1 Jan 2027, chimp US$300 from July 2026 (recent reports; UWA's own site could not be opened, linked as the issuer); yellow fever certificate dropped for entry Oct 2026 (The EastAfrican, NCIC notice title). Package price quoted only from the 7 day primate trip page (from US$4,537). Skipped topics: none. Refresh paused. 2 group rows remain (Kenya KE-390, Botswana BW-321).
-- Could not open: ugandawildlife.org and immigration.go.ug/node/254 (permission request timed out); gov.uk Uganda safety advice (permission request timed out).

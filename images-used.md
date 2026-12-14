@@ -1393,3 +1393,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-14 | https://images.unsplash.com/photo-1634801441479-51f502e4c2e0?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Mnx8QXJ1c2hhJTIwTmF0aW9uYWwlMjBQYXJrfGVufDB8MHx8fDE3OTcyMjc3Nzl8Mg&ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | arusha-national-park
 2026-12-14 | https://divulgeadventures.com/wp-content/uploads/2026/10/black-and-white-colobus-monkey-in-the-forest.jpg | arusha-national-park
 2026-12-14 | https://images.unsplash.com/photo-1634662058948-a57e356c6935?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8NXx8QXJ1c2hhJTIwTmF0aW9uYWwlMjBQYXJrfGVufDB8MHx8fDE3OTcyMjc3Nzl8Mg&ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | arusha-national-park
+2026-12-14 | https://divulgeadventures.com/wp-content/uploads/2025/12/Divulge-Adventures-Copy1-58.jpg | kenya-safari-in-july
+2026-12-14 | https://divulgeadventures.com/wp-content/uploads/2025/12/6000-x-4000divulge_adventures-25-scaled.jpg | kenya-safari-in-july
+2026-12-14 | https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_safari-8.jpg | kenya-safari-in-july
+2026-12-14 | https://divulgeadventures.com/wp-content/uploads/2025/11/IMG_5622-scaled.jpg | kenya-safari-in-july
+2026-12-14 | https://images.unsplash.com/photo-1535338881181-3646e5ab2ee2?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8M3x8U2FtYnVydSUyMEtlbnlhfGVufDB8MHx8fDE3OTcyNDE4NzV8Mg&ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | kenya-safari-in-july
+2026-12-14 | https://images.unsplash.com/photo-1651860282131-e3257674ccd1?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Mnx8RGlhbmklMjBiZWFjaCUyMEtlbnlhfGVufDB8MHx8fDE3OTcyNDE4NzR8Mg&ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | kenya-safari-in-july
