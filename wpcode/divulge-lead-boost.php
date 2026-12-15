@@ -21,6 +21,8 @@
  *    once per visitor every 14 days).
  * 8. Quote form in 2 steps: contact details first. If someone stops after step 1, bookings@ gets an
  *    "Unfinished quote request" email after 45 minutes with their details.
+ * 9. Homepage: a short quote form with a wildlife photo beside the free guide form. Requests go to bookings@
+ *    and the client gets a confirmation email.
  * Team building packages are excluded from all of the above (and put back as they were).
  * Tools > Divulge Lead Boost: run the price fix now, see the log, download subscribers (CSV).
  * Public read-only log (no emails): /wp-json/dvg/v1/lead-boost-log
@@ -188,6 +190,7 @@ function dvg_lb_run_prices() {
 	foreach ( dvg_lb_langs() as $l ) {
 		dvg_lb_guide_url( true, $l );
 	}
+	dvg_lb_asset( 'home-quote-lion-buffalo.jpg' );
 	return $changed;
 }
 
@@ -400,8 +403,119 @@ add_filter( 'the_content', function ( $content ) {
 		return $content;
 	}
 	$done = true;
+	if ( is_front_page() ) {
+		return $content . dvg_lb_home_duo();
+	}
 	return $content . '<div style="max-width:860px; margin:30px auto; padding:0 16px;">' . dvg_lb_guide_box() . '</div>';
 }, 40 );
+
+// Image kept in the blog repo's /assets folder, copied once into the Media Library.
+function dvg_lb_asset( $file ) {
+	$src = str_replace( 'kenya-tanzania-safari-price-guide-2027.pdf', $file, DVG_LB_GUIDE_SRC );
+	$all = get_option( 'dvg_lb_assets', array() );
+	if ( ! empty( $all[ $file ] ) ) {
+		return $all[ $file ];
+	}
+	if ( ! is_admin() && ! wp_doing_cron() ) {
+		return $src; // copied on the next daily run or "Run the price fix now"
+	}
+	require_once ABSPATH . 'wp-admin/includes/file.php';
+	require_once ABSPATH . 'wp-admin/includes/media.php';
+	require_once ABSPATH . 'wp-admin/includes/image.php';
+	$tmp = download_url( $src, 60 );
+	if ( is_wp_error( $tmp ) ) {
+		return $src;
+	}
+	$att = media_handle_sideload( array( 'name' => $file, 'tmp_name' => $tmp ), 0, 'Lion tackling a buffalo in the Masai Mara' );
+	if ( is_wp_error( $att ) ) {
+		@unlink( $tmp );
+		return $src;
+	}
+	update_post_meta( $att, '_wp_attachment_image_alt', 'Lion tackling a buffalo in the Masai Mara' );
+	$all[ $file ] = wp_get_attachment_url( $att );
+	update_option( 'dvg_lb_assets', $all, false );
+	return $all[ $file ];
+}
+
+// Homepage: short quote form (with photo) beside the free guide form.
+function dvg_lb_home_duo() {
+	$ok   = isset( $_GET['dvg_quick'] ) && 'ok' === $_GET['dvg_quick'];
+	$here = esc_url( ( is_ssl() ? 'https://' : 'http://' ) . $_SERVER['HTTP_HOST'] . strtok( $_SERVER['REQUEST_URI'], '?' ) );
+	$in   = 'width:100%; box-sizing:border-box; padding:11px 12px; border-radius:6px; border:1px solid #e3d6c6; margin:0 0 10px; font-size:15px; color:#1b1b1b; background:#ffffff;';
+	$img  = '<img src="' . esc_url( dvg_lb_asset( 'home-quote-lion-buffalo.jpg' ) ) . '" alt="Lion tackling a buffalo in the Masai Mara" loading="lazy" style="width:100%; height:210px; object-fit:cover; display:block; margin:0;" />';
+	if ( $ok ) {
+		$quote = '<div style="padding:22px;"><p style="margin:0 0 10px; font-size:19px; font-weight:bold; color:#043D0E;">Thank you, your request is with our team</p>'
+			. '<p style="margin:0 0 16px; font-size:14px; color:#333333; line-height:1.6;">We will send your free tailor-made itinerary and quote within 24 hours. Can’t wait? Chat with us now.</p>'
+			. '<a href="https://wa.me/254706223888" target="_blank" rel="noopener" style="display:inline-block; background-color:#25D366; color:#ffffff; padding:12px 26px; border-radius:30px; text-decoration:none; font-weight:bold;">Chat on WhatsApp</a>'
+			. '<script>window._paq=window._paq||[];_paq.push(["trackEvent","Lead","Quote form submitted",location.pathname]);if(typeof fbq==="function"){fbq("track","Lead",{content_name:"Homepage quick quote"});}</script></div>';
+	} else {
+		$sel = function ( $name, $first, $opts ) use ( $in ) {
+			$o = '<option value="">' . $first . '</option>';
+			foreach ( $opts as $x ) {
+				$o .= '<option>' . esc_html( $x ) . '</option>';
+			}
+			return '<select name="' . $name . '" style="' . $in . '">' . $o . '</select>';
+		};
+		$quote = '<div style="padding:22px;"><p style="margin:0 0 6px; font-size:13px; font-weight:bold; letter-spacing:1px; color:#C97A3D;">FREE QUOTE IN 24 HOURS</p>'
+			. '<p style="margin:0 0 14px; font-size:19px; font-weight:bold; color:#043D0E;">Plan your private safari</p>'
+			. '<form method="post" action="' . esc_url( admin_url( 'admin-post.php' ) ) . '">'
+			. '<input type="hidden" name="action" value="dvg_quick" /><input type="hidden" name="back" class="dvg-back" value="' . $here . '" /><input type="hidden" name="lang" class="dvg-lang" value="en" />'
+			. '<input type="text" name="website" value="" tabindex="-1" autocomplete="off" style="position:absolute; left:-9999px;" aria-hidden="true" />'
+			. '<input type="text" name="qname" placeholder="Full name" required style="' . $in . '" />'
+			. '<input type="email" name="email" placeholder="Email address" required style="' . $in . '" />'
+			. '<input type="tel" name="wa" placeholder="WhatsApp number (optional, with country code)" style="' . $in . '" />'
+			. $sel( 'dest', 'Where would you like to go?', array( 'Kenya', 'Tanzania', 'Kenya & Tanzania', 'Uganda', 'Rwanda', 'Botswana', 'Namibia', 'Not sure yet' ) )
+			. '<div style="display:flex; gap:10px;"><div style="flex:1;">' . $sel( 'when', 'When?', array( 'Jan - Mar 2027', 'Apr - Jun 2027', 'Jul - Oct 2027', 'Nov - Dec 2027', '2028 or later', 'Not sure yet' ) ) . '</div>'
+			. '<div style="flex:1;">' . $sel( 'pax', 'Travellers', array( '1', '2', '3-4', '5-6', '7-12', '13+' ) ) . '</div></div>'
+			. '<label style="display:block; font-size:13px; line-height:1.5; margin:2px 0 12px; color:#333333;"><input type="checkbox" name="agree" value="1" required style="margin-right:6px;" />I agree to the <a href="https://divulgeadventures.com/privacy-policy/" target="_blank" rel="noopener" style="color:#043D0E;">privacy policy</a>.</label>'
+			. '<button type="submit" style="background-color:#C97A3D; color:#ffffff; padding:12px 28px; border:0; border-radius:30px; font-weight:bold; font-size:15px; cursor:pointer;">Get My Free Quote</button>'
+			. '</form></div>';
+	}
+	$GLOBALS['dvg_lb_inline'] = true;
+	return '<div class="dvg-home-duo" style="max-width:1100px; margin:30px auto; padding:0 16px; display:flex; flex-wrap:wrap; gap:20px; align-items:stretch;">'
+		. '<div id="dvg-quick" style="flex:1 1 340px; background:#f6efe7; border-radius:10px; overflow:hidden;">' . $img . $quote . '</div>'
+		. '<div style="flex:1 1 340px; display:flex;"><div style="width:100%;">' . dvg_lb_guide_html( 'duo' ) . '</div></div>'
+		. '</div>';
+}
+
+// Homepage quick quote: emails bookings@ (reply goes to the client) and confirms to the client.
+function dvg_lb_quick_submit() {
+	$back = isset( $_POST['back'] ) ? esc_url_raw( wp_unslash( $_POST['back'] ) ) : home_url( '/' );
+	if ( strpos( $back, home_url() ) !== 0 ) {
+		$back = home_url( '/' );
+	}
+	$f = function ( $k ) {
+		return isset( $_POST[ $k ] ) ? sanitize_text_field( wp_unslash( $_POST[ $k ] ) ) : '';
+	};
+	$email = sanitize_email( $f( 'email' ) );
+	$name  = $f( 'qname' );
+	$name  = function_exists( 'mb_convert_case' ) ? mb_convert_case( mb_strtolower( $name, 'UTF-8' ), MB_CASE_TITLE, 'UTF-8' ) : ucwords( strtolower( $name ) );
+	$wa    = preg_replace( '/[^0-9+ ]/', '', $f( 'wa' ) );
+	$ip    = isset( $_SERVER['REMOTE_ADDR'] ) ? $_SERVER['REMOTE_ADDR'] : '';
+	$rk    = 'dvg_lb_qq_' . md5( $ip );
+	if ( ! empty( $_POST['website'] ) || ! is_email( $email ) || empty( $_POST['agree'] ) || (int) get_transient( $rk ) >= 5 ) {
+		wp_safe_redirect( $back . '#dvg-quick' );
+		exit;
+	}
+	set_transient( $rk, (int) get_transient( $rk ) + 1, HOUR_IN_SECONDS );
+	$row  = array( 'time' => current_time( 'mysql' ), 'name' => $name, 'email' => $email, 'wa' => $wa, 'dest' => $f( 'dest' ), 'when' => $f( 'when' ), 'pax' => $f( 'pax' ), 'lang' => sanitize_key( $f( 'lang' ) ), 'page' => $back );
+	$all  = get_option( 'dvg_lb_quick', array() );
+	$all[] = $row;
+	update_option( 'dvg_lb_quick', array_slice( $all, -2000 ), false );
+	$wa_link = $wa ? '<a href="https://wa.me/' . preg_replace( '/[^0-9]/', '', $wa ) . '">' . esc_html( $wa ) . '</a>' : 'not given';
+	wp_mail( 'bookings@divulgeadventures.com', 'New quote request (homepage): ' . ( $name ? $name : $email ),
+		'<p>Name: ' . esc_html( $name ) . '<br />Email: ' . esc_html( $email ) . '<br />WhatsApp: ' . $wa_link . '<br />Destination: ' . esc_html( $row['dest'] ? $row['dest'] : 'not given' ) . '<br />Travelling: ' . esc_html( $row['when'] ? $row['when'] : 'not given' ) . '<br />Travellers: ' . esc_html( $row['pax'] ? $row['pax'] : 'not given' ) . '<br />Language: ' . esc_html( strtoupper( $row['lang'] ? $row['lang'] : 'en' ) ) . '</p><p>Reply to this email to answer the client directly.</p>',
+		array( 'Content-Type: text/html; charset=UTF-8', 'From: Divulge Website <bookings@divulgeadventures.com>', 'Reply-To: ' . $email ) );
+	$GLOBALS['dvg_lb_mail'] = true;
+	wp_mail( $email, 'We have received your safari request',
+		'<p>' . ( $name ? 'Hi ' . esc_html( $name ) . ',' : 'Hello,' ) . '</p><p>Thank you for your safari request. Our Nairobi team will send you a free tailor-made itinerary and quote within 24 hours.</p><p>To make it fit perfectly, just reply with anything you would like us to know: your dates, the lodge level you prefer, or a sighting on your wish list. You can also reach us on <a href="https://wa.me/254706223888">WhatsApp +254 706 223888</a>.</p><p>Kind regards,<br />Erick M<br />Tour Consultant, Divulge Adventures<br />+254 706 223888 | bookings@divulgeadventures.com<br /><a href="https://www.divulgeadventures.com">www.divulgeadventures.com</a></p>',
+		array( 'Content-Type: text/html; charset=UTF-8', 'From: Divulge Adventures <bookings@divulgeadventures.com>', 'Reply-To: bookings@divulgeadventures.com' ) );
+	$GLOBALS['dvg_lb_mail'] = false;
+	wp_safe_redirect( add_query_arg( 'dvg_quick', 'ok', $back ) . '#dvg-quick' );
+	exit;
+}
+add_action( 'admin_post_nopriv_dvg_quick', 'dvg_lb_quick_submit' );
+add_action( 'admin_post_dvg_quick', 'dvg_lb_quick_submit' );
 
 // Hide the "Featured Trips" sidebar widget on blog posts (the matching trips above replace it).
 add_filter( 'widget_display_callback', function ( $instance, $widget, $args ) {
@@ -478,7 +592,8 @@ function dvg_lb_guide_html( $mode = '' ) {
 	$ok   = isset( $_GET['dvg_guide'] ) && 'ok' === $_GET['dvg_guide'];
 	$here = esc_url( ( is_ssl() ? 'https://' : 'http://' ) . $_SERVER['HTTP_HOST'] . strtok( $_SERVER['REQUEST_URI'], '?' ) );
 	$id   = 'pop' === $mode ? 'dvg-guide-pop' : 'dvg-guide';
-	$wrap = '<div id="' . $id . '" class="dvg-guide-box" style="background-color:#043D0E; color:#ffffff; border-radius:10px; padding:22px; margin:' . ( 'pop' === $mode ? '0' : '25px 0' ) . ';">';
+	$margin = 'pop' === $mode ? '0' : ( 'duo' === $mode ? '0; height:100%; box-sizing:border-box; display:flex; flex-direction:column; justify-content:center' : '25px 0' );
+	$wrap   = '<div id="' . $id . '" class="dvg-guide-box" style="background-color:#043D0E; color:#ffffff; border-radius:10px; padding:22px; margin:' . $margin . ';">';
 	if ( $ok ) {
 		return $wrap . '<p style="margin:0 0 10px; font-size:18px; font-weight:bold; color:#ffffff;">Your safari price guide is on its way</p>'
 			. '<p style="margin:0 0 16px; font-size:14px; color:#ffffff; line-height:1.6;">We have emailed it to you. You can also open it now. Can’t see our email? Check your spam or promotions folder and mark it as not spam, so our itinerary and quote reach you too.</p>'
@@ -491,6 +606,7 @@ function dvg_lb_guide_html( $mode = '' ) {
 		. '<p style="margin:0 0 6px; font-size:13px; font-weight:bold; letter-spacing:1px; color:#C97A3D;">FREE PDF</p>'
 		. '<p style="margin:0 0 8px; font-size:19px; font-weight:bold; color:#ffffff;">Kenya &amp; Tanzania Safari Price Guide 2027</p>'
 		. '<p style="margin:0 0 14px; font-size:14px; color:#ffffff; line-height:1.6;">Real "from" prices for 18 popular safaris, how seasons and lodge levels change the cost, and how groups save. Sent straight to your inbox.</p>'
+		. ( 'duo' === $mode ? '<ul style="margin:0 0 16px; padding:0; list-style:none; font-size:14px; line-height:1.9; color:#ffffff;"><li><span style="color:#C97A3D;">&#10003;</span> 18 Kenya &amp; Tanzania safaris with real prices</li><li><span style="color:#C97A3D;">&#10003;</span> Seasons and lodge levels explained</li><li><span style="color:#C97A3D;">&#10003;</span> How groups travel for less</li></ul>' : '' )
 		. '<form method="post" action="' . esc_url( admin_url( 'admin-post.php' ) ) . '">'
 		. '<input type="hidden" name="action" value="dvg_guide" /><input type="hidden" name="back" class="dvg-back" value="' . $here . '" /><input type="hidden" name="lang" class="dvg-lang" value="en" />'
 		. '<input type="text" name="website" value="" tabindex="-1" autocomplete="off" style="position:absolute; left:-9999px;" aria-hidden="true" />'
@@ -860,6 +976,7 @@ add_action( 'admin_menu', function () {
 		echo '</tbody></table><form method="post">';
 		wp_nonce_field( 'dvg_lb' );
 		echo '<p><button class="button button-primary" name="dvg_lb_run" value="1">Run the price fix now</button> <button class="button" name="dvg_lb_fu_now" value="1">Send due follow-ups now</button></p></form>';
+		echo '<p>Homepage quote requests: <strong>' . count( get_option( 'dvg_lb_quick', array() ) ) . '</strong> (each one is also emailed to bookings@)</p>';
 		echo '<p>Guide subscribers: <strong>' . count( $subs ) . '</strong> &nbsp; <a class="button" href="' . esc_url( wp_nonce_url( admin_url( 'admin-post.php?action=dvg_lb_csv' ), 'dvg_lb_csv' ) ) . '">Download CSV</a></p>';
 		echo '<h2>Recent runs</h2><pre style="white-space:pre-wrap;">' . esc_html( wp_json_encode( get_option( 'dvg_lb_log', array() ), JSON_PRETTY_PRINT ) ) . '</pre></div>';
 	} );
