@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-15 18:48 | Refresh
+- "Go to Botswana in January for Zebra on the Pans, Newborn Antelope and Quiet Camps" https://divulgeadventures.com/botswana-in-january/ (SEO title "Botswana in January: 3 Best Areas for Zebra and Newborns"). Botswana, Destination Tips; review score 9; about 3,000 words, validate.py PASS. No catch-up owed and today's 2 new posts were done earlier.
+- New, to win the click: a direct "Is January a good time to visit Botswana?" answer, zebra arrival dates from a collar study (Oryx), a which-week-to-book table, starting prices by trip and tier, and a 10-day route. The meta description says "7-day trips from US$3,600"; the post explains that this is the April-May, 6-guest price and January is quoted separately. OWNER: please check you are happy to show that figure for January, or send us a January price.
+- Facts to know: the old "lowest lodge rates" claim is corrected, because published 2026-27 rates for one camp inside Nxai Pan are US$900 a night in January and in July, plus US$150 a night from 20 December to 4 January. These came from two travel sites, not the camp's own site, so the camp is not named. Botswana park fees are left out: sources disagree on whether the April 2026 increase was applied. The February and Chobe posts still quote P270, which needs confirming.
+- Images: 5 body images, all from the owner's Media Library (last used 24 November or earlier), 0 Unsplash; chosen from their descriptions, not viewed. Featured image kept. No credits. No field notes available.
+- Could not open: gov.uk Botswana entry requirements and dailynews.gov.bw/news-detail/90220 (permission not answered), CDC Botswana page (blocks automated reading). Next refresh: namibia-hiking-safari.
+
 ## 2026-12-15 17:40 | Market agent asia-gulf (owner answers)
 - Owner confirmed: Air India flies nonstop Mumbai-Nairobi as well as IndiGo, and one Kenya eTA covers re-entry from Tanzania. /kenya-tanzania-package-from-india/ refreshed with both (refresh-2026-12-15-kenya-tanzania-package-from-india.json). Air India's site lists it as AI 8051, at the same 02:40 departure as Kenya Airways KQ203, so it looks like a codeshare; not stated in the post.
 - Trips 13698 (10 day) and 13700 (7 day): added "Can you finish in Dar es Salaam or Zanzibar?" to the overview, plus one highlight. No price change: the flight and extra nights are quoted separately. Itineraries, tiers and slugs unchanged.
@@ -882,41 +889,4 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 - Facts: KWS Watamu page (US$25/15 non-resident fees, 10 km² no-take zone), FCDO regional risks (Sabaki River line), Neos Rome-Mombasa weekly nonstop (route listing), ECB rate from the 25 Nov run; Divulge prices from site-data trips.
 - Images: 3 owner photos (bush and beach, Tsavo West leopard, Tsavo West landscape) + featured and 4 body from Unsplash; no captions or credits. No photo-credit text found in any posts/market-*.json, and no rule file requires credits, so nothing to strip. No field notes available.
 - Could not open: nation.africa (robots), flightsfrom MXP-MBA and MYD-NBO (site error), Italian Viaggiare Sicuri page (no official URL found in search).
-
-## 2026-11-26 12:48 | New post 2
-- "Queen Elizabeth vs Murchison Falls, or Both? How to Choose Your Uganda Savannah Park" – https://divulgeadventures.com/queen-elizabeth-vs-murchison-falls/
-- Uganda (cycle step 2), bank row UG-031 (BOOST comparison), Destination Tips; status publish, review score 8; scheduled for 14:00 Nairobi time. The next owner idea (Mara Sopa Lodge) was left for another day because post 1 was already Kenya.
-- Facts from UWA's own park pages and tariff PDFs (checked Nov 2026): entry US$45 Murchison / US$40 QENP, launch US$30 each; from Jan 2027 Kyambura chimps rise US$100 to 240 and lion tracking US$200 to 500. OWNER NOTE: UWA's 2024-26 tariff is dated to June 2026 but is still the one on its site until the Jan 2027 revision.
-- Images: featured + 3 body from the owner's Media Library, 3 body from Unsplash (Murchison giraffes, lion cub, Uganda kob); no credits. No field notes available. Keyword density is at the validator's minimum (0.91%).
-- Could not open: none (WebFetch only via helper agent; UWA pages and PDFs loaded).
-
-## 2026-11-26 11:45 | Market agent dach-nl-be
-- A Kenya Safari From the Netherlands Begins With Two Nonstop Flights a Day From Schiphol: https://divulgeadventures.com/kenya-safari-from-the-netherlands/ (queue row 2; focus keyword refined to "kenya safari from the netherlands")
-- Status publish, scheduled 2026-11-26 12:00 Nairobi; review score 9
-- Images: 6 owner photos (featured + 5 body), 0 Unsplash; no photo credits anywhere. Credit check: no posts/market-*.json file and none of MARKET_AGENT.md, TEMPLATE.md, CONTENT_MAP.md, POST_FORMAT.md or validate.py adds or requires a credit, so nothing to strip
-- Verified: KLM + Kenya Airways AMS-NBO nonstops (~14/week, 8 h 25), KLM fares from €729, Dutch travel advice (20 Oct 2026, valid 25 Nov), Dutch school holidays 2026-27, eTA + Kenyan insurance from 5 Oct 2026
-- Could not open: flightsfrom.com (client error)
-
-## 2026-11-26 09:55 | Market agent uk-ie-au-nz
-- "Which Masai Mara Safari Package Fits Your Holiday? Road, Fly-in and Conservancy Trips Compared" – https://divulgeadventures.com/masai-mara-safari-packages/
-- Queue row 2 (masai mara safari packages), Safari Planning Tips; status publish, review score 8; scheduled for 11:00 Nairobi time. GBP figures converted at £1 = US$1.31 (indicative rate, 25 Nov 2026). Reserve fees reused from the 24 Nov refresh (checked November 2026).
-- Images: 4 in the body plus featured, all owner Media Library photos; no Unsplash, no credits. No field notes available. No credit rules found in validate.py or the docs and no credits in existing market-*.json posts, so nothing to strip.
-- Could not open: maratriangle.org/conservation-fees-1 (permission not granted in time).
-
-## 2026-11-26 08:48 | New post 1
-- "Ashnil Mara Camp Review, From the Riverside Tents to the Crossing Season" – https://divulgeadventures.com/ashnil-mara-camp/
-- Kenya (oldest owner idea in TOPIC_IDEAS.md, matched to bank row KE-168), Accommodation Guide; status publish, review score 8; scheduled for 10:00 Nairobi time. The cycle gave Tanzania, which has no group rows, so the owner idea came next.
-- Camp details only from the camp's official website (30 deluxe tents on the Mara River inside the reserve, all-inclusive meals and drinks, Keekorok/Ol Kiombo transfers, open all year). No room rates or fee figures stated: the camp publishes none, and reserve fees link to our entrance fee post. OWNER CHECK: the 4-day-masai-mara-flight-safari trip page says the camp is "on the Talek River"; the camp's own site says the Mara River.
-- Images: 5 in the body (3 from the owner's Media Library, 2 from Unsplash: hippo, Mara elephants with balloons) plus an owner featured image; no credits. No field notes available. Commit made with the repo's configured email (a privacy filter blocked setting the address in the command).
-- Could not open: ashnilhotels.com/mara_camp/ (old URL, client error); divulgeadventures.com image files via curl (photo titles used instead).
-
-## 2026-11-26 08:33 Trip Optimiser
-- Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run).
-
-## 2026-11-26 07:50 | Market agent us-canada
-- "Planning a Kenya Safari From the USA Around the Long Flight and Your Vacation Days" https://divulgeadventures.com/kenya-safari-from-usa/ (focus keyword "kenya safari from usa", Safari Planning Tips). Status publish, scheduled 2026-11-26 08:00 +03:00. Review score 9.
-- Angle kept apart from /kenya-safari-cost-from-usa/: routing and hubs, arrival and Wilson 15 kg limit, jet lag, PTO-to-itinerary table (6-day road, 6-day fly-in, 9-day fly-in, Nairobi NP layover), State Dept health-form rule for Uganda/Rwanda/Tanzania add-ons. Facts checked Nov 2026: State Dept Level 2 (28 Jul 2026), eTA from US$30 (etakenya.go.ke), Kenya Airways only US nonstop (JFK).
-- Images: 5 owner photos (featured + 4 body), 0 Unsplash, no photo credits. No field notes available.
-- No photo-credit requirement found in MARKET_AGENT.md, TEMPLATE.md, CONTENT_MAP.md, POST_FORMAT.md or validate.py; no credit captions in any posts/market-*.json, so nothing to strip.
-- Could not open: cdc.gov Kenya destination and jet-lag pages (fetch permission not granted); flightsfrom.com JFK-NBO.
 

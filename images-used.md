@@ -1441,3 +1441,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2026/10/ngorongoro-crater-lodges.jpg | kenya-tanzania-package-from-india
 2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2025/11/5563-x-3708divulge_adventures-scaled.jpg | kenya-tanzania-package-from-india
 2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2026/10/male-lion-on-a-rock-in-the-serengeti.jpg | kenya-tanzania-package-from-india
+2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2026/11/okavango-horse-riding-safari.jpg | botswana-in-january
+2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2026/10/botswana-in-december.jpg | botswana-in-january
+2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2026/06/baobab-tree-silhouetted-at-sunset-in-botswana.jpg | botswana-in-january
+2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2026/06/african-wild-dogs-playing-in-afternoon-sun-in-the-okavango-delta-botswana-1.jpg | botswana-in-january
+2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2026/06/herd-of-springbok-grazing-on-dry-grass-in-the-kalahari.jpg | botswana-in-january
