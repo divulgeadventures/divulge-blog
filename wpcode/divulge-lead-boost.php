@@ -31,18 +31,25 @@ function dvg_lb_price( $id ) {
 	return $p > 0 ? number_format( $p ) : '';
 }
 
+// True when text still has old "price on request" wording (or a leftover "we quote personally" sentence).
+function dvg_lb_needs( $s ) {
+	return is_string( $s ) && ( stripos( $s, 'price on request' ) !== false || stripos( $s, 'one fixed price' ) !== false || stripos( $s, 'quote every group personally' ) !== false );
+}
+
 function dvg_lb_fix_text( $html, $p ) {
-	if ( ! is_string( $html ) || stripos( $html, 'price on request' ) === false ) {
+	if ( ! dvg_lb_needs( $html ) ) {
 		return $html;
 	}
-	$box   = 'From USD ' . $p . ' per adult sharing (budget friendly, low season, mid-range lodges).';
-	$html  = preg_replace_callback(
-		'/Price on request\.\s*(The cost depends|Group prices depend)[^<]*?(fixed price|every group personally)\./iu',
+	$box  = 'From USD ' . $p . ' per adult sharing (budget friendly, low season, mid-range lodges).';
+	$tags = '((?:\s*<\/?(?:strong|b|em|span)[^>]*>)*)';
+	// "Price on request." (often in bold) plus the "we prepare every quote personally" sentence after it.
+	$html = preg_replace_callback(
+		'/(?:Price on request\.|From USD [\d,]+ per adult sharing \(budget friendly, low season, mid-range lodges\)\.)' . $tags . '\s*(The cost depends|Group prices depend)[^<]*?(fixed price|every group personally)\./iu',
 		function ( $m ) use ( $box ) {
-			if ( stripos( $m[1], 'group' ) !== false ) {
-				return $box . ' For every 6 paying travellers the 7th place is free, travellers can pay separately, and we confirm the final group price in your written quote.';
+			if ( stripos( $m[2], 'group' ) !== false ) {
+				return $box . $m[1] . ' For every 6 paying travellers the 7th place is free, travellers can pay separately, and we confirm the final group price in your written quote.';
 			}
-			return $box . ' Your final price depends on your travel dates, group size and the lodges you choose, and we confirm it in your written quote.';
+			return $box . $m[1] . ' Your final price depends on your travel dates, group size and the lodges you choose, and we confirm it in your written quote.';
 		},
 		$html
 	);
@@ -59,7 +66,7 @@ function dvg_lb_fix_deep( $v, $p, &$hit ) {
 		}
 		return $v;
 	}
-	if ( is_string( $v ) && stripos( $v, 'price on request' ) !== false ) {
+	if ( dvg_lb_needs( $v ) ) {
 		$hit = true;
 		return dvg_lb_fix_text( $v, $p );
 	}
@@ -75,7 +82,7 @@ function dvg_lb_run_prices() {
 		$set  = get_post_meta( $id, 'wp_travel_engine_setting', true );
 		$desc = (string) get_post_meta( $id, 'rank_math_description', true );
 		$all  = $post->post_content . $post->post_excerpt . $desc . ( is_array( $set ) ? wp_json_encode( $set ) : '' );
-		if ( stripos( $all, 'price on request' ) === false ) {
+		if ( ! dvg_lb_needs( $all ) ) {
 			continue;
 		}
 		$p = dvg_lb_price( $id );
@@ -88,11 +95,11 @@ function dvg_lb_run_prices() {
 		}
 		$fields = array();
 		$upd    = array( 'ID' => $id );
-		if ( stripos( $post->post_content, 'price on request' ) !== false ) {
+		if ( dvg_lb_needs( $post->post_content ) ) {
 			$upd['post_content'] = dvg_lb_fix_text( $post->post_content, $p );
 			$fields[]            = 'description';
 		}
-		if ( stripos( $post->post_excerpt, 'price on request' ) !== false ) {
+		if ( dvg_lb_needs( $post->post_excerpt ) ) {
 			$upd['post_excerpt'] = dvg_lb_fix_text( $post->post_excerpt, $p );
 			$fields[]            = 'excerpt';
 		}
@@ -110,7 +117,7 @@ function dvg_lb_run_prices() {
 				$fields[] = 'overview/FAQs';
 			}
 		}
-		if ( stripos( $desc, 'price on request' ) !== false ) {
+		if ( dvg_lb_needs( $desc ) ) {
 			update_post_meta( $id, 'rank_math_description', dvg_lb_fix_text( $desc, $p ) );
 			$fields[] = 'SEO description';
 		}
@@ -172,7 +179,7 @@ function dvg_lb_days( $title ) {
 }
 
 function dvg_lb_match_trips( $post_id ) {
-	$key  = 'dvg_lb_mt_' . $post_id;
+	$key  = 'dvg_lb_mt2_' . $post_id;
 	$hit  = get_transient( $key );
 	if ( is_array( $hit ) ) {
 		return $hit;
@@ -221,10 +228,12 @@ function dvg_lb_match_trips( $post_id ) {
 				$s += strpos( $title, $w ) !== false ? 10 : ( substr_count( $body, $w ) > 1 ? 2 : 0 );
 			}
 		}
-		foreach ( array( 'migration', 'river crossing', 'honeymoon', 'family', 'luxury', 'budget', 'beach', 'gorilla', 'chimp', 'birding', 'photograph', 'walking', 'fly-in', 'climb', 'trek', 'student', 'group', 'golf', 'camping' ) as $theme ) {
-			if ( strpos( $tt, $theme ) !== false && strpos( $title, $theme ) !== false ) {
-				$s += 8;
+		foreach ( array( 'migration', 'river crossing', 'honeymoon', 'family', 'luxury', 'budget', 'beach', 'gorilla', 'chimp', 'birding', 'photograph', 'camera', 'walking', 'fly-in', 'climb', 'trek', 'student', 'study', 'group', 'golf', 'yoga', 'camping', 'incentive', 'corporate', 'club', 'celebration', 'school', 'team building' ) as $theme ) {
+			if ( strpos( $tt, $theme ) === false ) {
+				continue;
 			}
+			// Themed trips (incentive, club, family...) only rank high on posts about that theme.
+			$s += strpos( $title, $theme ) !== false ? 8 : -6;
 		}
 		$scored[ $tid ] = $s * 1000 + $tid / 100000;
 	}
