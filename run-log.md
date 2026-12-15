@@ -4,6 +4,24 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-15 14:14 Trip Optimiser
+- Done (Rank Math 90+ pass): 3 Day Masai Mara Fly-in Safari (12057, "3 day masai mara fly-in safari", kenya-12057-3-day-masai-mara-fly-in-safari.json), 3 Day Lewa Fly-in Safari (12055, "3 day lewa fly-in safari", kenya-12055-3-day-lewa-fly-in-safari.json). Both pass validate_trip.py and trip_rankmath_check.py (about 2,870 and 2,750 words, density 0.84% and 0.87%). Slugs unchanged, no force_slug. No catch-up owed (14 Dec has 3 runs).
+- Prices as shown in the site copy: Mara from USD 1,510 (Luxury 1,930, Premium Luxury 2,570); Lewa from USD 1,660 (Luxury 2,080, Premium Luxury 2,720).
+- Photos: Mara 8 owner + 0 Unsplash, plus the Mara River crossing in the overview. Lewa 6 owner + 2 Unsplash in the gallery (black rhinos), plus 1 Unsplash white rhino in the overview, because the Media Library has only one Lewa photo and no Lewa rhino; all three are described as Lewa. Photos chosen from descriptions, not viewed. No credits; WhatsApp CTA uses the official logo.
+- Fixed:
+  - Both trips: the old overview's "Price on request" is replaced by the page's tier prices.
+  - Both trips: itinerary field carried over from this morning's itinerary-only files (page text, with the overnight lodge on every night).
+  - Lewa: dropped the Samburu giraffe and Masai Mara lion photos (wrong places). The FAQ now says the Day 2 bush walk is for ages 16 and over (Elewana's rates page, checked today).
+- Price tiers: no untiered trips left, going by this morning's 09:25 check of the live list. The list could not be opened this run.
+- OWNER to decide:
+  - Lewa (12055) price: Lewa Safari Camp is above mid-range. Elewana's page shows USD 335 per person sharing per night in April-May, full board, conservancy fees extra (USD 482 mid season, USD 789 high season), against the USD 160 our mid-range formula allows. Two nights at that public rate would make the trip about USD 2,040, not 1,660. Keep the price if your contract rate covers it; otherwise raise it or name a cheaper camp. Price not changed.
+- Owner to fix by hand (not possible from the repo):
+  - 10 Day Amboseli, Nakuru & Masai Mara (7356): its short description on Related Trips cards mentions "Serengeti landscapes", but the trip never enters the Serengeti. The importer cannot change short descriptions.
+  - Same trip, Day 2 title: "Elephan Orphanage" should be "Elephant Orphanage". Not changed here because the site copy has no links or formatting, so re-importing the itinerary would strip them.
+- Checks: the Mara Triangle fee and the UNESCO extension for Lewa are reused from our earlier post and trip checks, not re-read today. The imports had not been checked on the live site when this was written.
+- Could not open: https://divulgeadventures.com/wp-json/dvg/v1/trip-prices and 2 UNESCO pages (web fetch asked for permission and nobody was there to approve it; not retried).
+- Next: R30 3-day-amboseli-fly-in-safari (12053), R31 kenya-and-tanzania-birding-safari (11898).
+
 ## 2026-12-15 13:37 | Market agent fr-it-es
 - "Whale Sharks or Baby Turtles? Pick Your Month for Mafia Island Before You Pick a Hotel" https://divulgeadventures.com/mafia-island/ (SEO title "Mafia Island: Best Whale Shark Months and a 4-Night Plan"; queue row 16, bank TZ-211; TZ-184 and TZ-233 marked covered). Destination Tips; status publish, scheduled 2026-12-15 15:00 +03:00 (14:00 taken); review score 9; about 3,250 words, validate.py PASS.
 - Facts checked December 2026: whale shark season (ISRA, Frontiers 2020, Marine Megafauna Foundation), official marine park fee notice of 2021 (US$20 a day; US$23.60 is charged on the island, which fits 18% tax added), FCDO Tanzania pages, route listings for Paris, Dar es Salaam and Zanzibar. Euro figures at US$1.0754 (ECB 14 Dec, from today's dach-nl-be run). Flight (US$150 one way) and whale shark trip (US$50-120) prices come from local operators and travel sites, and the post says they are a guide only.
