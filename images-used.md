@@ -1420,3 +1420,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2026/10/elephants-grazing-below-mount-kilimanjaro-in-amboseli-1-scaled.jpg | kenya-safari-from-new-zealand
 2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2025/11/divulge_adventures_safari-31-8-scaled.jpg | kenya-safari-from-new-zealand
 2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2026/11/masai-mara-elephant.jpeg | kenya-safari-from-new-zealand
+2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2026/10/tipping-in-kenya.jpg | small-group-safari-kenya
+2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2025/11/divulge-adventures-safari-at-solio-game-reserve.jpeg | small-group-safari-kenya
+2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2026/11/divulge-adventures-masai-mara-national-reserve-narok-county-kenya-africa-45_4_11zon.jpg | small-group-safari-kenya
+2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2026/10/leopard-in-the-long-grass-of-the-masai-mara-national-reserve.jpg | small-group-safari-kenya
+2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2026/10/reticulated-giraffe-in-the-shade-of-an-acacia-tree-in-northern-kenya.jpg | small-group-safari-kenya
