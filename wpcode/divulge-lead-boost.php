@@ -443,7 +443,7 @@ function dvg_lb_home_duo() {
 	$here = esc_url( ( is_ssl() ? 'https://' : 'http://' ) . $_SERVER['HTTP_HOST'] . strtok( $_SERVER['REQUEST_URI'], '?' ) );
 	$in   = 'width:100%; box-sizing:border-box; padding:8px 10px; border-radius:6px; border:1px solid #e3d6c6; margin:0; font-size:14px; color:#1b1b1b; background:#ffffff;';
 	$grid = '<div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:8px; margin:0 0 10px;">';
-	$img  = '<img src="' . esc_url( dvg_lb_asset( 'home-quote-lion-buffalo.jpg' ) ) . '" alt="Lion tackling a buffalo in the Masai Mara" loading="lazy" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:70% 50%; display:block; margin:0;" />';
+	$img  = '<img src="' . esc_url( dvg_lb_asset( 'home-quote-lion-buffalo.jpg' ) ) . '" alt="Lion tackling a buffalo in the Masai Mara" loading="lazy" style="width:100%; height:auto; display:block; margin:0; border-radius:10px;" />';
 	if ( $ok ) {
 		$quote = '<div style="padding:22px;"><p style="margin:0 0 10px; font-size:19px; font-weight:bold; color:#043D0E;">Thank you, your request is with our team</p>'
 			. '<p style="margin:0 0 16px; font-size:14px; color:#333333; line-height:1.6;">We will send your free tailor-made itinerary and quote within 24 hours. Can’t wait? Chat with us now.</p>'
@@ -476,8 +476,9 @@ function dvg_lb_home_duo() {
 	}
 	$GLOBALS['dvg_lb_inline'] = true;
 	return '<div class="dvg-home-duo" style="width:100%; box-sizing:border-box; margin:24px 0; padding:0 16px; display:flex; flex-wrap:wrap; gap:16px; align-items:stretch;">'
-		. '<div id="dvg-quick" style="flex:3 1 520px; background:#f6efe7; border-radius:10px; overflow:hidden; display:flex; flex-wrap:wrap;"><div style="flex:1 1 200px; min-height:160px; position:relative;">' . $img . '</div><div style="flex:2 1 300px;">' . $quote . '</div></div>'
-		. '<div style="flex:2 1 360px; display:flex;"><div style="width:100%;">' . dvg_lb_guide_html( 'duo' ) . '</div></div>'
+		. '<div id="dvg-quick" style="flex:1 1 340px; background:#f6efe7; border-radius:10px; overflow:hidden; display:flex; flex-direction:column; justify-content:center;">' . $quote . '</div>'
+		. '<div style="flex:1.3 1 360px; align-self:center;">' . $img . '</div>'
+		. '<div style="flex:1 1 340px; display:flex;"><div style="width:100%;">' . dvg_lb_guide_html( 'duo' ) . '</div></div>'
 		. '</div>';
 }
 
@@ -609,16 +610,16 @@ function dvg_lb_guide_html( $mode = '' ) {
 	$g2  = $duo ? '</div>' : '';
 	return $wrap
 		. ( 'pop' === $mode ? '<button type="button" class="dvg-pop-x" aria-label="Close" style="float:right; background:none; border:0; color:#ffffff; font-size:26px; line-height:1; cursor:pointer; margin:-10px -8px 0 0;">&times;</button>' : '' )
-		. '<p style="margin:0 0 6px; font-size:13px; font-weight:bold; letter-spacing:1px; color:#C97A3D;">FREE PDF</p>'
-		. '<p style="margin:0 0 8px; font-size:19px; font-weight:bold; color:#ffffff;">Kenya &amp; Tanzania Safari Price Guide 2027</p>'
-		. '<p style="margin:0 0 14px; font-size:14px; color:#ffffff; line-height:1.6;">Real "from" prices for 18 popular safaris, how seasons and lodge levels change the cost, and how groups save. Sent straight to your inbox.</p>'
+		. '<p style="margin:0 0 4px; font-size:' . ( $duo ? '12px' : '13px' ) . '; font-weight:bold; letter-spacing:1px; color:#C97A3D;">FREE PDF</p>'
+		. '<p style="margin:0 0 8px; font-size:' . ( $duo ? '17px' : '19px' ) . '; font-weight:bold; color:#ffffff;">Kenya &amp; Tanzania Safari Price Guide 2027</p>'
+		. ( $duo ? '<p style="margin:0 0 10px; font-size:13px; color:#ffffff; line-height:1.5;">Real prices for 18 popular safaris, seasons and lodge levels explained.</p>' : '<p style="margin:0 0 14px; font-size:14px; color:#ffffff; line-height:1.6;">Real "from" prices for 18 popular safaris, how seasons and lodge levels change the cost, and how groups save. Sent straight to your inbox.</p>' )
 		. '<form method="post" action="' . esc_url( admin_url( 'admin-post.php' ) ) . '">'
 		. '<input type="hidden" name="action" value="dvg_guide" /><input type="hidden" name="back" class="dvg-back" value="' . $here . '" /><input type="hidden" name="lang" class="dvg-lang" value="en" />'
 		. '<input type="text" name="website" value="" tabindex="-1" autocomplete="off" style="position:absolute; left:-9999px;" aria-hidden="true" />'
 		. $g1 . '<input type="text" name="fname" placeholder="First name" required style="' . $in . '" />'
 		. '<input type="email" name="email" placeholder="Email address" required style="' . $in . '" />'
-		. '<input type="tel" name="wa" placeholder="WhatsApp number (optional, with country code)" style="' . $in . '" />'
-		. '<select name="when" style="' . $in . '"><option value="">When are you thinking of travelling?</option><option>Jan - Mar 2027</option><option>Apr - Jun 2027</option><option>Jul - Oct 2027</option><option>Nov - Dec 2027</option><option>2028 or later</option><option>Not sure yet</option></select>' . $g2
+		. '<input type="tel" name="wa" placeholder="' . ( $duo ? 'WhatsApp (optional)' : 'WhatsApp number (optional, with country code)' ) . '" style="' . $in . '" />'
+		. '<select name="when" style="' . $in . '"><option value="">' . ( $duo ? 'When?' : 'When are you thinking of travelling?' ) . '</option><option>Jan - Mar 2027</option><option>Apr - Jun 2027</option><option>Jul - Oct 2027</option><option>Nov - Dec 2027</option><option>2028 or later</option><option>Not sure yet</option></select>' . $g2
 		. '<label style="display:block; font-size:13px; line-height:1.5; margin:2px 0 12px; color:#ffffff;"><input type="checkbox" name="agree" value="1" required style="margin-right:6px;" />Email me the guide and occasional safari tips from Divulge Adventures. I can unsubscribe at any time.</label>'
 		. '<button type="submit" style="background-color:#C97A3D; color:#ffffff; padding:12px 28px; border:0; border-radius:30px; font-weight:bold; font-size:15px; cursor:pointer;">Send Me the Free Guide</button>'
 		. '</form></div>';
