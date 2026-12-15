@@ -4,6 +4,22 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-15 20:16 Trip Optimiser
+- Done (Rank Math 90+ pass): 3 Day Amboseli Fly-in Safari (12053, "3 day amboseli fly-in safari", kenya-12053-3-day-amboseli-fly-in-safari.json), 15 Day Kenya and Tanzania Birding Safari (11898, "Kenya and Tanzania birding safari", birding-kenya-kenya-and-tanzania-birding-safari.json, existing file updated). Both pass validate_trip.py and trip_rankmath_check.py (about 2,640 and 3,030 words, density 0.87% and 0.63%). Slugs unchanged, no force_slug. No catch-up owed (14 Dec has 3 runs).
+- Prices as shown in the site copy: Amboseli from USD 1,490 (Luxury 1,910, Premium Luxury 2,550); birding from USD 4,850 (Luxury 7,730, Premium Luxury 12,260).
+- Photos: 8 owner + 0 Unsplash per trip, plus 1 owner photo in each overview. Chosen from titles and alt text, not viewed. No credits; WhatsApp CTA uses the official logo. The elephant herd (Amboseli) and Serengeti wildebeest photos moved from the gallery to the overview, because gallery alt text is shared site-wide and those two carry other trips' keywords.
+- Fixed:
+  - Amboseli: the old overview's "Price on request" is replaced by the page's tier prices. Itinerary carried over from this morning's itinerary-only file, unchanged.
+  - Birding itinerary: "Overnight at" added on Day 3 (Amboseli Sentrim Camp), Days 6 and 7 (Tarangire Sopa Lodge) and Day 14 (Lake Manyara Hotel), from the page's own lodge list and neighbouring days. Everything else word for word.
+  - Birding facts: removed "visits every park on the northern circuit", "Fischer's lovebird is not seen in Kenya" (introduced birds live around Naivasha), "most groups record 400 to 500 species" (no record to support it; now "can hope for 400 or more") and "full day" in the crater (the itinerary has one game drive). Yellow fever answer now says Kenya is on Tanzania's risk list, as our visa post does.
+- Price tiers: no untiered trips left, going by this morning's 09:25 check of the live list. The list could not be opened this run.
+- OWNER to decide:
+  - Amboseli (12053) price: Ol Tukai Lodge's 2026 rack rates look like about USD 290 to 325 per person sharing, full board, park fees extra, against the USD 160 our mid-range formula allows. The PDF text was jumbled, so please check it: https://oltukailodge.com/downloads/rates-catalogue.pdf. At those rates the trip would be about USD 1,780 to 1,850, not 1,490. Keep the price if your contract rate covers it; otherwise raise it or name a cheaper lodge. Price not changed.
+  - Birding (11898), Days 13 and 14: "Lake Manyara Hotel" may now trade as Lake Manyara Wildlife Lodge. Could not confirm; please check the name with your Arusha contacts. Page name kept.
+- Checks: KWS Amboseli page (fee USD 90 / 45, 400+ bird species) and the Beesley's lark estimate (fewer than 70 birds, Wikipedia citing October 2024 surveys) read today. The imports had not been checked on the live site when this was written.
+- Could not open: https://divulgeadventures.com/wp-json/dvg/v1/trip-prices (web fetch asked for permission and nobody was there to approve it; not retried); Safarilink's Amboseli page (blocked automated reading).
+- Next: R32 9-day-lake-magadi-birding-safari (11896), R33 5-day-masai-mara-birding-safari (11893).
+
 ## 2026-12-15 18:48 | Refresh
 - "Go to Botswana in January for Zebra on the Pans, Newborn Antelope and Quiet Camps" https://divulgeadventures.com/botswana-in-january/ (SEO title "Botswana in January: 3 Best Areas for Zebra and Newborns"). Botswana, Destination Tips; review score 9; about 3,000 words, validate.py PASS. No catch-up owed and today's 2 new posts were done earlier.
 - New, to win the click: a direct "Is January a good time to visit Botswana?" answer, zebra arrival dates from a collar study (Oryx), a which-week-to-book table, starting prices by trip and tier, and a 10-day route. The meta description says "7-day trips from US$3,600"; the post explains that this is the April-May, 6-guest price and January is quoted separately. OWNER: please check you are happy to show that figure for January, or send us a January price.

@@ -42,8 +42,8 @@ Every trip below scored under 90 in Rank Math on 7 Dec 2026 (most 45-67). Work t
 | R27 | Kenya | 3-day-masai-mara-safari-from-mombasa | 12059 | done 2026-12-15 | 3 day masai mara safari from mombasa | kenya-12059-3-day-masai-mara-safari-from-mombasa.json |
 | R28 | Kenya | 3-day-masai-mara-fly-in-safari | 12057 | done 2026-12-15 | 3 day masai mara fly-in safari | kenya-12057-3-day-masai-mara-fly-in-safari.json |
 | R29 | Kenya | 3-day-lewa-fly-in-safari | 12055 | done 2026-12-15 | 3 day lewa fly-in safari | kenya-12055-3-day-lewa-fly-in-safari.json |
-| R30 | Kenya | 3-day-amboseli-fly-in-safari | 12053 | todo |  |  |
-| R31 | Kenya | kenya-and-tanzania-birding-safari | 11898 | todo |  |  |
+| R30 | Kenya | 3-day-amboseli-fly-in-safari | 12053 | done 2026-12-15 | 3 day amboseli fly-in safari | kenya-12053-3-day-amboseli-fly-in-safari.json |
+| R31 | Kenya | kenya-and-tanzania-birding-safari | 11898 | done 2026-12-15 | Kenya and Tanzania birding safari | birding-kenya-kenya-and-tanzania-birding-safari.json |
 | R32 | Kenya | 9-day-lake-magadi-birding-safari | 11896 | todo |  |  |
 | R33 | Kenya | 5-day-masai-mara-birding-safari | 11893 | todo |  |  |
 | R34 | Kenya | 19-day-kenya-turaco-birding-safari | 11891 | todo |  |  |
