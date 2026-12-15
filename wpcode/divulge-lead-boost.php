@@ -375,27 +375,36 @@ add_filter( 'widget_display_callback', function ( $instance, $widget, $args ) {
 
 /* ---------- 4. Free price guide signup ---------- */
 
+// The guide PDF is copied from GitHub into the Media Library (so links point at divulgeadventures.com,
+// which helps the email reach the inbox). It is copied again whenever assets/guide-version.txt changes.
 function dvg_lb_guide_url( $fetch = false ) {
-	$url = get_option( 'dvg_lb_guide_url' );
-	if ( $url ) {
-		return $url;
+	$g = get_option( 'dvg_lb_guide', array() );
+	if ( ! $fetch ) {
+		return ! empty( $g['url'] ) ? $g['url'] : DVG_LB_GUIDE_SRC;
 	}
-	if ( $fetch ) {
-		require_once ABSPATH . 'wp-admin/includes/file.php';
-		require_once ABSPATH . 'wp-admin/includes/media.php';
-		require_once ABSPATH . 'wp-admin/includes/image.php';
-		$tmp = download_url( DVG_LB_GUIDE_SRC, 60 );
-		if ( ! is_wp_error( $tmp ) ) {
-			$att = media_handle_sideload( array( 'name' => 'kenya-tanzania-safari-price-guide-2027.pdf', 'tmp_name' => $tmp ), 0, 'Kenya and Tanzania Safari Price Guide 2027' );
-			if ( ! is_wp_error( $att ) ) {
-				$url = wp_get_attachment_url( $att );
-				update_option( 'dvg_lb_guide_url', $url, false );
-				return $url;
-			}
-			@unlink( $tmp );
-		}
+	$r   = wp_remote_get( str_replace( 'kenya-tanzania-safari-price-guide-2027.pdf', 'guide-version.txt', DVG_LB_GUIDE_SRC ), array( 'timeout' => 15 ) );
+	$ver = ( ! is_wp_error( $r ) && 200 === (int) wp_remote_retrieve_response_code( $r ) ) ? trim( wp_remote_retrieve_body( $r ) ) : '1';
+	if ( ! empty( $g['url'] ) && isset( $g['ver'] ) && $g['ver'] === $ver ) {
+		return $g['url'];
 	}
-	return DVG_LB_GUIDE_SRC;
+	require_once ABSPATH . 'wp-admin/includes/file.php';
+	require_once ABSPATH . 'wp-admin/includes/media.php';
+	require_once ABSPATH . 'wp-admin/includes/image.php';
+	$tmp = download_url( DVG_LB_GUIDE_SRC, 90 );
+	if ( is_wp_error( $tmp ) ) {
+		return ! empty( $g['url'] ) ? $g['url'] : DVG_LB_GUIDE_SRC;
+	}
+	$att = media_handle_sideload( array( 'name' => 'divulge-kenya-tanzania-safari-price-guide-2027.pdf', 'tmp_name' => $tmp ), 0, 'Kenya and Tanzania Safari Price Guide 2027' );
+	if ( is_wp_error( $att ) ) {
+		@unlink( $tmp );
+		return ! empty( $g['url'] ) ? $g['url'] : DVG_LB_GUIDE_SRC;
+	}
+	if ( ! empty( $g['id'] ) ) {
+		wp_delete_attachment( (int) $g['id'], true );
+	}
+	$g = array( 'ver' => $ver, 'id' => $att, 'url' => wp_get_attachment_url( $att ) );
+	update_option( 'dvg_lb_guide', $g, false );
+	return $g['url'];
 }
 
 function dvg_lb_guide_box() {
@@ -432,6 +441,7 @@ function dvg_lb_guide_submit() {
 	}
 	$email = isset( $_POST['email'] ) ? sanitize_email( wp_unslash( $_POST['email'] ) ) : '';
 	$name  = isset( $_POST['fname'] ) ? sanitize_text_field( wp_unslash( $_POST['fname'] ) ) : '';
+	$name  = function_exists( 'mb_convert_case' ) ? mb_convert_case( mb_strtolower( $name, 'UTF-8' ), MB_CASE_TITLE, 'UTF-8' ) : ucwords( strtolower( $name ) );
 	$when  = isset( $_POST['when'] ) ? sanitize_text_field( wp_unslash( $_POST['when'] ) ) : '';
 	$ip    = isset( $_SERVER['REMOTE_ADDR'] ) ? $_SERVER['REMOTE_ADDR'] : '';
 	$rk    = 'dvg_lb_rl_' . md5( $ip );
@@ -452,12 +462,20 @@ function dvg_lb_guide_submit() {
 		. '<p><a href="' . esc_url( $pdf ) . '" style="background:#C97A3D;color:#ffffff;padding:10px 22px;border-radius:24px;text-decoration:none;font-weight:bold;">Open the Price Guide (PDF)</a></p>'
 		. '<p>Every safari in the guide can be tailored to your dates, group and budget. Reply to this email, message us on <a href="https://wa.me/254706223888">WhatsApp +254 706 223888</a> or <a href="https://divulgeadventures.com/safari-proposal-request/">request your free quote</a>, and we will send you a day-by-day itinerary with an exact price.</p>'
 		. '<p>Kind regards,<br />Erick M<br />Tour Consultant, Divulge Adventures<br />+254 706 223888 | bookings@divulgeadventures.com<br /><a href="https://www.divulgeadventures.com">www.divulgeadventures.com</a></p>';
+	$GLOBALS['dvg_lb_mail'] = true; // adds a plain-text version (see phpmailer_init below)
 	wp_mail( $email, 'Your Kenya & Tanzania Safari Price Guide 2027', $body, $headers );
-	wp_mail( DVG_LB_NOTIFY, 'New guide lead: ' . ( $name ? $name : $email ), '<p>Name: ' . esc_html( $name ) . '<br />Email: ' . esc_html( $email ) . '<br />Travelling: ' . esc_html( $when ? $when : 'not given' ) . '<br />Signed up on: ' . esc_html( $back ) . '</p>', array( 'Content-Type: text/html; charset=UTF-8', 'Reply-To: ' . $email ) );
+	wp_mail( DVG_LB_NOTIFY, 'New guide lead: ' . ( $name ? $name : $email ), '<p>Name: ' . esc_html( $name ) . '<br />Email: ' . esc_html( $email ) . '<br />Travelling: ' . esc_html( $when ? $when : 'not given' ) . '<br />Signed up on: ' . esc_html( $back ) . '</p>', array( 'Content-Type: text/html; charset=UTF-8', 'From: Divulge Website <' . DVG_LB_NOTIFY . '>', 'Reply-To: ' . $email ) );
+	$GLOBALS['dvg_lb_mail'] = false;
 
 	wp_safe_redirect( add_query_arg( 'dvg_guide', 'ok', $back ) . '#dvg-guide' );
 	exit;
 }
+add_action( 'phpmailer_init', function ( $m ) {
+	if ( ! empty( $GLOBALS['dvg_lb_mail'] ) && $m->isHTML() ) {
+		$txt       = preg_replace( '#<a [^>]*href="([^"]+)"[^>]*>(.*?)</a>#i', '$2 ($1)', str_replace( array( '<br />', '</p>' ), array( "\n", "\n\n" ), $m->Body ) );
+		$m->AltBody = trim( html_entity_decode( wp_strip_all_tags( $txt ), ENT_QUOTES, 'UTF-8' ) );
+	}
+} );
 add_action( 'admin_post_nopriv_dvg_guide', 'dvg_lb_guide_submit' );
 add_action( 'admin_post_dvg_guide', 'dvg_lb_guide_submit' );
 
@@ -501,7 +519,7 @@ add_action( 'rest_api_init', function () {
 			return array(
 				'runs'                => $log,
 				'featured_widget_hidden' => get_option( 'dvg_lb_widget_hidden', '' ),
-				'guide_url'           => dvg_lb_guide_url(),
+				'guide'               => get_option( 'dvg_lb_guide', array() ),
 				'guide_subscribers'   => count( get_option( 'dvg_lb_subs', array() ) ),
 			);
 		},
