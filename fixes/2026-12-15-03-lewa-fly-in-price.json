@@ -1,0 +1,13 @@
+{
+ "note": "Owner, 15 Dec 2026: 3 Day Lewa Fly-in Safari (12055) Mid-range price changed from USD 1,660 to USD 2,040. Lewa Safari Camp's published April-May rate is USD 335 per person sharing per night, full board, instead of USD 160: USD 175 more x 2 nights, plus 8%, rounded up to USD 10. Luxury and Premium Luxury unchanged.",
+ "changes": [
+  {
+   "type": "trip_tiers",
+   "id": 12055,
+   "source_trip": 8080,
+   "mid": 2040,
+   "luxury": 2080,
+   "premium": 2720
+  }
+ ]
+}

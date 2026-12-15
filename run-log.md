@@ -4,6 +4,10 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-15 15:30 Trip Optimiser (owner answer: Lewa price)
+- 12055 3 Day Lewa Fly-in Safari: Mid-range is now USD 2,040 (was 1,660). Owner chose Lewa Safari Camp's published April-May rate of USD 335 per person sharing per night, full board, instead of USD 160: USD 175 more x 2 nights, + 8%, rounded up to USD 10. fixes/2026-12-15-03-lewa-fly-in-price.json; overview, price box and meta description updated in the trip file. No post or page quotes the old price.
+- Luxury (2,080) and Premium Luxury (2,720) unchanged, so Luxury is now only USD 40 above Mid-range. OWNER: choose whether to raise Luxury.
+
 ## 2026-12-15 14:14 Trip Optimiser
 - Done (Rank Math 90+ pass): 3 Day Masai Mara Fly-in Safari (12057, "3 day masai mara fly-in safari", kenya-12057-3-day-masai-mara-fly-in-safari.json), 3 Day Lewa Fly-in Safari (12055, "3 day lewa fly-in safari", kenya-12055-3-day-lewa-fly-in-safari.json). Both pass validate_trip.py and trip_rankmath_check.py (about 2,870 and 2,750 words, density 0.84% and 0.87%). Slugs unchanged, no force_slug. No catch-up owed (14 Dec has 3 runs).
 - Prices as shown in the site copy: Mara from USD 1,510 (Luxury 1,930, Premium Luxury 2,570); Lewa from USD 1,660 (Luxury 2,080, Premium Luxury 2,720).
