@@ -1,0 +1,13 @@
+{
+ "note": "Owner, 15 Dec 2026: Ol Tukai Lodge is a Luxury lodge; use USD 325 per person sharing per night. 3 Day Amboseli Fly-in Safari (12053) Luxury changed from USD 1,910 to USD 1,850: Mid-range 1,490 + (325 - 160) x 2 nights x 1.08 = 1,846.40, rounded up to USD 10. Mid-range and Premium Luxury unchanged.",
+ "changes": [
+  {
+   "type": "trip_tiers",
+   "id": 12053,
+   "source_trip": 8080,
+   "mid": 1490,
+   "luxury": 1850,
+   "premium": 2550
+  }
+ ]
+}

@@ -4,6 +4,12 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-15 20:29 Trip Optimiser (owner answer: Ol Tukai is a Luxury lodge)
+- 12053 3 Day Amboseli Fly-in Safari: owner says Ol Tukai Lodge is Luxury, at USD 325 per person sharing per night. Luxury is now USD 1,850 (was 1,910): 1,490 + (325 - 160) x 2 nights x 1.08, rounded up to USD 10. Mid-range 1,490 and Premium Luxury 2,550 unchanged. fixes/2026-12-15-04-amboseli-fly-in-price.json.
+- Same trip: overview, price box, meta description, highlights, FAQ and itinerary now give Ol Tukai as the Luxury lodge; Mid-range guests get "a mid-range lodge named in your quote". Both checks PASS.
+- OWNER to decide: which lodge to name for Mid-range (Amboseli Sopa Lodge is on 9 of our other trips).
+- OWNER to decide: 5 more trips name Ol Tukai at the Mid-range price: 5 Day Fly-in from Diani (12065), 6 Day Mara Amboseli Fly-in (12067), 9 Day Kenya Fly-in (12074), 14 Day Southern Kenya Birding, 19 Day Kenya Turaco Birding. Not changed.
+
 ## 2026-12-15 20:16 Trip Optimiser
 - Done (Rank Math 90+ pass): 3 Day Amboseli Fly-in Safari (12053, "3 day amboseli fly-in safari", kenya-12053-3-day-amboseli-fly-in-safari.json), 15 Day Kenya and Tanzania Birding Safari (11898, "Kenya and Tanzania birding safari", birding-kenya-kenya-and-tanzania-birding-safari.json, existing file updated). Both pass validate_trip.py and trip_rankmath_check.py (about 2,640 and 3,030 words, density 0.87% and 0.63%). Slugs unchanged, no force_slug. No catch-up owed (14 Dec has 3 runs).
 - Prices as shown in the site copy: Amboseli from USD 1,490 (Luxury 1,910, Premium Luxury 2,550); birding from USD 4,850 (Luxury 7,730, Premium Luxury 12,260).
