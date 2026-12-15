@@ -443,7 +443,28 @@ function dvg_lb_home_duo() {
 	$here = esc_url( ( is_ssl() ? 'https://' : 'http://' ) . $_SERVER['HTTP_HOST'] . strtok( $_SERVER['REQUEST_URI'], '?' ) );
 	$in   = 'width:100%; box-sizing:border-box; padding:8px 10px; border-radius:6px; border:1px solid #e3d6c6; margin:0; font-size:14px; color:#1b1b1b; background:#ffffff;';
 	$grid = '<div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:8px; margin:0 0 10px;">';
-	$img  = '<img src="' . esc_url( dvg_lb_asset( 'home-quote-lion-buffalo.jpg' ) ) . '" alt="Lion tackling a buffalo in the Masai Mara" loading="lazy" style="width:100%; height:auto; display:block; margin:0; border-radius:10px;" />';
+	$up     = 'https://divulgeadventures.com/wp-content/uploads/';
+	$slides = array(
+		array( dvg_lb_asset( 'home-quote-lion-buffalo.jpg' ), 'Lion tackling a buffalo in the Masai Mara' ),
+		array( $up . '2026/02/serengeti-wildebeest-migration-river-crossing-1024x683.jpg', 'Wildebeest crossing the Mara River during the Great Migration' ),
+		array( $up . '2026/10/leopard-sleeping-next-to-its-catch-on-a-tree-branch-in-the-masai-mara-1024x683.jpg', 'Leopard resting beside its catch in the Masai Mara' ),
+		array( $up . '2026/06/lion-standing-in-open-grassland-at-sunset.jpg', 'Lion standing in golden grass at sunset' ),
+		array( $up . '2026/10/tanzania-park-fees.jpg', 'Cheetah on a fallen tree in the Serengeti' ),
+		array( $up . '2026/10/herd-of-elephants-crossing-the-plains-below-kilimanjaro.jpg', 'Elephants crossing the plains below Kilimanjaro' ),
+		array( $up . '2026/10/wildebeest-crossing-the-mara-river-during-the-great-migration.jpg', 'Wildebeest herds on the move in the Great Migration' ),
+		array( $up . '2026/10/leopard-on-a-tree-branch-in-the-masai-mara.jpg', 'Leopard on a tree branch in the Masai Mara' ),
+		array( $up . '2026/10/male-lion-walking-across-the-plains-of-the-masai-mara.jpg', 'Male lion walking across the Masai Mara plains' ),
+		array( $up . '2026/10/male-lion-on-a-rock-in-the-serengeti.jpg', 'Male lion resting on a rock in the Serengeti' ),
+	);
+	$imgs = '';
+	$dots = '';
+	foreach ( $slides as $i => $sl ) {
+		$imgs .= '<img src="' . esc_url( $sl[0] ) . '" alt="' . esc_attr( $sl[1] ) . '" ' . ( $i ? 'loading="lazy" ' : '' ) . 'style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; margin:0; opacity:' . ( $i ? '0' : '1' ) . '; transition:opacity .8s ease;" />';
+		$dots .= '<button type="button" aria-label="Photo ' . ( $i + 1 ) . '" style="width:9px; height:9px; padding:0; border:0; border-radius:50%; margin:0 3px; cursor:pointer; background:' . ( $i ? 'rgba(255,255,255,.55)' : '#ffffff' ) . ';"></button>';
+	}
+	$img = '<div class="dvg-slider" style="position:absolute; inset:0;">' . $imgs
+		. '<div style="position:absolute; left:0; right:0; bottom:10px; text-align:center; line-height:0;">' . $dots . '</div></div>'
+		. '<script>(function(){var w=document.querySelectorAll(".dvg-slider");w.forEach(function(el){if(el.dataset.on)return;el.dataset.on=1;var im=el.querySelectorAll("img"),d=el.querySelectorAll("button"),n=0,t;function go(k){im[n].style.opacity=0;d[n].style.background="rgba(255,255,255,.55)";n=(k+im.length)%im.length;im[n].style.opacity=1;d[n].style.background="#fff";}function play(){clearInterval(t);t=setInterval(function(){go(n+1);},4500);}d.forEach(function(b,i){b.addEventListener("click",function(){go(i);play();});});el.addEventListener("mouseenter",function(){clearInterval(t);});el.addEventListener("mouseleave",play);play();});})();</script>';
 	if ( $ok ) {
 		$quote = '<div style="padding:22px;"><p style="margin:0 0 10px; font-size:19px; font-weight:bold; color:#043D0E;">Thank you, your request is with our team</p>'
 			. '<p style="margin:0 0 16px; font-size:14px; color:#333333; line-height:1.6;">We will send your free tailor-made itinerary and quote within 24 hours. Can’t wait? Chat with us now.</p>'
@@ -477,7 +498,7 @@ function dvg_lb_home_duo() {
 	$GLOBALS['dvg_lb_inline'] = true;
 	return '<div class="dvg-home-duo" style="width:100%; box-sizing:border-box; margin:24px 0; padding:0 16px; display:flex; flex-wrap:wrap; gap:16px; align-items:stretch;">'
 		. '<div id="dvg-quick" style="flex:1 1 340px; background:#f6efe7; border-radius:10px; overflow:hidden; display:flex; flex-direction:column; justify-content:center;">' . $quote . '</div>'
-		. '<div style="flex:1.3 1 360px; align-self:center;">' . $img . '</div>'
+		. '<div style="flex:1.3 1 360px; position:relative; min-height:240px; border-radius:10px; overflow:hidden; background:#e9e2d6;">' . $img . '</div>'
 		. '<div style="flex:1 1 340px; display:flex;"><div style="width:100%;">' . dvg_lb_guide_html( 'duo' ) . '</div></div>'
 		. '</div>';
 }
