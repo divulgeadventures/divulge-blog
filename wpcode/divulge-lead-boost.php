@@ -22,8 +22,6 @@
 
 if ( ! defined( 'DVG_LB_LICENCE' ) )    define( 'DVG_LB_LICENCE', 'TRA1/47/C01/25894' );
 if ( ! defined( 'DVG_LB_NOTIFY' ) )     define( 'DVG_LB_NOTIFY', 'sales@divulgeadventures.com' );
-// Reply check: the password of the mailbox above (sales@). Leave empty to turn the automatic reply check off.
-if ( ! defined( 'DVG_LB_IMAP_PASS' ) )  define( 'DVG_LB_IMAP_PASS', '' );
 if ( ! defined( 'DVG_LB_GUIDE_SRC' ) )  define( 'DVG_LB_GUIDE_SRC', 'https://raw.githubusercontent.com/divulgeadventures/divulge-blog/main/assets/kenya-tanzania-safari-price-guide-2027.pdf' );
 
 /* ---------- 1. "Price on request" -> live From price ---------- */
@@ -519,8 +517,8 @@ add_action( 'admin_post_nopriv_dvg_guide', 'dvg_lb_guide_submit' );
 add_action( 'admin_post_dvg_guide', 'dvg_lb_guide_submit' );
 
 /* ---------- Automatic follow-ups for guide leads ---------- */
-// Day 1, Day 3 and Day 7 emails from the sales address. Stops when the lead replies by email,
-// unsubscribes, or you press "Stop follow-ups" (Tools > Divulge Lead Boost), e.g. after a WhatsApp reply.
+// Day 1, Day 3 and Day 7 emails from the sales address. Stops when the lead unsubscribes
+// or you press "Stop follow-ups" (Tools > Divulge Lead Boost) after they reply.
 
 function dvg_lb_mail_wrap( $html, $tok ) {
 	$unsub = add_query_arg( 'dvg_unsub', $tok, home_url( '/' ) );
@@ -542,75 +540,11 @@ function dvg_lb_topic( $r ) {
 	return array( $pid, $pid ? get_the_title( $pid ) : '' );
 }
 
-// Stops follow-ups for any lead who has emailed the sales mailbox since signing up (checked hourly, no credits used).
-function dvg_lb_check_replies( &$subs ) {
-	if ( ! DVG_LB_IMAP_PASS ) {
-		return 'off (no mailbox password set)';
-	}
-	if ( ! function_exists( 'imap_open' ) ) {
-		return 'not available (the PHP IMAP extension is off on the server)';
-	}
-	$open = array();
-	foreach ( $subs as $i => $r ) {
-		if ( isset( $r['fu'] ) && empty( $r['stop'] ) && $r['fu'] < 3 ) {
-			$open[] = $i;
-		}
-	}
-	if ( ! $open ) {
-		return 'ok, no open leads (' . current_time( 'mysql' ) . ')';
-	}
-	imap_timeout( IMAP_OPENTIMEOUT, 8 );
-	imap_timeout( IMAP_READTIMEOUT, 8 );
-	$mb    = false;
-	$errs  = array();
-	$saved = get_option( 'dvg_lb_imap_box' );
-	$boxes = array(
-		'{127.0.0.1:993/imap/ssl/novalidate-cert}INBOX',
-		'{127.0.0.1:143/imap/notls}INBOX',
-		'{127.0.0.1:143/imap/tls/novalidate-cert}INBOX',
-		'{localhost:993/imap/ssl/novalidate-cert}INBOX',
-		'{localhost:143/imap/notls}INBOX',
-		'{198.54.114.253:993/imap/ssl/novalidate-cert}INBOX',
-		'{' . gethostname() . ':993/imap/ssl/novalidate-cert}INBOX',
-	);
-	if ( $saved ) {
-		array_unshift( $boxes, $saved );
-	}
-	foreach ( array_unique( $boxes ) as $box ) {
-		$mb = @imap_open( $box, DVG_LB_NOTIFY, DVG_LB_IMAP_PASS, OP_READONLY, 1 );
-		if ( $mb ) {
-			update_option( 'dvg_lb_imap_box', $box, false );
-			break;
-		}
-		$e      = imap_errors();
-		$errs[] = preg_replace( '/[{}]|INBOX|\/imap|novalidate-cert/', '', $box ) . ' = ' . ( $e ? end( $e ) : 'failed' );
-	}
-	if ( ! $mb ) {
-		return 'could not open the mailbox. Tried: ' . implode( ' | ', $errs );
-	}
-	$n = 0;
-	foreach ( $open as $i ) {
-		$since = gmdate( 'j-M-Y', (int) $subs[ $i ]['ts'] - DAY_IN_SECONDS );
-		$found = imap_search( $mb, 'FROM "' . str_replace( '"', '', $subs[ $i ]['email'] ) . '" SINCE "' . $since . '"' );
-		if ( $found ) {
-			$subs[ $i ]['stop'] = 3;
-			$n++;
-		}
-	}
-	imap_close( $mb );
-	imap_errors();
-	return 'ok (' . current_time( 'mysql' ) . '), ' . $n . ' new repl' . ( 1 === $n ? 'y' : 'ies' ) . ' found';
-}
-
 function dvg_lb_run_followups() {
 	$subs = get_option( 'dvg_lb_subs', array() );
 	$now  = time();
 	$sent = 0;
-	$before = wp_json_encode( $subs );
-	update_option( 'dvg_lb_reply_check', dvg_lb_check_replies( $subs ), false );
-	if ( wp_json_encode( $subs ) !== $before ) {
-		$sent++; // make sure the stops are saved
-	}
+
 	foreach ( $subs as $i => $r ) {
 		if ( ! isset( $r['fu'] ) || ! empty( $r['stop'] ) || $r['fu'] >= 3 || empty( $r['ts'] ) ) {
 			continue; // older test signups have no follow-up data and are skipped
@@ -676,7 +610,7 @@ add_action( 'admin_menu', function () {
 	add_management_page( 'Divulge Lead Boost', 'Divulge Lead Boost', 'manage_options', 'dvg-lead-boost', function () {
 		if ( isset( $_POST['dvg_lb_fu_now'] ) && check_admin_referer( 'dvg_lb' ) ) {
 			dvg_lb_run_followups();
-			echo '<div class="notice notice-success"><p>Reply check and follow-ups run: ' . esc_html( get_option( 'dvg_lb_reply_check', '' ) ) . '</p></div>';
+			echo '<div class="notice notice-success"><p>Follow-ups checked and sent where due.</p></div>';
 		}
 		if ( isset( $_POST['dvg_lb_run'] ) && check_admin_referer( 'dvg_lb' ) ) {
 			$c = dvg_lb_run_prices();
@@ -692,7 +626,7 @@ add_action( 'admin_menu', function () {
 			}
 		}
 		$subs = get_option( 'dvg_lb_subs', array() );
-		echo '<div class="wrap"><h1>Divulge Lead Boost</h1><p>Automatic reply check: ' . esc_html( get_option( 'dvg_lb_reply_check', 'not run yet' ) ) . '</p>';
+		echo '<div class="wrap"><h1>Divulge Lead Boost</h1><p>When a lead replies (email or WhatsApp), press Stop follow-ups next to their name.</p>';
 		echo '<h2>Guide leads (latest 30)</h2><table class="widefat striped"><thead><tr><th>Date</th><th>Name</th><th>Email</th><th>Travelling</th><th>Follow-ups</th><th></th></tr></thead><tbody>';
 		$labels = array( 'Day 1 due', 'Day 1 sent', 'Day 3 sent', 'All sent' );
 		foreach ( array_slice( array_reverse( $subs, true ), 0, 30, true ) as $k => $r ) {
@@ -703,7 +637,7 @@ add_action( 'admin_menu', function () {
 		}
 		echo '</tbody></table><form method="post">';
 		wp_nonce_field( 'dvg_lb' );
-		echo '<p><button class="button button-primary" name="dvg_lb_run" value="1">Run the price fix now</button> <button class="button" name="dvg_lb_fu_now" value="1">Check replies and send follow-ups now</button></p></form>';
+		echo '<p><button class="button button-primary" name="dvg_lb_run" value="1">Run the price fix now</button> <button class="button" name="dvg_lb_fu_now" value="1">Send due follow-ups now</button></p></form>';
 		echo '<p>Guide subscribers: <strong>' . count( $subs ) . '</strong> &nbsp; <a class="button" href="' . esc_url( wp_nonce_url( admin_url( 'admin-post.php?action=dvg_lb_csv' ), 'dvg_lb_csv' ) ) . '">Download CSV</a></p>';
 		echo '<h2>Recent runs</h2><pre style="white-space:pre-wrap;">' . esc_html( wp_json_encode( get_option( 'dvg_lb_log', array() ), JSON_PRETTY_PRINT ) ) . '</pre></div>';
 	} );
@@ -734,7 +668,6 @@ add_action( 'rest_api_init', function () {
 				'featured_widget_hidden' => get_option( 'dvg_lb_widget_hidden', '' ),
 				'guide'               => get_option( 'dvg_lb_guide', array() ),
 				'guide_subscribers'   => count( get_option( 'dvg_lb_subs', array() ) ),
-				'reply_check'         => get_option( 'dvg_lb_reply_check', 'not run yet' ),
 			);
 		},
 	) );
