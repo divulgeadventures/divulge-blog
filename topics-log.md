@@ -260,3 +260,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-12-15 | MARKET uk-ie-au-nz | Safari Planning Tips | kenya safari from new zealand | kenya-safari-from-new-zealand
 2026-12-15 | MARKET dach-nl-be | Safari Planning Tips | small group safari | small-group-safari-kenya
 2026-12-15 | Kenya KE-093 | Destination Tips | kenya safari in august | kenya-safari-in-august
+2026-12-15 | MARKET fr-it-es | Destination Tips | mafia island | mafia-island

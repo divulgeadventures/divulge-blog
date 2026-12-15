@@ -4,6 +4,14 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-15 13:37 | Market agent fr-it-es
+- "Whale Sharks or Baby Turtles? Pick Your Month for Mafia Island Before You Pick a Hotel" https://divulgeadventures.com/mafia-island/ (SEO title "Mafia Island: Best Whale Shark Months and a 4-Night Plan"; queue row 16, bank TZ-211; TZ-184 and TZ-233 marked covered). Destination Tips; status publish, scheduled 2026-12-15 15:00 +03:00 (14:00 taken); review score 9; about 3,250 words, validate.py PASS.
+- Facts checked December 2026: whale shark season (ISRA, Frontiers 2020, Marine Megafauna Foundation), official marine park fee notice of 2021 (US$20 a day; US$23.60 is charged on the island, which fits 18% tax added), FCDO Tanzania pages, route listings for Paris, Dar es Salaam and Zanzibar. Euro figures at US$1.0754 (ECB 14 Dec, from today's dach-nl-be run). Flight (US$150 one way) and whale shark trip (US$50-120) prices come from local operators and travel sites, and the post says they are a guide only.
+- OWNER: we have no Mafia trip page, so the post offers the island as a tailor-made extension. Please confirm you are happy to sell it; a fixed "safari plus Mafia" trip would give this page something to book.
+- Images: 2 owner photos (Zanzibar boat, last used 1 Dec; Julius Nyerere National Park), featured + 3 body from Unsplash (whale shark, turtle, dhow off Dar es Salaam, fruit bats). Chosen from descriptions, not viewed. No credits; credit check: nothing to strip. No field notes available. Four place names added to spelling-allowlist.txt.
+- No catch-up owed (14 Dec is an even date; 13 Dec is done). No indexing pause (7 Dec report has no warning). Translation blocks added to fr.md, it.md and es.md.
+- Could not open: marineparks.go.tz home page (permission not granted), so the 2021 fee notice could not be confirmed as the latest; flightsfrom.com; one Mafia lodge page (redirect loop); the Tanzania turtle report on cms.int. Next row: 17, pemba island (3 todo rows left, so add 6 new rows first).
+
 ## 2026-12-15 12:48 | New post 2
 - "How to Plan a Kenya Safari in August Without Betting Everything on the River Crossings" https://divulgeadventures.com/kenya-safari-in-august/ (SEO title "Kenya Safari in August: 4 Mara Nights Give the Best Odds"). Kenya, Destination Tips; owner idea, bank row KE-093 done. Status publish, review score 9, scheduled 2026-12-15 14:00 +03:00; about 3,100 words, validate.py PASS. No catch-up owed (13 and 14 Dec each have 2 posts). Taken ahead of Mikumi, Katavi, Gombe and Tanzania in July because today's first post was already Tanzania.
 - What is new in it: the Mara Conservancy's own reports show that rain emptied the Mara Triangle of wildebeest partway through August in both 2025 and 2026, so the post plans routes that still work if that happens. It also corrects the Maralal Camel Derby date (25-28 September 2025; many sites still say August).

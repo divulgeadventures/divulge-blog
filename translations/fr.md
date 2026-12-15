@@ -23,3 +23,7 @@ Paste each into GTranslate's editor on the /fr/ page, then change "to paste" to 
 ### /fr/mombasa-old-town/ (2026-12-13) | status: to paste
 - Title (max 60 characters): Vieille ville de Mombasa : Fort Jesus et circuit Kenya
 - Meta description (max 155 characters): Vieille ville de Mombasa et Fort Jesus : vols depuis Paris, train depuis Nairobi, plages, excursions et prix en euros. Safari Kenya depuis la côte.
+
+### /fr/mafia-island/ (2026-12-15) | status: to paste
+- Title (max 60 characters): Île de Mafia, Tanzanie : requins-baleines et safari
+- Meta description (max 155 characters): Île de Mafia en Tanzanie : quand voir les requins-baleines, vols depuis Paris, droits du parc marin, où dormir et prix en euros. À combiner avec un safari.

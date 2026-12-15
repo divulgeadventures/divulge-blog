@@ -1430,3 +1430,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2026/10/marabou-stork-and-vulture-at-a-wildebeest-carcass-by-the-mara-river.jpg | kenya-safari-in-august
 2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2026/01/Tsavo-West-National-Park.jpg | kenya-safari-in-august
 2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2026/10/kenya-safari-in-december.jpg | kenya-safari-in-august
+2026-12-15 | https://images.unsplash.com/photo-1544552866-49ce864ff896?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8d2hhbGUlMjBzaGFyayUyMHNub3JrZWxpbmd8ZW58MHwwfHx8MTc5NzMzMDYzMHwy&ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | mafia-island
+2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2026/05/zanzibar_island_boat.jpg | mafia-island
+2026-12-15 | https://images.unsplash.com/photo-1779407974626-b8fd2ef2558d?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8NHx8Z3JlZW4lMjB0dXJ0bGUlMjBjb3JhbCUyMHJlZWZ8ZW58MHwwfHx8MTc5NzMzMDYzMXwy&ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | mafia-island
+2026-12-15 | https://images.unsplash.com/photo-1770811681531-0bf46b206517?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8Zmx5aW5nJTIwZm94JTIwZnJ1aXQlMjBiYXQlMjBoYW5naW5nJTIwdHJlZXxlbnwwfDB8fHwxNzk3MzMwNjY2fDI&ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | mafia-island
+2026-12-15 | https://images.unsplash.com/photo-1763287900721-69d6ac0b91f7?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Nnx8ZGhvdyUyMFRhbnphbmlhJTIwb2NlYW58ZW58MHwwfHx8MTc5NzMzMDY2NXwy&ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | mafia-island
+2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2026/05/Julius-Nyerere-National-Park.jpg | mafia-island

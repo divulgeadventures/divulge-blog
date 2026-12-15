@@ -23,3 +23,7 @@ Paste each into GTranslate's editor on the /es/ page, then change "to paste" to 
 ### /es/mombasa-old-town/ (2026-12-13) | status: to paste
 - Title (max 60 characters): Mombasa casco antiguo: Fort Jesus y viaje a Kenia
 - Meta description (max 155 characters): Guía del casco antiguo de Mombasa y Fort Jesus: vuelos desde Madrid y Barcelona, tren desde Nairobi, playas, excursiones y precios en euros. Safari Kenia.
+
+### /es/mafia-island/ (2026-12-15) | status: to paste
+- Title (max 60 characters): Isla de Mafia, Tanzania: tiburón ballena, playa y safari
+- Meta description (max 155 characters): Isla de Mafia en Tanzania: cuándo ver el tiburón ballena, vuelos desde Madrid vía Zanzíbar, tasa del parque marino, dónde dormir y precios en euros.
