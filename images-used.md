@@ -1410,3 +1410,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2026/10/wildebeest-herd-heading-across-the-serengeti-during-the-migration.jpg | great-migration-safari-from-usa
 2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_safari-27.jpg | great-migration-safari-from-usa
 2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2026/02/serengeti-wildebeest-migration-river-crossing-scaled.jpg | great-migration-safari-from-usa
+2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2026/10/large-flock-of-flamingos-in-the-serengeti-tanzania.jpg | lake-natron
+2026-12-15 | https://images.unsplash.com/photo-1643708473284-1c238f7acac7?ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | lake-natron
+2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2026/10/flamingos-taking-flight-over-lake-nakuru-kenya.jpg | lake-natron
+2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2026/10/tanzania-northern-circuit-itinerary.jpg | lake-natron
+2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2026/10/serengeti-in-december.jpg | lake-natron

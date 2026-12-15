@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-15 08:48 | New post 1
+- "Lake Natron Deserves Two Nights: Flamingos, a Live Volcano and the Road That Gets You There" https://divulgeadventures.com/lake-natron/ (SEO title "Lake Natron: Best Time, Honest Fees and a 2-Night Plan"). Tanzania, Destination Tips; oldest unchecked owner idea (bank row TZ-209 done; TZ-109, TZ-183, TZ-200, TZ-224 and TZ-296 marked covered). Status publish, review score 9, scheduled 2026-12-15 10:00 +03:00; about 3,250 words, validate.py PASS. No catch-up owed (13 and 14 Dec each have 2 posts). Next idea: a Kenya one for post 2, since today already has Tanzania.
+- Facts to know: flamingo nesting is not reliable (Rufford report, Feb 2026: about 45,000 nests in March 2025, about 15% of chicks survived). Local fees come to about US$114 per adult for two lodge nights. The fee amounts come from an independent October 2026 list, partly matched by two lodges' own pages, because TAWA's official tariff could not be opened; the post says so. OWNER: please confirm the fees with your Arusha contacts. No current Divulge trip stops at Lake Natron, so the post offers it as an add-on.
+- OWNER: please link the post from the Lake Natron card on /tanzania-national-parks/ (the task cannot edit pages).
+- Images: featured owner photo (flamingo flock, northern Tanzania) + 4 body: 3 owner (Lake Nakuru flamingos, Ngorongoro Crater walls, Serengeti giraffe) and 1 Unsplash (lesser flamingo). No photo of Lake Natron itself was available, so no alt text says a photo shows it. No credits. No field notes available.
+- Could not open: 2 TAWA fee PDFs and tawa.go.tz/protected-areas (site blocked automated reading); Lake Natron Camp's fee spreadsheet (unreadable); BirdLife factsheets for the lake and for the lesser flamingo (no data loaded); en.wikivoyage.org Lake Natron (not found).
+
 ## 2026-12-15 08:12 Trip Optimiser (owner answers)
 - 13698 10 Day Kenya and Tanzania: Ngorongoro nights now at Ngorongoro Coffee Lodge, Karatu. Owner chose USD 4,770 Mid-range (was 4,030): Serengeti Explorer at Elewana's 2027 April-May rack rate of USD 386 per person sharing, full board, instead of USD 160, + 8%. Luxury 5,880 and Premium Luxury 8,800 unchanged. Two guests: USD 5,670. fixes/2026-12-15-01-kenya-tanzania-10-day-price.json.
 - 11898 15 Day Kenya and Tanzania Birding Safari: Ngorongoro Coffee Lodge (2 nights) and Tamba Tented Camp (3 nights) replace the two Sopa lodges; "Price on request" replaced by the page's tier prices (4,850 / 7,730 / 12,260, unchanged). File still has older Rank Math gaps; queue row R31 covers them.
@@ -855,43 +862,3 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 - Could not open: etakenya.go.ke/faqs and ECB rate page (fetch permission timeout); Kenya Airways Madrid page served Bristol content, so no KQ Madrid claim made.
 ## 2026-11-25 13:33 Trip Optimiser
 - Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run).
-
-## 2026-11-25 12:48 | New post 2
-- "Serengeti Sopa Lodge Is Now Serengeti Explorer, and the Hilltop View Is Still the Point" – https://divulgeadventures.com/serengeti-sopa-lodge/
-- Tanzania (owner idea from TOPIC_IDEAS.md, matched to existing bank row TZ-136), Accommodation Guide; status publish, review score 8; scheduled for 13:00 Nairobi time. Took the Serengeti Sopa idea ahead of the older Ashnil and Mara Sopa ideas because Kenya already has a daily post and three market posts today; no Tanzania group row exists.
-- Key finding: Serengeti Sopa Lodge was demolished, rebuilt and reopened in January 2025 as Serengeti Explorer by Elewana (Sopa's Aug 2026 newsletter, Minor Hotels release); Ngorongoro Sopa is also rebranded (no confirmed reopening date found). OWNER ACTION: trips 10-day-kenya-tanzania-safari-masai-mara-serengeti and kenya-and-tanzania-birding-safari still list "Serengeti Sopa Lodge" and "Ngorongoro Sopa Lodge"; the Ngorongoro Sopa owner idea / TZ-129 should be rethought.
-- Images: 5 in the body (3 owner photos, 2 Unsplash: pool with acacias, lion cub on a Serengeti kopje) plus an owner featured image; no credits. No field notes available. Removed the TripAdvisor/SafariBookings review line under the orange CTA because validate.py flags its bold text as bold-in-paragraph.
-- Fees from TANAPA (conservation and concession, incl. VAT) and NCAA transit, checked November 2026; TANAPA's newest online tariff PDF is 2023/24, so readers are told to confirm. Launch rack rates (March 2025) quoted and dated.
-- Could not open: sopalodges.com Serengeti category page (served the Samburu Sopa page instead).
-
-## 2026-11-25 11:35 | Market agent dach-nl-be
-- Post: "A Practical Guide to Planning a Kenya Safari From Germany" https://divulgeadventures.com/kenya-safari-from-germany/
-- Status: publish, scheduled 2026-11-25 12:00 +03:00; review score 9 (queue row 1; TOPIC_BANK KE-177 marked done)
-- Images: 5 owner photos (featured + 4 in body), 0 Unsplash; no field notes available
-- Facts: Auswärtiges Amt Kenya page (Stand 25.11.2026: Teilreisewarnung, eTA window, Kenyan health insurance), etakenya.go.ke (US$30), NHS Fit for Travel, ECB rate 1 EUR = US$1.0963 (24 Nov 2026), LH FRA-NBO nonstop and Discover FRA-MBA from schedule sites. Ebola notice on the AA page left out (not fully verified).
-- Could not open: discover-airlines.com route page and flightsfrom.com FRA-NBO (site errors); MUC-NBO / AMS-NBO schedules (fetch permission timeout), so no Munich or Amsterdam nonstop claims were made.
-
-## 2026-11-25 09:50 | Market agent uk-ie-au-nz
-- "Booking a Kenya Safari Holiday From Britain? Pick the Length First, Then the School Holiday" – https://divulgeadventures.com/kenya-safari-holidays/
-- Queue row 1 (kenya safari holidays), Safari Planning Tips; status publish, review score 8; scheduled for 11:00 Nairobi time.
-- Images: 4 in the body plus featured, all owner photos from the Media Library; no Unsplash, no credits. No field notes available.
-- Facts: FCDO Kenya advice and entry requirements (eTA, passport, new Kenyan Government travel health insurance from Oct 2026), etakenya.go.ke FAQs (US$30), NHS Fit for Travel / TravelHealthPro, Heathrow-Nairobi nonstops (BA, Kenya Airways, ~9h). Prices kept in USD: no verifiable current GBP rate could be found, so no sterling conversions.
-- Could not open: etakenya.go.ke/en (permission timeout), x-rates.com and exchangerates.org.uk (no current rate shown).
-
-## 2026-11-25 08:48 | New post 1
-- "Ngare Ndare Forest: Canopy Walk, Blue Pools and the Elephant Corridor to Lewa" – https://divulgeadventures.com/ngare-ndare-forest/
-- Kenya (owner idea from TOPIC_IDEAS.md, added as KE-395), Destination Tips; status publish, review score 8; scheduled for 10:00 Nairobi time. The cycle gave Rwanda, which has no group rows, so the oldest owner idea came next; no group row was used (Kenya KE-390 and Botswana BW-321 remain).
-- Images: 5 in the body (4 from the owner's Media Library: Lewa oryx with Mount Kenya, Mount Kenya near Lamuria, Mount Kenya peaks, Ol Pejeta; 1 from Unsplash: forest stream) plus an owner featured image (Mount Kenya from the Mweiga road); no credits. The Lewa oryx photo was last used 13 Nov (no other Lewa owner photo exists). No field notes available.
-- Facts from ngarendare.org (directions, booking hours, rules, seasons) and UNESCO decision 37 COM 8B.9 and its 2013 press release (World Heritage extension, 9.8 km elephant corridor). No fee figures stated: the trust's site publishes none and press/blog figures conflict, so the post explains how fees work and tells readers to confirm.
-- Could not open: whc.unesco.org/en/list/800 (permission request timed out). Added ngare, ndare, podo to spelling-allowlist.txt.
-
-## 2026-11-25 08:33 Trip Optimiser
-- Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run).
-
-## 2026-11-25 07:50 | Market agent us-canada
-- Post: "How to Budget a Kenya Safari From the USA, From Your Flight to the Last Tip" https://divulgeadventures.com/kenya-safari-cost-from-usa/
-- Status: publish, scheduled 2026-11-25 08:00 +03:00; review score 9
-- Images: 5 owner photos (featured + 4 in body), 0 Unsplash; no field notes available
-- Airfare figures are 12-month NY-Kenya averages from fare-tracker data (not linked: booking sites are banned links)
-- Could not open: CDC Kenya traveler page (fetch permission timed out), so no CDC vaccine claims were made
-
