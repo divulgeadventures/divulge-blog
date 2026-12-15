@@ -561,17 +561,32 @@ function dvg_lb_check_replies( &$subs ) {
 	}
 	imap_timeout( IMAP_OPENTIMEOUT, 8 );
 	imap_timeout( IMAP_READTIMEOUT, 8 );
-	$mb = false;
-	foreach ( array( '{localhost:993/imap/ssl/novalidate-cert}INBOX', '{localhost:143/imap/notls}INBOX', '{divulgeadventures.com:993/imap/ssl}INBOX' ) as $box ) {
+	$mb    = false;
+	$errs  = array();
+	$saved = get_option( 'dvg_lb_imap_box' );
+	$boxes = array(
+		'{127.0.0.1:993/imap/ssl/novalidate-cert}INBOX',
+		'{127.0.0.1:143/imap/notls}INBOX',
+		'{127.0.0.1:143/imap/tls/novalidate-cert}INBOX',
+		'{localhost:993/imap/ssl/novalidate-cert}INBOX',
+		'{localhost:143/imap/notls}INBOX',
+		'{198.54.114.253:993/imap/ssl/novalidate-cert}INBOX',
+		'{' . gethostname() . ':993/imap/ssl/novalidate-cert}INBOX',
+	);
+	if ( $saved ) {
+		array_unshift( $boxes, $saved );
+	}
+	foreach ( array_unique( $boxes ) as $box ) {
 		$mb = @imap_open( $box, DVG_LB_NOTIFY, DVG_LB_IMAP_PASS, OP_READONLY, 1 );
 		if ( $mb ) {
+			update_option( 'dvg_lb_imap_box', $box, false );
 			break;
 		}
+		$e      = imap_errors();
+		$errs[] = preg_replace( '/[{}]|INBOX|\/imap|novalidate-cert/', '', $box ) . ' = ' . ( $e ? end( $e ) : 'failed' );
 	}
 	if ( ! $mb ) {
-		$err = imap_last_error();
-		imap_errors();
-		return 'could not open the mailbox: ' . ( $err ? $err : 'unknown error' );
+		return 'could not open the mailbox. Tried: ' . implode( ' | ', $errs );
 	}
 	$n = 0;
 	foreach ( $open as $i ) {
