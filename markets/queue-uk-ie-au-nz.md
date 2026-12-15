@@ -6,6 +6,8 @@ check rejects it, set `skip (overlaps /<slug>/)` and take the next row. The owne
 Evidence: GSC = Google Search Console (Aug-Nov 2026), Bing = Bing Webmaster keyword research (3 months).
 Will be re-ranked with Semrush volumes in early Dec 2026.
 
+**Flight price for New Zealand travellers (owner, 15 Dec 2026):** in every post aimed at New Zealand travellers going to Kenya, use NZ$2,000 to NZ$3,200 per person for return flights from Auckland to Nairobi. Call it our team's planning guide (December 2026), not a quoted fare, and tell readers to check a live fare. Do not use it for other countries or other destinations.
+
 | # | Focus keyword | Type | Evidence / why | Differentiate from | Status |
 |---|---|---|---|---|---|
 | 0 | christmas safari kenya | Seasonal (GBP) | Owner 7 Dec 2026: UK winter-sun series. Link /winter-sun-safari/ (main guide) and each other. | /kenya-safari-in-december/ and /tanzania-safari-in-december/: festive angle only (do NOT cover December weather or wildlife beyond one line; link those posts instead): Christmas and New Year dates, peak supplements, booking deadlines, festive lodge dinners | done 2026-12-08 https://divulgeadventures.com/kenya-christmas-safari/ (focus keyword refined to "kenya christmas safari") |
