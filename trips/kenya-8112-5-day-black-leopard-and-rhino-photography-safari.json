@@ -66,6 +66,12 @@
     "alt": "Game drive in Solio Game Reserve, Kenya, on a Divulge Adventures safari"
    }
   ],
-  "status": "publish"
+  "status": "publish",
+  "terms": {
+   "trip_tag": [
+    "Solio Game Reserve",
+    "Ewaso Enclave Conservancy"
+   ]
+  }
  }
 ]

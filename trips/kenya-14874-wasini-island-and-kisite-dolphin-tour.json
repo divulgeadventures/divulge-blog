@@ -84,6 +84,11 @@
     ],
     "id": 14874,
     "status": "publish",
-    "force_slug": true
+    "force_slug": true,
+    "terms": {
+      "trip_tag": [
+        "From the coast"
+      ]
+    }
   }
 ]

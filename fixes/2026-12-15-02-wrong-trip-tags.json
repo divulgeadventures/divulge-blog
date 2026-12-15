@@ -1,0 +1,160 @@
+{
+ "note": "Trip Optimiser, 15 Dec 2026: wrong or misspelt tags shown on Related Trips cards. Eight day trips that do not visit Nairobi National Park carried its tags; the Giraffe Centre tour keeps only 'nairobi national park' (the elephant nursery is inside the park). Misspelt tags removed from 8112, 6861 and two Tanzania trips; correct tags are added through the trip files.",
+ "changes": [
+  {
+   "type": "remove_term",
+   "id": 14856,
+   "term_name": "nairobi national park"
+  },
+  {
+   "type": "remove_term",
+   "id": 14856,
+   "term_name": "nairobi national park half day safari"
+  },
+  {
+   "type": "remove_term",
+   "id": 14856,
+   "term_name": "nairobi national park safari"
+  },
+  {
+   "type": "remove_term",
+   "id": 14850,
+   "term_name": "nairobi national park"
+  },
+  {
+   "type": "remove_term",
+   "id": 14850,
+   "term_name": "nairobi national park half day safari"
+  },
+  {
+   "type": "remove_term",
+   "id": 14850,
+   "term_name": "nairobi national park safari"
+  },
+  {
+   "type": "remove_term",
+   "id": 14853,
+   "term_name": "nairobi national park"
+  },
+  {
+   "type": "remove_term",
+   "id": 14853,
+   "term_name": "nairobi national park half day safari"
+  },
+  {
+   "type": "remove_term",
+   "id": 14853,
+   "term_name": "nairobi national park safari"
+  },
+  {
+   "type": "remove_term",
+   "id": 14868,
+   "term_name": "nairobi national park"
+  },
+  {
+   "type": "remove_term",
+   "id": 14868,
+   "term_name": "nairobi national park half day safari"
+  },
+  {
+   "type": "remove_term",
+   "id": 14868,
+   "term_name": "nairobi national park safari"
+  },
+  {
+   "type": "remove_term",
+   "id": 14859,
+   "term_name": "nairobi national park"
+  },
+  {
+   "type": "remove_term",
+   "id": 14859,
+   "term_name": "nairobi national park half day safari"
+  },
+  {
+   "type": "remove_term",
+   "id": 14859,
+   "term_name": "nairobi national park safari"
+  },
+  {
+   "type": "remove_term",
+   "id": 14862,
+   "term_name": "nairobi national park"
+  },
+  {
+   "type": "remove_term",
+   "id": 14862,
+   "term_name": "nairobi national park half day safari"
+  },
+  {
+   "type": "remove_term",
+   "id": 14862,
+   "term_name": "nairobi national park safari"
+  },
+  {
+   "type": "remove_term",
+   "id": 14871,
+   "term_name": "nairobi national park"
+  },
+  {
+   "type": "remove_term",
+   "id": 14871,
+   "term_name": "nairobi national park half day safari"
+  },
+  {
+   "type": "remove_term",
+   "id": 14871,
+   "term_name": "nairobi national park safari"
+  },
+  {
+   "type": "remove_term",
+   "id": 14874,
+   "term_name": "nairobi national park"
+  },
+  {
+   "type": "remove_term",
+   "id": 14874,
+   "term_name": "nairobi national park half day safari"
+  },
+  {
+   "type": "remove_term",
+   "id": 14874,
+   "term_name": "nairobi national park safari"
+  },
+  {
+   "type": "remove_term",
+   "id": 14847,
+   "term_name": "nairobi national park half day safari"
+  },
+  {
+   "type": "remove_term",
+   "id": 14847,
+   "term_name": "nairobi national park safari"
+  },
+  {
+   "type": "remove_term",
+   "id": 8112,
+   "term_name": "Solio Gane Reserve"
+  },
+  {
+   "type": "remove_term",
+   "id": 8112,
+   "term_name": "Ewaso Enclave Coservancy"
+  },
+  {
+   "type": "remove_term",
+   "id": 9527,
+   "term_name": "Tanzania wildbeest migration"
+  },
+  {
+   "type": "remove_term",
+   "id": 9481,
+   "term_name": "Tanzania wildbeest migration"
+  },
+  {
+   "type": "remove_term",
+   "id": 6861,
+   "term_name": "team buidling"
+  }
+ ]
+}

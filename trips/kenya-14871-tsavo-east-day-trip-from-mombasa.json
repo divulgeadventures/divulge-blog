@@ -86,6 +86,11 @@
       }
     ],
     "id": 14871,
-    "status": "publish"
+    "status": "publish",
+    "terms": {
+      "trip_tag": [
+        "From the coast"
+      ]
+    }
   }
 ]

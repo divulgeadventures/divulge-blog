@@ -4,6 +4,22 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-15 09:15 Trip Optimiser
+- Done (Rank Math 90+ pass): 3 Day Samburu Fly-in Safari (12061, "3 day samburu fly-in safari", kenya-12061-3-day-samburu-fly-in-safari.json), 3 Day Masai Mara Safari from Mombasa or Diani (12059, "3 day masai mara safari from mombasa", kenya-12059-3-day-masai-mara-safari-from-mombasa.json). Both pass validate_trip.py and trip_rankmath_check.py (about 2,660 and 2,600 words, density 0.90% and 0.92%). Slugs unchanged, no force_slug. No catch-up owed (14 Dec has 3 runs).
+- Prices as shown in the site copy: Samburu from USD 1,480 (Luxury 1,900, Premium Luxury 2,540); Mombasa from USD 1,510 (Luxury 1,930, Premium Luxury 2,570).
+- Photos: Samburu 8 owner + 0 Unsplash (dropped the Masai Mara leopard, wrong place). Mombasa 8 owner + 0 Unsplash, plus the Mara River crossing in the overview. No credits; WhatsApp CTA uses the official logo.
+- Fixed:
+  - Both trips: the old overview's "Price on request" is replaced by the page's tier prices.
+  - Both trips: itinerary field added, page text word for word, with "Overnight at Ashnil Samburu Camp" (12061) and "Overnight at Mara Serena Safari Lodge" (12059) added to Days 1 and 2. Lodges taken from each page's "Where you stay".
+  - Wrong tags (fixes/2026-12-15-02-wrong-trip-tags.json): the three Nairobi National Park tags come off 8 day trips that do not go there (Amboseli 14856, Naivasha 14850, Nakuru 14853, Ol Pejeta 14859, Solio 14862, Mombasa Old Town 14868, Tsavo East 14871, Wasini 14874). The Giraffe Centre tour (14847) keeps only "nairobi national park", because the elephant nursery is inside the park.
+  - Misspelt tags removed: "Solio Gane Reserve" and "Ewaso Enclave Coservancy" (8112), "Tanzania wildbeest migration" (9527, 9481), "team buidling" (6861).
+  - Right tags added through "terms": "From the coast" on 14868, 14871 and 14874; "Solio Game Reserve" and "Ewaso Enclave Conservancy" on 8112. These 4 files re-import with no other change.
+- Price tiers: no untiered trips left, judged from the site copy (14 Dec 18:09 UTC) and fixes/ because the live list could not be opened. What remains without tiers is day trips, climbs, team building and the 6 budget trips.
+- Owner to decide: nothing new (no price conflicts, "Luxury" titles or slug typos on these two trips).
+- Checks: the Mara Triangle fee (USD 100 January to June, USD 200 July to December) is reused from this month's post checks, not re-fetched. The fixes and imports had not been checked on the live site when this was written.
+- Could not open: https://divulgeadventures.com/wp-json/dvg/v1/trip-prices (web fetch asked for permission and nobody was there to approve it; not retried).
+- Next: R28 3-day-masai-mara-fly-in-safari (12057), R29 3-day-lewa-fly-in-safari (12055).
+
 ## 2026-12-15 08:48 | New post 1
 - "Lake Natron Deserves Two Nights: Flamingos, a Live Volcano and the Road That Gets You There" https://divulgeadventures.com/lake-natron/ (SEO title "Lake Natron: Best Time, Honest Fees and a 2-Night Plan"). Tanzania, Destination Tips; oldest unchecked owner idea (bank row TZ-209 done; TZ-109, TZ-183, TZ-200, TZ-224 and TZ-296 marked covered). Status publish, review score 9, scheduled 2026-12-15 10:00 +03:00; about 3,250 words, validate.py PASS. No catch-up owed (13 and 14 Dec each have 2 posts). Next idea: a Kenya one for post 2, since today already has Tanzania.
 - Facts to know: flamingo nesting is not reliable (Rufford report, Feb 2026: about 45,000 nests in March 2025, about 15% of chicks survived). Local fees come to about US$114 per adult for two lodge nights. The fee amounts come from an independent October 2026 list, partly matched by two lodges' own pages, because TAWA's official tariff could not be opened; the post says so. OWNER: please confirm the fees with your Arusha contacts. No current Divulge trip stops at Lake Natron, so the post offers it as an add-on.
