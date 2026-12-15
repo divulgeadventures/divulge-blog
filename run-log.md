@@ -4,6 +4,12 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-15 08:12 Trip Optimiser (owner answers)
+- 13698 10 Day Kenya and Tanzania: Ngorongoro nights now at Ngorongoro Coffee Lodge, Karatu. Owner chose USD 4,770 Mid-range (was 4,030): Serengeti Explorer at Elewana's 2027 April-May rack rate of USD 386 per person sharing, full board, instead of USD 160, + 8%. Luxury 5,880 and Premium Luxury 8,800 unchanged. Two guests: USD 5,670. fixes/2026-12-15-01-kenya-tanzania-10-day-price.json.
+- 11898 15 Day Kenya and Tanzania Birding Safari: Ngorongoro Coffee Lodge (2 nights) and Tamba Tented Camp (3 nights) replace the two Sopa lodges; "Price on request" replaced by the page's tier prices (4,850 / 7,730 / 12,260, unchanged). File still has older Rank Math gaps; queue row R31 covers them.
+- 6 posts that quoted the old price or lodges updated in place (refresh-2026-12-15-*.json): 10-day-kenya-and-tanzania-safari, great-migration-safari-from-usa, kenya-christmas-safari, winter-sun-safari, mara-sopa-lodge, serengeti-sopa-lodge. Pounds use each post's own 0.74 rate.
+- OWNER: Serengeti Explorer is USD 761 per person sharing from June to October (rack), so peak-season quotes need a much higher figure.
+
 ## 2026-12-15 08:04 Trip Optimiser (owner follow-up fixes)
 - 13698 10 Day Kenya and Tanzania: Serengeti Sopa Lodge is now Serengeti Explorer in the overview, FAQ and itinerary (itinerary field added, other wording kept). July to October guests can move the Serengeti nights to a northern camp near the Mara River (owner asked for the fix). Two-guest prices added: USD 4,930 / 6,780 / 9,700.
 - Same page: Ngorongoro Sopa Lodge is closed for rebuilding (press reports: reopens as Ngorongoro Explorer in June 2027), so the 2 nights now say "a mid-range lodge near the crater, named in your quote". OWNER: choose the lodge to name.

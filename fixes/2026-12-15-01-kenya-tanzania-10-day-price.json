@@ -1,0 +1,13 @@
+{
+ "note": "Owner, 15 Dec 2026: 10 Day Kenya and Tanzania (13698) Mid-range price changed from USD 4,030 to USD 4,770 because the 3 Serengeti nights are now at Serengeti Explorer (Elewana 2027 rack rate, April-May, USD 386 per person sharing full board, instead of USD 160; plus 8%, rounded up to USD 10). Luxury and Premium Luxury unchanged.",
+ "changes": [
+  {
+   "type": "trip_tiers",
+   "id": 13698,
+   "source_trip": 8080,
+   "mid": 4770,
+   "luxury": 5880,
+   "premium": 8800
+  }
+ ]
+}
