@@ -1,5 +1,19 @@
 [
  {
+  "id": 15210,
+  "url": "https://divulgeadventures.com/wp-content/uploads/2026/12/image.png",
+  "alt": "",
+  "title": "image",
+  "date": "2026-12-15"
+ },
+ {
+  "id": 15199,
+  "url": "https://divulgeadventures.com/wp-content/uploads/2026/12/TRA.png",
+  "alt": "Tourism Regulatory Authority Licence Divulge Adventures Ltd",
+  "title": "Tourism Regulatory Authority Licence Divulge Adventures Ltd",
+  "date": "2026-12-14"
+ },
+ {
   "id": 15088,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/12/arusha-national-park.jpg",
   "alt": "Arusha National Park area – Mount Meru at sunset, Arusha, Tanzania",
@@ -65,7 +79,7 @@
  {
   "id": 14980,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/11/white-sand-and-palm-trees-on-diani-beach-kenyas-south-coast.jpg",
-  "alt": "White sand and palm trees on the Kenya coast",
+  "alt": "White sand and palm trees on Diani Beach on the Kenya coast",
   "title": "White sand and palm trees on Diani Beach, Kenya’s south coast",
   "date": "2026-12-07"
  },
@@ -212,14 +226,14 @@
  {
   "id": 13739,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/11/wooden-boat-on-the-beach-at-malindi-kenya-coast.jpg",
-  "alt": "tsavo watamu bush and beach safari: wooden boat on the beach at Malindi on the Kenya coast",
+  "alt": "Wasini island and kisite dolphin tour: a wooden boat on the Kenya coast",
   "title": "Wooden boat on the beach at Malindi on the Kenya coast",
   "date": "2026-11-24"
  },
  {
   "id": 13738,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/11/traditional-dhow-sailing-off-lamu-island-kenya.jpg",
-  "alt": "5 day lamu island holiday: traditional dhow sailing off Lamu Island, Kenya",
+  "alt": "Mombasa old town and fort jesus tour: a traditional dhow on the Kenya coast",
   "title": "Traditional dhow sailing off Lamu Island, Kenya",
   "date": "2026-11-24"
  },
@@ -590,7 +604,7 @@
  {
   "id": 13216,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/11/tanzania-family-safari.jpg",
-  "alt": "Four elephants beside trees in Tarangire National Park, Tanzania",
+  "alt": "Elephants beside trees in Tarangire National Park",
   "title": "Tanzania family safari – four elephants beside trees in Tarangire National Park",
   "date": "2026-11-13"
  },
@@ -1920,7 +1934,7 @@
  {
   "id": 12153,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/divulge-adventures-safari-jeep-beside-light-aircraft-fly-in-safari-scaled.jpg",
-  "alt": "Safari vehicle beside a light aircraft on a Kenya fly-in safari",
+  "alt": "9 day Kenya fly-in safari: safari vehicle beside a light aircraft on a bush airstrip",
   "title": "divulge-adventures-safari-jeep-beside-light-aircraft-fly-in-safari",
   "date": "2026-10-26"
  },
@@ -2186,7 +2200,7 @@
  {
   "id": 11849,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/wildebeest-and-zebras-grazing-on-the-serengeti-plains.jpg",
-  "alt": "Wildebeest and zebras grazing on the Serengeti plains",
+  "alt": "10 day masai mara serengeti safari: wildebeest and zebras grazing on the Serengeti plains",
   "title": "Wildebeest and zebras grazing on the Serengeti plains",
   "date": "2026-10-19"
  },
@@ -2340,7 +2354,7 @@
  {
   "id": 11815,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/elephants-grazing-below-mount-kilimanjaro-in-amboseli.jpg",
-  "alt": "5 day fly-in safari from Diani: elephants grazing below Mount Kilimanjaro in Amboseli",
+  "alt": "Elephants grazing below Mount Kilimanjaro in Amboseli",
   "title": "Elephants grazing below Mount Kilimanjaro in Amboseli",
   "date": "2026-10-19"
  },
@@ -2368,7 +2382,7 @@
  {
   "id": 11809,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/male-lion-walking-across-the-plains-of-the-masai-mara.jpg",
-  "alt": "Male lion walking across the plains of the Masai Mara",
+  "alt": "Male lion walking across the Masai Mara plains",
   "title": "Male lion walking across the plains of the Masai Mara",
   "date": "2026-10-19"
  },
@@ -4041,7 +4055,7 @@
  {
   "id": 8820,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/05/Yatta-Plateau-in-Tsavo.png",
-  "alt": "Yatta Plateau in Tsavo East National Park, Kenya",
+  "alt": "Yatta Plateau in Tsavo East National Park",
   "title": "Yatta-Plateau-in-Tsavo",
   "date": "2026-05-12"
  },
@@ -4272,7 +4286,7 @@
  {
   "id": 8134,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/02/Tsavo-West-National-Park-8.jpg",
-  "alt": "Red-dust elephants in Tsavo East National Park, Kenya",
+  "alt": "Tsavo east day trip from Mombasa: red-dust elephants in Tsavo",
   "title": "Red Elephants of Tsavo East National Park",
   "date": "2026-02-04"
  },
@@ -4286,7 +4300,7 @@
  {
   "id": 8124,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/02/wild-dog-2.jpg",
-  "alt": "African wild dog in Laikipia, northern Kenya",
+  "alt": "African wild dog in Laikipia Wilderness, Kenya",
   "title": "Lakipia Wilderness wild dog",
   "date": "2026-02-02"
  },
@@ -4734,7 +4748,7 @@
  {
   "id": 7468,
   "url": "https://divulgeadventures.com/wp-content/uploads/2025/12/solio.jpg",
-  "alt": "Solio game reserve day trip: rhinos in Solio Game Reserve",
+  "alt": "Solio Game Reserve in central Kenya, home of black and white rhinos",
   "title": "divulge adventures solio game reserve",
   "date": "2025-12-05"
  },

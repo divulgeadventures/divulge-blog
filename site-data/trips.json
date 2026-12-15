@@ -22,7 +22,7 @@
   "destination": [
    19
   ],
-  "modified": "2026-12-07T01:43:24",
+  "modified": "2026-12-15T09:23:16",
   "featured_image": {
    "id": 13283,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/11/girls-trip-to-kenya.jpg",
@@ -37,11 +37,11 @@
   "destination": [
    19
   ],
-  "modified": "2026-12-07T01:54:04",
+  "modified": "2026-12-15T09:19:53",
   "featured_image": {
    "id": 8134,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/02/Tsavo-West-National-Park-8.jpg",
-   "alt": "Red-dust elephants in Tsavo East National Park, Kenya"
+   "alt": "Tsavo east day trip from Mombasa: red-dust elephants in Tsavo"
   }
  },
  {
@@ -52,11 +52,11 @@
   "destination": [
    19
   ],
-  "modified": "2026-12-07T01:43:22",
+  "modified": "2026-12-15T09:19:52",
   "featured_image": {
    "id": 13738,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/11/traditional-dhow-sailing-off-lamu-island-kenya.jpg",
-   "alt": "5 day lamu island holiday: traditional dhow sailing off Lamu Island, Kenya"
+   "alt": "Mombasa old town and fort jesus tour: a traditional dhow on the Kenya coast"
   }
  },
  {
@@ -253,7 +253,7 @@
   "featured_image": {
    "id": 13739,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/11/wooden-boat-on-the-beach-at-malindi-kenya-coast.jpg",
-   "alt": "tsavo watamu bush and beach safari: wooden boat on the beach at Malindi on the Kenya coast"
+   "alt": "Wasini island and kisite dolphin tour: a wooden boat on the Kenya coast"
   }
  },
  {
@@ -268,7 +268,7 @@
   "featured_image": {
    "id": 8134,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/02/Tsavo-West-National-Park-8.jpg",
-   "alt": "Red-dust elephants in Tsavo East National Park, Kenya"
+   "alt": "Tsavo east day trip from Mombasa: red-dust elephants in Tsavo"
   }
  },
  {
@@ -283,7 +283,7 @@
   "featured_image": {
    "id": 13738,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/11/traditional-dhow-sailing-off-lamu-island-kenya.jpg",
-   "alt": "5 day lamu island holiday: traditional dhow sailing off Lamu Island, Kenya"
+   "alt": "Mombasa old town and fort jesus tour: a traditional dhow on the Kenya coast"
   }
  },
  {
@@ -299,7 +299,7 @@
   "featured_image": {
    "id": 11815,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/elephants-grazing-below-mount-kilimanjaro-in-amboseli.jpg",
-   "alt": "5 day fly-in safari from Diani: elephants grazing below Mount Kilimanjaro in Amboseli"
+   "alt": "Elephants grazing below Mount Kilimanjaro in Amboseli"
   }
  },
  {
@@ -311,11 +311,11 @@
    19,
    31
   ],
-  "modified": "2026-12-07T16:23:26",
+  "modified": "2026-12-15T08:13:24",
   "featured_image": {
    "id": 11849,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/wildebeest-and-zebras-grazing-on-the-serengeti-plains.jpg",
-   "alt": "Wildebeest and zebras grazing on the Serengeti plains"
+   "alt": "10 day masai mara serengeti safari: wildebeest and zebras grazing on the Serengeti plains"
   }
  },
  {
@@ -991,11 +991,11 @@
   "destination": [
    19
   ],
-  "modified": "2026-12-14T09:13:24",
+  "modified": "2026-12-15T09:19:50",
   "featured_image": {
    "id": 12153,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/divulge-adventures-safari-jeep-beside-light-aircraft-fly-in-safari-scaled.jpg",
-   "alt": "Safari vehicle beside a light aircraft on a Kenya fly-in safari"
+   "alt": "9 day Kenya fly-in safari: safari vehicle beside a light aircraft on a bush airstrip"
   }
  },
  {
@@ -1006,7 +1006,7 @@
   "destination": [
    19
   ],
-  "modified": "2026-12-14T09:13:22",
+  "modified": "2026-12-15T09:19:49",
   "featured_image": {
    "id": 11808,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/leopard-standing-on-a-tree-branch-in-the-masai-mara.jpg",
@@ -1021,7 +1021,7 @@
   "destination": [
    19
   ],
-  "modified": "2026-12-14T14:13:20",
+  "modified": "2026-12-15T09:19:47",
   "featured_image": {
    "id": 11829,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/young-giraffe-in-a-misty-clearing-at-sunrise-in-samburu.jpg",
@@ -1036,7 +1036,7 @@
   "destination": [
    19
   ],
-  "modified": "2026-12-14T14:13:18",
+  "modified": "2026-12-15T09:19:46",
   "featured_image": {
    "id": 11816,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/elephant-herd-walking-in-front-of-kilimanjaro.jpg",
@@ -1055,7 +1055,7 @@
   "featured_image": {
    "id": 11815,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/elephants-grazing-below-mount-kilimanjaro-in-amboseli.jpg",
-   "alt": "5 day fly-in safari from Diani: elephants grazing below Mount Kilimanjaro in Amboseli"
+   "alt": "Elephants grazing below Mount Kilimanjaro in Amboseli"
   }
  },
  {
@@ -1066,11 +1066,11 @@
   "destination": [
    19
   ],
-  "modified": "2026-12-14T20:18:15",
+  "modified": "2026-12-15T09:19:45",
   "featured_image": {
    "id": 11809,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/male-lion-walking-across-the-plains-of-the-masai-mara.jpg",
-   "alt": "Male lion walking across the plains of the Masai Mara"
+   "alt": "Male lion walking across the Masai Mara plains"
   }
  },
  {
@@ -1081,7 +1081,7 @@
   "destination": [
    19
   ],
-  "modified": "2026-10-21T16:15:36",
+  "modified": "2026-12-15T09:19:43",
   "featured_image": {
    "id": 11829,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/young-giraffe-in-a-misty-clearing-at-sunrise-in-samburu.jpg",
@@ -1096,7 +1096,7 @@
   "destination": [
    19
   ],
-  "modified": "2026-10-21T16:15:35",
+  "modified": "2026-12-15T09:19:42",
   "featured_image": {
    "id": 11808,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/leopard-standing-on-a-tree-branch-in-the-masai-mara.jpg",
@@ -1145,7 +1145,7 @@
   "featured_image": {
    "id": 11815,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/elephants-grazing-below-mount-kilimanjaro-in-amboseli.jpg",
-   "alt": "5 day fly-in safari from Diani: elephants grazing below Mount Kilimanjaro in Amboseli"
+   "alt": "Elephants grazing below Mount Kilimanjaro in Amboseli"
   }
  },
  {
@@ -1160,7 +1160,7 @@
   "featured_image": {
    "id": 11809,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/male-lion-walking-across-the-plains-of-the-masai-mara.jpg",
-   "alt": "Male lion walking across the plains of the Masai Mara"
+   "alt": "Male lion walking across the Masai Mara plains"
   }
  },
  {
@@ -1175,7 +1175,7 @@
   "featured_image": {
    "id": 11809,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/male-lion-walking-across-the-plains-of-the-masai-mara.jpg",
-   "alt": "Male lion walking across the plains of the Masai Mara"
+   "alt": "Male lion walking across the Masai Mara plains"
   }
  },
  {
@@ -1247,7 +1247,7 @@
    19,
    31
   ],
-  "modified": "2026-11-25T13:22:39",
+  "modified": "2026-12-15T08:13:23",
   "featured_image": {
    "id": 11852,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/large-flock-of-flamingos-in-the-serengeti-tanzania.jpg",
@@ -1566,7 +1566,7 @@
   "featured_image": {
    "id": 11815,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/elephants-grazing-below-mount-kilimanjaro-in-amboseli.jpg",
-   "alt": "5 day fly-in safari from Diani: elephants grazing below Mount Kilimanjaro in Amboseli"
+   "alt": "Elephants grazing below Mount Kilimanjaro in Amboseli"
   }
  },
  {
@@ -2466,7 +2466,7 @@
   "featured_image": {
    "id": 8124,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/02/wild-dog-2.jpg",
-   "alt": "African wild dog in Laikipia, northern Kenya"
+   "alt": "African wild dog in Laikipia Wilderness, Kenya"
   }
  },
  {
@@ -2477,7 +2477,7 @@
   "destination": [
    19
   ],
-  "modified": "2026-10-21T08:38:22",
+  "modified": "2026-12-15T09:23:18",
   "featured_image": {
    "id": 8113,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/02/The-Jump-black-leopard11.jpg",
@@ -2692,7 +2692,7 @@
   "featured_image": {
    "id": 11849,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/wildebeest-and-zebras-grazing-on-the-serengeti-plains.jpg",
-   "alt": "Wildebeest and zebras grazing on the Serengeti plains"
+   "alt": "10 day masai mara serengeti safari: wildebeest and zebras grazing on the Serengeti plains"
   }
  },
  {

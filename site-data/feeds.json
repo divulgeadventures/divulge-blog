@@ -1,5 +1,5 @@
 {
- "checked_at_utc": "2026-12-14 18:09",
+ "checked_at_utc": "2026-12-15 08:07",
  "feeds": {
   "divulge": [
    {
@@ -10,8 +10,23 @@
     "xml_ok": true,
     "items": 9,
     "items_with_image": 9,
-    "newest": "Mon, 14 Dec 2026 11:00:00 +0000",
+    "newest": "Tue, 15 Dec 2026 08:00:00 +0000",
     "sample": [
+     {
+      "title": "Auckland to the Masai Mara and Home Again: Flights, NZD Prices and Biosecurity for Kiwi Tr",
+      "date": "Tue, 15 Dec 2026 08:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/leopard-on-a-tree-branch-in-the-masai-mara-1024x768.jpg"
+     },
+     {
+      "title": "Lake Natron Deserves Two Nights: Flamingos, a Live Volcano and the Road That Gets You Ther",
+      "date": "Tue, 15 Dec 2026 07:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/large-flock-of-flamingos-in-the-serengeti-tanzania-1024x683.jpg"
+     },
+     {
+      "title": "How to Time a Great Migration Safari From the USA When One August Storm Can Move the Herds",
+      "date": "Tue, 15 Dec 2026 05:24:49 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/wildebeest-crossing-the-mara-river-during-the-great-migration-1024x683.jpg"
+     },
      {
       "title": "Kenya Safari in July: Where the Migration Herds, the Crowds and the Cold Mornings Are",
       "date": "Mon, 14 Dec 2026 11:00:00 +0000",
@@ -21,21 +36,6 @@
       "title": "Is Arusha National Park Worth a Day Before Your Serengeti Safari?",
       "date": "Mon, 14 Dec 2026 07:00:00 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2026/12/arusha-national-park-1024x683.jpg"
-     },
-     {
-      "title": "Thanksgiving, Spring Break or Summer? Timing a Kenya Safari Vacation Around US Holidays",
-      "date": "Mon, 14 Dec 2026 02:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/12/kenya-safari-vacation-1024x682.jpg"
-     },
-     {
-      "title": "A Kenya Safari From Canada, Priced in Canadian Dollars and Timed Around March Break",
-      "date": "Mon, 14 Dec 2026 01:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2025/11/divulge_adventures_safari-169-1024x683.jpg"
-     },
-     {
-      "title": "Which Kenya Family Safari Suits Your Children? A Guide Built Around UK School Holidays",
-      "date": "Mon, 14 Dec 2026 00:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2025/11/divulge-adventures-solio-game-reserve-2-1024x1024.jpeg"
      }
     ]
    },
@@ -84,8 +84,13 @@
     "xml_ok": true,
     "items": 9,
     "items_with_image": 8,
-    "newest": "Mon, 14 Dec 2026 11:00:00 +0000",
+    "newest": "Tue, 15 Dec 2026 07:00:00 +0000",
     "sample": [
+     {
+      "title": "Lake Natron Deserves Two Nights: Flamingos, a Live Volcano and the Road That Gets You Ther",
+      "date": "Tue, 15 Dec 2026 07:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/large-flock-of-flamingos-in-the-serengeti-tanzania-1024x683.jpg"
+     },
      {
       "title": "Kenya Safari in July: Where the Migration Herds, the Crowds and the Cold Mornings Are",
       "date": "Mon, 14 Dec 2026 11:00:00 +0000",
@@ -105,11 +110,6 @@
       "title": "How Lamu Island Works for a First Visit From Paris, Rome or Madrid",
       "date": "Sun, 13 Dec 2026 15:00:00 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2026/11/lamu-town-seen-across-the-water-kenya-1024x647.jpg"
-     },
-     {
-      "title": "Watamu Works Best When You Plan Around the Tide, From the Reef to Mida Creek",
-      "date": "Mon, 07 Dec 2026 11:24:31 +0000",
-      "image": null
      }
     ]
    },
@@ -119,10 +119,15 @@
     "content_type": "application/rss+xml; charset=UTF-8",
     "starts_with": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\"\n\txmlns:content=\"http://purl.org/rss/1.0/modules/content/\"\n\txmln",
     "xml_ok": true,
-    "items": 8,
-    "items_with_image": 8,
-    "newest": "Mon, 30 Nov 2026 13:24:43 +0000",
+    "items": 9,
+    "items_with_image": 9,
+    "newest": "Tue, 15 Dec 2026 05:24:49 +0000",
     "sample": [
+     {
+      "title": "How to Time a Great Migration Safari From the USA When One August Storm Can Move the Herds",
+      "date": "Tue, 15 Dec 2026 05:24:49 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/wildebeest-crossing-the-mara-river-during-the-great-migration-1024x683.jpg"
+     },
      {
       "title": "Which Indian Holiday Fits a Great Migration Tour From India? Match Your Leave to the Herds",
       "date": "Mon, 30 Nov 2026 13:24:43 +0000",
@@ -142,11 +147,6 @@
       "title": "Serengeti in January: Calving Season, Weather, Where to Stay and Costs",
       "date": "Sat, 17 Oct 2026 11:00:00 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/serengeti-in-january-1024x576.jpg"
-     },
-     {
-      "title": "Serengeti in December: Where the Herds Are, Weather and Costs",
-      "date": "Tue, 13 Oct 2026 07:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/serengeti-in-december-1024x871.jpg"
      }
     ]
    },
@@ -158,8 +158,13 @@
     "xml_ok": true,
     "items": 9,
     "items_with_image": 9,
-    "newest": "Mon, 14 Dec 2026 02:00:00 +0000",
+    "newest": "Tue, 15 Dec 2026 08:00:00 +0000",
     "sample": [
+     {
+      "title": "Auckland to the Masai Mara and Home Again: Flights, NZD Prices and Biosecurity for Kiwi Tr",
+      "date": "Tue, 15 Dec 2026 08:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/leopard-on-a-tree-branch-in-the-masai-mara-1024x768.jpg"
+     },
      {
       "title": "Thanksgiving, Spring Break or Summer? Timing a Kenya Safari Vacation Around US Holidays",
       "date": "Mon, 14 Dec 2026 02:00:00 +0000",
@@ -179,11 +184,6 @@
       "title": "Wilson Airport Is 18 km From JKIA, and the Drive Decides Which Safari Flight You Catch",
       "date": "Sun, 13 Dec 2026 22:00:00 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2026/12/jkia-to-wilson-airport-transfer-1024x682.jpg"
-     },
-     {
-      "title": "Why the February Semester Break Suits a Kenya Safari From Austria",
-      "date": "Sun, 13 Dec 2026 21:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2025/12/divulge-adventures-leopard-1024x1024.jpg"
      }
     ]
    },
@@ -377,8 +377,18 @@
     "xml_ok": true,
     "items": 9,
     "items_with_image": 9,
-    "newest": "Mon, 14 Dec 2026 11:00:00 +0000",
+    "newest": "Tue, 15 Dec 2026 08:00:00 +0000",
     "sample": [
+     {
+      "title": "Auckland to the Masai Mara and Home Again: Flights, NZD Prices and Biosecurity for Kiwi Tr",
+      "date": "Tue, 15 Dec 2026 08:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/leopard-on-a-tree-branch-in-the-masai-mara-1024x768.jpg"
+     },
+     {
+      "title": "How to Time a Great Migration Safari From the USA When One August Storm Can Move the Herds",
+      "date": "Tue, 15 Dec 2026 05:24:49 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/wildebeest-crossing-the-mara-river-during-the-great-migration-1024x683.jpg"
+     },
      {
       "title": "Kenya Safari in July: Where the Migration Herds, the Crowds and the Cold Mornings Are",
       "date": "Mon, 14 Dec 2026 11:00:00 +0000",
@@ -393,16 +403,6 @@
       "title": "A Kenya Safari From Canada, Priced in Canadian Dollars and Timed Around March Break",
       "date": "Mon, 14 Dec 2026 01:00:00 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2025/11/divulge_adventures_safari-169-1024x683.jpg"
-     },
-     {
-      "title": "Which Kenya Family Safari Suits Your Children? A Guide Built Around UK School Holidays",
-      "date": "Mon, 14 Dec 2026 00:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2025/11/divulge-adventures-solio-game-reserve-2-1024x1024.jpeg"
-     },
-     {
-      "title": "Booking a Last Minute Safari From the UK? What You Can Still Arrange in Four to Eight Week",
-      "date": "Sun, 13 Dec 2026 23:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/11/iten-running-camp-1024x683.jpg"
      }
     ]
    },
@@ -707,8 +707,13 @@
     "xml_ok": true,
     "items": 9,
     "items_with_image": 9,
-    "newest": "Mon, 14 Dec 2026 11:00:00 +0000",
+    "newest": "Tue, 15 Dec 2026 08:00:00 +0000",
     "sample": [
+     {
+      "title": "Auckland to the Masai Mara and Home Again: Flights, NZD Prices and Biosecurity for Kiwi Tr",
+      "date": "Tue, 15 Dec 2026 08:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/leopard-on-a-tree-branch-in-the-masai-mara-1024x768.jpg"
+     },
      {
       "title": "Kenya Safari in July: Where the Migration Herds, the Crowds and the Cold Mornings Are",
       "date": "Mon, 14 Dec 2026 11:00:00 +0000",
@@ -728,11 +733,6 @@
       "title": "Which Kenya Family Safari Suits Your Children? A Guide Built Around UK School Holidays",
       "date": "Mon, 14 Dec 2026 00:00:00 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2025/11/divulge-adventures-solio-game-reserve-2-1024x1024.jpeg"
-     },
-     {
-      "title": "Booking a Last Minute Safari From the UK? What You Can Still Arrange in Four to Eight Week",
-      "date": "Sun, 13 Dec 2026 23:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/11/iten-running-camp-1024x683.jpg"
      }
     ]
    },
@@ -1403,8 +1403,18 @@
     "xml_ok": true,
     "items": 9,
     "items_with_image": 8,
-    "newest": "Mon, 14 Dec 2026 07:00:00 +0000",
+    "newest": "Tue, 15 Dec 2026 07:00:00 +0000",
     "sample": [
+     {
+      "title": "Lake Natron Deserves Two Nights: Flamingos, a Live Volcano and the Road That Gets You Ther",
+      "date": "Tue, 15 Dec 2026 07:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/large-flock-of-flamingos-in-the-serengeti-tanzania-1024x683.jpg"
+     },
+     {
+      "title": "How to Time a Great Migration Safari From the USA When One August Storm Can Move the Herds",
+      "date": "Tue, 15 Dec 2026 05:24:49 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/wildebeest-crossing-the-mara-river-during-the-great-migration-1024x683.jpg"
+     },
      {
       "title": "Is Arusha National Park Worth a Day Before Your Serengeti Safari?",
       "date": "Mon, 14 Dec 2026 07:00:00 +0000",
@@ -1419,16 +1429,6 @@
       "title": "How to Plan a Tanzania Safari From Spain When the Madrid Flight Lands in Zanzibar",
       "date": "Tue, 08 Dec 2026 12:00:00 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/wildebeest-and-zebras-grazing-on-the-serengeti-plains-1024x683.jpg"
-     },
-     {
-      "title": "How to Shrink the Single Supplement on a Solo Safari in Kenya and Tanzania",
-      "date": "Tue, 08 Dec 2026 11:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2025/12/5340-x-3463divulge_adventures-1024x664.jpg"
-     },
-     {
-      "title": "Can Safari Lodges Cope With Special Diets? Vegan, Gluten-Free, Halal and Allergy Planning ",
-      "date": "Tue, 08 Dec 2026 07:00:00 +0000",
-      "image": null
      }
     ]
    },
@@ -1525,8 +1525,13 @@
     "xml_ok": true,
     "items": 9,
     "items_with_image": 9,
-    "newest": "Mon, 14 Dec 2026 07:00:00 +0000",
+    "newest": "Tue, 15 Dec 2026 07:00:00 +0000",
     "sample": [
+     {
+      "title": "Lake Natron Deserves Two Nights: Flamingos, a Live Volcano and the Road That Gets You Ther",
+      "date": "Tue, 15 Dec 2026 07:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/large-flock-of-flamingos-in-the-serengeti-tanzania-1024x683.jpg"
+     },
      {
       "title": "Is Arusha National Park Worth a Day Before Your Serengeti Safari?",
       "date": "Mon, 14 Dec 2026 07:00:00 +0000",
@@ -1546,11 +1551,6 @@
       "title": "Tanzania Safari Cost by Trip Length, From a 4-Day Fly-In to 11 Days With Zanzibar",
       "date": "Mon, 07 Dec 2026 06:00:00 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2026/09/Tanzania-Serengeti-safari-best-national-parks-in-Tanzania-1024x576.jpg"
-     },
-     {
-      "title": "How Long Should Tanzania Safari Holidays Be? Lengths, Pounds and Flights From the UK",
-      "date": "Tue, 01 Dec 2026 14:24:48 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/12/tanzania-safari-holidays-1024x685.jpg"
      }
     ]
    },
@@ -2336,6 +2336,7 @@
    "lake-kivu",
    "lake-naivasha",
    "lake-nakuru",
+   "lake-natron",
    "lamu",
    "last-minute-safari",
    "lemosho-route",
@@ -2398,6 +2399,7 @@
    "naukluft-mountains",
    "ndutu",
    "netherlands",
+   "new-zealand",
    "ngare-ndare-forest",
    "ngorongoro-crater",
    "night-game-drive",
@@ -2405,6 +2407,7 @@
    "northern-circuit",
    "nxai-pan",
    "okavango-delta",
+   "ol-doinyo-lengai",
    "ol-pejeta",
    "ol-pejeta-conservancy",
    "olduvai-gorge",
