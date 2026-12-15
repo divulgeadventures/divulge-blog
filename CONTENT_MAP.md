@@ -443,3 +443,4 @@ EXISTING CONTENT SCORES (owner, 7 Dec 2026): published posts and pages that scor
 - https://divulgeadventures.com/small-group-safari-kenya/ (small group safari)
 - https://divulgeadventures.com/kenya-safari-in-august/ (kenya safari in august)
 - https://divulgeadventures.com/mafia-island/ (mafia island)
+- https://divulgeadventures.com/kenya-tanzania-package-from-india/ (kenya tanzania package)

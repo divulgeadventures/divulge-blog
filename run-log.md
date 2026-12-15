@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-15 15:40 | Market agent asia-gulf
+- "Land in Nairobi, Fly Home From Dar es Salaam: A Kenya and Tanzania Trip Built for Indian Leave" https://divulgeadventures.com/kenya-tanzania-package-from-india/ (SEO title "Kenya Tanzania Package From India: Best 7 to 12 Day Plans"; queue row 12, Safari Planning Tips). Status publish, scheduled 2026-12-15 16:00 +03:00; review score 9; about 3,200 words, validate.py PASS. Focus keyword shortened from "kenya and tanzania package from india" to "kenya tanzania package" for the density rule. Density is 1.07% because validate.py requires 1.05-1.3%.
+- Row 11 (kenya safari cost from india) skipped: the same cost guide in another currency, which the indexing brake rule excludes. Next row: 13, kilimanjaro trek from india. 6 `todo` rows left. No catch-up needed: 14 Dec is an even date and 13 Dec has its entry. gsc-weekly 7 Dec has no indexing warning.
+- Facts checked December 2026: BOM-NBO nonstop on Kenya Airways and IndiGo, DAR-BOM on Air Tanzania (daily since 1 June 2026) and IndiGo, JRO-DAR (FlightsFrom, ATTA); India yellow fever rule (High Commission Nairobi, MoHFW points of entry page); 2% TCS on tour packages (Business Today); USD 1 = about INR 92 (Trading Economics, 15 Dec). Visa, eTA, insurance and park fees reused from our October-December posts. Prices from 3 Divulge trips (USD 2,540, 3,895, 4,770).
+- Images: featured + 4 body, all Media Library, 0 Unsplash, none used today; all 5 were used in other posts 7-14 days ago. No captions or credits; no posts/market-*.json has one and no rule file requires one. No field notes available.
+- Could not open: Tanzania immigration and eVisa sites, etakenya.go.ke (permission prompt not answered). To check: FlightsFrom shows no Air India nonstop Mumbai-Nairobi (ended October 2022), but /kenya-tour-package-from-india/ still names Air India as nonstop.
+
 ## 2026-12-15 15:30 Trip Optimiser (owner answer: Lewa price)
 - 12055 3 Day Lewa Fly-in Safari: Mid-range is now USD 2,040 (was 1,660). Owner chose Lewa Safari Camp's published April-May rate of USD 335 per person sharing per night, full board, instead of USD 160: USD 175 more x 2 nights, + 8%, rounded up to USD 10. fixes/2026-12-15-03-lewa-fly-in-price.json; overview, price box and meta description updated in the trip file. No post or page quotes the old price.
 - Luxury (2,080) and Premium Luxury (2,720) unchanged, so Luxury is now only USD 40 above Mid-range. OWNER: choose whether to raise Luxury.

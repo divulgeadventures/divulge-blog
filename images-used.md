@@ -1436,3 +1436,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-15 | https://images.unsplash.com/photo-1770811681531-0bf46b206517?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8Zmx5aW5nJTIwZm94JTIwZnJ1aXQlMjBiYXQlMjBoYW5naW5nJTIwdHJlZXxlbnwwfDB8fHwxNzk3MzMwNjY2fDI&ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | mafia-island
 2026-12-15 | https://images.unsplash.com/photo-1763287900721-69d6ac0b91f7?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Nnx8ZGhvdyUyMFRhbnphbmlhJTIwb2NlYW58ZW58MHwwfHx8MTc5NzMzMDY2NXwy&ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | mafia-island
 2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2026/05/Julius-Nyerere-National-Park.jpg | mafia-island
+2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2025/11/5502-x-3668divulge_adventures-scaled.jpg | kenya-tanzania-package-from-india
+2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2025/11/divulge_adventures_safari-409-scaled.jpg | kenya-tanzania-package-from-india
+2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2026/10/ngorongoro-crater-lodges.jpg | kenya-tanzania-package-from-india
+2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2025/11/5563-x-3708divulge_adventures-scaled.jpg | kenya-tanzania-package-from-india
+2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2026/10/male-lion-on-a-rock-in-the-serengeti.jpg | kenya-tanzania-package-from-india

@@ -1,5 +1,6 @@
 # India, Malaysia, Sri Lanka & Gulf market agent reports (newest first)
 
+2026-12-15: https://divulgeadventures.com/kenya-tanzania-package-from-india/ (kenya tanzania package), score 9
 2026-12-13: https://divulgeadventures.com/kenya-safari-from-sri-lanka/ (safari from sri lanka), score 9
 2026-12-13: https://divulgeadventures.com/kenya-safari-from-malaysia/ (safari from malaysia), score 9
 2026-12-08: https://divulgeadventures.com/halal-safari-kenya/ (halal safari), score 9
