@@ -1425,3 +1425,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2026/11/divulge-adventures-masai-mara-national-reserve-narok-county-kenya-africa-45_4_11zon.jpg | small-group-safari-kenya
 2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2026/10/leopard-in-the-long-grass-of-the-masai-mara-national-reserve.jpg | small-group-safari-kenya
 2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2026/10/reticulated-giraffe-in-the-shade-of-an-acacia-tree-in-northern-kenya.jpg | small-group-safari-kenya
+2026-12-15 | https://images.unsplash.com/photo-1772175007897-0a4927cf4531?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Mnx8d2lsZGViZWVzdCUyMHJpdmVyJTIwY3Jvc3Npbmd8ZW58MHwwfHx8MTc5NzMyODUzM3wy&ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | kenya-safari-in-august
+2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2026/11/divulge_adventures_masai_mara_safari-126.jpg | kenya-safari-in-august
+2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2026/10/marabou-stork-and-vulture-at-a-wildebeest-carcass-by-the-mara-river.jpg | kenya-safari-in-august
+2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2026/01/Tsavo-West-National-Park.jpg | kenya-safari-in-august
+2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2026/10/kenya-safari-in-december.jpg | kenya-safari-in-august

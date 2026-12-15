@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-15 12:48 | New post 2
+- "How to Plan a Kenya Safari in August Without Betting Everything on the River Crossings" https://divulgeadventures.com/kenya-safari-in-august/ (SEO title "Kenya Safari in August: 4 Mara Nights Give the Best Odds"). Kenya, Destination Tips; owner idea, bank row KE-093 done. Status publish, review score 9, scheduled 2026-12-15 14:00 +03:00; about 3,100 words, validate.py PASS. No catch-up owed (13 and 14 Dec each have 2 posts). Taken ahead of Mikumi, Katavi, Gombe and Tanzania in July because today's first post was already Tanzania.
+- What is new in it: the Mara Conservancy's own reports show that rain emptied the Mara Triangle of wildebeest partway through August in both 2025 and 2026, so the post plans routes that still work if that happens. It also corrects the Maralal Camel Derby date (25-28 September 2025; many sites still say August).
+- Facts to know: the Masai Mara and KWS fees are reused from yesterday's July post checks, not re-opened today. Daily cost ranges are the same estimates as the July post. OWNER: please add a link to the post in the August row of /when-to-go-on-safari/ if that table links month posts (the task cannot edit pages).
+- Images: featured 1 Unsplash (wildebeest river crossing) + 4 body, all owner photos last used 30 Nov or earlier. Chosen from titles and descriptions, not viewed (image hosts are blocked here). No credits. No field notes available.
+- Could not open: KWS fee PDF and maratriangle.org/conservation-fees-1 (asked for permission, nobody there to approve; not retried); a Nation article on August 2026 weather (blocked automated reading); one kenyanews.go.ke camel derby page (server error).
+
 ## 2026-12-15 11:30 | Market agent dach-nl-be
 - "Join a Scheduled Tour or Fill Your Own 4x4? Choosing a Kenya Safari for Six or Fewer" https://divulgeadventures.com/small-group-safari-kenya/ (SEO title "Small Group Safari Kenya: 5 Honest Checks Before Booking"; queue row 9, keyword refined to "small group safari"). Safari Planning Tips; status publish, scheduled 2026-12-15 12:00 +03:00; review score 9; about 3,200 words, validate.py PASS.
 - New vs /group-safari-cost-per-person/ and /private-kenya-safari-cost/: join a shared departure or fill your own 4x4, four trip prices in EUR and CHF (ECB 14 Dec 2026: US$1.0754, CHF 0.9306), vehicle share for 2, 3, 4 and 6 guests (from the group cost post's US$250-350 a day estimate), EU minimum-number cancellation rule (Directive 2015/2302 Art. 12; revised directive in force 28 May 2026), Mara Triangle 10-minute rule. TOPIC_BANK KE-026 and KE-352 marked covered.
@@ -872,28 +879,3 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 - No photo-credit requirement found in MARKET_AGENT.md, TEMPLATE.md, CONTENT_MAP.md, POST_FORMAT.md or validate.py; no credit captions in any posts/market-*.json, so nothing to strip.
 - Could not open: cdc.gov Kenya destination and jet-lag pages (fetch permission not granted); flightsfrom.com JFK-NBO.
 
-## 2026-11-25 18:54 | Refresh
-- Refreshed "Which Attractions in Uganda Deserve Your Time? A Region-by-Region Pick From Bwindi to Kidepo" https://divulgeadventures.com/best-attractions-in-uganda/ (Uganda, Destination Tips, focus keyword "attractions in uganda"). Review score 8. URL and featured image unchanged.
-- Rewritten by region with a 10-attraction table, a 7/10/14-day route table, Jinja, Sipi, Ziwa, Bunyonyi and Kampala as non-park attractions, and links to the Uganda parks post and 5 Uganda trips. Removed the old Tsavo (Kenya) photo, the self-linking table of contents and the unverified claims.
-- Facts checked Nov 2026: gorilla permit USD 800 (UWA; all sources agree), visa USD 50 (immigration.go.ug), East Africa Tourist Visa USD 100 (gov.uk), yellow fever certificate no longer mandatory for entry (Uganda Immigration notice, 2 Oct 2026). The UWA 2024-26 tariff has expired and no official 2026-28 tariff could be found online; operator sites disagree on new chimp and habituation prices, so the post gives the old figures with a dated note and tells readers to confirm. Owner: please share the new UWA tariff if you have it.
-- Images: 6 from the owner's Media Library, 0 Unsplash (Unsplash results for Bunyonyi and Jinja did not name the place). No field notes available.
-- Could not open: none (ugandawildlife.org has no 2026-28 tariff PDF linked in the sources found).
-
-## 2026-11-25 18:33 Trip Optimiser
-- Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run).
-
-## 2026-11-25 15:50 | Market agent asia-gulf
-- Post: "Kenya Tour Package From India, Costed in Rupees From the Mumbai Flight to the Masai Mara" https://divulgeadventures.com/kenya-tour-package-from-india/
-- Status: publish, scheduled 2026-11-25 16:00 +03:00; review score 9 (queue row 1; TOPIC_BANK KE-178 marked done)
-- Images: 6 owner photos (featured + 5 in body), 0 Unsplash; no field notes available.
-- Facts: India MoHFW yellow fever page and High Commission of India Nairobi (updated 19 Nov 2026): certificate required from Kenya, 10-day rule, up to 6 days quarantine; Mumbai-Nairobi nonstop on IndiGo, Kenya Airways, Air India (~6.5 h); INR at Bank of England spot 92.915 (23 Nov 2026). Delhi nonstop not confirmed, so no claim made.
-- Could not open: directflights.com BOM-NBO; FBIL rate page (JS only); Kenya Airways Delhi page showed no fares. Competitor top results are Indian package-listing sites with fixed INR prices.
-
-## 2026-11-25 13:40 | Market agent fr-it-es
-- Post: "Flying to Nairobi From Madrid or Barcelona? How Spanish Travellers Plan a Kenya Safari" https://divulgeadventures.com/kenya-safari-from-spain/
-- Status: publish, scheduled 2026-11-25 14:00 +03:00; review score 9 (queue row 1; no TOPIC_BANK match)
-- Images: 5 owner photos (featured + 4 in body), 0 Unsplash; no field notes available. Review line under orange CTA removed (validate.py bold-in-paragraph).
-- Facts: Spanish Foreign Ministry Kenya page (vigente 25 Nov 2026, updated 14 Oct 2026: zones, North Rift curfew counties incl. Laikipia/Samburu, eTA, insurance since 5 Oct 2026, Ebola notice), KLM/Ethiopian/Etihad Spain fare pages, NHS Fit for Travel. eTA US$30, insurance ~US$44 and ECB rate 1.0963 (24 Nov) reused from today's dach-nl-be run.
-- Could not open: etakenya.go.ke/faqs and ECB rate page (fetch permission timeout); Kenya Airways Madrid page served Bristol content, so no KQ Madrid claim made.
-## 2026-11-25 13:33 Trip Optimiser
-- Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run).
