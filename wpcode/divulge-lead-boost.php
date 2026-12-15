@@ -13,6 +13,8 @@
  *    the shortcode [divulge_guide]. The guide is emailed, bookings@ gets each lead, and the lead is
  *    recorded in Matomo ("Lead" / "Guide download") and the Meta Pixel (Lead).
  *
+ * 5. Guide leads get automatic follow-ups from the sales address on Day 1, Day 3 and Day 7 (with an unsubscribe link);
+ *    press "Stop follow-ups" in Tools > Divulge Lead Boost once a lead replies.
  * Team building packages are excluded from all of the above (and put back as they were).
  * Tools > Divulge Lead Boost: run the price fix now, see the log, download subscribers (CSV).
  * Public read-only log (no emails): /wp-json/dvg/v1/lead-boost-log
@@ -219,16 +221,8 @@ function dvg_lb_countries() {
 	);
 }
 
-function dvg_lb_days( $title ) {
-	return preg_match( '/(\d+)\s*-?\s*days?/i', $title, $m ) ? (int) $m[1] : 0;
-}
-
-function dvg_lb_match_trips( $post_id ) {
-	$key  = 'dvg_lb_mt3_' . $post_id;
-	$hit  = get_transient( $key );
-	if ( is_array( $hit ) ) {
-		return $hit;
-	}
+// The country a post is mostly about ('' if none).
+function dvg_lb_country( $post_id ) {
 	$title = strtolower( get_the_title( $post_id ) );
 	$body  = strtolower( wp_strip_all_tags( get_post_field( 'post_content', $post_id ) ) );
 	$best  = '';
@@ -243,6 +237,33 @@ function dvg_lb_match_trips( $post_id ) {
 			$best = $c;
 		}
 	}
+	return $best;
+}
+
+// On Botswana and Namibia posts: links to Kenya and Tanzania, the destinations we want to rank most.
+function dvg_lb_east_africa_box( $post_id ) {
+	if ( ! in_array( dvg_lb_country( $post_id ), array( 'Botswana', 'Namibia' ), true ) ) {
+		return '';
+	}
+	$a = 'style="color:#043D0E; font-weight:bold;"';
+	return '<div class="dvg-ea-links" style="background-color:#eef4ef; border-left:5px solid #043D0E; border-radius:6px; padding:16px 20px; margin:25px 0;">'
+		. '<p style="margin:0 0 8px; font-size:17px; font-weight:bold; color:#043D0E;">Thinking about East Africa too?</p>'
+		. '<p style="margin:0; font-size:15px; line-height:1.7; color:#333333;">Kenya and Tanzania share the Great Migration and Africa’s best-known parks. See our <a href="https://divulgeadventures.com/destinations/kenya-safari/" ' . $a . '>Kenya safari packages</a> and <a href="https://divulgeadventures.com/destinations/tanzania-safari/" ' . $a . '>Tanzania safari packages</a>, or see both countries on the <a href="https://divulgeadventures.com/trip/12-days-magical-kenya-tanzania-safari/" ' . $a . '>12 Day Magical Kenya and Tanzania Safari</a>.</p></div>';
+}
+
+function dvg_lb_days( $title ) {
+	return preg_match( '/(\d+)\s*-?\s*days?/i', $title, $m ) ? (int) $m[1] : 0;
+}
+
+function dvg_lb_match_trips( $post_id ) {
+	$key  = 'dvg_lb_mt4_' . $post_id;
+	$hit  = get_transient( $key );
+	if ( is_array( $hit ) ) {
+		return $hit;
+	}
+	$title = strtolower( get_the_title( $post_id ) );
+	$body  = strtolower( wp_strip_all_tags( get_post_field( 'post_content', $post_id ) ) );
+	$best  = dvg_lb_country( $post_id );
 	$countries = $best ? array( $best ) : array( 'Kenya', 'Tanzania' );
 	$terms     = array();
 	foreach ( $countries as $c ) {
@@ -355,8 +376,24 @@ add_filter( 'the_content', function ( $content ) {
 	if ( strpos( $content, 'dvg-guide-box' ) === false ) {
 		$content = dvg_lb_insert( $content, dvg_lb_guide_box(), 2 );
 	}
-	return dvg_lb_insert( $content, dvg_lb_trip_cards( $id ), -1 );
+	return dvg_lb_insert( $content, dvg_lb_east_africa_box( $id ) . dvg_lb_trip_cards( $id ), -1 );
 }, 30 );
+
+// Guide box at the end of the homepage and the Group Safaris pages.
+add_filter( 'the_content', function ( $content ) {
+	static $done = false;
+	if ( $done || is_admin() || is_feed() || ! in_the_loop() || ! is_main_query() || strpos( $content, 'dvg-guide-box' ) !== false ) {
+		return $content;
+	}
+	$id    = get_queried_object_id();
+	$group = get_page_by_path( 'group-safaris' );
+	$gid   = $group ? (int) $group->ID : 0;
+	if ( ! is_front_page() && ! ( is_page() && $gid && ( $id === $gid || (int) wp_get_post_parent_id( $id ) === $gid ) ) ) {
+		return $content;
+	}
+	$done = true;
+	return $content . '<div style="max-width:860px; margin:30px auto; padding:0 16px;">' . dvg_lb_guide_box() . '</div>';
+}, 40 );
 
 // Hide the "Featured Trips" sidebar widget on blog posts (the matching trips above replace it).
 add_filter( 'widget_display_callback', function ( $instance, $widget, $args ) {
@@ -413,7 +450,7 @@ function dvg_lb_guide_box() {
 	$wrap = '<div id="dvg-guide" class="dvg-guide-box" style="background-color:#043D0E; color:#ffffff; border-radius:10px; padding:22px; margin:25px 0;">';
 	if ( $ok ) {
 		return $wrap . '<p style="margin:0 0 10px; font-size:18px; font-weight:bold; color:#ffffff;">Your safari price guide is on its way</p>'
-			. '<p style="margin:0 0 16px; font-size:14px; color:#ffffff; line-height:1.6;">We have emailed it to you. You can also open it now:</p>'
+			. '<p style="margin:0 0 16px; font-size:14px; color:#ffffff; line-height:1.6;">We have emailed it to you. You can also open it now. Can’t see our email? Check your spam or promotions folder and mark it as not spam, so our itinerary and quote reach you too.</p>'
 			. '<a href="' . esc_url( dvg_lb_guide_url() ) . '" target="_blank" rel="noopener" style="display:inline-block; background-color:#C97A3D; color:#ffffff; padding:12px 28px; border-radius:30px; text-decoration:none; font-weight:bold;">Open the Price Guide (PDF)</a>'
 			. '<script>window._paq=window._paq||[];_paq.push(["trackEvent","Lead","Guide download",location.pathname]);if(typeof fbq==="function"){fbq("track","Lead",{content_name:"Price guide"});}</script></div>';
 	}
@@ -452,7 +489,7 @@ function dvg_lb_guide_submit() {
 	}
 	set_transient( $rk, $tries + 1, HOUR_IN_SECONDS );
 	$subs   = get_option( 'dvg_lb_subs', array() );
-	$subs[] = array( 'time' => current_time( 'mysql' ), 'name' => $name, 'email' => $email, 'when' => $when, 'page' => $back );
+	$subs[] = array( 'time' => current_time( 'mysql' ), 'ts' => time(), 'name' => $name, 'email' => $email, 'when' => $when, 'page' => $back, 'fu' => 0, 'stop' => 0, 'tok' => wp_generate_password( 20, false ) );
 	update_option( 'dvg_lb_subs', array_slice( $subs, -5000 ), false );
 
 	$pdf     = dvg_lb_guide_url();
@@ -479,6 +516,93 @@ add_action( 'phpmailer_init', function ( $m ) {
 add_action( 'admin_post_nopriv_dvg_guide', 'dvg_lb_guide_submit' );
 add_action( 'admin_post_dvg_guide', 'dvg_lb_guide_submit' );
 
+/* ---------- Automatic follow-ups for guide leads ---------- */
+// Day 1, Day 3 and Day 7 emails from the sales address. Stops when the lead unsubscribes
+// or you press "Stop follow-ups" (Tools > Divulge Lead Boost), e.g. once they have replied.
+
+function dvg_lb_mail_wrap( $html, $tok ) {
+	$unsub = add_query_arg( 'dvg_unsub', $tok, home_url( '/' ) );
+	return $html . '<p>Kind regards,<br />Erick M<br />Tour Consultant, Divulge Adventures<br />WhatsApp +254 706 223888 | ' . DVG_LB_NOTIFY . '<br /><a href="https://www.divulgeadventures.com">www.divulgeadventures.com</a></p>'
+		. '<p style="font-size:12px;color:#777777;">You are receiving this because you downloaded our safari price guide. <a href="' . esc_url( $unsub ) . '" style="color:#777777;">Unsubscribe</a></p>';
+}
+
+function dvg_lb_send_fu( $r, $subject, $html ) {
+	$unsub = add_query_arg( 'dvg_unsub', $r['tok'], home_url( '/' ) );
+	$h     = array( 'Content-Type: text/html; charset=UTF-8', 'From: Divulge Adventures <' . DVG_LB_NOTIFY . '>', 'Reply-To: ' . DVG_LB_NOTIFY, 'List-Unsubscribe: <' . $unsub . '>, <mailto:' . DVG_LB_NOTIFY . '?subject=unsubscribe>' );
+	$GLOBALS['dvg_lb_mail'] = true;
+	$ok = wp_mail( $r['email'], $subject, dvg_lb_mail_wrap( $html, $r['tok'] ), $h );
+	$GLOBALS['dvg_lb_mail'] = false;
+	return $ok;
+}
+
+function dvg_lb_topic( $r ) {
+	$pid = url_to_postid( $r['page'] );
+	return array( $pid, $pid ? get_the_title( $pid ) : '' );
+}
+
+function dvg_lb_run_followups() {
+	$subs = get_option( 'dvg_lb_subs', array() );
+	$now  = time();
+	$sent = 0;
+	foreach ( $subs as $i => $r ) {
+		if ( ! isset( $r['fu'] ) || ! empty( $r['stop'] ) || $r['fu'] >= 3 || empty( $r['ts'] ) ) {
+			continue; // older test signups have no follow-up data and are skipped
+		}
+		$age  = $now - (int) $r['ts'];
+		$hi   = $r['name'] ? 'Hi ' . esc_html( $r['name'] ) . ',' : 'Hello,';
+		$when = $r['when'] && 'Not sure yet' !== $r['when'] ? 'travelling in ' . esc_html( $r['when'] ) : 'planning a safari';
+		list( $pid, $topic ) = dvg_lb_topic( $r );
+		$about = $topic ? ' I saw you were reading about ' . esc_html( $topic ) . '.' : '';
+		if ( 0 === (int) $r['fu'] && $age >= DAY_IN_SECONDS ) {
+			$html = '<p>' . $hi . '</p><p>Thank you for downloading our Kenya &amp; Tanzania Safari Price Guide.' . $about . ' You mentioned you are ' . $when . '.</p>'
+				. '<p>To put together a free itinerary and exact quote for you, could you tell me:</p><ol><li>How many people are travelling, and are there any children?</li><li>Roughly how many days do you have?</li><li>Would you like a beach finish (Zanzibar, Diani or Watamu) after the safari?</li></ol>'
+				. '<p>Just reply to this email, or message me on <a href="https://wa.me/254706223888">WhatsApp +254 706 223888</a> if that is easier.</p>';
+			dvg_lb_send_fu( $r, 'Your safari plans' . ( $r['when'] && 'Not sure yet' !== $r['when'] ? ' for ' . $r['when'] : '' ), $html );
+			$subs[ $i ]['fu'] = 1;
+			$sent++;
+		} elseif ( 1 === (int) $r['fu'] && $age >= 3 * DAY_IN_SECONDS ) {
+			$ids   = $pid && 'post' === get_post_type( $pid ) ? dvg_lb_match_trips( $pid ) : array( 7380, 7364 );
+			$items = '';
+			foreach ( array_slice( $ids, 0, 2 ) as $tid ) {
+				$price  = dvg_lb_price( $tid );
+				$items .= '<li><a href="' . esc_url( get_permalink( $tid ) ) . '">' . esc_html( get_the_title( $tid ) ) . '</a>' . ( $price ? ', from USD ' . esc_html( $price ) . ' per adult' : '' ) . '</li>';
+			}
+			$html = '<p>' . $hi . '</p><p>In case it helps while you plan, here are two safaris our guests love:</p><ul>' . $items . '</ul>'
+				. '<p>Both are private and can be changed to suit your dates, group and lodge level. If you are travelling as a group, for every 6 paying travellers the 7th place is free.</p>'
+				. '<p>Would you like me to tailor one of these for you? Reply with your dates and group size and I will send a day-by-day itinerary with an exact price.</p>';
+			dvg_lb_send_fu( $r, 'Two safari ideas for you', $html );
+			$subs[ $i ]['fu'] = 2;
+			$sent++;
+		} elseif ( 2 === (int) $r['fu'] && $age >= 7 * DAY_IN_SECONDS ) {
+			$html = '<p>' . $hi . '</p><p>I will not keep filling your inbox, so this is my last note for now.</p>'
+				. '<p>Whenever you are ready to plan, reply to this email or send me a quick message on <a href="https://wa.me/254706223888">WhatsApp +254 706 223888</a>, or <a href="https://divulgeadventures.com/safari-proposal-request/">request your free quote</a>. Our Nairobi team will send you an itinerary within 24 hours.</p>';
+			dvg_lb_send_fu( $r, 'Whenever you are ready to plan your safari', $html );
+			$subs[ $i ]['fu'] = 3;
+			$sent++;
+		}
+	}
+	if ( $sent ) {
+		update_option( 'dvg_lb_subs', $subs, false );
+	}
+}
+add_action( 'init', function () {
+	if ( ! wp_next_scheduled( 'dvg_lb_fu' ) ) {
+		wp_schedule_event( time() + 300, 'hourly', 'dvg_lb_fu' );
+	}
+	if ( isset( $_GET['dvg_unsub'] ) ) {
+		$tok  = sanitize_text_field( wp_unslash( $_GET['dvg_unsub'] ) );
+		$subs = get_option( 'dvg_lb_subs', array() );
+		foreach ( $subs as $i => $r ) {
+			if ( ! empty( $r['tok'] ) && hash_equals( $r['tok'], $tok ) ) {
+				$subs[ $i ]['stop'] = 2;
+				update_option( 'dvg_lb_subs', $subs, false );
+			}
+		}
+		wp_die( 'You have been unsubscribed from Divulge Adventures emails. You can still reach us any time on WhatsApp +254 706 223888.', 'Unsubscribed', array( 'response' => 200 ) );
+	}
+} );
+add_action( 'dvg_lb_fu', 'dvg_lb_run_followups' );
+
 /* ---------- Admin page and public log ---------- */
 
 add_action( 'admin_menu', function () {
@@ -487,8 +611,25 @@ add_action( 'admin_menu', function () {
 			$c = dvg_lb_run_prices();
 			echo '<div class="notice notice-success"><p>Price fix done: ' . count( $c ) . ' trip(s) updated.</p></div>';
 		}
+		if ( isset( $_GET['dvg_stop'] ) && check_admin_referer( 'dvg_stop' ) ) {
+			$all = get_option( 'dvg_lb_subs', array() );
+			$k   = (int) $_GET['dvg_stop'];
+			if ( isset( $all[ $k ] ) ) {
+				$all[ $k ]['stop'] = 1;
+				update_option( 'dvg_lb_subs', $all, false );
+				echo '<div class="notice notice-success"><p>Follow-ups stopped for ' . esc_html( $all[ $k ]['email'] ) . '.</p></div>';
+			}
+		}
 		$subs = get_option( 'dvg_lb_subs', array() );
-		echo '<div class="wrap"><h1>Divulge Lead Boost</h1><form method="post">';
+		echo '<div class="wrap"><h1>Divulge Lead Boost</h1>';
+		echo '<h2>Guide leads (latest 30)</h2><table class="widefat striped"><thead><tr><th>Date</th><th>Name</th><th>Email</th><th>Travelling</th><th>Follow-ups</th><th></th></tr></thead><tbody>';
+		$labels = array( 'Day 1 due', 'Day 1 sent', 'Day 3 sent', 'All sent' );
+		foreach ( array_slice( array_reverse( $subs, true ), 0, 30, true ) as $k => $r ) {
+			$st = ! isset( $r['fu'] ) ? 'n/a' : ( ! empty( $r['stop'] ) ? ( 2 === (int) $r['stop'] ? 'Unsubscribed' : 'Stopped' ) : $labels[ min( 3, (int) $r['fu'] ) ] );
+			$btn = ( isset( $r['fu'] ) && empty( $r['stop'] ) && (int) $r['fu'] < 3 ) ? '<a class="button" href="' . esc_url( wp_nonce_url( admin_url( 'tools.php?page=dvg-lead-boost&dvg_stop=' . $k ), 'dvg_stop' ) ) . '">Stop follow-ups</a>' : '';
+			echo '<tr><td>' . esc_html( $r['time'] ) . '</td><td>' . esc_html( $r['name'] ) . '</td><td>' . esc_html( $r['email'] ) . '</td><td>' . esc_html( $r['when'] ) . '</td><td>' . esc_html( $st ) . '</td><td>' . $btn . '</td></tr>';
+		}
+		echo '</tbody></table><form method="post">';
 		wp_nonce_field( 'dvg_lb' );
 		echo '<p><button class="button button-primary" name="dvg_lb_run" value="1">Run the price fix now</button></p></form>';
 		echo '<p>Guide subscribers: <strong>' . count( $subs ) . '</strong> &nbsp; <a class="button" href="' . esc_url( wp_nonce_url( admin_url( 'admin-post.php?action=dvg_lb_csv' ), 'dvg_lb_csv' ) ) . '">Download CSV</a></p>';
