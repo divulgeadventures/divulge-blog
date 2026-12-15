@@ -19,7 +19,7 @@
  */
 
 if ( ! defined( 'DVG_LB_LICENCE' ) )    define( 'DVG_LB_LICENCE', 'TRA1/47/C01/25894' );
-if ( ! defined( 'DVG_LB_NOTIFY' ) )     define( 'DVG_LB_NOTIFY', 'bookings@divulgeadventures.com' );
+if ( ! defined( 'DVG_LB_NOTIFY' ) )     define( 'DVG_LB_NOTIFY', 'sales@divulgeadventures.com' );
 if ( ! defined( 'DVG_LB_GUIDE_SRC' ) )  define( 'DVG_LB_GUIDE_SRC', 'https://raw.githubusercontent.com/divulgeadventures/divulge-blog/main/assets/kenya-tanzania-safari-price-guide-2027.pdf' );
 
 /* ---------- 1. "Price on request" -> live From price ---------- */
