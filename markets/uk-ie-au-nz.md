@@ -1,5 +1,6 @@
 # UK, Ireland, Australia & NZ market agent reports (newest first)
 
+2026-12-15: https://divulgeadventures.com/kenya-safari-from-new-zealand/ (kenya safari from new zealand), score 8
 2026-12-13: https://divulgeadventures.com/kenya-family-safari/ (kenya family safari), score 8 (catch-up for 11 Dec)
 2026-12-13: https://divulgeadventures.com/last-minute-safari/ (last minute safari), score 8
 2026-12-08: https://divulgeadventures.com/february-half-term-safari/ (february half term safari), score 8 (catch-up for 6 Dec)

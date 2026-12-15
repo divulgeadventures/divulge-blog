@@ -1415,3 +1415,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2026/10/flamingos-taking-flight-over-lake-nakuru-kenya.jpg | lake-natron
 2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2026/10/tanzania-northern-circuit-itinerary.jpg | lake-natron
 2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2026/10/serengeti-in-december.jpg | lake-natron
+2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2026/10/leopard-on-a-tree-branch-in-the-masai-mara.jpg | kenya-safari-from-new-zealand
+2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2025/11/divulge_adventures_safari-415-scaled.jpg | kenya-safari-from-new-zealand
+2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2026/10/elephants-grazing-below-mount-kilimanjaro-in-amboseli-1-scaled.jpg | kenya-safari-from-new-zealand
+2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2025/11/divulge_adventures_safari-31-8-scaled.jpg | kenya-safari-from-new-zealand
+2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2026/11/masai-mara-elephant.jpeg | kenya-safari-from-new-zealand

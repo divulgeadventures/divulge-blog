@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-15 09:40 | Market agent uk-ie-au-nz
+- "Auckland to the Masai Mara and Home Again: Flights, NZD Prices and Biosecurity for Kiwi Travellers" https://divulgeadventures.com/kenya-safari-from-new-zealand/ (SEO title "Kenya Safari From New Zealand: 2 Best Routes, NZD Prices"; queue row 11). Safari Planning Tips; status publish, scheduled 2026-12-15 11:00 +03:00 (10:00 taken); review score 8; about 3,100 words, validate.py PASS.
+- Facts checked December 2026: Emirates NZ timetable (about 27 h via Dubai), Qantas Perth days (Dec 2025 announcement), SafeTravel Kenya and Middle East pages (UAE and Qatar "exercise increased caution"), NZ Gazette 2027 term dates, MPI declaration rules (NZ$400 fine), eTA FAQs, GOV.UK entry rules, Health NZ. NZD at 1.87 per US$1 (14 Dec 2026) from 5 Divulge trips. No flight fare given: sources had no reliable NZD price.
+- Images: featured + 4 body, all owner photos last used 29 Nov or earlier (16 days); 0 Unsplash; no credits. Photos were chosen from Media Library titles, not viewed (image hosts are blocked in this environment). Credit check: nothing to strip. No field notes available.
+- Queue: row 12 skipped (overlaps /first-kenya-safari/); rows 13-18 added; next is row 13, easter safari kenya. No catch-up owed (14 Dec is an even date; 13 Dec is done). No indexing pause (latest report, 7 Dec, has no warning).
+- Could not open: Ministry of Education term-dates page was blank (used the Gazette notice).
+
 ## 2026-12-15 09:25 Trip Optimiser (owner follow-up: "fix everything pending")
 - Overnight lodge now named on every night of 10 more fly-in trips (itinerary text otherwise word for word; lodges from each page's own "Where you stay"): 12049, 12051, 12053, 12055, 12057 (new itinerary-only files; R28-R30 still need their full Rank Math pass) and 12063, 12067, 12069, 12072, 12074 (itinerary field added to their files).
 - Live price list opened this time (copy dated 14 Dec 17:15 UTC): 12061 and 12059 match their files. Every trip without tiers is a day trip, climb, team building or budget trip, or one of the 6 tiered on 14 Dec. No untiered trips left.
