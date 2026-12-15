@@ -15,6 +15,12 @@
  *
  * 5. Guide leads get automatic follow-ups from the sales address on Day 1, Day 3 and Day 7 (with an unsubscribe link);
  *    press "Stop follow-ups" in Tools > Divulge Lead Boost once a lead replies.
+ * 6. The guide comes in English, Spanish, German, French, Italian and Dutch: the language of the page
+ *    (/es/, /de/, /fr/, /it/, /nl/) picks the PDF and the guide email. Optional WhatsApp number field.
+ * 7. A pop-up guide offer on blog posts and trips (after 15 s, when leaving or at 60% of the page,
+ *    once per visitor every 14 days).
+ * 8. Quote form in 2 steps: contact details first. If someone stops after step 1, bookings@ gets an
+ *    "Unfinished quote request" email after 45 minutes with their details.
  * Team building packages are excluded from all of the above (and put back as they were).
  * Tools > Divulge Lead Boost: run the price fix now, see the log, download subscribers (CSV).
  * Public read-only log (no emails): /wp-json/dvg/v1/lead-boost-log
@@ -179,7 +185,9 @@ function dvg_lb_run_prices() {
 	$log   = get_option( 'dvg_lb_log', array() );
 	$log[] = array( 'time' => current_time( 'mysql' ), 'trips_fixed' => count( $changed ), 'fixed' => $changed, 'no_price_left_unchanged' => $noprice );
 	update_option( 'dvg_lb_log', array_slice( $log, -10 ), false );
-	dvg_lb_guide_url( true );
+	foreach ( dvg_lb_langs() as $l ) {
+		dvg_lb_guide_url( true, $l );
+	}
 	return $changed;
 }
 
@@ -414,62 +422,116 @@ add_filter( 'widget_display_callback', function ( $instance, $widget, $args ) {
 
 // The guide PDF is copied from GitHub into the Media Library (so links point at divulgeadventures.com,
 // which helps the email reach the inbox). It is copied again whenever assets/guide-version.txt changes.
-function dvg_lb_guide_url( $fetch = false ) {
-	$g = get_option( 'dvg_lb_guide', array() );
+function dvg_lb_langs() {
+	return array( 'en', 'es', 'de', 'fr', 'it', 'nl' );
+}
+
+// Guide PDF for one language ('en' = English). Copied from GitHub into the Media Library on the daily run.
+function dvg_lb_guide_url( $fetch = false, $lang = 'en' ) {
+	$lang = in_array( $lang, dvg_lb_langs(), true ) ? $lang : 'en';
+	$opt  = 'en' === $lang ? 'dvg_lb_guide' : 'dvg_lb_guide_' . $lang;
+	$src  = 'en' === $lang ? DVG_LB_GUIDE_SRC : str_replace( '.pdf', '-' . $lang . '.pdf', DVG_LB_GUIDE_SRC );
+	$g    = get_option( $opt, array() );
 	if ( ! $fetch ) {
-		return ! empty( $g['url'] ) ? $g['url'] : DVG_LB_GUIDE_SRC;
+		if ( ! empty( $g['url'] ) ) {
+			return $g['url'];
+		}
+		return 'en' === $lang ? DVG_LB_GUIDE_SRC : dvg_lb_guide_url( false, 'en' );
 	}
-	$r   = wp_remote_get( str_replace( 'kenya-tanzania-safari-price-guide-2027.pdf', 'guide-version.txt', DVG_LB_GUIDE_SRC ), array( 'timeout' => 15 ) );
-	$ver = ( ! is_wp_error( $r ) && 200 === (int) wp_remote_retrieve_response_code( $r ) ) ? trim( wp_remote_retrieve_body( $r ) ) : '1';
-	if ( ! empty( $g['url'] ) && isset( $g['ver'] ) && $g['ver'] === $ver ) {
+	static $ver = null;
+	if ( null === $ver ) {
+		$r   = wp_remote_get( str_replace( 'kenya-tanzania-safari-price-guide-2027.pdf', 'guide-version.txt', DVG_LB_GUIDE_SRC ), array( 'timeout' => 15 ) );
+		$ver = ( ! is_wp_error( $r ) && 200 === (int) wp_remote_retrieve_response_code( $r ) ) ? trim( wp_remote_retrieve_body( $r ) ) : '';
+	}
+	if ( ! empty( $g['url'] ) && ( '' === $ver || ( isset( $g['ver'] ) && $g['ver'] === $ver ) ) ) {
 		return $g['url'];
 	}
 	require_once ABSPATH . 'wp-admin/includes/file.php';
 	require_once ABSPATH . 'wp-admin/includes/media.php';
 	require_once ABSPATH . 'wp-admin/includes/image.php';
-	$tmp = download_url( DVG_LB_GUIDE_SRC, 90 );
+	$tmp = download_url( $src, 90 );
 	if ( is_wp_error( $tmp ) ) {
-		return ! empty( $g['url'] ) ? $g['url'] : DVG_LB_GUIDE_SRC;
+		return ! empty( $g['url'] ) ? $g['url'] : $src;
 	}
-	$att = media_handle_sideload( array( 'name' => 'divulge-kenya-tanzania-safari-price-guide-2027.pdf', 'tmp_name' => $tmp ), 0, 'Kenya and Tanzania Safari Price Guide 2027' );
+	$file = 'divulge-kenya-tanzania-safari-price-guide-2027' . ( 'en' === $lang ? '' : '-' . $lang ) . '.pdf';
+	$att  = media_handle_sideload( array( 'name' => $file, 'tmp_name' => $tmp ), 0, 'Kenya and Tanzania Safari Price Guide 2027 (' . strtoupper( $lang ) . ')' );
 	if ( is_wp_error( $att ) ) {
 		@unlink( $tmp );
-		return ! empty( $g['url'] ) ? $g['url'] : DVG_LB_GUIDE_SRC;
+		return ! empty( $g['url'] ) ? $g['url'] : $src;
 	}
 	if ( ! empty( $g['id'] ) ) {
 		wp_delete_attachment( (int) $g['id'], true );
 	}
 	$g = array( 'ver' => $ver, 'id' => $att, 'url' => wp_get_attachment_url( $att ) );
-	update_option( 'dvg_lb_guide', $g, false );
+	update_option( $opt, $g, false );
 	return $g['url'];
 }
 
-function dvg_lb_guide_box() {
+function dvg_lb_guide_map() {
+	$m = array();
+	foreach ( dvg_lb_langs() as $l ) {
+		$m[ $l ] = dvg_lb_guide_url( false, $l );
+	}
+	return $m;
+}
+
+// $mode: '' = in the page, 'pop' = inside the pop-up offer.
+function dvg_lb_guide_html( $mode = '' ) {
 	$ok   = isset( $_GET['dvg_guide'] ) && 'ok' === $_GET['dvg_guide'];
 	$here = esc_url( ( is_ssl() ? 'https://' : 'http://' ) . $_SERVER['HTTP_HOST'] . strtok( $_SERVER['REQUEST_URI'], '?' ) );
-	$wrap = '<div id="dvg-guide" class="dvg-guide-box" style="background-color:#043D0E; color:#ffffff; border-radius:10px; padding:22px; margin:25px 0;">';
+	$id   = 'pop' === $mode ? 'dvg-guide-pop' : 'dvg-guide';
+	$wrap = '<div id="' . $id . '" class="dvg-guide-box" style="background-color:#043D0E; color:#ffffff; border-radius:10px; padding:22px; margin:' . ( 'pop' === $mode ? '0' : '25px 0' ) . ';">';
 	if ( $ok ) {
 		return $wrap . '<p style="margin:0 0 10px; font-size:18px; font-weight:bold; color:#ffffff;">Your safari price guide is on its way</p>'
 			. '<p style="margin:0 0 16px; font-size:14px; color:#ffffff; line-height:1.6;">We have emailed it to you. You can also open it now. Can’t see our email? Check your spam or promotions folder and mark it as not spam, so our itinerary and quote reach you too.</p>'
-			. '<a href="' . esc_url( dvg_lb_guide_url() ) . '" target="_blank" rel="noopener" style="display:inline-block; background-color:#C97A3D; color:#ffffff; padding:12px 28px; border-radius:30px; text-decoration:none; font-weight:bold;">Open the Price Guide (PDF)</a>'
-			. '<script>window._paq=window._paq||[];_paq.push(["trackEvent","Lead","Guide download",location.pathname]);if(typeof fbq==="function"){fbq("track","Lead",{content_name:"Price guide"});}</script></div>';
+			. '<a data-dvg-pdf="1" href="' . esc_url( dvg_lb_guide_url() ) . '" target="_blank" rel="noopener" style="display:inline-block; background-color:#C97A3D; color:#ffffff; padding:12px 28px; border-radius:30px; text-decoration:none; font-weight:bold;">Open the Price Guide (PDF)</a>'
+			. '<script>try{localStorage.setItem("dvg_signed","1")}catch(e){}window._paq=window._paq||[];_paq.push(["trackEvent","Lead","Guide download",location.pathname]);if(typeof fbq==="function"){fbq("track","Lead",{content_name:"Price guide"});}</script></div>';
 	}
 	$in = 'width:100%; box-sizing:border-box; padding:11px 12px; border-radius:6px; border:0; margin:0 0 10px; font-size:15px; color:#1b1b1b; background:#ffffff;';
 	return $wrap
+		. ( 'pop' === $mode ? '<button type="button" class="dvg-pop-x" aria-label="Close" style="float:right; background:none; border:0; color:#ffffff; font-size:26px; line-height:1; cursor:pointer; margin:-10px -8px 0 0;">&times;</button>' : '' )
 		. '<p style="margin:0 0 6px; font-size:13px; font-weight:bold; letter-spacing:1px; color:#C97A3D;">FREE PDF</p>'
 		. '<p style="margin:0 0 8px; font-size:19px; font-weight:bold; color:#ffffff;">Kenya &amp; Tanzania Safari Price Guide 2027</p>'
 		. '<p style="margin:0 0 14px; font-size:14px; color:#ffffff; line-height:1.6;">Real "from" prices for 18 popular safaris, how seasons and lodge levels change the cost, and how groups save. Sent straight to your inbox.</p>'
 		. '<form method="post" action="' . esc_url( admin_url( 'admin-post.php' ) ) . '">'
-		. '<input type="hidden" name="action" value="dvg_guide" /><input type="hidden" name="back" value="' . $here . '" />'
+		. '<input type="hidden" name="action" value="dvg_guide" /><input type="hidden" name="back" class="dvg-back" value="' . $here . '" /><input type="hidden" name="lang" class="dvg-lang" value="en" />'
 		. '<input type="text" name="website" value="" tabindex="-1" autocomplete="off" style="position:absolute; left:-9999px;" aria-hidden="true" />'
 		. '<input type="text" name="fname" placeholder="First name" required style="' . $in . '" />'
 		. '<input type="email" name="email" placeholder="Email address" required style="' . $in . '" />'
+		. '<input type="tel" name="wa" placeholder="WhatsApp number (optional, with country code)" style="' . $in . '" />'
 		. '<select name="when" style="' . $in . '"><option value="">When are you thinking of travelling?</option><option>Jan - Mar 2027</option><option>Apr - Jun 2027</option><option>Jul - Oct 2027</option><option>Nov - Dec 2027</option><option>2028 or later</option><option>Not sure yet</option></select>'
 		. '<label style="display:block; font-size:13px; line-height:1.5; margin:2px 0 12px; color:#ffffff;"><input type="checkbox" name="agree" value="1" required style="margin-right:6px;" />Email me the guide and occasional safari tips from Divulge Adventures. I can unsubscribe at any time.</label>'
 		. '<button type="submit" style="background-color:#C97A3D; color:#ffffff; padding:12px 28px; border:0; border-radius:30px; font-weight:bold; font-size:15px; cursor:pointer;">Send Me the Free Guide</button>'
 		. '</form></div>';
 }
-add_shortcode( 'divulge_guide', 'dvg_lb_guide_box' );
+
+function dvg_lb_guide_box() {
+	$GLOBALS['dvg_lb_inline'] = true;
+	return dvg_lb_guide_html();
+}
+add_shortcode( 'divulge_guide', function () {
+	return dvg_lb_guide_box();
+} );
+
+// The guide email in the visitor's language.
+function dvg_lb_guide_email( $lang, $name, $pdf ) {
+	$t = array(
+		'en' => array( 'Your Kenya & Tanzania Safari Price Guide 2027', 'Hi %s,', 'Hello,', 'Thank you for downloading our Kenya &amp; Tanzania Safari Price Guide 2027.', 'Open the Price Guide (PDF)', 'Every safari in the guide can be tailored to your dates, group and budget. Reply to this email, message us on %1$s or %2$s, and we will send you a day-by-day itinerary with an exact price.', 'request your free quote', 'Kind regards,' ),
+		'es' => array( 'Su guía de precios de safaris en Kenia y Tanzania 2027', 'Hola %s:', 'Hola:', 'Gracias por descargar nuestra Guía de precios de safaris en Kenia y Tanzania 2027.', 'Abrir la guía de precios (PDF)', 'Cada safari de la guía se puede adaptar a sus fechas, grupo y presupuesto. Responda a este correo, escríbanos por %1$s o %2$s, y le enviaremos un itinerario día a día con el precio exacto.', 'pida su presupuesto gratuito', 'Saludos cordiales,' ),
+		'de' => array( 'Ihr Safari-Preisratgeber Kenia & Tansania 2027', 'Hallo %s,', 'Hallo,', 'vielen Dank, dass Sie unseren Safari-Preisratgeber Kenia &amp; Tansania 2027 heruntergeladen haben.', 'Preisratgeber öffnen (PDF)', 'Jede Safari im Ratgeber lässt sich an Ihre Reisedaten, Gruppe und Ihr Budget anpassen. Antworten Sie auf diese E-Mail, schreiben Sie uns per %1$s oder %2$s, und wir senden Ihnen einen Tagesablauf mit genauem Preis.', 'fordern Sie Ihr kostenloses Angebot an', 'Mit freundlichen Grüßen' ),
+		'fr' => array( 'Votre guide des prix des safaris Kenya & Tanzanie 2027', 'Bonjour %s,', 'Bonjour,', 'Merci d’avoir téléchargé notre Guide des prix des safaris au Kenya et en Tanzanie 2027.', 'Ouvrir le guide des prix (PDF)', 'Chaque safari du guide peut être adapté à vos dates, votre groupe et votre budget. Répondez à cet e-mail, écrivez-nous sur %1$s ou %2$s, et nous vous enverrons un itinéraire jour par jour avec le prix exact.', 'demandez votre devis gratuit', 'Bien cordialement,' ),
+		'it' => array( 'La tua guida ai prezzi dei safari Kenya & Tanzania 2027', 'Ciao %s,', 'Ciao,', 'grazie per aver scaricato la nostra Guida ai prezzi dei safari in Kenya e Tanzania 2027.', 'Apri la guida ai prezzi (PDF)', 'Ogni safari della guida può essere adattato alle tue date, al tuo gruppo e al tuo budget. Rispondi a questa email, scrivici su %1$s oppure %2$s, e ti invieremo un itinerario giorno per giorno con il prezzo esatto.', 'richiedi il tuo preventivo gratuito', 'Cordiali saluti,' ),
+		'nl' => array( 'Uw prijsgids safari Kenia & Tanzania 2027', 'Hallo %s,', 'Hallo,', 'bedankt voor het downloaden van onze Prijsgids safari Kenia &amp; Tanzania 2027.', 'Prijsgids openen (PDF)', 'Elke safari in de gids kan worden aangepast aan uw data, groep en budget. Beantwoord deze e-mail, stuur ons een bericht via %1$s of %2$s, en wij sturen u een dag-tot-dag programma met de exacte prijs.', 'vraag uw gratis offerte aan', 'Met vriendelijke groet,' ),
+	);
+	$x    = isset( $t[ $lang ] ) ? $t[ $lang ] : $t['en'];
+	$lp   = 'en' === $lang ? '' : '/' . $lang;
+	$hi   = $name ? sprintf( $x[1], esc_html( $name ) ) : $x[2];
+	$body = '<p>' . $hi . '</p><p>' . $x[3] . '</p>'
+		. '<p><a href="' . esc_url( $pdf ) . '" style="background:#C97A3D;color:#ffffff;padding:10px 22px;border-radius:24px;text-decoration:none;font-weight:bold;">' . $x[4] . '</a></p>'
+		. '<p>' . sprintf( $x[5], '<a href="https://wa.me/254706223888">WhatsApp +254 706 223888</a>', '<a href="https://divulgeadventures.com' . $lp . '/safari-proposal-request/">' . $x[6] . '</a>' ) . '</p>'
+		. '<p>' . $x[7] . '<br />Erick M<br />Tour Consultant, Divulge Adventures<br />+254 706 223888 | bookings@divulgeadventures.com<br /><a href="https://www.divulgeadventures.com">www.divulgeadventures.com</a></p>';
+	return array( $x[0], $body );
+}
 
 function dvg_lb_guide_submit() {
 	$back = isset( $_POST['back'] ) ? esc_url_raw( wp_unslash( $_POST['back'] ) ) : home_url( '/' );
@@ -480,6 +542,8 @@ function dvg_lb_guide_submit() {
 	$name  = isset( $_POST['fname'] ) ? sanitize_text_field( wp_unslash( $_POST['fname'] ) ) : '';
 	$name  = function_exists( 'mb_convert_case' ) ? mb_convert_case( mb_strtolower( $name, 'UTF-8' ), MB_CASE_TITLE, 'UTF-8' ) : ucwords( strtolower( $name ) );
 	$when  = isset( $_POST['when'] ) ? sanitize_text_field( wp_unslash( $_POST['when'] ) ) : '';
+	$wa    = isset( $_POST['wa'] ) ? preg_replace( '/[^0-9+ ]/', '', wp_unslash( $_POST['wa'] ) ) : '';
+	$lang  = isset( $_POST['lang'] ) && in_array( $_POST['lang'], dvg_lb_langs(), true ) ? $_POST['lang'] : 'en';
 	$ip    = isset( $_SERVER['REMOTE_ADDR'] ) ? $_SERVER['REMOTE_ADDR'] : '';
 	$rk    = 'dvg_lb_rl_' . md5( $ip );
 	$tries = (int) get_transient( $rk );
@@ -489,19 +553,15 @@ function dvg_lb_guide_submit() {
 	}
 	set_transient( $rk, $tries + 1, HOUR_IN_SECONDS );
 	$subs   = get_option( 'dvg_lb_subs', array() );
-	$subs[] = array( 'time' => current_time( 'mysql' ), 'ts' => time(), 'name' => $name, 'email' => $email, 'when' => $when, 'page' => $back, 'fu' => 0, 'stop' => 0, 'tok' => wp_generate_password( 20, false ) );
+	$subs[] = array( 'time' => current_time( 'mysql' ), 'ts' => time(), 'name' => $name, 'email' => $email, 'wa' => $wa, 'lang' => $lang, 'when' => $when, 'page' => $back, 'fu' => 0, 'stop' => 0, 'tok' => wp_generate_password( 20, false ) );
 	update_option( 'dvg_lb_subs', array_slice( $subs, -5000 ), false );
 
-	$pdf     = dvg_lb_guide_url();
+	list( $subject, $body ) = dvg_lb_guide_email( $lang, $name, dvg_lb_guide_url( false, $lang ) );
 	$headers = array( 'Content-Type: text/html; charset=UTF-8', 'From: Divulge Adventures <' . DVG_LB_NOTIFY . '>', 'Reply-To: ' . DVG_LB_NOTIFY );
-	$hi      = $name ? 'Hi ' . esc_html( $name ) . ',' : 'Hello,';
-	$body    = '<p>' . $hi . '</p><p>Thank you for downloading our Kenya &amp; Tanzania Safari Price Guide 2027.</p>'
-		. '<p><a href="' . esc_url( $pdf ) . '" style="background:#C97A3D;color:#ffffff;padding:10px 22px;border-radius:24px;text-decoration:none;font-weight:bold;">Open the Price Guide (PDF)</a></p>'
-		. '<p>Every safari in the guide can be tailored to your dates, group and budget. Reply to this email, message us on <a href="https://wa.me/254706223888">WhatsApp +254 706 223888</a> or <a href="https://divulgeadventures.com/safari-proposal-request/">request your free quote</a>, and we will send you a day-by-day itinerary with an exact price.</p>'
-		. '<p>Kind regards,<br />Erick M<br />Tour Consultant, Divulge Adventures<br />+254 706 223888 | bookings@divulgeadventures.com<br /><a href="https://www.divulgeadventures.com">www.divulgeadventures.com</a></p>';
 	$GLOBALS['dvg_lb_mail'] = true; // adds a plain-text version (see phpmailer_init below)
-	wp_mail( $email, 'Your Kenya & Tanzania Safari Price Guide 2027', $body, $headers );
-	wp_mail( DVG_LB_NOTIFY, 'New guide lead: ' . ( $name ? $name : $email ), '<p>Name: ' . esc_html( $name ) . '<br />Email: ' . esc_html( $email ) . '<br />Travelling: ' . esc_html( $when ? $when : 'not given' ) . '<br />Signed up on: ' . esc_html( $back ) . '</p>', array( 'Content-Type: text/html; charset=UTF-8', 'From: Divulge Website <' . DVG_LB_NOTIFY . '>', 'Reply-To: ' . $email ) );
+	wp_mail( $email, $subject, $body, $headers );
+	$wa_link = $wa ? '<a href="https://wa.me/' . preg_replace( '/[^0-9]/', '', $wa ) . '">' . esc_html( $wa ) . '</a>' : 'not given';
+	wp_mail( DVG_LB_NOTIFY, 'New guide lead: ' . ( $name ? $name : $email ), '<p>Name: ' . esc_html( $name ) . '<br />Email: ' . esc_html( $email ) . '<br />WhatsApp: ' . $wa_link . '<br />Language: ' . strtoupper( $lang ) . '<br />Travelling: ' . esc_html( $when ? $when : 'not given' ) . '<br />Signed up on: ' . esc_html( $back ) . '</p>', array( 'Content-Type: text/html; charset=UTF-8', 'From: Divulge Website <' . DVG_LB_NOTIFY . '>', 'Reply-To: ' . $email ) );
 	$GLOBALS['dvg_lb_mail'] = false;
 
 	wp_safe_redirect( add_query_arg( 'dvg_guide', 'ok', $back ) . '#dvg-guide' );
@@ -604,6 +664,170 @@ add_action( 'init', function () {
 } );
 add_action( 'dvg_lb_fu', 'dvg_lb_run_followups' );
 
+/* ---------- Pop-up offer, page language and the 2-step quote form ---------- */
+
+add_action( 'wp_footer', function () {
+	if ( is_admin() || is_feed() ) {
+		return;
+	}
+	$skip  = is_page( array( 'safari-proposal-request', 'group-safari-inquiry', 'contact-divulge-adventures' ) );
+	$ok    = isset( $_GET['dvg_guide'] ) && 'ok' === $_GET['dvg_guide'];
+	$popup = ! $skip && ! $ok && ( is_singular( 'post' ) || is_singular( 'trip' ) );
+	// After a pop-up signup on a page without an in-page box, show the thank-you in the pop-up.
+	$show_ok = $ok && empty( $GLOBALS['dvg_lb_inline'] ) && ! $skip;
+	if ( $popup || $show_ok ) {
+		echo '<div id="dvg-pop" style="display:none; position:fixed; inset:0; z-index:99999; background:rgba(0,0,0,.55); align-items:center; justify-content:center; padding:16px;" role="dialog" aria-modal="true"><div style="max-width:440px; width:100%; max-height:92vh; overflow:auto;">' . dvg_lb_guide_html( 'pop' ) . '</div></div>';
+	}
+	?>
+<script>
+(function(){
+	var m = location.pathname.match(/^\/(es|de|fr|it|nl)(\/|$)/), lang = m ? m[1] : 'en';
+	var guides = <?php echo wp_json_encode( dvg_lb_guide_map() ); ?>;
+	document.querySelectorAll('.dvg-lang').forEach(function(i){ i.value = lang; });
+	document.querySelectorAll('.dvg-back').forEach(function(i){ i.value = location.href.split('?')[0].split('#')[0]; });
+	document.querySelectorAll('[data-dvg-pdf]').forEach(function(a){ if (guides[lang]) a.href = guides[lang]; });
+	function ls(k, v){ try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch(e){ return null; } }
+
+	/* Pop-up offer: once per visitor every 14 days, after 15 s, on leaving (desktop) or at 60% of the page. */
+	var pop = document.getElementById('dvg-pop');
+	if (pop) {
+		var close = function(){ pop.style.display = 'none'; };
+		pop.addEventListener('click', function(e){ if (e.target === pop || (e.target.className && String(e.target.className).indexOf('dvg-pop-x') > -1)) close(); });
+		document.addEventListener('keydown', function(e){ if (e.key === 'Escape') close(); });
+		var open = function(){ pop.style.display = 'flex'; };
+		if (<?php echo $show_ok ? 'true' : 'false'; ?>) { open(); }
+		else if (<?php echo $popup ? 'true' : 'false'; ?> && !ls('dvg_signed') && !document.getElementById('dvg-guide-pop').querySelector('[data-dvg-pdf]')) {
+			var last = parseInt(ls('dvg_pop') || '0', 10), ready = false, shown = false;
+			if (Date.now() - last > 14 * 864e5) {
+				setTimeout(function(){ ready = true; }, 15000);
+				var fire = function(){ if (!ready || shown) return; shown = true; ls('dvg_pop', String(Date.now())); open(); };
+				document.addEventListener('mouseout', function(e){ if (!e.relatedTarget && e.clientY <= 0) fire(); });
+				window.addEventListener('scroll', function(){
+					var h = document.documentElement.scrollHeight - window.innerHeight;
+					if (h > 0 && window.scrollY / h > 0.6) fire();
+				}, { passive: true });
+			}
+		}
+	}
+
+	/* 2-step quote form: contact details first, the trip details after "Continue". */
+	var form = document.getElementById('briefForm'), email = document.getElementById('email');
+	if (form && email && !form.dataset.dvgSteps) {
+		form.dataset.dvgSteps = '1';
+		var contact = email.closest('.field-group');
+		var groups = Array.prototype.filter.call(form.querySelectorAll('.field-group'), function(g){ return g !== contact; });
+		var submit = document.getElementById('submitBtn');
+		if (contact && groups.length) {
+			form.insertBefore(contact, groups[0]);
+			var lab = contact.querySelector('.fg-label');
+			if (lab) lab.textContent = lab.textContent.replace(/^\s*\d+/, '01');
+			groups.forEach(function(g, i){
+				var l = g.querySelector('.fg-label');
+				if (l) l.textContent = l.textContent.replace(/^\s*\d+/, ('0' + (i + 2)).slice(-2));
+				g.style.display = 'none';
+			});
+			if (submit) submit.style.display = 'none';
+			var words = { en: 'Continue to trip details →', es: 'Continuar con los detalles del viaje →', de: 'Weiter zu den Reisedetails →', fr: 'Continuer vers les détails du voyage →', it: 'Continua con i dettagli del viaggio →', nl: 'Verder naar de reisdetails →' };
+			var btn = document.createElement('button');
+			btn.type = 'button'; btn.className = 'submit-btn'; btn.textContent = words[lang] || words.en;
+			btn.style.marginTop = '22px';
+			contact.appendChild(btn);
+			btn.addEventListener('click', function(){
+				var name = document.getElementById('name');
+				if ((name && !name.reportValidity()) || !email.reportValidity()) return;
+				var d = new FormData();
+				d.append('action', 'dvg_partial');
+				d.append('name', name ? name.value : '');
+				d.append('email', email.value);
+				var pc = document.getElementById('phoneCode'), pn = document.getElementById('phoneNumber');
+				d.append('phone', (pc ? pc.value.split(' ')[0] : '') + ' ' + (pn ? pn.value : ''));
+				d.append('page', location.href.split('?')[0]);
+				d.append('lang', lang);
+				try { navigator.sendBeacon('<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>', d); } catch(e){}
+				window._paq = window._paq || []; _paq.push(['trackEvent', 'Lead', 'Quote form started', location.pathname]);
+				groups.forEach(function(g){ g.style.display = ''; });
+				if (submit) submit.style.display = '';
+				btn.remove();
+				groups[0].scrollIntoView({ behavior: 'smooth', block: 'start' });
+			});
+		}
+	}
+})();
+</script>
+	<?php
+}, 50 );
+
+// Step 1 of the quote form: remember who started it.
+function dvg_lb_partial() {
+	$email = isset( $_POST['email'] ) ? sanitize_email( wp_unslash( $_POST['email'] ) ) : '';
+	$ip    = isset( $_SERVER['REMOTE_ADDR'] ) ? $_SERVER['REMOTE_ADDR'] : '';
+	$rk    = 'dvg_lb_pr_' . md5( $ip );
+	if ( ! is_email( $email ) || (int) get_transient( $rk ) >= 10 ) {
+		exit;
+	}
+	set_transient( $rk, (int) get_transient( $rk ) + 1, HOUR_IN_SECONDS );
+	$all = get_option( 'dvg_lb_partials', array() );
+	$k   = strtolower( $email );
+	if ( empty( $all[ $k ] ) || ! empty( $all[ $k ]['done'] ) || ! empty( $all[ $k ]['alerted'] ) ) {
+		$all[ $k ] = array(
+			'ts'    => time(),
+			'name'  => isset( $_POST['name'] ) ? sanitize_text_field( wp_unslash( $_POST['name'] ) ) : '',
+			'email' => $email,
+			'phone' => isset( $_POST['phone'] ) ? sanitize_text_field( wp_unslash( $_POST['phone'] ) ) : '',
+			'page'  => isset( $_POST['page'] ) ? esc_url_raw( wp_unslash( $_POST['page'] ) ) : '',
+			'lang'  => isset( $_POST['lang'] ) ? sanitize_key( $_POST['lang'] ) : 'en',
+			'done'  => 0,
+			'alerted' => 0,
+		);
+	}
+	// Keep the list small: drop entries older than 30 days.
+	foreach ( $all as $x => $r ) {
+		if ( time() - (int) $r['ts'] > 30 * DAY_IN_SECONDS ) {
+			unset( $all[ $x ] );
+		}
+	}
+	update_option( 'dvg_lb_partials', $all, false );
+	exit;
+}
+add_action( 'admin_post_nopriv_dvg_partial', 'dvg_lb_partial' );
+add_action( 'admin_post_dvg_partial', 'dvg_lb_partial' );
+
+// The full quote form was sent: no "unfinished" alert for this person.
+function dvg_lb_quote_done() {
+	$email = isset( $_POST['email'] ) ? strtolower( sanitize_email( wp_unslash( $_POST['email'] ) ) ) : '';
+	$all   = get_option( 'dvg_lb_partials', array() );
+	if ( $email && isset( $all[ $email ] ) ) {
+		$all[ $email ]['done'] = 1;
+		update_option( 'dvg_lb_partials', $all, false );
+	}
+}
+add_action( 'admin_post_nopriv_divulge_safari_proposal', 'dvg_lb_quote_done', 1 );
+add_action( 'admin_post_divulge_safari_proposal', 'dvg_lb_quote_done', 1 );
+
+// Hourly: tell bookings@ about anyone who gave their details but did not finish the quote form within 45 minutes.
+add_action( 'dvg_lb_fu', function () {
+	$all = get_option( 'dvg_lb_partials', array() );
+	$chg = false;
+	foreach ( $all as $k => $r ) {
+		if ( ! empty( $r['done'] ) || ! empty( $r['alerted'] ) || time() - (int) $r['ts'] < 45 * MINUTE_IN_SECONDS ) {
+			continue;
+		}
+		$digits = preg_replace( '/[^0-9]/', '', $r['phone'] );
+		$phone  = strlen( $digits ) > 7 ? '<a href="https://wa.me/' . $digits . '">' . esc_html( trim( $r['phone'] ) ) . '</a>' : 'not given';
+		wp_mail(
+			'bookings@divulgeadventures.com',
+			'Unfinished quote request: ' . ( $r['name'] ? $r['name'] : $r['email'] ),
+			'<p>This visitor filled in their contact details on the quote form but did not send the trip details. A quick personal message often turns them into a booking.</p><p>Name: ' . esc_html( $r['name'] ) . '<br />Email: ' . esc_html( $r['email'] ) . '<br />Phone/WhatsApp: ' . $phone . '<br />Language: ' . esc_html( strtoupper( $r['lang'] ) ) . '<br />Page: ' . esc_html( $r['page'] ) . '<br />Started: ' . esc_html( wp_date( 'j M Y, H:i', (int) $r['ts'] ) ) . '</p>',
+			array( 'Content-Type: text/html; charset=UTF-8', 'From: Divulge Website <bookings@divulgeadventures.com>', 'Reply-To: ' . $r['email'] )
+		);
+		$all[ $k ]['alerted'] = 1;
+		$chg                  = true;
+	}
+	if ( $chg ) {
+		update_option( 'dvg_lb_partials', $all, false );
+	}
+}, 20 );
+
 /* ---------- Admin page and public log ---------- */
 
 add_action( 'admin_menu', function () {
@@ -627,13 +851,13 @@ add_action( 'admin_menu', function () {
 		}
 		$subs = get_option( 'dvg_lb_subs', array() );
 		echo '<div class="wrap"><h1>Divulge Lead Boost</h1><p>When a lead replies (email or WhatsApp), press Stop follow-ups next to their name.</p>';
-		echo '<h2>Guide leads (latest 30)</h2><table class="widefat striped"><thead><tr><th>Date</th><th>Name</th><th>Email</th><th>Travelling</th><th>Follow-ups</th><th></th></tr></thead><tbody>';
+		echo '<h2>Guide leads (latest 30)</h2><table class="widefat striped"><thead><tr><th>Date</th><th>Name</th><th>Email</th><th>WhatsApp</th><th>Lang</th><th>Travelling</th><th>Follow-ups</th><th></th></tr></thead><tbody>';
 		$labels = array( 'Day 1 due', 'Day 1 sent', 'Day 3 sent', 'All sent' );
 		foreach ( array_slice( array_reverse( $subs, true ), 0, 30, true ) as $k => $r ) {
 			$stops = array( 1 => 'Stopped', 2 => 'Unsubscribed', 3 => 'Replied (stopped)' );
 			$st    = ! isset( $r['fu'] ) ? 'n/a' : ( ! empty( $r['stop'] ) ? $stops[ (int) $r['stop'] ] : $labels[ min( 3, (int) $r['fu'] ) ] );
 			$btn = ( isset( $r['fu'] ) && empty( $r['stop'] ) && (int) $r['fu'] < 3 ) ? '<a class="button" href="' . esc_url( wp_nonce_url( admin_url( 'tools.php?page=dvg-lead-boost&dvg_stop=' . $k ), 'dvg_stop' ) ) . '">Stop follow-ups</a>' : '';
-			echo '<tr><td>' . esc_html( $r['time'] ) . '</td><td>' . esc_html( $r['name'] ) . '</td><td>' . esc_html( $r['email'] ) . '</td><td>' . esc_html( $r['when'] ) . '</td><td>' . esc_html( $st ) . '</td><td>' . $btn . '</td></tr>';
+			echo '<tr><td>' . esc_html( $r['time'] ) . '</td><td>' . esc_html( $r['name'] ) . '</td><td>' . esc_html( $r['email'] ) . '</td><td>' . esc_html( isset( $r['wa'] ) ? $r['wa'] : '' ) . '</td><td>' . esc_html( isset( $r['lang'] ) ? strtoupper( $r['lang'] ) : 'EN' ) . '</td><td>' . esc_html( $r['when'] ) . '</td><td>' . esc_html( $st ) . '</td><td>' . $btn . '</td></tr>';
 		}
 		echo '</tbody></table><form method="post">';
 		wp_nonce_field( 'dvg_lb' );
@@ -650,9 +874,9 @@ add_action( 'admin_post_dvg_lb_csv', function () {
 	header( 'Content-Type: text/csv; charset=utf-8' );
 	header( 'Content-Disposition: attachment; filename=divulge-guide-subscribers.csv' );
 	$out = fopen( 'php://output', 'w' );
-	fputcsv( $out, array( 'time', 'name', 'email', 'when', 'page' ) );
+	fputcsv( $out, array( 'time', 'name', 'email', 'whatsapp', 'language', 'when', 'page' ) );
 	foreach ( get_option( 'dvg_lb_subs', array() ) as $r ) {
-		fputcsv( $out, array( $r['time'], $r['name'], $r['email'], $r['when'], $r['page'] ) );
+		fputcsv( $out, array( $r['time'], $r['name'], $r['email'], isset( $r['wa'] ) ? $r['wa'] : '', isset( $r['lang'] ) ? $r['lang'] : 'en', $r['when'], $r['page'] ) );
 	}
 	exit;
 } );
@@ -666,7 +890,8 @@ add_action( 'rest_api_init', function () {
 			return array(
 				'runs'                => $log,
 				'featured_widget_hidden' => get_option( 'dvg_lb_widget_hidden', '' ),
-				'guide'               => get_option( 'dvg_lb_guide', array() ),
+				'guides'              => dvg_lb_guide_map(),
+				'unfinished_quotes'   => count( get_option( 'dvg_lb_partials', array() ) ),
 				'guide_subscribers'   => count( get_option( 'dvg_lb_subs', array() ) ),
 			);
 		},
