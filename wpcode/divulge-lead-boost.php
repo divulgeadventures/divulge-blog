@@ -459,9 +459,7 @@ function dvg_lb_guide_url( $fetch = false, $lang = 'en' ) {
 		@unlink( $tmp );
 		return ! empty( $g['url'] ) ? $g['url'] : $src;
 	}
-	if ( ! empty( $g['id'] ) ) {
-		wp_delete_attachment( (int) $g['id'], true );
-	}
+	// The previous PDF is kept, so links in emails already sent keep working.
 	$g = array( 'ver' => $ver, 'id' => $att, 'url' => wp_get_attachment_url( $att ) );
 	update_option( $opt, $g, false );
 	return $g['url'];
