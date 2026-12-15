@@ -70,6 +70,28 @@
         "alt": "Acacia tree silhouetted at sunset in the Masai Mara"
       }
     ],
-    "status": "publish"
+    "status": "publish",
+    "itinerary": [
+      {
+        "label": "Day 1",
+        "title": "Fly from Nairobi to the Masai Mara",
+        "content": "<p>Transfer to Wilson Airport and fly to the Mara. Lunch at Ashnil Mara Camp, then an afternoon game drive until sunset. Overnight at Ashnil Mara Camp.</p>"
+      },
+      {
+        "label": "Day 2",
+        "title": "Full day in the Masai Mara",
+        "content": "<p>Morning and afternoon game drives with a bush lunch, ending with sundowners on the plains. Overnight at Ashnil Mara Camp.</p>"
+      },
+      {
+        "label": "Day 3",
+        "title": "Exploring the Mara River and plains",
+        "content": "<p>Another full day covering new areas, such as the Mara River crossing points in season. Optional balloon flight or Maasai cultural visit. Overnight at Ashnil Mara Camp.</p>"
+      },
+      {
+        "label": "Day 4",
+        "title": "Fly back to Nairobi",
+        "content": "<p>Early morning game drive, then a transfer to the airstrip for your flight to Wilson Airport.</p>"
+      }
+    ]
   }
 ]

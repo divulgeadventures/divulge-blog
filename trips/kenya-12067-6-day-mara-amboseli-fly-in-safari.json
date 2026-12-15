@@ -74,6 +74,38 @@
         "alt": "Elephants grazing below Mount Kilimanjaro in Amboseli"
       }
     ],
-    "status": "publish"
+    "status": "publish",
+    "itinerary": [
+      {
+        "label": "Day 1",
+        "title": "Fly from Nairobi to the Masai Mara",
+        "content": "<p>Morning flight from Wilson Airport to the Mara. Afternoon game drive. Overnight at Mara Serena Safari Lodge.</p>"
+      },
+      {
+        "label": "Day 2",
+        "title": "Full day in the Masai Mara",
+        "content": "<p>Morning and afternoon game drives with a bush lunch. Optional balloon flight or Maasai visit. Overnight at Mara Serena Safari Lodge.</p>"
+      },
+      {
+        "label": "Day 3",
+        "title": "Fly from the Masai Mara to Amboseli",
+        "content": "<p>Morning game drive, then fly to Amboseli via Nairobi. Afternoon game drive and check-in at Ol Tukai Lodge. Overnight at Ol Tukai Lodge.</p>"
+      },
+      {
+        "label": "Day 4",
+        "title": "Full day in Amboseli",
+        "content": "<p>Sunrise game drive for Kilimanjaro, a climb up Observation Hill and an afternoon drive. Overnight at Ol Tukai Lodge.</p>"
+      },
+      {
+        "label": "Day 5",
+        "title": "Amboseli swamps and plains",
+        "content": "<p>Game drives across the swamps, the dry lakebed and the plains. Optional Maasai cultural visit. Overnight at Ol Tukai Lodge.</p>"
+      },
+      {
+        "label": "Day 6",
+        "title": "Fly back to Nairobi",
+        "content": "<p>Early game drive and a flight back to Wilson Airport.</p>"
+      }
+    ]
   }
 ]

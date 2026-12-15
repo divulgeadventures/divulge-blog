@@ -70,6 +70,43 @@
         "alt": "Lilac-breasted roller showing its colours"
       }
     ],
-    "status": "publish"
+    "status": "publish",
+    "itinerary": [
+      {
+        "label": "Day 1",
+        "title": "Fly from Nairobi to Samburu",
+        "content": "<p>Morning flight from Wilson Airport to Samburu. Afternoon game drive. Overnight at Sasaab.</p>"
+      },
+      {
+        "label": "Day 2",
+        "title": "Samburu",
+        "content": "<p>Game drives, a guided walk and time to relax by the pool overlooking the river. Overnight at Sasaab.</p>"
+      },
+      {
+        "label": "Day 3",
+        "title": "Fly from Samburu to the Masai Mara",
+        "content": "<p>Fly to the Mara Triangle via Nairobi. Afternoon game drive. Overnight at Angama Mara.</p>"
+      },
+      {
+        "label": "Day 4",
+        "title": "Masai Mara",
+        "content": "<p>A full day of private game drives with a bush lunch. Optional balloon flight. Overnight at Angama Mara.</p>"
+      },
+      {
+        "label": "Day 5",
+        "title": "Fly from the Masai Mara to Amboseli",
+        "content": "<p>Morning game drive, then fly to Amboseli via Nairobi. Overnight at Tortilis Camp.</p>"
+      },
+      {
+        "label": "Day 6",
+        "title": "Amboseli",
+        "content": "<p>Sunrise drive for Kilimanjaro views and elephants, with a sundowner in the evening. Overnight at Tortilis Camp.</p>"
+      },
+      {
+        "label": "Day 7",
+        "title": "Fly back to Nairobi",
+        "content": "<p>Early game drive, then fly to Wilson Airport for your onward journey.</p>"
+      }
+    ]
   }
 ]

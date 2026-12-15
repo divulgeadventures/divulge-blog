@@ -78,6 +78,38 @@
         "alt": "Lilac-breasted roller perched on a branch in Kenya"
       }
     ],
-    "status": "publish"
+    "status": "publish",
+    "itinerary": [
+      {
+        "label": "Day 1",
+        "title": "Fly from Nairobi to Samburu",
+        "content": "<p>Morning flight from Wilson Airport to Samburu. Afternoon game drive along the Ewaso Ng'iro River. Overnight at Ashnil Samburu Camp.</p>"
+      },
+      {
+        "label": "Day 2",
+        "title": "Full day in Samburu",
+        "content": "<p>Morning and afternoon game drives for the Special Five and leopards. Optional community visit. Overnight at Ashnil Samburu Camp.</p>"
+      },
+      {
+        "label": "Day 3",
+        "title": "Fly from Samburu to the Masai Mara",
+        "content": "<p>Morning game drive, then fly to the Mara via Nairobi. Afternoon game drive. Overnight at Mara Serena Safari Lodge.</p>"
+      },
+      {
+        "label": "Day 4",
+        "title": "Full day in the Masai Mara",
+        "content": "<p>Morning and afternoon game drives with a bush lunch. Optional balloon flight or Maasai visit. Overnight at Mara Serena Safari Lodge.</p>"
+      },
+      {
+        "label": "Day 5",
+        "title": "Second full day in the Mara",
+        "content": "<p>Explore new areas of the reserve, with another bush lunch. Overnight at Mara Serena Safari Lodge.</p>"
+      },
+      {
+        "label": "Day 6",
+        "title": "Fly back to Nairobi",
+        "content": "<p>Early game drive, then fly to Wilson Airport and transfer to your hotel or JKIA.</p>"
+      }
+    ]
   }
 ]

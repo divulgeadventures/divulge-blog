@@ -1,0 +1,22 @@
+[
+  {
+    "id": 12053,
+    "itinerary": [
+      {
+        "label": "Day 1",
+        "title": "Fly from Nairobi to Amboseli",
+        "content": "<p>Morning flight from Wilson Airport to Amboseli. Game drive to Ol Tukai Lodge, then an afternoon drive to the swamps. Overnight at Ol Tukai Lodge.</p>"
+      },
+      {
+        "label": "Day 2",
+        "title": "Full day in Amboseli",
+        "content": "<p>Sunrise game drive for Kilimanjaro views, a climb up Observation Hill and an afternoon drive with the elephant herds. Overnight at Ol Tukai Lodge.</p>"
+      },
+      {
+        "label": "Day 3",
+        "title": "Fly back to Nairobi",
+        "content": "<p>Early game drive, breakfast and a transfer to the airstrip for your flight to Wilson Airport.</p>"
+      }
+    ]
+  }
+]

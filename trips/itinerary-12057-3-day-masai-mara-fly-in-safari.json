@@ -1,0 +1,22 @@
+[
+  {
+    "id": 12057,
+    "itinerary": [
+      {
+        "label": "Day 1",
+        "title": "Fly from Nairobi to the Masai Mara",
+        "content": "<p>Transfer to Wilson Airport for your morning flight. Your guide meets you at the airstrip for a game drive on the way to Mara Serena Safari Lodge, followed by an afternoon game drive. Overnight at Mara Serena Safari Lodge.</p>"
+      },
+      {
+        "label": "Day 2",
+        "title": "Full day in the Masai Mara",
+        "content": "<p>A full day of game viewing with a picnic lunch, or morning and afternoon drives with a rest at the lodge. Optional balloon flight at sunrise. Overnight at Mara Serena Safari Lodge.</p>"
+      },
+      {
+        "label": "Day 3",
+        "title": "Morning game drive and fly back to Nairobi",
+        "content": "<p>One last early game drive, then breakfast and a transfer to the airstrip for your flight to Wilson Airport.</p>"
+      }
+    ]
+  }
+]

@@ -4,6 +4,11 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-15 09:25 Trip Optimiser (owner follow-up: "fix everything pending")
+- Overnight lodge now named on every night of 10 more fly-in trips (itinerary text otherwise word for word; lodges from each page's own "Where you stay"): 12049, 12051, 12053, 12055, 12057 (new itinerary-only files; R28-R30 still need their full Rank Math pass) and 12063, 12067, 12069, 12072, 12074 (itinerary field added to their files).
+- Live price list opened this time (copy dated 14 Dec 17:15 UTC): 12061 and 12059 match their files. Every trip without tiers is a day trip, climb, team building or budget trip, or one of the 6 tiered on 14 Dec. No untiered trips left.
+- Still importing when checked at about 09:18: 12061 and 12059 showed the old text, and fixes/2026-12-15-02-wrong-trip-tags.json was not applied yet (next fixes run 10:06).
+
 ## 2026-12-15 09:15 Trip Optimiser
 - Done (Rank Math 90+ pass): 3 Day Samburu Fly-in Safari (12061, "3 day samburu fly-in safari", kenya-12061-3-day-samburu-fly-in-safari.json), 3 Day Masai Mara Safari from Mombasa or Diani (12059, "3 day masai mara safari from mombasa", kenya-12059-3-day-masai-mara-safari-from-mombasa.json). Both pass validate_trip.py and trip_rankmath_check.py (about 2,660 and 2,600 words, density 0.90% and 0.92%). Slugs unchanged, no force_slug. No catch-up owed (14 Dec has 3 runs).
 - Prices as shown in the site copy: Samburu from USD 1,480 (Luxury 1,900, Premium Luxury 2,540); Mombasa from USD 1,510 (Luxury 1,930, Premium Luxury 2,570).

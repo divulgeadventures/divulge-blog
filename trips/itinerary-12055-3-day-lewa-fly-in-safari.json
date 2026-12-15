@@ -1,0 +1,22 @@
+[
+  {
+    "id": 12055,
+    "itinerary": [
+      {
+        "label": "Day 1",
+        "title": "Fly from Nairobi to Lewa",
+        "content": "<p>Transfer to Wilson Airport and fly to Lewa Downs airstrip. Short game drive to Lewa Safari Camp, then an afternoon game drive until sunset. Overnight at Lewa Safari Camp.</p>"
+      },
+      {
+        "label": "Day 2",
+        "title": "Full day at Lewa",
+        "content": "<p>Early game drive in search of rhinos, a guided bush walk with an armed ranger, and an afternoon drive. Optional night drive after dinner. Overnight at Lewa Safari Camp.</p>"
+      },
+      {
+        "label": "Day 3",
+        "title": "Fly back to Nairobi",
+        "content": "<p>Final morning game drive, then fly from Lewa Downs to Wilson Airport and transfer to your hotel or JKIA.</p>"
+      }
+    ]
+  }
+]
