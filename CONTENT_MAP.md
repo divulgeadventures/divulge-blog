@@ -437,3 +437,4 @@ EXISTING CONTENT SCORES (owner, 7 Dec 2026): published posts and pages that scor
 - https://divulgeadventures.com/jkia-to-wilson-airport-transfer/ (wilson airport)
 - https://divulgeadventures.com/arusha-national-park/ (arusha national park)
 - https://divulgeadventures.com/kenya-safari-in-july/ (kenya safari in july)
+- https://divulgeadventures.com/great-migration-safari-from-usa/ (great migration safari)

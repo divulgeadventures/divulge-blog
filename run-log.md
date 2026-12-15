@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-15 07:34 | Market agent us-canada
+- "How to Time a Great Migration Safari From the USA When One August Storm Can Move the Herds" https://divulgeadventures.com/great-migration-safari-from-usa/ (queue row 11, keyword refined to "great migration safari", Great Migration & River Crossing). Status publish, scheduled 2026-12-15 08:00 +03:00; review score 9; about 3,100 words, validate.py PASS. Row 10 (tipping for Americans) skipped: overlaps /tipping-in-kenya/. Added queue rows 13-18.
+- New angle: Mara Conservancy monthly reports 2023-2026 (crossings from about 20-25 July; herds left early in August 2024, 2025 and 2026) plus the 10 August 2027 general election. Best window given: 20 July to 6 August.
+- Images: featured + 5 body, all owner photos not used since 1 Dec or earlier, 0 Unsplash; no credits. Credit check: validate.py and quality checks require none and no posts/market-*.json has one. No field notes available. No indexing pause (7 Dec report has no warning). No catch-up owed (14 Dec is an even date; 13 Dec is done).
+- OWNER: trip prices are April to May rates for six guests, and the post says so; the 10 day Kenya and Tanzania trip still names Serengeti Sopa Lodge, so the post tells July-October guests to ask for northern Serengeti nights. Please confirm you can offer that swap.
+- Could not open: State Department Kenya advisory, US Embassy advisory page and the Mara Triangle fee page. The Level 3 rating and Tanzania fee are reused from this month's earlier checks; the US$200 Mara fee was read in the Daily Nation.
+
 ## 2026-12-14 20:40 Trip Optimiser (owner follow-up fixes)
 - Checked live: 12063 and 12065 imported; "Price on request", "Talek River" and "Mara Triangle" are gone from both pages.
 - 12065 Diani: added the itinerary field (page text word for word) with "Overnight at Ol Tukai Lodge" on Day 2 and "Overnight at Mara Serena Safari Lodge" on Day 4 (owner asked for it, 14 Dec).

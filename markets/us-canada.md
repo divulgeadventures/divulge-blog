@@ -1,5 +1,6 @@
 # US & Canada market agent reports (newest first)
 
+2026-12-15: https://divulgeadventures.com/great-migration-safari-from-usa/ (great migration safari), score 9
 2026-12-13 (catch-up for 12 Dec): https://divulgeadventures.com/kenya-safari-vacation/ (kenya safari vacation), score 9
 2026-12-13 (catch-up for 11 Dec): https://divulgeadventures.com/kenya-safari-from-canada/ (kenya safari from canada), score 9
 2026-12-13: https://divulgeadventures.com/kenya-travel-advisory/ (kenya travel advisory), score 9

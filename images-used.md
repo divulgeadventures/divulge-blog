@@ -1404,3 +1404,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-14 | https://divulgeadventures.com/wp-content/uploads/2025/12/6000-x-4000divulge_adventures-340-scaled.jpg | lake-naivasha-lodges
 2026-12-14 | https://images.unsplash.com/photo-1521762695480-fc8d4b6c3e63?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MTJ8fExha2UlMjBOYWl2YXNoYXxlbnwwfDB8fHwxNzk3MjYzNDg0fDI&ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | lake-naivasha-lodges
 2026-12-14 | https://images.unsplash.com/photo-1691221890379-b9e028f3aada?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MTR8fExha2UlMjBOYWl2YXNoYXxlbnwwfDB8fHwxNzk3MjYzNDg0fDI&ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | lake-naivasha-lodges
+2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2026/10/wildebeest-crossing-the-mara-river-during-the-great-migration.jpg | great-migration-safari-from-usa
+2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2026/10/large-herd-of-wildebeest-crossing-a-river-during-the-migration.jpg | great-migration-safari-from-usa
+2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2026/10/crocodiles-on-the-riverbank-as-wildebeest-cross-behind-them.jpg | great-migration-safari-from-usa
+2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2026/10/wildebeest-herd-heading-across-the-serengeti-during-the-migration.jpg | great-migration-safari-from-usa
+2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_safari-27.jpg | great-migration-safari-from-usa
+2026-12-15 | https://divulgeadventures.com/wp-content/uploads/2026/02/serengeti-wildebeest-migration-river-crossing-scaled.jpg | great-migration-safari-from-usa
