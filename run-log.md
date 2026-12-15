@@ -4,6 +4,12 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-15 08:04 Trip Optimiser (owner follow-up fixes)
+- 13698 10 Day Kenya and Tanzania: Serengeti Sopa Lodge is now Serengeti Explorer in the overview, FAQ and itinerary (itinerary field added, other wording kept). July to October guests can move the Serengeti nights to a northern camp near the Mara River (owner asked for the fix). Two-guest prices added: USD 4,930 / 6,780 / 9,700.
+- Same page: Ngorongoro Sopa Lodge is closed for rebuilding (press reports: reopens as Ngorongoro Explorer in June 2027), so the 2 nights now say "a mid-range lodge near the crater, named in your quote". OWNER: choose the lodge to name.
+- Two-guest prices for 110 trips: wpcode/divulge-two-guest-prices.php. Each adult pays USD 90 more per vehicle day than with 6 guests (USD 250 a day / 2 instead of / 6, + 8%). NOT LIVE until the owner pastes it in WPCode. Left out: Botswana, Namibia, Lamu, club, golf and incentive trips, and trips without tiers in the 14 Dec site copy.
+- Still for the owner: 11898 15 Day Kenya and Tanzania Birding Safari also lists Serengeti Sopa and Ngorongoro Sopa.
+
 ## 2026-12-15 07:34 | Market agent us-canada
 - "How to Time a Great Migration Safari From the USA When One August Storm Can Move the Herds" https://divulgeadventures.com/great-migration-safari-from-usa/ (queue row 11, keyword refined to "great migration safari", Great Migration & River Crossing). Status publish, scheduled 2026-12-15 08:00 +03:00; review score 9; about 3,100 words, validate.py PASS. Row 10 (tipping for Americans) skipped: overlaps /tipping-in-kenya/. Added queue rows 13-18.
 - New angle: Mara Conservancy monthly reports 2023-2026 (crossings from about 20-25 July; herds left early in August 2024, 2025 and 2026) plus the 10 August 2027 general election. Best window given: 20 July to 6 August.
