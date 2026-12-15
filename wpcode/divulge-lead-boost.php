@@ -13,6 +13,7 @@
  *    the shortcode [divulge_guide]. The guide is emailed, bookings@ gets each lead, and the lead is
  *    recorded in Matomo ("Lead" / "Guide download") and the Meta Pixel (Lead).
  *
+ * Team building packages are excluded from all of the above (and put back as they were).
  * Tools > Divulge Lead Boost: run the price fix now, see the log, download subscribers (CSV).
  * Public read-only log (no emails): /wp-json/dvg/v1/lead-boost-log
  */
@@ -59,6 +60,43 @@ function dvg_lb_fix_text( $html, $p ) {
 	return $html;
 }
 
+// Team building packages are left out of everything this snippet does.
+function dvg_lb_is_tb( $id ) {
+	if ( preg_match( '/team[\s-]*building/i', get_the_title( $id ) ) ) {
+		return true;
+	}
+	foreach ( get_object_taxonomies( 'trip' ) as $tax ) {
+		$terms = get_the_terms( $id, $tax );
+		if ( is_array( $terms ) ) {
+			foreach ( $terms as $t ) {
+				if ( preg_match( '/team[\s-]*building/i', $t->slug . ' ' . $t->name ) ) {
+					return true;
+				}
+			}
+		}
+	}
+	return false;
+}
+
+// Puts a team building trip back exactly as it was before this snippet changed it.
+function dvg_lb_restore( $id ) {
+	$b = get_post_meta( $id, '_dvg_lb_backup', true );
+	if ( ! is_array( $b ) ) {
+		return '';
+	}
+	global $wpdb;
+	$wpdb->update( $wpdb->posts, array( 'post_content' => $b['post_content'], 'post_excerpt' => $b['post_excerpt'] ), array( 'ID' => $id ) );
+	if ( isset( $b['settings'] ) && is_array( $b['settings'] ) ) {
+		update_post_meta( $id, 'wp_travel_engine_setting', wp_slash( $b['settings'] ) );
+	}
+	if ( isset( $b['rank_math_description'] ) ) {
+		update_post_meta( $id, 'rank_math_description', wp_slash( $b['rank_math_description'] ) );
+	}
+	delete_post_meta( $id, '_dvg_lb_backup' );
+	clean_post_cache( $id );
+	return $id . ' (team building: restored)';
+}
+
 function dvg_lb_fix_deep( $v, $p, &$hit ) {
 	if ( is_array( $v ) ) {
 		foreach ( $v as $k => $x ) {
@@ -78,6 +116,13 @@ function dvg_lb_run_prices() {
 	$changed = array();
 	$noprice = array();
 	foreach ( $ids as $id ) {
+		if ( dvg_lb_is_tb( $id ) ) {
+			$r = dvg_lb_restore( $id );
+			if ( $r ) {
+				$changed[] = $r;
+			}
+			continue;
+		}
 		$post = get_post( $id );
 		$set  = get_post_meta( $id, 'wp_travel_engine_setting', true );
 		$desc = (string) get_post_meta( $id, 'rank_math_description', true );
@@ -147,7 +192,7 @@ add_action( 'dvg_lb_daily', 'dvg_lb_run_prices' );
 
 add_filter( 'the_content', function ( $content ) {
 	static $done = false;
-	if ( $done || is_admin() || is_feed() || ! is_singular( 'trip' ) || ! in_the_loop() || ! is_main_query() ) {
+	if ( $done || is_admin() || is_feed() || ! is_singular( 'trip' ) || ! in_the_loop() || ! is_main_query() || dvg_lb_is_tb( get_the_ID() ) ) {
 		return $content;
 	}
 	$done  = true;
@@ -179,7 +224,7 @@ function dvg_lb_days( $title ) {
 }
 
 function dvg_lb_match_trips( $post_id ) {
-	$key  = 'dvg_lb_mt2_' . $post_id;
+	$key  = 'dvg_lb_mt3_' . $post_id;
 	$hit  = get_transient( $key );
 	if ( is_array( $hit ) ) {
 		return $hit;
@@ -214,7 +259,7 @@ function dvg_lb_match_trips( $post_id ) {
 	$daytrip = ( strpos( $title, 'day trip' ) !== false || strpos( $title, 'excursion' ) !== false );
 	$scored  = array();
 	foreach ( get_posts( $q ) as $tid ) {
-		if ( '' === dvg_lb_price( $tid ) ) {
+		if ( '' === dvg_lb_price( $tid ) || dvg_lb_is_tb( $tid ) ) {
 			continue;
 		}
 		$tt   = strtolower( get_the_title( $tid ) );
@@ -274,7 +319,7 @@ function dvg_lb_price_boxes( $content ) {
 			return $m[0];
 		}
 		$trip = get_page_by_path( $s[1], OBJECT, 'trip' );
-		$p    = $trip ? dvg_lb_price( $trip->ID ) : '';
+		$p    = ( $trip && ! dvg_lb_is_tb( $trip->ID ) ) ? dvg_lb_price( $trip->ID ) : '';
 		if ( '' === $p ) {
 			return $m[0];
 		}
