@@ -8,16 +8,16 @@ Paste each into GTranslate's editor on the /de/ page, then change "to paste" to 
 3. Everything marked "priority: low" last.
 
 
-### /de/kenya-safari-from-belgium/ (2026-12-13) | status: to paste
+### /de/kenya-safari-from-belgium/ (2026-12-13) | status: pasted 2026-12-16
 - Title (max 60 characters): Kenia Safari ab Belgien: Nonstop-Flug und Preise in Euro
 - Meta description (max 155 characters): Kenia Safari ab Brüssel planen: Nonstop-Flug nach Nairobi, Preise in Euro, eTA, belgische Reisehinweise und Schulferien. Kenia Rundreise ab ca. 2.300 €.
 
 
-### /de/kenya-safari-from-austria/ (2026-12-13) | status: to paste
+### /de/kenya-safari-from-austria/ (2026-12-13) | status: pasted 2026-12-16
 - Title (max 60 characters): Kenia Safari ab Österreich: Semesterferien perfekt nutzen
 - Meta description (max 155 characters): Kenia Safari ab Wien, Salzburg oder Graz: Flüge, Preise in Euro, eTA, Sicherheitsstufen und Semesterferien 2027. Kenia Rundreise ab ca. 2.300 €.
 
 
-### /de/small-group-safari-kenya/ (2026-12-15) | status: to paste
+### /de/small-group-safari-kenya/ (2026-12-15) | status: pasted 2026-12-16
 - Title (max 60 characters): Kenia Safari in der Kleingruppe: Preise und 5 Tipps
 - Meta description (max 155 characters): Kenia Safari in der Kleingruppe: max. 6 Gäste pro Geländewagen, Preise in Euro und Franken, Mindestteilnehmerzahl und 5 Fragen vor der Buchung.

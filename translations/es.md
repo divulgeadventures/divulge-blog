@@ -8,22 +8,22 @@ Paste each into GTranslate's editor on the /es/ page, then change "to paste" to 
 3. Everything marked "priority: low" last.
 
 
-### /es/tanzania-safari-from-spain/ (2026-12-08) | status: to paste
+### /es/tanzania-safari-from-spain/ (2026-12-08) | status: pasted 2026-12-16
 - Title (max 60 characters): Safari Tanzania desde España: vuelos, precios y Zanzíbar
 - Meta description (max 155 characters): Viaje a Tanzania con safari desde España: vuelo directo Madrid-Zanzíbar, escala al Kilimanjaro, precios en euros, visado y seguro. Presupuesto a medida.
 
-### /es/tanzania-safari-from-italy/ (2026-12-08) | status: to paste
+### /es/tanzania-safari-from-italy/ (2026-12-08) | status: pasted 2026-12-16
 - Title (max 60 characters): Safari Tanzania desde Italia: vuelos de Milán y Zanzíbar
 - Meta description (max 155 characters): Safari en Tanzania desde Italia: vuelos Neos de Milán a Zanzíbar y Kilimanjaro, precios en euros, visado, seguro y mejor época. Presupuesto a medida.
 
-### /es/lamu-island-guide/ (2026-12-13) | status: to paste
+### /es/lamu-island-guide/ (2026-12-13) | status: pasted 2026-12-16
 - Title (max 60 characters): Isla de Lamu, Kenia: vuelos, seguridad y safari
 - Meta description (max 155 characters): Guía de la isla de Lamu en Kenia: vuelos vía Nairobi, seguridad, dónde dormir, mejor época y precios en euros. Combina tu viaje a Kenia con un safari.
 
-### /es/mombasa-old-town/ (2026-12-13) | status: to paste
+### /es/mombasa-old-town/ (2026-12-13) | status: pasted 2026-12-16
 - Title (max 60 characters): Mombasa casco antiguo: Fort Jesus y viaje a Kenia
 - Meta description (max 155 characters): Guía del casco antiguo de Mombasa y Fort Jesus: vuelos desde Madrid y Barcelona, tren desde Nairobi, playas, excursiones y precios en euros. Safari Kenia.
 
-### /es/mafia-island/ (2026-12-15) | status: to paste
+### /es/mafia-island/ (2026-12-15) | status: pasted 2026-12-16
 - Title (max 60 characters): Isla de Mafia, Tanzania: tiburón ballena, playa y safari
 - Meta description (max 155 characters): Isla de Mafia en Tanzania: cuándo ver el tiburón ballena, vuelos desde Madrid vía Zanzíbar, tasa del parque marino, dónde dormir y precios en euros.

@@ -14,6 +14,8 @@ Divulge Adventures content only: never mention any other business.
 Market agents now run every other day (odd days of the month) to stay within the usage limit. The catch-up rule in your prompt applies ONLY to dates you were scheduled on (odd days of the month). Never write a catch-up post for an even date, and never more than one catch-up per run.
 
 ## Language subfolders (owner, 8 Dec 2026)
+
+- GTranslate number rule (16 Dec 2026): GTranslate swaps any number that is not in the English original for "XNUMX". In native titles and meta descriptions, only use numbers that also appear in the English SEO title or meta (no new prices like "ab 2.300 €", no counts like "5 Tipps" unless the English has 5).
 GTranslate Pro now serves indexed translations of every page at /es/, /de/, /fr/, /it/ and /nl/ (server-side, with hreflang). Your English post is the source; the translated pages rank in local Google. Support them like this:
 - Write plain, translatable English: short sentences, no idioms or puns, consistent place names (Masai Mara, Serengeti, Zanzibar), numbers as digits.
 - GROUP dach-nl-be: after the post passes validate.py, append one block to translations/de.md and one to translations/nl.md. GROUP fr-it-es: append to translations/fr.md, translations/it.md and translations/es.md. Other groups: nothing to add.

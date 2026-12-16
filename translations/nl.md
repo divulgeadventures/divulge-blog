@@ -8,16 +8,16 @@ Paste each into GTranslate's editor on the /nl/ page, then change "to paste" to 
 3. Everything marked "priority: low" last.
 
 
-### /nl/kenya-safari-from-belgium/ (2026-12-13) | status: to paste
+### /nl/kenya-safari-from-belgium/ (2026-12-13) | status: pasted 2026-12-16
 - Title (max 60 characters): Kenia safari vanuit België: rechtstreeks naar Nairobi
 - Meta description (max 155 characters): Kenia safari vanuit België plannen: rechtstreekse vlucht Brussel-Nairobi, prijzen in euro, eTA, reisadvies en schoolvakanties. Kenia rondreis vanaf €2.300.
 
 
-### /nl/kenya-safari-from-austria/ (2026-12-13) | status: to paste
+### /nl/kenya-safari-from-austria/ (2026-12-13) | status: pasted 2026-12-16
 - Title (max 60 characters): Kenia safari vanuit Oostenrijk: vluchten en prijzen
 - Meta description (max 155 characters): Kenia safari vanuit Oostenrijk plannen: vluchten via één overstap, prijzen in euro, eTA, reisadvies en schoolvakanties. Kenia rondreis vanaf €2.300.
 
 
-### /nl/small-group-safari-kenya/ (2026-12-15) | status: to paste
+### /nl/small-group-safari-kenya/ (2026-12-15) | status: pasted 2026-12-16
 - Title (max 60 characters): Kenia safari in een kleine groep: prijzen en 5 tips
 - Meta description (max 155 characters): Kenia safari in een kleine groep: max. 6 gasten per 4x4, prijzen in euro, het minimum aantal deelnemers en 5 vragen voor je een Kenia rondreis boekt.
