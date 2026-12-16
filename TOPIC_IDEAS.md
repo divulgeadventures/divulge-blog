@@ -39,7 +39,7 @@ Add one idea per line as `- [ ] your idea`. The daily task writes the oldest unc
 - [x] JKIA to Wilson Airport transfer — written 2026-12-13: https://divulgeadventures.com/jkia-to-wilson-airport-transfer/
 - [x] Arusha National Park guide — written 2026-12-14: https://divulgeadventures.com/arusha-national-park/
 - [x] Lake Natron guide (keyword "lake natron"; flamingo breeding, Ol Doinyo Lengai, Engare Sero footprints and waterfall). After publishing it is linked from the Lake Natron card on /tanzania-national-parks/ — written 2026-12-15: https://divulgeadventures.com/lake-natron/
-- [ ] Mikumi National Park guide (keyword "mikumi national park"; short safari from Dar es Salaam, Mkata floodplain). After publishing it is linked from the Mikumi card on /tanzania-national-parks/
+- [x] Mikumi National Park guide (keyword "mikumi national park"; short safari from Dar es Salaam, Mkata floodplain). After publishing it is linked from the Mikumi card on /tanzania-national-parks/ — written 2026-12-16: https://divulgeadventures.com/mikumi-national-park/
 - [ ] Katavi National Park guide (keyword "katavi national park"; remote dry-season hippo and buffalo gatherings, fly-in only). After publishing it is linked from the Katavi card on /tanzania-national-parks/
 - [ ] Gombe Stream National Park guide (keyword "gombe stream national park"; chimpanzees, Jane Goodall research, boat from Kigoma). Link to the existing Mahale chimpanzee post. After publishing it is linked from the Mahale & Gombe card on /tanzania-national-parks/
 - [x] Kenya safari in July — written 2026-12-14: https://divulgeadventures.com/kenya-safari-in-july/

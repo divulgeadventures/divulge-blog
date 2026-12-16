@@ -4,6 +4,14 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-16 08:48 | New post 1
+- "Mikumi National Park Suits Two Spare Days in Dar es Salaam Better Than One Rushed One" https://divulgeadventures.com/mikumi-national-park/ (SEO title "Mikumi National Park: Best 2-Day Safari From Dar es Salaam"). Tanzania, Destination Tips; oldest unchecked owner idea (bank row TZ-213 done; TZ-126, TZ-185, TZ-201, TZ-225 and TZ-234 marked covered). Status publish, review score 9, scheduled 2026-12-16 10:00 +03:00; about 3,050 words, validate.py PASS. No catch-up owed (14 and 15 Dec each have 2 posts). Next idea for post 2: a non-Tanzania one, since today already has Tanzania.
+- OWNER please confirm the park fee: the post gives US$35.40 per adult (US$30 + 18% VAT). It comes from TANAPA's older park leaflet plus two independent fee lists, because TANAPA's current tariff page could not be opened this run; the post says so and links that page.
+- Other facts to know: no set Divulge trip stops at Mikumi, so the post offers it as a tailor-made add-on. Morogoro train times and first flights to the new Kikoboga airstrip could not be confirmed, and the post says so. Keyword density is about 1.2% because validate.py requires 1.05-1.3%.
+- OWNER: please link the post from the Mikumi card on /tanzania-national-parks/ (the task cannot edit pages).
+- Images: featured (Mikumi zebra foal, Unsplash) + 5 body: 2 owner (impala in Tanzania, Tarangire elephants) and 3 Unsplash (elephants, hippo, dirt road), chosen from their descriptions, not viewed; only the zebra is confirmed as Mikumi. No credits. No field notes available. Two Media Library photos titled "Ruaha National Park" look mislabelled (IMG_5626_5_11zon shows elephants below a snow-capped mountain that looks like Kilimanjaro; divulge_adventures_safari-98 shows rhinos), so they were not used.
+- Could not open: TANAPA tariff page and 2023/24 tariff PDF (permission not answered); TANAPA's three Mikumi web pages (loaded with no park text); qncnews.com Mikumi airport story; tanzaniainsight.com train timetable (empty page). The Mikumi section of TANAPA's general brochure was read only as a summary.
+
 ## 2026-12-15 20:29 Trip Optimiser (owner answer: Ol Tukai is a Luxury lodge)
 - 12053 3 Day Amboseli Fly-in Safari: owner says Ol Tukai Lodge is Luxury, at USD 325 per person sharing per night. Luxury is now USD 1,850 (was 1,910): 1,490 + (325 - 160) x 2 nights x 1.08, rounded up to USD 10. Mid-range 1,490 and Premium Luxury 2,550 unchanged. fixes/2026-12-15-04-amboseli-fly-in-price.json.
 - Same trip: overview, price box, meta description, highlights, FAQ and itinerary now give Ol Tukai as the Luxury lodge; Mid-range guests get "a mid-range lodge named in your quote". Both checks PASS.
@@ -893,22 +901,3 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 - Facts checked Nov 2026: KWS marine park fee USD 25/15, FCDO regional risks (Lamu fly-in only; Tana-Galana coastal strip), Madaraka Express fares KES 1,000/3,000 (Kenya Railways), Divulge trip prices from site-data.
 - Images: featured + 2 body owner photos (south coast, Tsavo red elephants, Lamu dhow), 3 body Unsplash (Diani x2, lion); no credits. No field notes available.
 - Could not open: none (runs of 27-28 Nov did not post for this group).
-## 2026-11-29 14:55 | Market agent us-canada
-- "Kenya Safari Packages for Travelers Flying From the USA, Sorted by Days Off and Dollars" – https://divulgeadventures.com/kenya-safari-packages-from-usa/
-- Queue row 3; status publish, scheduled 2026-11-29 16:00 Nairobi (15:00 taken by uk-ie-au-nz); review score 9. Compares six Divulge Kenya trips (US$880-4,435) with vacation days used.
-- Images: featured + 5 body, all owner photos from the Media Library; no Unsplash, no credits. No field notes available. Credit check: no rule file or validate.py requires a credit and no posts/market-*.json carried one, so nothing to strip.
-- OWNER NOTE: travel.state.gov still shows Kenya at Level 2 (issued 28 Jul 2026) but US news on 21 Oct 2026 reported a raise to Level 3; the post tells readers to check the live level. Worth correcting the 25 and 26 Nov US posts if Level 3 is confirmed.
-- Could not open: none (WebFetch via helper agent).
-## 2026-11-29 14:45 | Market agent dach-nl-be
-- What a Private Kenya Safari Really Costs in Euros, From Four Days to Ten: https://divulgeadventures.com/private-kenya-safari-cost/ (queue row 4, focus keyword "private kenya safari cost"; row 3 "kenya and tanzania safari combination" set to skip, same intent as /kenya-and-tanzania-safari/)
-- Status publish, scheduled 2026-11-29 18:00 Nairobi (15:00-17:00 taken by other market posts); review score 9
-- Images: 6 owner photos (featured + 5 body), 0 Unsplash; no photo credits anywhere. Credit check: no posts/market-*.json has a credit and none of MARKET_AGENT.md, TEMPLATE.md, CONTENT_MAP.md, POST_FORMAT.md or validate.py requires one. OWNER NOTE: 63 older non-market posts/*.json files still contain "Photo: Divulge Adventures" or "Photo by" captions; left unchanged (outside this run's scope)
-- Verified: ECB EUR/USD 1.0957 (27 Nov 2026), KWS non-resident fees (Amboseli/Nakuru US$90, Nairobi/Tsavo US$80, Hell's Gate US$50); Mara US$100/200 and eTA US$30 + US$44 insurance from the 24-26 Nov checks; Kenyan health insurance rule (Gazette Notice 11492, 30 Jul 2026)
-- Could not open: etakenya.go.ke/faqs (fetch blocked), ECB CHF page (not fetched); Mara Triangle fee table is an image, so Mara figures rely on the 24 Nov check
-## 2026-11-29 14:40 | Market agent fr-it-es
-- "How to Combine a Tsavo Safari With a Week on Watamu Beach" https://divulgeadventures.com/safari-and-watamu-beach/
-- Queue row 2 (safari and watamu beach), Safari Themes; status publish, review score 9; scheduled 19:00 Nairobi time (15:00-18:00 taken by other market posts). Runs for 26-28 Nov did not post for this group; this run continued from row 2.
-- Facts: KWS Watamu page (US$25/15 non-resident fees, 10 km² no-take zone), FCDO regional risks (Sabaki River line), Neos Rome-Mombasa weekly nonstop (route listing), ECB rate from the 25 Nov run; Divulge prices from site-data trips.
-- Images: 3 owner photos (bush and beach, Tsavo West leopard, Tsavo West landscape) + featured and 4 body from Unsplash; no captions or credits. No photo-credit text found in any posts/market-*.json, and no rule file requires credits, so nothing to strip. No field notes available.
-- Could not open: nation.africa (robots), flightsfrom MXP-MBA and MYD-NBO (site error), Italian Viaggiare Sicuri page (no official URL found in search).
-

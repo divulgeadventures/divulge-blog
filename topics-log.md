@@ -263,3 +263,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-12-15 | MARKET fr-it-es | Destination Tips | mafia island | mafia-island
 2026-12-15 | MARKET asia-gulf | Safari Planning Tips | kenya tanzania package | kenya-tanzania-package-from-india
 2026-12-15 | REFRESH | Destination Tips | botswana in january | botswana-in-january
+2026-12-16 | Tanzania TZ-213 | Destination Tips | mikumi national park | mikumi-national-park
