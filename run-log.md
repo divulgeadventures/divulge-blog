@@ -4,6 +4,22 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-16 09:18 Trip Optimiser
+- Done (Rank Math 90+ pass, existing files updated): 9 Day Lake Magadi and Samburu Birding Safari (11896, "Lake Magadi birding safari", birding-kenya-9-day-lake-magadi-birding-safari.json), 5 Day Lakes and Masai Mara Birding Safari (11893, "Masai Mara birding safari", birding-kenya-5-day-masai-mara-birding-safari.json). Both pass validate_trip.py and trip_rankmath_check.py (about 2,790 and 2,730 words; density 0.61% and 0.62%, just over the 0.6% minimum). Slugs unchanged, no force_slug. No catch-up owed (15 Dec has 3 runs).
+- Prices as shown on the pages: Lake Magadi from USD 3,920 (Luxury 5,570, Premium Luxury 8,160); Masai Mara from USD 1,890 (Luxury 2,720, Premium Luxury 4,010).
+- Photos: 8 owner + 0 Unsplash per trip, plus 1 owner photo in each overview. Chosen from titles and alt text, not viewed. No credits; WhatsApp CTA uses the official logo. The Samburu giraffe photo moved from the Lake Magadi gallery to the overview, because its shared alt text carries another trip's keyword.
+- Fixed:
+  - Itineraries, word for word except: "Overnight in a Nairobi hotel" (Day 2) and "Overnight at Samburu Lodge" (Day 7) added to Lake Magadi; "Overnight at Mara Sopa Lodge" (Day 4) added to Masai Mara. Taken from each page's "Where you stay" and neighbouring days.
+  - Lake Magadi: "Most groups record 300 to 400 species" had no record behind it; now "can hope for around 300". The new overview and FAQ no longer promise Lake Baringo Club (see below).
+  - Masai Mara: "the short drives" in the families FAQ was wrong for Days 3 and 5, so the longer drives are now explained. Corncrake claim removed (could not confirm).
+- Price tiers: no untiered trips left. Live list opened this run: 37 trips have no tiers, all day trips, half-day tours, climbs or treks, team building or Budget Safaris.
+- OWNER to decide:
+  - Lake Baringo Club looks closed. People Daily (May 2021) says it closed in August 2013 because of flooding, and no source found says it reopened. Which lodge should replace it? It is in 4 trips: 9 Day Lake Magadi (11896), 17 Day Samburu Birding (11887), 19 Day Kenya Turaco (11891) and Kenya Birding and Wildlife (11861). Day 5 of the Lake Magadi itinerary still names it, as the rule is to keep page text until you choose; the overview and FAQ say the Baringo lodge is confirmed in the quote.
+  - Samburu Lodge: a tour operator's page says Samburu Game Lodge reopened in July 2025 as Soroi Samburu Lodge. If that is the lodge we mean, please confirm the name and whether its rate still fits Mid-range. It is in 3 trips: 11896, 17 Day Kenya Birding Expedition (11885) and 16 Day Kenya Migrant Birding (11883). Page name kept.
+- Checks: Mara fee (USD 100 January to June, USD 200 July to December) read today on masaimara.travel, not on a Narok County page. The Mara's "more than 450 species" is the old page's figure; another operator's site says over 470. The imports had not been checked on the live site when this was written.
+- Could not open: https://kws.go.ke/park/lake-nakuru-national-park/ (permission not answered); BirdLife factsheets for Lake Magadi and Masai Mara (loaded with no text).
+- Next: R34 19-day-kenya-turaco-birding-safari (11891), R35 19-day-kenya-highlands-birding-safari (11889).
+
 ## 2026-12-16 08:48 | New post 1
 - "Mikumi National Park Suits Two Spare Days in Dar es Salaam Better Than One Rushed One" https://divulgeadventures.com/mikumi-national-park/ (SEO title "Mikumi National Park: Best 2-Day Safari From Dar es Salaam"). Tanzania, Destination Tips; oldest unchecked owner idea (bank row TZ-213 done; TZ-126, TZ-185, TZ-201, TZ-225 and TZ-234 marked covered). Status publish, review score 9, scheduled 2026-12-16 10:00 +03:00; about 3,050 words, validate.py PASS. No catch-up owed (14 and 15 Dec each have 2 posts). Next idea for post 2: a non-Tanzania one, since today already has Tanzania.
 - OWNER please confirm the park fee: the post gives US$35.40 per adult (US$30 + 18% VAT). It comes from TANAPA's older park leaflet plus two independent fee lists, because TANAPA's current tariff page could not be opened this run; the post says so and links that page.
