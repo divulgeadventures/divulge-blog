@@ -1452,3 +1452,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-16 | https://divulgeadventures.com/wp-content/uploads/2026/10/tanzania-spectacular-impala-scaled.jpg | mikumi-national-park
 2026-12-16 | https://images.unsplash.com/photo-1715092147902-5b3d5dc05edf?ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | mikumi-national-park
 2026-12-16 | https://images.unsplash.com/photo-1735150671620-368651d477a7?ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | mikumi-national-park
+2026-12-16 | https://images.unsplash.com/photo-1790941642476-1841918ad57a?ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | kenya-safari-in-september
+2026-12-16 | https://divulgeadventures.com/wp-content/uploads/2026/11/divulge-adventures-masai-mara-national-reserve-narok-county-kenya-africa-43_3_11zon.jpg | kenya-safari-in-september
+2026-12-16 | https://images.unsplash.com/photo-1704104502747-24e356eccb58?ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | kenya-safari-in-september
+2026-12-16 | https://divulgeadventures.com/wp-content/uploads/2026/10/samburu-lodges.jpg | kenya-safari-in-september
+2026-12-16 | https://divulgeadventures.com/wp-content/uploads/2026/11/kenya-family-reunion-safari.jpg | kenya-safari-in-september
+2026-12-16 | https://images.unsplash.com/photo-1651860282131-e3257674ccd1?ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | kenya-safari-in-september

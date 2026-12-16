@@ -4,6 +4,15 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-16 12:48 | New post 2
+- "Is a Kenya Safari in September Better Than August? What the Visitor Counts and Rain Records Show" https://divulgeadventures.com/kenya-safari-in-september/ (SEO title "Kenya Safari in September: Best Routes for 6 to 9 Days"). Kenya, Destination Tips; next non-Tanzania line of the card sprint, as today already has Tanzania (owner idea ticked, bank row KE-103 done). Status publish, review score 9, scheduled 2026-12-16 14:00 +03:00; about 3,100 words, validate.py PASS. No catch-up owed (14 and 15 Dec each have 2 posts). Today's 2 new posts are done; the 18:48 run should do the refresh.
+- What is new in it: Mara Triangle visitor counts for August and September (2024 and 2025), what the herds did in the last two Septembers, and rain measured at each weather station in September 2026 (Mombasa 244.6 mm, Narok 2.9 mm).
+- Not re-opened this run: the Mara and KWS fees, the September temperature ranges and the 2027 school dates come from pages that yesterday's August post cites as checked in December 2026; those pages could not be opened again today (see below). The 24-27 September 2026 river crossings come from a public sightings log that the post mentions but does not name or link, in case it belongs to a tour operator. The cost bands are our usual estimates, labelled as such.
+- Keyword density is about 1.1%, because validate.py requires 1.05-1.3% (your 24 Nov rule says 0.8-1%).
+- OWNER: please link the post from the month table on /when-to-go-on-safari/ (the task cannot edit pages).
+- Images: featured (male lion in front of wildebeest, Unsplash) + 5 body: 3 owner (Masai Mara, Samburu zebra, Amboseli elephants) and 2 Unsplash (Mara wildebeest and zebra, Diani Beach), chosen from their descriptions, not viewed. No credits. No field notes available.
+- Could not open (permission not answered): Mara Conservancy September 2026 report, its monthly report list and its fee page; KWS fee PDF; Kenya Met September 2026 forecast PDF; kenyans.co.ke 2027 school calendar. Also blocked by the site: eastleighvoice.co.ke camel derby story.
+
 ## 2026-12-16 10:03 Trip Optimiser (owner answers: Lake Bogoria Spa Resort and Ashnil Samburu Camp)
 - Owner: use Lake Bogoria Spa Resort instead of the closed Lake Baringo Club; Samburu Lodge is now Soroi Samburu Lodge, but use Ashnil Samburu Camp.
 - Lake Bogoria Spa Resort now on: 9 Day Lake Magadi (11896), 17 Day Samburu Birding (11887), 19 Day Kenya Turaco (11891, two nights; "Lake Bogoria Hotel" also renamed), Kenya Birding and Wildlife (11861). Lake Baringo stays on each route as a visit from Bogoria, so some day titles changed.
@@ -907,21 +916,3 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 - Images: 4 owner photos (featured + 3 body: Ol Pejeta Safari Cottages, Solio, Kenya safari scene), 2 Unsplash (vegetarian thali, chapati); none used in the last 14 days or today. No photo credits anywhere; credit check found no credit requirement in MARKET_AGENT.md, TEMPLATE.md, CONTENT_MAP.md, POST_FORMAT.md or validate.py and no credit captions in posts/market-*.json, so nothing to strip. No field notes available. Added 11 food words to spelling-allowlist.txt.
 - Could not open: none (Time and Date served a Dec 2025 snapshot, so the sunset figure is given as approximate). Optional reviews line under the orange CTA left out (validate.py flags its bold markup).
 
-## 2026-11-29 15:20 | Market agent dach-nl-be
-- "Booking a Safari in Kenya From Zurich or Geneva? Start With the Connection" https://divulgeadventures.com/kenya-safari-from-switzerland/ (queue row 5, focus keyword "kenya safari from switzerland", Safari Planning Tips). Status publish, scheduled 2026-11-29 20:00 +03:00 (15:00-19:00 taken); review score 9.
-- Second dach-nl-be post today: another session had already pushed row 4 (/private-kenya-safari-cost/, 18:00) while this scheduled run was writing, so this run took row 5. No nonstop Zurich/Geneva to Nairobi or Mombasa (route listing updated 29 Nov 2026); CHF prices from 4 Divulge trips at the ECB 27 Nov 2026 cross rate (about CHF 0.84 per US$); eTA from US$30 (etakenya.go.ke) plus US$44 health cover (flagged as under court challenge).
-- Images: 5 owner photos (featured + 4 body), 0 Unsplash, none used in the last 14 days or in today's other posts; no photo credits anywhere. Credit check: no credit requirement in MARKET_AGENT.md, TEMPLATE.md, CONTENT_MAP.md, POST_FORMAT.md or validate.py, and no credit captions in any posts/market-*.json, so nothing to strip. No field notes available.
-- Could not open: SWISS route pages (swiss.com, client error); the FDFA Kenya advice page loads without its text, so the post links it without quoting regions.
-
-## 2026-11-29 14:55 | Market agent asia-gulf
-- "How to Fit a Masai Mara Safari From Mumbai Around the Overnight Flight" https://divulgeadventures.com/masai-mara-package-from-mumbai/ (queue row 2, focus keyword "masai mara package from mumbai", Safari Planning Tips). Status publish, scheduled 2026-11-29 17:00 +03:00 (15:00 and 16:00 taken by uk-ie-au-nz and us-canada); review score 8.
-- Angle kept apart from /kenya-tour-package-from-india/ and /masai-mara-safari-packages/: Mara-only 1-3 night fly-in trips timed to the overnight Mumbai nonstop (IndiGo, Kenya Airways landing ~6am), JKIA-Wilson transfer, 15 kg bag rule, INR prices from 5 Divulge trips at BoE ₹92.915 (23 Nov), reserve fee jump on 1 July (Narok County), Diwali 29 Oct 2027. Kenya Airways return fare from ₹43,563 (sample Jan 2027 dates, checked Nov 2026). Air India nonstop not re-confirmed, so not claimed.
-- Images: 5 owner photos (featured + 4 body), 0 Unsplash, none shared with the other 29 Nov posts; no photo credits anywhere. Credit check: no credit requirement in MARKET_AGENT.md, TEMPLATE.md, CONTENT_MAP.md, POST_FORMAT.md or validate.py and no credit captions in any posts/market-*.json, so nothing to strip. No field notes available.
-- Could not open: none (flight times from schedule listings only; airline pages show fares, not times). Optional reviews line under the orange CTA left out (validate.py flags its bold/&middot; markup).
-
-## 2026-11-29 14:45 | Market agent uk-ie-au-nz
-- "A Kenya Beach and Safari Holiday Works Best With the Bush First and the Indian Ocean Last" – https://divulgeadventures.com/kenya-beach-and-safari-holiday/
-- Queue row 4 (bank KE-017), Safari Themes; status publish, scheduled 19:00 Nairobi time (15:00-18:00 taken by other market posts); review score 8. Row 3 (kenya safari from uk) skipped: same intent as /kenya-safari-holidays/ (London flights, FCDO, eTA, school holidays already covered).
-- Facts checked Nov 2026: KWS marine park fee USD 25/15, FCDO regional risks (Lamu fly-in only; Tana-Galana coastal strip), Madaraka Express fares KES 1,000/3,000 (Kenya Railways), Divulge trip prices from site-data.
-- Images: featured + 2 body owner photos (south coast, Tsavo red elephants, Lamu dhow), 3 body Unsplash (Diani x2, lion); no credits. No field notes available.
-- Could not open: none (runs of 27-28 Nov did not post for this group).
