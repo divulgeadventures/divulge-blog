@@ -4,6 +4,24 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-16 14:11 Trip Optimiser
+- Done (Rank Math 90+ pass, existing files updated): 19 Day Kenya Turaco Birding Safari (11891, "Kenya turaco birding safari", birding-kenya-19-day-kenya-turaco-birding-safari.json), 19 Day Kenya Highlands Birding Safari (11889, "Kenya highlands birding safari", birding-kenya-19-day-kenya-highlands-birding-safari.json). Both pass validate_trip.py and trip_rankmath_check.py (about 3,100 and 3,050 words; density 0.68% and 0.62%, just over the 0.6% minimum). Slugs unchanged, no force_slug. No catch-up owed (15 Dec has 3 runs).
+- Prices as shown on the pages and in the live list: Turaco from USD 7,280 (Luxury 10,980, Premium Luxury 16,810); Highlands from USD 6,275 (Luxury 9,970, Premium Luxury 15,810).
+- Photos: Turaco 6 owner + 1 Unsplash (featured: Hartlaub's turaco, 7360px wide), plus 1 owner photo in the overview. Highlands 7 owner + 0 Unsplash, plus 2 owner photos in the overview. Chosen from titles and descriptions, not viewed. No credits; WhatsApp CTA uses the official logo. The giraffe and leopard photos moved from the Highlands gallery to the overview, because their shared alt text carries other trips' keywords.
+- Fixed:
+  - Itineraries, word for word except "Overnight at <lodge>" added where a day did not say it: Turaco Days 3-6, 13, 15, 16, 18; Highlands Days 1-9 and 11-18. Taken from each page's lodge list and neighbouring days. Turaco starts from this morning's Lake Bogoria Spa Resort version.
+  - Turaco: white-cheeked turaco photo removed from the page, as the bird does not live in Kenya (general bird knowledge, no page checked). "Five Rift Valley lakes" was wrong (the route has four). "Ludher's bush-shrike" misspelling is gone with the old overview. Schalow's turaco (Masai Mara) added to the list of possible turacos.
+  - Species counts: "more than 500" (Turaco) and "500 to 600" (Highlands) had no record behind them; both now say "can hope for 400 or more", which is our cautious estimate.
+- Price tiers: no untiered trips left. Live list opened this run (stored copy from 09:10 today): 37 trips have no tiers, all day trips, half-day tours, climbs or treks, team building or Budget Safaris.
+- OWNER to decide:
+  - Sunset Hotel, Kisumu (Turaco 11891, Day 11; also Kenya Birding and Wildlife 11861): The Standard reported it closed on 2 June 2019. A 1 December 2026 news summary says the government is hiring 22 staff to revive it, and Hotels.com lists it as bookable. It seems open, but please confirm it is good enough for guests or name another Kisumu hotel. Name kept.
+  - Soi Lodge at Lake Baringo (Highlands, 2 nights): still waiting for your answer from this morning. Name kept.
+  - Ol Tukai Lodge (Turaco, 2 nights) is Luxury by your 15 Dec answer but sits in the Mid-range price. Name and price kept.
+  - Lake Naivasha Country Club (Turaco, and the other birding trips that use it) is now sold as "Muthu Lake Naivasha Country Club" on Expedia. Should we use the new name? Page name kept.
+- Checks: KWS pages read today for Saiwa Swamp (smallest national park, 372 bird species, boardwalks) and the Aberdares (USD 70 per non-resident adult). The imports had not been checked on the live site when this was written.
+- Could not open: People Daily story on Sunset Hotel (page error; a summary on urgent.news was read instead); BirdLife Aberdare factsheet (loaded with no text).
+- Next: R36 17-day-samburu-birding-safari (11887), R37 17-day-kenya-birding-expedition (11885).
+
 ## 2026-12-16 | Owner follow-up: small group safari post
 - /small-group-safari-kenya/ refreshed in place (refresh-2026-12-16-small-group-safari-kenya.json): the direct booking line now points to our own written terms and /how-to-book-a-safari/ instead of warning about EU protection; German-speaking and Dutch-speaking guides confirmed by the owner (also in FIELD_NOTES.md).
 - Open: what travellers get if Divulge cancels a trip; not stated in the post. The booking page could not be opened from this session.
