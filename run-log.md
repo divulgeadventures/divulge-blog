@@ -4,6 +4,10 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-16 | Owner follow-up: small group safari post
+- /small-group-safari-kenya/ refreshed in place (refresh-2026-12-16-small-group-safari-kenya.json): the direct booking line now points to our own written terms and /how-to-book-a-safari/ instead of warning about EU protection; German-speaking and Dutch-speaking guides confirmed by the owner (also in FIELD_NOTES.md).
+- Open: what travellers get if Divulge cancels a trip; not stated in the post. The booking page could not be opened from this session.
+
 ## 2026-12-16 12:48 | New post 2
 - "Is a Kenya Safari in September Better Than August? What the Visitor Counts and Rain Records Show" https://divulgeadventures.com/kenya-safari-in-september/ (SEO title "Kenya Safari in September: Best Routes for 6 to 9 Days"). Kenya, Destination Tips; next non-Tanzania line of the card sprint, as today already has Tanzania (owner idea ticked, bank row KE-103 done). Status publish, review score 9, scheduled 2026-12-16 14:00 +03:00; about 3,100 words, validate.py PASS. No catch-up owed (14 and 15 Dec each have 2 posts). Today's 2 new posts are done; the 18:48 run should do the refresh.
 - What is new in it: Mara Triangle visitor counts for August and September (2024 and 2025), what the herds did in the last two Septembers, and rain measured at each weather station in September 2026 (Mombasa 244.6 mm, Narok 2.9 mm).

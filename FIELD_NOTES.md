@@ -16,4 +16,4 @@ Format: one bullet per note, newest first.
 `- YYYY-MM-DD | place/topic | the note`
 
 ---
-
+- 2026-12-16 | guide languages | Divulge can offer German-speaking and Dutch-speaking guides (confirmed by the owner). Ask travellers to request the language when they enquire.
