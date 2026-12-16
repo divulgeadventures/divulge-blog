@@ -1458,3 +1458,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-16 | https://divulgeadventures.com/wp-content/uploads/2026/10/samburu-lodges.jpg | kenya-safari-in-september
 2026-12-16 | https://divulgeadventures.com/wp-content/uploads/2026/11/kenya-family-reunion-safari.jpg | kenya-safari-in-september
 2026-12-16 | https://images.unsplash.com/photo-1651860282131-e3257674ccd1?ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | kenya-safari-in-september
+2026-12-16 | https://images.unsplash.com/photo-1665516990566-e7985b88d02e?ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | namibia-hiking-safari
+2026-12-16 | https://divulgeadventures.com/wp-content/uploads/2026/06/orange-sand-dune-in-the-namib-desert-near-sossusvlei.jpg | namibia-hiking-safari
+2026-12-16 | https://divulgeadventures.com/wp-content/uploads/2026/06/rocky-hills-of-damaraland-namibia-under-a-clear-blue-sky.jpg | namibia-hiking-safari
+2026-12-16 | https://images.unsplash.com/photo-1595584745956-8db9dcf60442?ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | namibia-hiking-safari
+2026-12-16 | https://divulgeadventures.com/wp-content/uploads/2026/10/etosha-safari.jpg | namibia-hiking-safari
