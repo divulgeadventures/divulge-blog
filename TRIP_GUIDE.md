@@ -74,6 +74,7 @@ Problems you find on a trip page are fixed in the same run, not only listed. Lis
 - **Wrong tags or categories on any trip you see** (e.g. on a Related Trips card): add a `fixes/` file with one `remove_term` change per wrong term (see fixes/README.md), and add the right existing tag through the trip file's `"terms"`.
 - **A trip showing another trip's FAQ or overview:** if its file exists in `trips/`, make a small real change to that file (e.g. add `"terms"`) so the importer runs it again; otherwise list it.
 - **Title typos:** a `fixes/` `post` change with `expect_title` and the new `title`. Never `new_slug`: slug typos are listed for the owner, because URLs never change.
+- **Lodge swaps (owner, 16 Dec 2026):** Lake Baringo Club is closed, so use **Lake Bogoria Spa Resort** (formerly written "Lake Bogoria Hotel") on every trip, with Lake Baringo as a day visit from there. Do not use Samburu Lodge (now Soroi Samburu Lodge); use **Ashnil Samburu Camp**. The `lodges-<id>-...json` files already put this on 5 birding trips that still wait for the 90+ pass: their older `birding-kenya-...` files hold the old names, so take the itinerary, lodges and FAQ lodge names from the `lodges-` file when you optimise them.
 - **Still for the owner (list, do not fix):** missing or conflicting prices, "Luxury" titles without luxury lodges, slug typos, anything that needs a business decision.
 
 ## Run log entry (newest first, under the "---" line in run-log.md)

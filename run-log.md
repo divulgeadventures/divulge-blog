@@ -4,6 +4,14 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-16 10:03 Trip Optimiser (owner answers: Lake Bogoria Spa Resort and Ashnil Samburu Camp)
+- Owner: use Lake Bogoria Spa Resort instead of the closed Lake Baringo Club; Samburu Lodge is now Soroi Samburu Lodge, but use Ashnil Samburu Camp.
+- Lake Bogoria Spa Resort now on: 9 Day Lake Magadi (11896), 17 Day Samburu Birding (11887), 19 Day Kenya Turaco (11891, two nights; "Lake Bogoria Hotel" also renamed), Kenya Birding and Wildlife (11861). Lake Baringo stays on each route as a visit from Bogoria, so some day titles changed.
+- Ashnil Samburu Camp now on: 11896, 17 Day Kenya Birding Expedition (11885), 16 Day Kenya Migrant Birding (11883). 11887 said "Ashnil Samburu Lodge"; corrected.
+- How: 11896 in its own file (both checks PASS). The other 5 in trips/lodges-<id>-<slug>.json, which change only the overview, FAQ and itinerary, because their full files still say "Price on request" and would undo the live prices. Prices, tiers, photos, SEO fields and slugs unchanged. TRIP_GUIDE.md has the swap as a rule for later runs.
+- OWNER to decide: Soi Lodge at Lake Baringo is on 4 trips (11883, 11885, 14 Day Kenya Birding Tour, 19 Day Kenya Highlands). An undated Nation report says floods left it with only a few rooms that can be reached. Keep it, or use Lake Bogoria Spa Resort there too? Not changed.
+- The imports had not been checked on the live site when this was written.
+
 ## 2026-12-16 09:18 Trip Optimiser
 - Done (Rank Math 90+ pass, existing files updated): 9 Day Lake Magadi and Samburu Birding Safari (11896, "Lake Magadi birding safari", birding-kenya-9-day-lake-magadi-birding-safari.json), 5 Day Lakes and Masai Mara Birding Safari (11893, "Masai Mara birding safari", birding-kenya-5-day-masai-mara-birding-safari.json). Both pass validate_trip.py and trip_rankmath_check.py (about 2,790 and 2,730 words; density 0.61% and 0.62%, just over the 0.6% minimum). Slugs unchanged, no force_slug. No catch-up owed (15 Dec has 3 runs).
 - Prices as shown on the pages: Lake Magadi from USD 3,920 (Luxury 5,570, Premium Luxury 8,160); Masai Mara from USD 1,890 (Luxury 2,720, Premium Luxury 4,010).
