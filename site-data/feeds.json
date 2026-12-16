@@ -1,5 +1,5 @@
 {
- "checked_at_utc": "2026-12-16 04:58",
+ "checked_at_utc": "2026-12-16 13:52",
  "feeds": {
   "divulge": [
    {
@@ -10,8 +10,18 @@
     "xml_ok": true,
     "items": 9,
     "items_with_image": 9,
-    "newest": "Tue, 15 Dec 2026 13:24:27 +0000",
+    "newest": "Wed, 16 Dec 2026 11:00:00 +0000",
     "sample": [
+     {
+      "title": "Is a Kenya Safari in September Better Than August? What the Visitor Counts and Rain Record",
+      "date": "Wed, 16 Dec 2026 11:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/12/kenya-safari-in-september-1024x640.jpg"
+     },
+     {
+      "title": "Mikumi National Park Suits Two Spare Days in Dar es Salaam Better Than One Rushed One",
+      "date": "Wed, 16 Dec 2026 07:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/12/mikumi-national-park-1024x682.jpg"
+     },
      {
       "title": "Land in Nairobi, Fly Home From Dar es Salaam: A Kenya and Tanzania Trip Built for Indian L",
       "date": "Tue, 15 Dec 2026 13:24:27 +0000",
@@ -26,16 +36,6 @@
       "title": "How to Plan a Kenya Safari in August Without Betting Everything on the River Crossings",
       "date": "Tue, 15 Dec 2026 11:00:00 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2026/12/kenya-safari-in-august-1024x682.jpg"
-     },
-     {
-      "title": "Join a Scheduled Tour or Fill Your Own 4×4? Choosing a Kenya Safari for Six or Fewer",
-      "date": "Tue, 15 Dec 2026 09:24:25 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/tipping-in-kenya-1024x683.jpg"
-     },
-     {
-      "title": "Auckland to the Masai Mara and Home Again: Flights, NZD Prices and Biosecurity for Kiwi Tr",
-      "date": "Tue, 15 Dec 2026 08:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/leopard-on-a-tree-branch-in-the-masai-mara-1024x768.jpg"
      }
     ]
    },
@@ -83,9 +83,19 @@
     "starts_with": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\"\n\txmlns:content=\"http://purl.org/rss/1.0/modules/content/\"\n\txmln",
     "xml_ok": true,
     "items": 9,
-    "items_with_image": 8,
-    "newest": "Tue, 15 Dec 2026 12:00:00 +0000",
+    "items_with_image": 9,
+    "newest": "Wed, 16 Dec 2026 11:00:00 +0000",
     "sample": [
+     {
+      "title": "Is a Kenya Safari in September Better Than August? What the Visitor Counts and Rain Record",
+      "date": "Wed, 16 Dec 2026 11:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/12/kenya-safari-in-september-1024x640.jpg"
+     },
+     {
+      "title": "Mikumi National Park Suits Two Spare Days in Dar es Salaam Better Than One Rushed One",
+      "date": "Wed, 16 Dec 2026 07:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/12/mikumi-national-park-1024x682.jpg"
+     },
      {
       "title": "Whale Sharks or Baby Turtles? Pick Your Month for Mafia Island Before You Pick a Hotel",
       "date": "Tue, 15 Dec 2026 12:00:00 +0000",
@@ -100,16 +110,6 @@
       "title": "Lake Natron Deserves Two Nights: Flamingos, a Live Volcano and the Road That Gets You Ther",
       "date": "Tue, 15 Dec 2026 07:00:00 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/large-flock-of-flamingos-in-the-serengeti-tanzania-1024x683.jpg"
-     },
-     {
-      "title": "Kenya Safari in July: Where the Migration Herds, the Crowds and the Cold Mornings Are",
-      "date": "Mon, 14 Dec 2026 11:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2025/12/Divulge-Adventures-Copy1-58-1024x683.jpg"
-     },
-     {
-      "title": "Is Arusha National Park Worth a Day Before Your Serengeti Safari?",
-      "date": "Mon, 14 Dec 2026 07:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/12/arusha-national-park-1024x683.jpg"
      }
     ]
    },
@@ -377,8 +377,13 @@
     "xml_ok": true,
     "items": 9,
     "items_with_image": 9,
-    "newest": "Tue, 15 Dec 2026 13:24:27 +0000",
+    "newest": "Wed, 16 Dec 2026 11:00:00 +0000",
     "sample": [
+     {
+      "title": "Is a Kenya Safari in September Better Than August? What the Visitor Counts and Rain Record",
+      "date": "Wed, 16 Dec 2026 11:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/12/kenya-safari-in-september-1024x640.jpg"
+     },
      {
       "title": "Land in Nairobi, Fly Home From Dar es Salaam: A Kenya and Tanzania Trip Built for Indian L",
       "date": "Tue, 15 Dec 2026 13:24:27 +0000",
@@ -398,11 +403,6 @@
       "title": "Auckland to the Masai Mara and Home Again: Flights, NZD Prices and Biosecurity for Kiwi Tr",
       "date": "Tue, 15 Dec 2026 08:00:00 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/leopard-on-a-tree-branch-in-the-masai-mara-1024x768.jpg"
-     },
-     {
-      "title": "How to Time a Great Migration Safari From the USA When One August Storm Can Move the Herds",
-      "date": "Tue, 15 Dec 2026 05:24:49 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/wildebeest-crossing-the-mara-river-during-the-great-migration-1024x683.jpg"
      }
     ]
    },
@@ -712,8 +712,13 @@
     "xml_ok": true,
     "items": 9,
     "items_with_image": 9,
-    "newest": "Tue, 15 Dec 2026 11:00:00 +0000",
+    "newest": "Wed, 16 Dec 2026 11:00:00 +0000",
     "sample": [
+     {
+      "title": "Is a Kenya Safari in September Better Than August? What the Visitor Counts and Rain Record",
+      "date": "Wed, 16 Dec 2026 11:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/12/kenya-safari-in-september-1024x640.jpg"
+     },
      {
       "title": "How to Plan a Kenya Safari in August Without Betting Everything on the River Crossings",
       "date": "Tue, 15 Dec 2026 11:00:00 +0000",
@@ -733,11 +738,6 @@
       "title": "Kenya Safari in July: Where the Migration Herds, the Crowds and the Cold Mornings Are",
       "date": "Mon, 14 Dec 2026 11:00:00 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2025/12/Divulge-Adventures-Copy1-58-1024x683.jpg"
-     },
-     {
-      "title": "Thanksgiving, Spring Break or Summer? Timing a Kenya Safari Vacation Around US Holidays",
-      "date": "Mon, 14 Dec 2026 02:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/12/kenya-safari-vacation-1024x682.jpg"
      }
     ]
    },
@@ -1407,9 +1407,14 @@
     "starts_with": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\"\n\txmlns:content=\"http://purl.org/rss/1.0/modules/content/\"\n\txmln",
     "xml_ok": true,
     "items": 9,
-    "items_with_image": 8,
-    "newest": "Tue, 15 Dec 2026 13:24:27 +0000",
+    "items_with_image": 9,
+    "newest": "Wed, 16 Dec 2026 07:00:00 +0000",
     "sample": [
+     {
+      "title": "Mikumi National Park Suits Two Spare Days in Dar es Salaam Better Than One Rushed One",
+      "date": "Wed, 16 Dec 2026 07:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/12/mikumi-national-park-1024x682.jpg"
+     },
      {
       "title": "Land in Nairobi, Fly Home From Dar es Salaam: A Kenya and Tanzania Trip Built for Indian L",
       "date": "Tue, 15 Dec 2026 13:24:27 +0000",
@@ -1429,11 +1434,6 @@
       "title": "How to Time a Great Migration Safari From the USA When One August Storm Can Move the Herds",
       "date": "Tue, 15 Dec 2026 05:24:49 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/wildebeest-crossing-the-mara-river-during-the-great-migration-1024x683.jpg"
-     },
-     {
-      "title": "Is Arusha National Park Worth a Day Before Your Serengeti Safari?",
-      "date": "Mon, 14 Dec 2026 07:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/12/arusha-national-park-1024x683.jpg"
      }
     ]
    },
@@ -1547,8 +1547,13 @@
     "xml_ok": true,
     "items": 9,
     "items_with_image": 9,
-    "newest": "Tue, 15 Dec 2026 07:00:00 +0000",
+    "newest": "Wed, 16 Dec 2026 07:00:00 +0000",
     "sample": [
+     {
+      "title": "Mikumi National Park Suits Two Spare Days in Dar es Salaam Better Than One Rushed One",
+      "date": "Wed, 16 Dec 2026 07:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/12/mikumi-national-park-1024x682.jpg"
+     },
      {
       "title": "Lake Natron Deserves Two Nights: Flamingos, a Live Volcano and the Road That Gets You Ther",
       "date": "Tue, 15 Dec 2026 07:00:00 +0000",
@@ -1568,11 +1573,6 @@
       "title": "How to Plan a Tanzania Safari From Spain When the Madrid Flight Lands in Zanzibar",
       "date": "Tue, 08 Dec 2026 12:00:00 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/wildebeest-and-zebras-grazing-on-the-serengeti-plains-1024x683.jpg"
-     },
-     {
-      "title": "Tanzania Safari Cost by Trip Length, From a 4-Day Fly-In to 11 Days With Zanzibar",
-      "date": "Mon, 07 Dec 2026 06:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/09/Tanzania-Serengeti-safari-best-national-parks-in-Tanzania-1024x576.jpg"
      }
     ]
    },
@@ -1864,8 +1864,18 @@
     "xml_ok": true,
     "items": 10,
     "items_with_image": 10,
-    "newest": "Tue, 15 Dec 2026 09:00:59 +0000",
+    "newest": "Wed, 16 Dec 2026 09:00:25 +0000",
     "sample": [
+     {
+      "title": "Winter Clothes in Nairobi: A Hiker’s Guide to Staying Warm",
+      "date": "Wed, 16 Dec 2026 09:00:25 +0000",
+      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/11/heather-and-tall-tussock-grass-on-a-misty-mountain-slope-typical-of-th-683x1024.jpg"
+     },
+     {
+      "title": "Kilimanjaro Day Hike: Marangu Gate to Mandara Hut and Maundi Crater",
+      "date": "Wed, 16 Dec 2026 09:00:15 +0000",
+      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/12/kilimanjaro-via-the-marangu-route-6-days.jpeg"
+     },
      {
       "title": "Safari Clothes: What to Wear on a Walking Safari in Kenya and Tanzania",
       "date": "Tue, 15 Dec 2026 09:00:59 +0000",
@@ -1880,16 +1890,6 @@
       "title": "Hiking Shoes vs Boots: Which Pair Suits Kenyan Trails?",
       "date": "Mon, 14 Dec 2026 10:00:48 +0000",
       "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/09/hiker-wearing-hiking-shoes-on-a-rocky-trail-with-a-trekking-pole-1024x683.jpg"
-     },
-     {
-      "title": "Waterfalls in Kenya: 7 Falls to Hike To, From Karuru to Nithi",
-      "date": "Mon, 14 Dec 2026 10:00:45 +0000",
-      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/12/Karuru-Chania-and-Magura-Waterfalls-Hike.jpg"
-     },
-     {
-      "title": "Lake Duluti Crater Lake Walk and Canoe, Arusha",
-      "date": "Sat, 12 Dec 2026 16:31:46 +0000",
-      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/10/two-hikers-in-outdoor-jackets-beside-a-mountain-lake-dressed-in-fleece-1024x683.jpg"
      }
     ]
    },
@@ -1901,8 +1901,13 @@
     "xml_ok": true,
     "items": 10,
     "items_with_image": 9,
-    "newest": "Tue, 15 Dec 2026 09:00:59 +0000",
+    "newest": "Wed, 16 Dec 2026 09:00:25 +0000",
     "sample": [
+     {
+      "title": "Winter Clothes in Nairobi: A Hiker’s Guide to Staying Warm",
+      "date": "Wed, 16 Dec 2026 09:00:25 +0000",
+      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/11/heather-and-tall-tussock-grass-on-a-misty-mountain-slope-typical-of-th-683x1024.jpg"
+     },
      {
       "title": "Safari Clothes: What to Wear on a Walking Safari in Kenya and Tanzania",
       "date": "Tue, 15 Dec 2026 09:00:59 +0000",
@@ -1922,11 +1927,6 @@
       "title": "German Comfort or Italian Grip? How Lowa and Scarpa Boots Differ on Kenya’s Mountains",
       "date": "Tue, 10 Nov 2026 04:01:01 +0000",
       "image": null
-     },
-     {
-      "title": "Salomon vs Merrell Hiking Shoes: Why Your Foot Shape Decides It",
-      "date": "Sat, 07 Nov 2026 06:00:45 +0000",
-      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/11/salomon-vs-merrell-hiking-shoes-1024x683.jpg"
      }
     ]
    },
@@ -1975,8 +1975,13 @@
     "xml_ok": true,
     "items": 10,
     "items_with_image": 10,
-    "newest": "Tue, 15 Dec 2026 09:00:48 +0000",
+    "newest": "Wed, 16 Dec 2026 09:00:15 +0000",
     "sample": [
+     {
+      "title": "Kilimanjaro Day Hike: Marangu Gate to Mandara Hut and Maundi Crater",
+      "date": "Wed, 16 Dec 2026 09:00:15 +0000",
+      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/12/kilimanjaro-via-the-marangu-route-6-days.jpeg"
+     },
      {
       "title": "Materuni Waterfalls: A Hiker’s Guide to the Falls Near Moshi",
       "date": "Tue, 15 Dec 2026 09:00:48 +0000",
@@ -1996,11 +2001,6 @@
       "title": "Mount Meru Climb: Complete Guide for Kenyan and Tanzanian Hikers",
       "date": "Mon, 07 Dec 2026 08:49:40 +0000",
       "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/12/mount-meru-climb-4-days.jpeg"
-     },
-     {
-      "title": "Mount Kenya vs Kilimanjaro: Which Should You Climb First?",
-      "date": "Mon, 07 Dec 2026 08:48:04 +0000",
-      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/07/snow-capped-mount-kenya-seen-from-a-distance-where-hikers-wear-fleece--1024x768.jpg"
      }
     ]
    },
@@ -2238,6 +2238,7 @@
    "corporate-travel",
    "crater-rim",
    "cycling-tours",
+   "dar-es-salaam",
    "day-trips-from-nairobi",
    "deadvlei",
    "december-safari",
@@ -2383,6 +2384,7 @@
    "masai-mara-national-reserve",
    "mice",
    "mida-creek",
+   "mikumi-national-park",
    "mokoro",
    "mokoro-trip",
    "mombasa",
@@ -2513,6 +2515,7 @@
    "solo-safari",
    "sossusvlei",
    "southern-africa-safari",
+   "southern-tanzania",
    "spain",
    "special-diets",
    "special-five",
@@ -2712,6 +2715,7 @@
    "kilimambogo",
    "kilimanjaro",
    "kilimanjaro-cost",
+   "kilimanjaro-day-hike",
    "kilimanjaro-gear",
    "kilimanjaro-packing",
    "kitum-cave",
@@ -2853,6 +2857,7 @@
    "weekend-trips-from-nairobi",
    "western-kenya-hikes",
    "what-to-wear-hiking",
+   "winter-clothes-in-nairobi",
    "winter-trapper-hat",
    "womens-hiking-shoes",
    "zip-off-hiking-pants"
