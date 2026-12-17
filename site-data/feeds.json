@@ -1,5 +1,5 @@
 {
- "checked_at_utc": "2026-12-16 20:10",
+ "checked_at_utc": "2026-12-17 09:02",
  "feeds": {
   "divulge": [
    {
@@ -1864,8 +1864,18 @@
     "xml_ok": true,
     "items": 10,
     "items_with_image": 10,
-    "newest": "Wed, 16 Dec 2026 09:00:25 +0000",
+    "newest": "Thu, 17 Dec 2026 09:00:50 +0000",
     "sample": [
+     {
+      "title": "Camping Chair Guide: How to Choose One for Kenyan Camps",
+      "date": "Thu, 17 Dec 2026 09:00:50 +0000",
+      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/12/Ultralight-Foldable-Camping-Chair.jpeg"
+     },
+     {
+      "title": "Lake Ellis, Mt Kenya: How to Hike, Camp and See Nithi Falls",
+      "date": "Thu, 17 Dec 2026 09:00:44 +0000",
+      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/12/lake-ellis-camping-and-nithi-falls-weekend.jpeg"
+     },
      {
       "title": "Winter Clothes in Nairobi: A Hiker’s Guide to Staying Warm",
       "date": "Wed, 16 Dec 2026 09:00:25 +0000",
@@ -1880,16 +1890,6 @@
       "title": "Safari Clothes: What to Wear on a Walking Safari in Kenya and Tanzania",
       "date": "Tue, 15 Dec 2026 09:00:59 +0000",
       "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/12/mount-meru-climb-4-days.jpeg"
-     },
-     {
-      "title": "Materuni Waterfalls: A Hiker’s Guide to the Falls Near Moshi",
-      "date": "Tue, 15 Dec 2026 09:00:48 +0000",
-      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/12/materuni-waterfalls.jpg"
-     },
-     {
-      "title": "Hiking Shoes vs Boots: Which Pair Suits Kenyan Trails?",
-      "date": "Mon, 14 Dec 2026 10:00:48 +0000",
-      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/09/hiker-wearing-hiking-shoes-on-a-rocky-trail-with-a-trekking-pole-1024x683.jpg"
      }
     ]
    },
@@ -1901,8 +1901,13 @@
     "xml_ok": true,
     "items": 10,
     "items_with_image": 9,
-    "newest": "Wed, 16 Dec 2026 09:00:25 +0000",
+    "newest": "Thu, 17 Dec 2026 09:00:50 +0000",
     "sample": [
+     {
+      "title": "Camping Chair Guide: How to Choose One for Kenyan Camps",
+      "date": "Thu, 17 Dec 2026 09:00:50 +0000",
+      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/12/Ultralight-Foldable-Camping-Chair.jpeg"
+     },
      {
       "title": "Winter Clothes in Nairobi: A Hiker’s Guide to Staying Warm",
       "date": "Wed, 16 Dec 2026 09:00:25 +0000",
@@ -1922,11 +1927,6 @@
       "title": "The Tongue Label Tells the Story: How to Spot Fake Hiking Boots Before You Pay",
       "date": "Thu, 12 Nov 2026 04:00:36 +0000",
       "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/11/how-to-spot-fake-hiking-boots-1024x683.jpg"
-     },
-     {
-      "title": "German Comfort or Italian Grip? How Lowa and Scarpa Boots Differ on Kenya’s Mountains",
-      "date": "Tue, 10 Nov 2026 04:01:01 +0000",
-      "image": null
      }
     ]
    },
@@ -1975,8 +1975,13 @@
     "xml_ok": true,
     "items": 10,
     "items_with_image": 10,
-    "newest": "Wed, 16 Dec 2026 09:00:15 +0000",
+    "newest": "Thu, 17 Dec 2026 09:00:44 +0000",
     "sample": [
+     {
+      "title": "Lake Ellis, Mt Kenya: How to Hike, Camp and See Nithi Falls",
+      "date": "Thu, 17 Dec 2026 09:00:44 +0000",
+      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/12/lake-ellis-camping-and-nithi-falls-weekend.jpeg"
+     },
      {
       "title": "Kilimanjaro Day Hike: Marangu Gate to Mandara Hut and Maundi Crater",
       "date": "Wed, 16 Dec 2026 09:00:15 +0000",
@@ -1996,11 +2001,6 @@
       "title": "Meru vs Kilimanjaro: Which Mountain Should You Climb First?",
       "date": "Mon, 07 Dec 2026 08:54:13 +0000",
       "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/10/kilimanjaro-snow-capped-summit-above-the-clouds-where-hiking-sunglasse-1024x685.jpg"
-     },
-     {
-      "title": "Mount Meru Climb: Complete Guide for Kenyan and Tanzanian Hikers",
-      "date": "Mon, 07 Dec 2026 08:49:40 +0000",
-      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/12/mount-meru-climb-4-days.jpeg"
      }
     ]
    },
@@ -2615,8 +2615,12 @@
    "boot-sizing",
    "budget-hiking-gear",
    "budget-hiking-kit",
+   "camping-chair",
+   "camping-equipment-nairobi",
    "camping-gas",
    "camping-gear",
+   "camping-gear-kenya",
+   "camping-in-kenya",
    "camping-stoves",
    "canopy-walk",
    "caves-in-kenya",
@@ -2644,6 +2648,7 @@
    "family-hiking-kenya",
    "first-hike",
    "fleece-jackets",
+   "foldable-camping-chair",
    "forest-walks-kenya",
    "gaiters",
    "gas-cartridges",
@@ -2720,6 +2725,7 @@
    "kitum-cave",
    "koitobos",
    "lake-elementaita",
+   "lake-ellis",
    "lava-caves-kenya",
    "layering",
    "leg-gaiters",
@@ -2774,6 +2780,7 @@
    "ngare-ndare",
    "ngong-hills",
    "night-hiking",
+   "nithi-falls",
    "njabini",
    "northern-kenya",
    "nyandarua",
@@ -2793,6 +2800,7 @@
    "quick-dry-shirts",
    "rain-gear",
    "rain-gear-nairobi",
+   "rain-jacket",
    "rain-jacket-care",
    "rain-jackets",
    "rain-poncho",
