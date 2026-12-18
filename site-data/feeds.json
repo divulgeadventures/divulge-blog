@@ -1,5 +1,5 @@
 {
- "checked_at_utc": "2026-12-17 17:05",
+ "checked_at_utc": "2026-12-18 08:57",
  "feeds": {
   "divulge": [
    {
@@ -1864,8 +1864,18 @@
     "xml_ok": true,
     "items": 10,
     "items_with_image": 10,
-    "newest": "Thu, 17 Dec 2026 09:00:50 +0000",
+    "newest": "Fri, 18 Dec 2026 09:00:36 +0000",
     "sample": [
+     {
+      "title": "How to Choose a Camping Tent in Kenya: Size, Rain and Price",
+      "date": "Fri, 18 Dec 2026 09:00:36 +0000",
+      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/12/how-to-choose-a-camping-tent.jpg"
+     },
+     {
+      "title": "Chogoria Route, Mt Kenya: Days, Map, Itinerary and Tips",
+      "date": "Fri, 18 Dec 2026 09:00:29 +0000",
+      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/12/chogoria-route-mt-kenya.jpg"
+     },
      {
       "title": "Camping Chair Guide: How to Choose One for Kenyan Camps",
       "date": "Thu, 17 Dec 2026 09:00:50 +0000",
@@ -1880,16 +1890,6 @@
       "title": "Winter Clothes in Nairobi: A Hiker’s Guide to Staying Warm",
       "date": "Wed, 16 Dec 2026 09:00:25 +0000",
       "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/11/heather-and-tall-tussock-grass-on-a-misty-mountain-slope-typical-of-th-683x1024.jpg"
-     },
-     {
-      "title": "Kilimanjaro Day Hike: Marangu Gate to Mandara Hut and Maundi Crater",
-      "date": "Wed, 16 Dec 2026 09:00:15 +0000",
-      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/12/kilimanjaro-via-the-marangu-route-6-days.jpeg"
-     },
-     {
-      "title": "Safari Clothes: What to Wear on a Walking Safari in Kenya and Tanzania",
-      "date": "Tue, 15 Dec 2026 09:00:59 +0000",
-      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/12/mount-meru-climb-4-days.jpeg"
      }
     ]
    },
@@ -1901,8 +1901,13 @@
     "xml_ok": true,
     "items": 10,
     "items_with_image": 9,
-    "newest": "Thu, 17 Dec 2026 09:00:50 +0000",
+    "newest": "Fri, 18 Dec 2026 09:00:36 +0000",
     "sample": [
+     {
+      "title": "How to Choose a Camping Tent in Kenya: Size, Rain and Price",
+      "date": "Fri, 18 Dec 2026 09:00:36 +0000",
+      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/12/how-to-choose-a-camping-tent.jpg"
+     },
      {
       "title": "Camping Chair Guide: How to Choose One for Kenyan Camps",
       "date": "Thu, 17 Dec 2026 09:00:50 +0000",
@@ -1922,11 +1927,6 @@
       "title": "Hiking Shoes vs Boots: Which Pair Suits Kenyan Trails?",
       "date": "Mon, 14 Dec 2026 10:00:48 +0000",
       "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/09/hiker-wearing-hiking-shoes-on-a-rocky-trail-with-a-trekking-pole-1024x683.jpg"
-     },
-     {
-      "title": "The Tongue Label Tells the Story: How to Spot Fake Hiking Boots Before You Pay",
-      "date": "Thu, 12 Nov 2026 04:00:36 +0000",
-      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/11/how-to-spot-fake-hiking-boots-1024x683.jpg"
      }
     ]
    },
@@ -1975,8 +1975,13 @@
     "xml_ok": true,
     "items": 10,
     "items_with_image": 10,
-    "newest": "Thu, 17 Dec 2026 09:00:44 +0000",
+    "newest": "Fri, 18 Dec 2026 09:00:29 +0000",
     "sample": [
+     {
+      "title": "Chogoria Route, Mt Kenya: Days, Map, Itinerary and Tips",
+      "date": "Fri, 18 Dec 2026 09:00:29 +0000",
+      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/12/chogoria-route-mt-kenya.jpg"
+     },
      {
       "title": "Lake Ellis, Mt Kenya: How to Hike, Camp and See Nithi Falls",
       "date": "Thu, 17 Dec 2026 09:00:44 +0000",
@@ -1996,11 +2001,6 @@
       "title": "Waterfalls in Kenya: 7 Falls to Hike To, From Karuru to Nithi",
       "date": "Mon, 14 Dec 2026 10:00:45 +0000",
       "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/12/Karuru-Chania-and-Magura-Waterfalls-Hike.jpg"
-     },
-     {
-      "title": "Meru vs Kilimanjaro: Which Mountain Should You Climb First?",
-      "date": "Mon, 07 Dec 2026 08:54:13 +0000",
-      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/10/kilimanjaro-snow-capped-summit-above-the-clouds-where-hiking-sunglasse-1024x685.jpg"
      }
     ]
    },
@@ -2622,6 +2622,7 @@
    "camping-gear-kenya",
    "camping-in-kenya",
    "camping-stoves",
+   "camping-tent",
    "canopy-walk",
    "caves-in-kenya",
    "cherangani-hills",
@@ -2726,6 +2727,7 @@
    "koitobos",
    "lake-elementaita",
    "lake-ellis",
+   "lake-michaelson",
    "lava-caves-kenya",
    "layering",
    "leg-gaiters",
@@ -2755,6 +2757,8 @@
    "mountain-mall",
    "mt-elgon",
    "mt-kenya",
+   "mt-kenya-camping",
+   "mt-kenya-climb",
    "mt-kenya-foothills",
    "mt-kenya-gear",
    "mt-kenya-hikes",
@@ -2833,6 +2837,7 @@
    "taita-hills",
    "taita-taveta-hikes",
    "tanzania-hikes",
+   "tent-buying-guide",
    "texapore",
    "the-north-face",
    "thermal-wear",
