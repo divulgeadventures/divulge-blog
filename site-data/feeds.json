@@ -1,5 +1,5 @@
 {
- "checked_at_utc": "2026-12-18 16:37",
+ "checked_at_utc": "2026-12-19 15:44",
  "feeds": {
   "divulge": [
    {
@@ -1864,8 +1864,18 @@
     "xml_ok": true,
     "items": 10,
     "items_with_image": 10,
-    "newest": "Fri, 18 Dec 2026 09:00:36 +0000",
+    "newest": "Sat, 19 Dec 2026 09:00:42 +0000",
     "sample": [
+     {
+      "title": "Hiking Outfit for Women: What to Wear on Kenya and Tanzania Trails",
+      "date": "Sat, 19 Dec 2026 09:00:42 +0000",
+      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/12/hiking-outfit-for-women.jpg"
+     },
+     {
+      "title": "Sirimon Route, Mt Kenya: 4-Day Itinerary, Camps and Tips",
+      "date": "Sat, 19 Dec 2026 09:00:39 +0000",
+      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/12/sirimon-route-mt-kenya.jpg"
+     },
      {
       "title": "How to Choose a Camping Tent in Kenya: Size, Rain and Price",
       "date": "Fri, 18 Dec 2026 09:00:36 +0000",
@@ -1880,16 +1890,6 @@
       "title": "Camping Chair Guide: How to Choose One for Kenyan Camps",
       "date": "Thu, 17 Dec 2026 09:00:50 +0000",
       "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/12/Ultralight-Foldable-Camping-Chair.jpeg"
-     },
-     {
-      "title": "Lake Ellis, Mt Kenya: How to Hike, Camp and See Nithi Falls",
-      "date": "Thu, 17 Dec 2026 09:00:44 +0000",
-      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/12/lake-ellis-camping-and-nithi-falls-weekend.jpeg"
-     },
-     {
-      "title": "Winter Clothes in Nairobi: A Hiker’s Guide to Staying Warm",
-      "date": "Wed, 16 Dec 2026 09:00:25 +0000",
-      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/11/heather-and-tall-tussock-grass-on-a-misty-mountain-slope-typical-of-th-683x1024.jpg"
      }
     ]
    },
@@ -1901,8 +1901,13 @@
     "xml_ok": true,
     "items": 10,
     "items_with_image": 9,
-    "newest": "Fri, 18 Dec 2026 09:00:36 +0000",
+    "newest": "Sat, 19 Dec 2026 09:00:42 +0000",
     "sample": [
+     {
+      "title": "Hiking Outfit for Women: What to Wear on Kenya and Tanzania Trails",
+      "date": "Sat, 19 Dec 2026 09:00:42 +0000",
+      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/12/hiking-outfit-for-women.jpg"
+     },
      {
       "title": "How to Choose a Camping Tent in Kenya: Size, Rain and Price",
       "date": "Fri, 18 Dec 2026 09:00:36 +0000",
@@ -1922,11 +1927,6 @@
       "title": "Safari Clothes: What to Wear on a Walking Safari in Kenya and Tanzania",
       "date": "Tue, 15 Dec 2026 09:00:59 +0000",
       "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/12/mount-meru-climb-4-days.jpeg"
-     },
-     {
-      "title": "Hiking Shoes vs Boots: Which Pair Suits Kenyan Trails?",
-      "date": "Mon, 14 Dec 2026 10:00:48 +0000",
-      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/09/hiker-wearing-hiking-shoes-on-a-rocky-trail-with-a-trekking-pole-1024x683.jpg"
      }
     ]
    },
@@ -1975,8 +1975,13 @@
     "xml_ok": true,
     "items": 10,
     "items_with_image": 10,
-    "newest": "Fri, 18 Dec 2026 09:00:29 +0000",
+    "newest": "Sat, 19 Dec 2026 09:00:39 +0000",
     "sample": [
+     {
+      "title": "Sirimon Route, Mt Kenya: 4-Day Itinerary, Camps and Tips",
+      "date": "Sat, 19 Dec 2026 09:00:39 +0000",
+      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/12/sirimon-route-mt-kenya.jpg"
+     },
      {
       "title": "Chogoria Route, Mt Kenya: Days, Map, Itinerary and Tips",
       "date": "Fri, 18 Dec 2026 09:00:29 +0000",
@@ -1996,11 +2001,6 @@
       "title": "Materuni Waterfalls: A Hiker’s Guide to the Falls Near Moshi",
       "date": "Tue, 15 Dec 2026 09:00:48 +0000",
       "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/12/materuni-waterfalls.jpg"
-     },
-     {
-      "title": "Waterfalls in Kenya: 7 Falls to Hike To, From Karuru to Nithi",
-      "date": "Mon, 14 Dec 2026 10:00:45 +0000",
-      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/12/Karuru-Chania-and-Magura-Waterfalls-Hike.jpg"
      }
     ]
    },
@@ -2688,6 +2688,7 @@
    "hiking-in-tanzania",
    "hiking-jackets",
    "hiking-layers",
+   "hiking-outfit-for-women",
    "hiking-pants-kenya",
    "hiking-poles",
    "hiking-safety",
@@ -2822,6 +2823,7 @@
    "scarpa",
    "second-hand-hiking-boots",
    "second-hand-outdoor-gear",
+   "shiptons-camp",
    "short-rains-hiking",
    "sirimon-route",
    "size-conversion",
@@ -2871,6 +2873,7 @@
    "what-to-wear-hiking",
    "winter-clothes-in-nairobi",
    "winter-trapper-hat",
+   "womens-hiking-clothes",
    "womens-hiking-shoes",
    "zip-off-hiking-pants"
   ]
