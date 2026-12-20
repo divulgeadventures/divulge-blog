@@ -1,5 +1,20 @@
 # Germany, Austria, Switzerland, Netherlands & Belgium market agent reports (newest first)
 
+## 2026-12-21 (Monday report)
+2026-12-21: https://divulgeadventures.com/self-drive-safari-kenya/ (self drive safari; queue row 10 'self drive vs guided safari kenya'), score 9
+
+- Who ranks top 5, "self drive safari kenya vs guided" (English): Kenya 4x4 rental companies' blogs (they sell the car, so they play down the risks), a travel-planning site's 2025 self-drive Kenya guide, a US adventure operator's driving-vs-flying article, an older UK tour operator blog and a travel guide publisher's Apr 2025 self-drive article. None gives licence rules by European country, the KWS vehicle fee or guided prices in euros; our post has all three plus drive times from our own itineraries.
+- Who ranks top 5, "kenia safari selbstfahrer mietwagen" (German): the Austrian motoring club's Kenya country page, German pages of rental and road-trip firms, a German package-tour seller's Kenya round trips and a 2026 German self-drive rules guide. Dutch ("kenia safari zelf rijden of met chauffeur"): rental and driver-hire sites and a Dutch beginner's guide from a large Africa agency. The German and Dutch results are all native-language pages; our /de/ and /nl/ copies now compete there once the new title and meta are pasted.
+- Our gaps for these markets: no German- or Dutch-language reviews; the German- and Dutch-speaking guide option is not mentioned on any trip page or the enquiry form; no "vehicle with driver guide only" offer for repeat visitors who would otherwise self drive; no field notes on road conditions.
+- To-dos for the owner:
+  1. Paste the new /de/ and /nl/ title and meta for /self-drive-safari-kenya/ (translations/de.md, translations/nl.md, status "to paste").
+  2. Add "Guide language: English / German / Dutch / other" to the safari proposal form and one line on /destinations/kenya-safari/ saying German- and Dutch-speaking guides can be requested.
+  3. OWNER CHECK: do you offer a 4x4 with driver guide by the day (no lodges) for repeat visitors? If yes, add it as a trip or a section on /destinations/kenya-safari/; it would catch people searching for self drive.
+  4. Ask recent German, Swiss and Dutch guests for a TripAdvisor review in their own language.
+  5. Add 2-3 field notes on road conditions (Narok to the Mara gates, Amboseli access road, mud in the long rains) to FIELD_NOTES.md so a later refresh can use first-hand detail.
+- Queue: rows 11 and 12 skipped as overlaps (/kenya-safari-in-february/, /best-time-to-visit-kenya/); 6 new rows added (13-18); row 13 (Easter) skipped because /kenya-easter-safari/ went live tonight.
+- Next queue row: 14, "kilimanjaro climb from germany".
+
 2026-12-15: https://divulgeadventures.com/small-group-safari-kenya/ (small group safari; queue row 9), score 9
 2026-12-13 (catch-up for 11 Dec): https://divulgeadventures.com/kenya-safari-from-austria/ (kenya safari from austria; queue row 8), score 9
 2026-12-13: https://divulgeadventures.com/kenya-safari-from-belgium/ (kenya safari from belgium; queue row 7), score 9

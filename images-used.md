@@ -1469,3 +1469,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2025/11/divulge-adventures-Ol-Pejeta-Conservancy.jpeg | kenya-easter-safari
 2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/11/elephant-walking-across-the-grass-in-tsavo-east-national-park.jpg | kenya-easter-safari
 2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/12/watamu-holiday-guide.jpg | kenya-easter-safari
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/01/4160-x-1971divulge_adventures-scaled.jpg | self-drive-safari-kenya
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/11/divulge-adventures-masai-mara-national-reserve-narok-county-kenya-africa.jpg | self-drive-safari-kenya
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/10/day-trips-from-nairobi.jpg | self-drive-safari-kenya
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/02/leopard-night-game-drive-solio-game-reserve.jpg | self-drive-safari-kenya
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/10/herd-of-elephants-crossing-the-plains-below-kilimanjaro.jpg | self-drive-safari-kenya
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/11/kenya-school-trip.jpg | self-drive-safari-kenya

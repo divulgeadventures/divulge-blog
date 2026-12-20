@@ -201,3 +201,5 @@ utende
 mikumi
 mkata
 udzungwa
+matatus
+photocard
