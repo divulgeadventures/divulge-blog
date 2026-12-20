@@ -1,5 +1,14 @@
 # US & Canada market agent reports (newest first)
 
+## 2026-12-21 (Monday report)
+2026-12-21: https://divulgeadventures.com/safari-travel-insurance/ (safari travel insurance), score 9
+2026-12-21 (catch-up for 19 Dec): https://divulgeadventures.com/tanzania-safari-from-the-us/ (tanzania safari from the us), score 9
+- Top 5 for "safari travel insurance" and "kenya safari travel insurance" (US search): insurance sellers and comparison sites hold every slot (a safari marketplace's own insurance page, two US plan-comparison sites, a US health insurer's destination guide and a backpacker insurer). For "tanzania safari from usa": airline fare pages (KLM, American Airlines) and operator flight-routing pages.
+- What they do better: instant quote widgets and plan comparisons by trip cost; airline pages show live sample fares by US city; operator routing pages show a hub-by-hub table of US departure cities.
+- Our gaps for the US and Canada: no page states what Kenya's US$44 entry policy pays next to what a guest should carry; the Flying Doctors page gives no membership price or cover summary we can quote; Tanzania trip pages say nothing about luggage limits on Serengeti and Zanzibar flights or the arrival night in Arusha.
+- To-dos for the owner: (1) update https://divulgeadventures.com/travel-insurance-divulge-adventures/ with the two-layer advice (Kenya or Tanzania entry policy plus own cover with US$250,000+ evacuation) and link /safari-travel-insurance/; (2) add the Flying Doctors membership price and what it covers to https://divulgeadventures.com/flying-doctors-services-divulge-adventures/ so posts can quote it; (3) add a luggage-limit line and the open-jaw "fly in to Kilimanjaro, home from Zanzibar" option to the Tanzania trip pages (8 day Serengeti and Zanzibar, 5 day northern Tanzania); (4) still open from 7 Dec: a "price for 2 travelers" line beside the six-guest price on trip pages, since most US enquiries are couples.
+- Next queue row: 14, kenya election 2027 travel.
+
 2026-12-15: https://divulgeadventures.com/great-migration-safari-from-usa/ (great migration safari), score 9
 2026-12-13 (catch-up for 12 Dec): https://divulgeadventures.com/kenya-safari-vacation/ (kenya safari vacation), score 9
 2026-12-13 (catch-up for 11 Dec): https://divulgeadventures.com/kenya-safari-from-canada/ (kenya safari from canada), score 9

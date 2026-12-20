@@ -1475,3 +1475,13 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/02/leopard-night-game-drive-solio-game-reserve.jpg | self-drive-safari-kenya
 2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/10/herd-of-elephants-crossing-the-plains-below-kilimanjaro.jpg | self-drive-safari-kenya
 2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/11/kenya-school-trip.jpg | self-drive-safari-kenya
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/10/luxury-kenya-fly-in-safari.jpg | safari-travel-insurance
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/11/vulture-on-a-tree-in-masai-mara-divulge-adventures.jpeg | safari-travel-insurance
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/10/masai-mara-and-amboseli-fly-in-safari-2.jpg | safari-travel-insurance
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/11/MOUNT-kenya-burguret-chogoria-traverse-1.jpg | safari-travel-insurance
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/12/home-quote-lion-buffalo.jpg | safari-travel-insurance
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/12/tanzania-safari-holidays.jpg | tanzania-safari-from-the-us
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2025/11/mother-and-baby-elephants-on-dry-grass-in-the-serengeti.jpg | tanzania-safari-from-the-us
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/07/ngorongoro-crater.jpg | tanzania-safari-from-the-us
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/10/tanzania-park-fees.jpg | tanzania-safari-from-the-us
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/12/zanzibar-holidays.jpg | tanzania-safari-from-the-us

@@ -24,6 +24,19 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 - Queue: rows 11 and 12 skipped (overlap /kenya-safari-in-february/ and /best-time-to-visit-kenya/); 6 new rows added (13-18); row 13 'kenya safari at easter' then set to skip, as the uk-ie-au-nz run published /kenya-easter-safari/ tonight. DE/NL title and meta added to translations (to paste). Monday report in markets/dach-nl-be.md. Added "matatus" and "photocard" to spelling-allowlist.txt.
 - Catch-up: 19 Dec (odd day) has no dach-nl-be entry (missed). Catch-up post SKIPPED: no runs at all were logged on 17-19 Dec, which points to the usage limit, and the next row (14, Kilimanjaro climb from Germany) needs a full new research round. 19 Dec leaves the 2-day window before the next scheduled run (23 Dec), so it will not be caught up.
 - Could not open: https://kws.go.ke/park-fees/ and the Auswärtiges Amt Kenya safety page (both errors; the KWS fee PDF was read instead).
+## 2026-12-21 00:30 | Market agent us-canada (catch-up for 19 Dec)
+- "Flying From the US for Your First Tanzania Safari? Start With Kilimanjaro and One Connection" https://divulgeadventures.com/tanzania-safari-from-the-us/ (queue row 13, keyword refined to "tanzania safari from the us"; bank TZ-095 marked done). Status publish, scheduled 2026-12-21 04:00 +03:00; review score 9; validate.py PASS.
+- Why a catch-up: 19 Dec (an odd date) had no us-canada entry; 20 Dec is even, so nothing else is owed. 17 Dec was also missed but is outside the 2-day window.
+- New in this post: State Department Tanzania Level 2 issued 16 Oct 2026 (Level 3 only for the Mtwara/Mozambique border), US$100 multiple-entry visa, US$44 compulsory insurance, KLM one-stop JRO cities and a sample American Airlines fare, 5 Divulge trips matched to US vacation days.
+- Images: featured + 4 body, all owner photos last used 1-6 Dec, 0 Unsplash; no captions or credits.
+- Could not open: immigration.go.tz visa page (JavaScript only); visa fee reused from the Tanzanian embassy in Washington, checked earlier this month.
+
+## 2026-12-21 00:30 | Market agent us-canada
+- "What Safari Travel Insurance Do Americans and Canadians Need for Kenya?" https://divulgeadventures.com/safari-travel-insurance/ (queue row 12, keyword refined to "safari travel insurance"; bank KE-231 marked done). Status publish, scheduled 2026-12-21 03:00 +03:00; review score 9; validate.py PASS.
+- Sources read this run: Medicare.gov travel page, State Department insurance page, CDC Yellow Book insurance chapter, Government of Canada insurance factsheet; Kenya entry-policy limits reused from the 6 Dec mandatory insurance post (checked December 2026).
+- Images: featured + 4 body, all owner photos (none used since 6 Dec; the Mara reserve photo was swapped for the vulture photo because another market post used it today), 0 Unsplash; no captions or credits. Credit check: no rule file or validate.py requires a credit; no posts/market-*.json has one. No field notes fit. No indexing pause (latest GSC report 7 Dec, no warning).
+- Monday report with 4 to-dos in markets/us-canada.md. Next queue row: 14, kenya election 2027 travel.
+- Could not open: travel.gc.ca safe-travel-planner insurance page (server error; the factsheet page was used instead).
 
 ## 2026-12-20 20:14 Trip Optimiser
 - Done (Rank Math 90+ pass, existing files updated): 16 Day Kenya Migrant Birding Safari (11883, "Kenya migrant birding safari", birding-kenya-16-day-kenya-migrant-birding-safari.json), 14 Day Southern Kenya Birding Safari (11881, "southern Kenya birding safari", birding-kenya-14-day-southern-kenya-birding-safari.json). Both pass validate_trip.py and trip_rankmath_check.py (about 2,990 and 3,000 words; density 0.64% and 0.63%). Slugs unchanged, no force_slug.

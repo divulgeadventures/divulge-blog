@@ -448,3 +448,5 @@ EXISTING CONTENT SCORES (owner, 7 Dec 2026): published posts and pages that scor
 - https://divulgeadventures.com/mikumi-national-park/ (mikumi national park)
 - https://divulgeadventures.com/kenya-safari-in-september/ (kenya safari in september)
 - https://divulgeadventures.com/self-drive-safari-kenya/ (self drive safari)
+- https://divulgeadventures.com/safari-travel-insurance/ (safari travel insurance)
+- https://divulgeadventures.com/tanzania-safari-from-the-us/ (tanzania safari from the us)
