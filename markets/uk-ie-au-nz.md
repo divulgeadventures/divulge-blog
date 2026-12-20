@@ -1,5 +1,13 @@
 # UK, Ireland, Australia & NZ market agent reports (newest first)
 
+## 2026-12-21 (Monday report)
+2026-12-21: https://divulgeadventures.com/kenya-easter-safari/ (kenya easter safari), score 9
+- Top results for "easter safari kenya": Nairobi-based operators' fixed Easter Masai Mara packages (2-4 days, KES or USD) and expat event listings; for UK searches ("easter safari kenya holiday deals"), UK package-holiday sellers and deal sites with one GBP price including Heathrow flights, often a Mombasa beach extension. What they do better: a single all-in GBP price with flights, fixed departure dates, sale codes and financial protection. None of them explains the long rains by region or the 2027 school dates.
+- Our gaps for these markets: no GBP/EUR/AUD prices on trip pages; trip prices are April-May low-season rates, so late-March Easter (2027) dates have no published price; no "Easter" or school-holiday departures on any trip page.
+- To-dos for the owner: (1) add an "Easter 2027 (26 March to 11 April)" note with the holiday supplement, if any, to the 7 day Ol Pejeta, Meru and Samburu and the 7 day Tsavo and Watamu trip pages; (2) confirm which Watamu and Diani beach hotels stay open in April 2027 so quotes can name them; (3) add "prices in GBP, EUR or AUD on request" near the price on Kenya trip pages (still open from earlier reports); (4) send a January email to past UK and Irish enquirers about Easter, since Irish schools break on 19 March; (5) check the Kenya Met Department's March-May 2027 outlook when it is published (usually February) and update the post's rain section.
+- Queue: row 13 done; 5 todo rows left (14-18). No catch-up written (see run log).
+- Next queue row: 14, great migration safari from uk.
+
 2026-12-15: https://divulgeadventures.com/kenya-safari-from-new-zealand/ (kenya safari from new zealand), score 8
 2026-12-13: https://divulgeadventures.com/kenya-family-safari/ (kenya family safari), score 8 (catch-up for 11 Dec)
 2026-12-13: https://divulgeadventures.com/last-minute-safari/ (last minute safari), score 8

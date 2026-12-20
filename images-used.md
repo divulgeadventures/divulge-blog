@@ -1463,3 +1463,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-16 | https://divulgeadventures.com/wp-content/uploads/2026/06/rocky-hills-of-damaraland-namibia-under-a-clear-blue-sky.jpg | namibia-hiking-safari
 2026-12-16 | https://images.unsplash.com/photo-1595584745956-8db9dcf60442?ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | namibia-hiking-safari
 2026-12-16 | https://divulgeadventures.com/wp-content/uploads/2026/10/etosha-safari.jpg | namibia-hiking-safari
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2025/12/4527-x-2741divulge_adventures-scaled.jpg | kenya-easter-safari
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2025/12/4527-x-2741divulge_adventures_1-42-scaled.jpg | kenya-easter-safari
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/05/elephant-walking-through-green-grassland-on-safari.jpg | kenya-easter-safari
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2025/11/divulge-adventures-Ol-Pejeta-Conservancy.jpeg | kenya-easter-safari
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/11/elephant-walking-across-the-grass-in-tsavo-east-national-park.jpg | kenya-easter-safari
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/12/watamu-holiday-guide.jpg | kenya-easter-safari
