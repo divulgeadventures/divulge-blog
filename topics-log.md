@@ -270,3 +270,5 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-12-21 | MARKET dach-nl-be | Safari Planning Tips | self drive safari | self-drive-safari-kenya
 2026-12-21 | MARKET us-canada | Safari Planning Tips | safari travel insurance | safari-travel-insurance
 2026-12-21 | MARKET us-canada | Safari Planning Tips | tanzania safari from the us | tanzania-safari-from-the-us
+2026-12-21 | MARKET asia-gulf | Destination Tips | kilimanjaro trek | kilimanjaro-trek-from-india
+2026-12-21 | MARKET asia-gulf | Destination Tips | zanzibar package | zanzibar-package-from-india

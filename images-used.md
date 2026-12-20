@@ -1485,3 +1485,14 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/07/ngorongoro-crater.jpg | tanzania-safari-from-the-us
 2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/10/tanzania-park-fees.jpg | tanzania-safari-from-the-us
 2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/12/zanzibar-holidays.jpg | tanzania-safari-from-the-us
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/11/mt-kilimanjaro-climb.jpeg | kilimanjaro-trek-from-india
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/11/lemesho-route-uhuru-peak-mt-kilimanjaro.jpeg | kilimanjaro-trek-from-india
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/11/machame-route-mt-kilimanjaro.jpeg | kilimanjaro-trek-from-india
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/11/mt-kilimanjaro-hike.jpeg | kilimanjaro-trek-from-india
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/11/2-8-day-kiliomanjaro-marangu-route.jpg | kilimanjaro-trek-from-india
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/10/best-time-to-climb-kilimanjaro.jpg | kilimanjaro-trek-from-india
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/07/zanzibar-beach-holidays.jpg | zanzibar-package-from-india
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/05/old-building-with-a-palm-tree-in-stone-town-zanzibar.jpg | zanzibar-package-from-india
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/07/zanzibar-beach-holidays-1.jpg | zanzibar-package-from-india
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2025/11/4558-x-3248divulge_adventures-scaled.jpg | zanzibar-package-from-india
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/11/zanzibar-destination-wedding.jpg | zanzibar-package-from-india

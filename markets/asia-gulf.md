@@ -1,5 +1,14 @@
 # India, Malaysia, Sri Lanka & Gulf market agent reports (newest first)
 
+## 2026-12-21 (Monday report)
+2026-12-21: https://divulgeadventures.com/kilimanjaro-trek-from-india/ (kilimanjaro trek), score 9
+2026-12-21: https://divulgeadventures.com/zanzibar-package-from-india/ (zanzibar package, catch-up for 19 Dec), score 9
+- Top 5 for "kilimanjaro trek from india" (Indian search): an Indian package marketplace with several route listings, a large Indian group-tour brand, an Indian trekking company, an Indian online experiences site and a travel blog. What they do better: Machame batches with fixed dates and seat deposits (about ₹47,600 to hold a seat), a pure-vegetarian and Jain menu named on the page, no-cost EMI (from about ₹14,300 a month) and women-only departures. Their prices range from about ₹1.81 lakh plus GST to ₹3.96 lakh, mostly without flights.
+- Top 5 for "zanzibar package from india": Indian online travel agencies with a landing page per departure city (from Delhi, Jaipur, Indore, Bhopal), honeymoon and family tags, toll-free numbers and EMI. They sell beach-only stays; few explain flights, the yellow fever rule or insurance.
+- Our gaps for India and the Gulf: no fixed-date Kilimanjaro batches; no "vegetarian and Jain meals on request" line on climb or Zanzibar trip pages; no published beach-only Zanzibar price; still no rupee or dirham prices on trip pages.
+- To-dos for the owner: (1) add "Vegetarian and Jain meals on request" to the six Kilimanjaro trip pages and the Tanzania and Zanzibar trips; (2) consider 2 fixed Machame departures in late January and August 2027 that Indian trekkers can join, with a deposit amount; (3) publish one beach-only Zanzibar trip (5 or 6 nights, two hotel levels) so Zanzibar searches land on a priced page; (4) add a line on the climb pages that flying Mumbai to Dar es Salaam to Kilimanjaro avoids India's yellow fever check; (5) ask the next Indian climbers for a TripAdvisor review that mentions the food on the mountain.
+- Next queue row: 15, tanzania safari from india.
+
 2026-12-15: https://divulgeadventures.com/kenya-tanzania-package-from-india/ (kenya tanzania package), score 9
 2026-12-13: https://divulgeadventures.com/kenya-safari-from-sri-lanka/ (safari from sri lanka), score 9
 2026-12-13: https://divulgeadventures.com/kenya-safari-from-malaysia/ (safari from malaysia), score 9
