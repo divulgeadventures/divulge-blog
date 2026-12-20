@@ -26,3 +26,72 @@ Paste each into GTranslate's editor on the /de/ page, then change "to paste" to 
 ### /de/self-drive-safari-kenya/ (2026-12-21) | status: to paste
 - Title (max 60 characters): Kenia Safari selbst fahren oder mit Guide? 7 ehrliche Punkte
 - Meta description (max 155 characters): Kenia Safari als Selbstfahrer: Führerschein, Linksverkehr, Parkgebühren und Straßen im Vergleich zur privaten Kenia Rundreise mit deutschsprachigem Guide.
+## Core Kenya and Tanzania pages (drafted 2026-12-21)
+
+### /de/ (2026-12-21) | status: to paste
+- Title (max 60 characters): Afrika Safari Kenia & Tansania | Divulge Adventures
+- Meta description (max 155 characters): Private Safaris in Kenia, Tansania, Uganda, Ruanda, Botswana und Namibia: Große Tierwanderung, Gorillas und Okavango. Kostenloses Angebot anfordern.
+
+### /de/destinations/kenya-safari/ (2026-12-21) | status: to paste
+- Title (max 60 characters): Kenia Safari & Rundreise: Private Touren ab Nairobi
+- Meta description (max 155 characters): Kenia Safari und Kenia Rundreise ab Nairobi: private Touren in die Masai Mara, nach Amboseli, Nakuru und Samburu mit erfahrenen Guides. Jetzt anfragen.
+
+### /de/destinations/tanzania-safari/ (2026-12-21) | status: to paste
+- Title (max 60 characters): Tansania Safari & Rundreise: Serengeti und Sansibar
+- Meta description (max 155 characters): Tansania Safari und Rundreise: Serengeti zur Tierwanderung, Ngorongoro-Krater, Tarangire und Badeurlaub auf Sansibar, alles privat. Kostenloses Angebot.
+
+### /de/kenya-national-parks/ (2026-12-21) | status: to paste
+- Title (max 60 characters): Nationalparks Kenia: Die 10 besten Parks für Ihre Safari
+- Meta description (max 155 characters): Nationalparks in Kenia: unser Guide zu den 10 besten Parks und Reservaten, was Sie sehen, wann Sie reisen und welche Safaris dorthin führen.
+
+### /de/tanzania-national-parks/ (2026-12-21) | status: to paste
+- Title (max 60 characters): Nationalparks Tansania: Die 12 besten Parks für Ihre Safari
+- Meta description (max 155 characters): Nationalparks in Tansania: unser Guide zu den 12 besten Parks und Reservaten, was Sie sehen, wann Sie reisen und welche Safaris dorthin führen.
+
+### /de/when-to-go-on-safari/ (2026-12-21) | status: to paste
+- Title (max 60 characters): Beste Reisezeit für eine Safari: 6 Länder in Afrika
+- Meta description (max 155 characters): Beste Reisezeit für eine Safari in Kenia, Tansania, Uganda, Ruanda, Namibia und Botswana: die besten Monate, die Große Tierwanderung und Monatsübersichten.
+
+### /de/kenya-safari-cost/ (2026-12-21) | status: to paste
+- Title (max 60 characters): Kenia Safari Kosten: Ehrliche Preise ab 220 $ pro Tag
+- Meta description (max 155 characters): Was kostet eine Kenia Safari? Echte Preise pro Person: ca. 220 US$ am Tag in der Gruppe, ab 400 US$ Mittelklasse, plus Parkgebühren und günstige Monate.
+
+### /de/masai-mara-safari-cost/ (2026-12-21) | status: to paste
+- Title (max 60 characters): Masai Mara Safari Kosten: 7 ehrliche Preise nach Budget
+- Meta description (max 155 characters): Masai Mara Safari Kosten nach Budget und Saison: Parkgebühren, Camp-Preise, Anreise per Straße oder Flug und Beispielbudgets pro Person aus Nairobi.
+
+### /de/serengeti-safari-cost/ (2026-12-21) | status: to paste
+- Title (max 60 characters): Serengeti Safari Kosten: Parkgebühren und Tagespreise
+- Meta description (max 155 characters): Serengeti Safari Kosten erklärt: Parkeintritt, Konzessionsgebühren pro Nacht und Tagespreise nach Kategorie und Saison für Ihre Tansania Safari.
+
+### /de/best-masai-mara-camps-by-budget/ (2026-12-21) | status: to paste
+- Title (max 60 characters): Masai Mara Camps nach Budget: 3 Kategorien im Vergleich
+- Meta description (max 155 characters): Masai Mara Camps nach Budget: die besten günstigen Zeltcamps, Mittelklasse- und Luxus-Camps, Preise pro Nacht und was jeweils inklusive ist.
+
+### /de/great-migration-month-by-month/ (2026-12-21) | status: to paste
+- Title (max 60 characters): Große Tierwanderung Monat für Monat: alle 12 Monate
+- Meta description (max 155 characters): Die Große Tierwanderung Monat für Monat: wo die Herden in allen 12 Monaten sind, wann Flussüberquerungen und Kalbungszeit sind und wie Sie planen.
+
+### /de/zanzibar-holidays/ (2026-12-21) | status: to paste
+- Title (max 60 characters): Sansibar Urlaub: Die 4 besten Orte und die beste Reisezeit
+- Meta description (max 155 characters): Sansibar Urlaub planen: die 4 besten Gegenden zum Übernachten, die trockensten Monate, Einreise und wie Sie eine kurze Safari in Tansania anhängen.
+
+### /de/winter-sun-safari/ (2026-12-21) | status: to paste
+- Title (max 60 characters): Winter-Safari in Kenia und Tansania: Die 3 besten Monate
+- Meta description (max 155 characters): Winter-Safari in Kenia oder Tansania: die 3 besten Monate für Sonne, Safari und Strand, mit Flugzeiten, Kosten und Einreiseregeln.
+
+### /de/trip/10-day-kenya-tanzania-safari-masai-mara-serengeti/ (2026-12-21) | status: to paste
+- Title (max 60 characters): 10 Tage Masai Mara und Serengeti: Kenia & Tansania Safari
+- Meta description (max 155 characters): 10 Tage Kenia und Tansania Safari: 3 Nächte in der Masai Mara, 3 in der Serengeti, dazu Ngorongoro-Krater und Tarangire. Ab USD 4,770 pro Person.
+
+### /de/trip/5-days-northern-tanzania-safari/ (2026-12-21) | status: to paste
+- Title (max 60 characters): 5 Tage Tansania Safari: Manyara, Ngorongoro und Serengeti
+- Meta description (max 155 characters): 5 Tage Tansania Safari: Lake Manyara, Ngorongoro-Krater, 3 Nächte in der Serengeti und Flug nach Sansibar. Ab USD 2,195 pro Person.
+
+### /de/trip/4-day-budget-kenya-safari-masai-mara-lake-nakuru/ (2026-12-21) | status: to paste
+- Title (max 60 characters): Günstige Kenia Safari, 4 Tage: Masai Mara und Lake Nakuru
+- Meta description (max 155 characters): Günstige Kenia Safari in 4 Tagen: 2 Nächte an der Masai Mara, eine Nacht am Lake Naivasha, Pirschfahrt am Lake Nakuru, inkl. Parkgebühren. Ab USD 880.
+
+### /de/trip/8-day-great-migration-northern-tanzania/ (2026-12-21) | status: to paste
+- Title (max 60 characters): 8 Tage Tansania Safari: Große Tierwanderung und Krater
+- Meta description (max 155 characters): 8 Tage Safari in Nordtansania zur Großen Tierwanderung: 3 Nächte in der Serengeti, Ngorongoro-Krater, Tarangire und Lake Eyasi. Ab USD 2,526 pro Person.

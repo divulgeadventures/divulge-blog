@@ -35,3 +35,73 @@ Paste each into GTranslate's editor on the /fr/ page, then change "to paste" to 
 ### /fr/kilimanjaro-climb-from-france/ (2026-12-21) | status: to paste
 - Title (max 60 characters): Kilimandjaro depuis la France : vol Paris, voies et prix
 - Meta description (max 155 characters): Ascension du Kilimandjaro depuis la France : vol direct Paris, meilleures voies, prix en euros avec droits du parc, vacances scolaires et préparation.
+
+## Core Kenya and Tanzania pages (drafted 2026-12-21)
+
+### /fr/ (2026-12-21) | status: to paste
+- Title (max 60 characters): Safari en Afrique, Kenya et Tanzanie | Divulge Adventures
+- Meta description (max 155 characters): Safaris privés au Kenya, en Tanzanie, en Ouganda, au Rwanda, au Botswana et en Namibie : Grande Migration, gorilles et Okavango. Demandez un devis gratuit.
+
+### /fr/destinations/kenya-safari/ (2026-12-21) | status: to paste
+- Title (max 60 characters): Safari Kenya et circuit : voyages privés depuis Nairobi
+- Meta description (max 155 characters): Safari Kenya et circuits privés depuis Nairobi : Masai Mara, Amboseli, Nakuru et Samburu avec des guides experts. Demandez votre devis gratuit.
+
+### /fr/destinations/tanzania-safari/ (2026-12-21) | status: to paste
+- Title (max 60 characters): Safari Tanzanie et circuit : Serengeti et Zanzibar
+- Meta description (max 155 characters): Safari Tanzanie et circuits privés : migration dans le Serengeti, cratère du Ngorongoro, Tarangire et extension plage à Zanzibar. Devis gratuit.
+
+### /fr/kenya-national-parks/ (2026-12-21) | status: to paste
+- Title (max 60 characters): Parcs nationaux du Kenya : les 10 meilleurs pour un safari
+- Meta description (max 155 characters): Parcs nationaux du Kenya : notre guide des 10 meilleurs parcs et réserves, ce qu'on y voit, quand partir et les safaris qui les visitent.
+
+### /fr/tanzania-national-parks/ (2026-12-21) | status: to paste
+- Title (max 60 characters): Parcs nationaux de Tanzanie : les 12 meilleurs parcs
+- Meta description (max 155 characters): Parcs nationaux de Tanzanie : notre guide des 12 meilleurs parcs et réserves, ce qu'on y voit, quand partir et les safaris qui les visitent.
+
+### /fr/when-to-go-on-safari/ (2026-12-21) | status: to paste
+- Title (max 60 characters): Quand partir en safari : meilleure période dans 6 pays
+- Meta description (max 155 characters): Quand partir en safari au Kenya, en Tanzanie, en Ouganda, au Rwanda, en Namibie et au Botswana : les meilleurs mois, la Grande Migration, mois par mois.
+
+### /fr/kenya-safari-cost/ (2026-12-21) | status: to paste
+- Title (max 60 characters): Prix d'un safari au Kenya : tarifs réels dès 220 $ par jour
+- Meta description (max 155 characters): Combien coûte un safari au Kenya ? Prix réels par personne : environ 220 $ US par jour en groupe, dès 400 $ US en milieu de gamme, plus les frais de parc.
+
+### /fr/masai-mara-safari-cost/ (2026-12-21) | status: to paste
+- Title (max 60 characters): Prix d'un safari au Masai Mara : 7 budgets réels
+- Meta description (max 155 characters): Prix d'un safari au Masai Mara selon le budget et la saison : droits d'entrée, tarifs des camps, route ou avion et budgets types par personne.
+
+### /fr/serengeti-safari-cost/ (2026-12-21) | status: to paste
+- Title (max 60 characters): Prix d'un safari au Serengeti : droits d'entrée et tarifs
+- Meta description (max 155 characters): Prix d'un safari dans le Serengeti : droits d'entrée du parc, frais de concession par nuit et tarifs journaliers selon la gamme et la saison.
+
+### /fr/best-masai-mara-camps-by-budget/ (2026-12-21) | status: to paste
+- Title (max 60 characters): Camps du Masai Mara par budget : 3 gammes comparées
+- Meta description (max 155 characters): Camps du Masai Mara par budget : les meilleurs camps de tentes économiques, les adresses milieu de gamme et de luxe, prix par nuit et prestations incluses.
+
+### /fr/great-migration-month-by-month/ (2026-12-21) | status: to paste
+- Title (max 60 characters): La Grande Migration mois par mois : guide des 12 mois
+- Meta description (max 155 characters): La Grande Migration mois par mois : où sont les troupeaux sur les 12 mois, quand voir les traversées et les naissances, et comment préparer le safari.
+
+### /fr/zanzibar-holidays/ (2026-12-21) | status: to paste
+- Title (max 60 characters): Vacances à Zanzibar : 4 meilleurs quartiers et quand partir
+- Meta description (max 155 characters): Vacances à Zanzibar : les 4 meilleures zones où loger, les mois les plus secs, formalités d'entrée et comment ajouter un court safari en Tanzanie.
+
+### /fr/winter-sun-safari/ (2026-12-21) | status: to paste
+- Title (max 60 characters): Safari au soleil en hiver : les 3 meilleurs mois
+- Meta description (max 155 characters): Safari d'hiver au Kenya ou en Tanzanie : les 3 meilleurs mois pour le soleil, la brousse et la plage, temps de vol, budget et formalités d'entrée.
+
+### /fr/trip/10-day-kenya-tanzania-safari-masai-mara-serengeti/ (2026-12-21) | status: to paste
+- Title (max 60 characters): Safari 10 jours Masai Mara et Serengeti : Kenya et Tanzanie
+- Meta description (max 155 characters): Safari de 10 jours au Kenya et en Tanzanie : 3 nuits au Masai Mara, 3 au Serengeti, plus le cratère du Ngorongoro et Tarangire. Dès USD 4,770 par adulte.
+
+### /fr/trip/5-days-northern-tanzania-safari/ (2026-12-21) | status: to paste
+- Title (max 60 characters): Safari 5 jours en Tanzanie : Manyara, Ngorongoro, Serengeti
+- Meta description (max 155 characters): Safari de 5 jours en Tanzanie : lac Manyara, cratère du Ngorongoro, 3 nuits dans le Serengeti et vol vers Zanzibar. Dès USD 2,195 par adulte.
+
+### /fr/trip/4-day-budget-kenya-safari-masai-mara-lake-nakuru/ (2026-12-21) | status: to paste
+- Title (max 60 characters): Safari Kenya pas cher 4 jours : Masai Mara et lac Nakuru
+- Meta description (max 155 characters): Safari de 4 jours au Kenya à petit prix : 2 nuits près du Masai Mara, une nuit au lac Naivasha et safari au lac Nakuru, droits de parc inclus. Dès USD 880.
+
+### /fr/trip/8-day-great-migration-northern-tanzania/ (2026-12-21) | status: to paste
+- Title (max 60 characters): Safari 8 jours en Tanzanie : Grande Migration et cratère
+- Meta description (max 155 characters): Safari de 8 jours en Tanzanie du Nord : 3 nuits dans le Serengeti pour la Grande Migration, cratère du Ngorongoro, Tarangire et lac Eyasi. Dès USD 2,526.
