@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-20 18:55 | Failed
+- Nothing published. Today's job was New post 1 (no new posts exist for 17, 18, 19 or 20 Dec, so 2 catch-up posts are also owed; the refresh waits behind them). Topic: next owner idea in the sprint, "Katavi National Park guide" (bank row TZ-206), left as todo.
+- Why: none of the official pages needed to verify the facts could be opened in this unattended run. Every fetch of tanzaniaparks.go.tz (Katavi page, General Brochure PDF, tariff PDF and tariff page), Wikipedia, foxesafrica.com and flysal.com stopped on a permission request nobody was there to answer. Without TANAPA's fee, the park's size and access, and confirmation that the camps are open, the post would rest on memory, so it was not written.
+- Read OK: Safari Air Link 2026-2027 rate sheet (Katavi flights Monday and Thursday, 1 Jun-31 Oct, 23 kg soft bags), i-escape Chada Katavi page (delisted there, no status given), BirdLife factsheet (empty, loads by script).
+- Could not open: tanzaniaparks.go.tz (homepage, General_Brochure_English PDF, TARIFFS 2023/24 PDF, /tourism/visitor-information/tariff), en.wikipedia.org/wiki/Katavi_National_Park, foxesafrica.com, flysal.com/pages/destinations/.
+- Owner: if web pages keep needing approval in scheduled runs, allow these sites for the task (or approve them once); later runs will pick up the Katavi post and the catch-ups.
+
 ## 2026-12-20 14:30 Trip Optimiser
 - Done (Rank Math 90+ pass, existing files updated): 17 Day Samburu and Masai Mara Birding Safari (11887, "17 day Samburu birding safari", birding-kenya-17-day-samburu-birding-safari.json), 17 Day Kenya Birding Expedition (11885, "17 day Kenya birding expedition", birding-kenya-17-day-kenya-birding-expedition.json). Both pass validate_trip.py and trip_rankmath_check.py (about 3,060 and 3,100 words; density 0.69% and 0.65%). Keywords now start with "17 day" because validate_trip.py rejects 3-word keywords as too broad; all words are in the slugs. Slugs unchanged, no force_slug.
 - Catch-up: no Trip Optimiser run is logged since 16 Dec 14:11 (none on 17, 18 or 19 Dec), which suggests runs are failing on the usage limit, so this run took 2 trips, not 3.
