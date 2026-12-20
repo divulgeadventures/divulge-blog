@@ -4,6 +4,24 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-20 14:30 Trip Optimiser
+- Done (Rank Math 90+ pass, existing files updated): 17 Day Samburu and Masai Mara Birding Safari (11887, "17 day Samburu birding safari", birding-kenya-17-day-samburu-birding-safari.json), 17 Day Kenya Birding Expedition (11885, "17 day Kenya birding expedition", birding-kenya-17-day-kenya-birding-expedition.json). Both pass validate_trip.py and trip_rankmath_check.py (about 3,060 and 3,100 words; density 0.69% and 0.65%). Keywords now start with "17 day" because validate_trip.py rejects 3-word keywords as too broad; all words are in the slugs. Slugs unchanged, no force_slug.
+- Catch-up: no Trip Optimiser run is logged since 16 Dec 14:11 (none on 17, 18 or 19 Dec), which suggests runs are failing on the usage limit, so this run took 2 trips, not 3.
+- Prices as shown on the pages and in the live list: Samburu from USD 6,340 (Luxury 9,630, Premium Luxury 14,810); Expedition from USD 5,940 (Luxury 9,230, Premium Luxury 14,410).
+- Photos: Samburu 6 owner + 0 Unsplash (featured: giraffe feeding on treetops in Samburu, from the Media Library), plus 2 owner photos in the overview (Samburu zebra, Lake Naivasha pelican). Expedition 7 owner + 0 Unsplash (replacing the old Unsplash set in the file), plus 2 owner photos in the overview (Mount Kenya, Lake Naivasha pelican). Chosen from titles and alt text, not viewed. No credits; WhatsApp CTA uses the official logo.
+- Fixed:
+  - Itineraries, word for word except "Overnight at <lodge>" added where a day did not say it, taken from each page's lodge list and neighbouring days. Samburu: Days 1, 3, 11, 12, 14, 15, 16 (Day 15 and 16 = Sarova Mara Camp, Day 14 = Mara Serena Lodge). Expedition: Days 1, 2, 5, 7, 8, 9, 10, 11, 13, 15 (built on the 16 Dec Ashnil Samburu Camp version).
+  - Expedition: white-cheeked turaco photo removed from the gallery (not a Kenyan bird, as on the Turaco trip). "Keen birders often record 500 species or more" had no record behind it; now "can hope for 400 or more". The FAQ now says the Lake Naivasha boat trip is included on Day 16, matching the itinerary.
+  - Samburu: old FAQ said "The first 13 days work as a complete trip"; Day 13 is the drive to the Mara, so it now says the trip can end in Nairobi after Lake Naivasha as a 13 day version. Old one-line FAQ answers replaced with full answers in <p> tags.
+  - No wrong tags seen on either page or their Related Trips cards.
+- Price tiers: no untiered trips left. Live list opened this run: 37 trips have no tiers, all day trips, half-day tours, climbs or treks, team building or Budget Safaris.
+- OWNER to decide:
+  - Soi Lodge at Lake Baringo (Expedition, 2 nights): still waiting for your answer from 16 Dec (keep it, or use Lake Bogoria Spa Resort). Name kept.
+  - Samburu trip quotes a 13 day version (ending after Lake Naivasha) in the FAQ, as the old page did; no separate price exists for it, so it is "price on request".
+- Checks: no fee figure is quoted in either overview. Both link the KWS Lake Nakuru National Park page and Nature Kenya without a "checked" date, as the KWS page could not be opened. The imports had not been checked on the live site when this was written.
+- Could not open: https://kws.go.ke/park/lake-nakuru-national-park/ (permission not answered).
+- Next: R38 16-day-kenya-migrant-birding-safari (11883), R39 14-day-southern-kenya-birding-safari (11881).
+
 ## 2026-12-16 18:48 | Refresh
 - "Namibia Hiking Safari Routes, From an Hour on Dune 45 to Five Days in the Fish River Canyon" https://divulgeadventures.com/namibia-hiking-safari/ (SEO title "Plan a Namibia Hiking Safari Around 8 of the Best Walks"). Namibia, Safari Themes; review score 9; about 2,900 words, validate.py PASS. No catch-up owed and today's 2 new posts were done earlier.
 - New, as the queue row asked: H2s "Best Hikes in Namibia" (8 walks compared by distance, season and effort), "Top Namibia Nature Walks" and "Walking Safaris in Namibia", plus a Brandberg section, Naukluft trail rates for 2026-27 and a 10-day route. The 10-day route is a sample, not one of our listed trips. Canyon detail stays in the Fish River post so the two do not compete.

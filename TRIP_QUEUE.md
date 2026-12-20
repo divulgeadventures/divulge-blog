@@ -48,8 +48,8 @@ Every trip below scored under 90 in Rank Math on 7 Dec 2026 (most 45-67). Work t
 | R33 | Kenya | 5-day-masai-mara-birding-safari | 11893 | done 2026-12-16 | Masai Mara birding safari | birding-kenya-5-day-masai-mara-birding-safari.json |
 | R34 | Kenya | 19-day-kenya-turaco-birding-safari | 11891 | done 2026-12-16 | Kenya turaco birding safari | birding-kenya-19-day-kenya-turaco-birding-safari.json |
 | R35 | Kenya | 19-day-kenya-highlands-birding-safari | 11889 | done 2026-12-16 | Kenya highlands birding safari | birding-kenya-19-day-kenya-highlands-birding-safari.json |
-| R36 | Kenya | 17-day-samburu-birding-safari | 11887 | todo |  |  |
-| R37 | Kenya | 17-day-kenya-birding-expedition | 11885 | todo |  |  |
+| R36 | Kenya | 17-day-samburu-birding-safari | 11887 | done 2026-12-20 | 17 day Samburu birding safari | birding-kenya-17-day-samburu-birding-safari.json |
+| R37 | Kenya | 17-day-kenya-birding-expedition | 11885 | done 2026-12-20 | 17 day Kenya birding expedition | birding-kenya-17-day-kenya-birding-expedition.json |
 | R38 | Kenya | 16-day-kenya-migrant-birding-safari | 11883 | todo |  |  |
 | R39 | Kenya | 14-day-southern-kenya-birding-safari | 11881 | todo |  |  |
 | R40 | Kenya | 14-day-kenya-birding-tour | 11878 | todo |  |  |
