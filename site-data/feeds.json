@@ -1,5 +1,5 @@
 {
- "checked_at_utc": "2026-12-20 08:54",
+ "checked_at_utc": "2026-12-20 15:58",
  "feeds": {
   "divulge": [
    {
@@ -1864,8 +1864,18 @@
     "xml_ok": true,
     "items": 10,
     "items_with_image": 10,
-    "newest": "Sat, 19 Dec 2026 09:00:42 +0000",
+    "newest": "Sun, 20 Dec 2026 09:00:33 +0000",
     "sample": [
+     {
+      "title": "Hiking Pants in Kenya: How to Choose the Right Pair for Every Trail",
+      "date": "Sun, 20 Dec 2026 09:00:33 +0000",
+      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/10/two-hikers-in-layered-clothing-walking-through-a-rocky-grassy-mountain-1024x683.jpg"
+     },
+     {
+      "title": "Cost of Climbing Mount Kenya: Park Fees, Guides and a Real Budget",
+      "date": "Sun, 20 Dec 2026 09:00:26 +0000",
+      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/12/mt-kenya-chogoria-route-climb.jpeg"
+     },
      {
       "title": "Hiking Outfit for Women: What to Wear on Kenya and Tanzania Trails",
       "date": "Sat, 19 Dec 2026 09:00:42 +0000",
@@ -1880,16 +1890,6 @@
       "title": "How to Choose a Camping Tent in Kenya: Size, Rain and Price",
       "date": "Fri, 18 Dec 2026 09:00:36 +0000",
       "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/12/how-to-choose-a-camping-tent.jpg"
-     },
-     {
-      "title": "Chogoria Route, Mt Kenya: Days, Map, Itinerary and Tips",
-      "date": "Fri, 18 Dec 2026 09:00:29 +0000",
-      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/12/chogoria-route-mt-kenya.jpg"
-     },
-     {
-      "title": "Camping Chair Guide: How to Choose One for Kenyan Camps",
-      "date": "Thu, 17 Dec 2026 09:00:50 +0000",
-      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/12/Ultralight-Foldable-Camping-Chair.jpeg"
      }
     ]
    },
@@ -1901,8 +1901,13 @@
     "xml_ok": true,
     "items": 10,
     "items_with_image": 9,
-    "newest": "Sat, 19 Dec 2026 09:00:42 +0000",
+    "newest": "Sun, 20 Dec 2026 09:00:33 +0000",
     "sample": [
+     {
+      "title": "Hiking Pants in Kenya: How to Choose the Right Pair for Every Trail",
+      "date": "Sun, 20 Dec 2026 09:00:33 +0000",
+      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/10/two-hikers-in-layered-clothing-walking-through-a-rocky-grassy-mountain-1024x683.jpg"
+     },
      {
       "title": "Hiking Outfit for Women: What to Wear on Kenya and Tanzania Trails",
       "date": "Sat, 19 Dec 2026 09:00:42 +0000",
@@ -1922,11 +1927,6 @@
       "title": "Winter Clothes in Nairobi: A Hiker’s Guide to Staying Warm",
       "date": "Wed, 16 Dec 2026 09:00:25 +0000",
       "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/11/heather-and-tall-tussock-grass-on-a-misty-mountain-slope-typical-of-th-683x1024.jpg"
-     },
-     {
-      "title": "Safari Clothes: What to Wear on a Walking Safari in Kenya and Tanzania",
-      "date": "Tue, 15 Dec 2026 09:00:59 +0000",
-      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/12/mount-meru-climb-4-days.jpeg"
      }
     ]
    },
@@ -1975,8 +1975,13 @@
     "xml_ok": true,
     "items": 10,
     "items_with_image": 10,
-    "newest": "Sat, 19 Dec 2026 09:00:39 +0000",
+    "newest": "Sun, 20 Dec 2026 09:00:26 +0000",
     "sample": [
+     {
+      "title": "Cost of Climbing Mount Kenya: Park Fees, Guides and a Real Budget",
+      "date": "Sun, 20 Dec 2026 09:00:26 +0000",
+      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/12/mt-kenya-chogoria-route-climb.jpeg"
+     },
      {
       "title": "Sirimon Route, Mt Kenya: 4-Day Itinerary, Camps and Tips",
       "date": "Sat, 19 Dec 2026 09:00:39 +0000",
@@ -1996,11 +2001,6 @@
       "title": "Kilimanjaro Day Hike: Marangu Gate to Mandara Hut and Maundi Crater",
       "date": "Wed, 16 Dec 2026 09:00:15 +0000",
       "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/12/kilimanjaro-via-the-marangu-route-6-days.jpeg"
-     },
-     {
-      "title": "Materuni Waterfalls: A Hiker’s Guide to the Falls Near Moshi",
-      "date": "Tue, 15 Dec 2026 09:00:48 +0000",
-      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/12/materuni-waterfalls.jpg"
      }
     ]
    },
@@ -2635,6 +2635,7 @@
    "coleman",
    "columbia",
    "convertible-trousers",
+   "cost-of-climbing-mount-kenya",
    "counterfeit-boots",
    "day-hike-kit",
    "day-hikes-from-nairobi",
@@ -2649,6 +2650,7 @@
    "family-hiking-kenya",
    "first-hike",
    "fleece-jackets",
+   "fleece-lined-pants",
    "foldable-camping-chair",
    "forest-walks-kenya",
    "gaiters",
@@ -2656,12 +2658,14 @@
    "gear-care",
    "gore-tex",
    "guided-hikes",
+   "guided-hikes-kenya",
    "headlamps",
    "hells-gate-camping",
    "hells-gate-national-park",
    "hi-tec",
    "high-altitude-hiking",
    "hikes-from-nairobi",
+   "hikes-in-kenya",
    "hikes-in-nairobi",
    "hiking-accessories",
    "hiking-backpacks",
@@ -2689,7 +2693,9 @@
    "hiking-jackets",
    "hiking-layers",
    "hiking-outfit-for-women",
+   "hiking-pants",
    "hiking-pants-kenya",
+   "hiking-places-in-kenya",
    "hiking-poles",
    "hiking-safety",
    "hiking-shirts",
@@ -2763,6 +2769,7 @@
    "mt-kenya-foothills",
    "mt-kenya-gear",
    "mt-kenya-hikes",
+   "mt-kenya-park-fees",
    "mt-kinangop",
    "mt-longonot",
    "mt-ololokwe",
@@ -2808,6 +2815,7 @@
    "rain-jacket",
    "rain-jacket-care",
    "rain-jackets",
+   "rain-pants",
    "rain-poncho",
    "rain-ponchos",
    "rainforest-walks",
@@ -2875,7 +2883,8 @@
    "winter-trapper-hat",
    "womens-hiking-clothes",
    "womens-hiking-shoes",
-   "zip-off-hiking-pants"
+   "zip-off-hiking-pants",
+   "zip-off-pants"
   ]
  }
 }
