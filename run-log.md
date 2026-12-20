@@ -4,7 +4,12 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
-## 2026-12-21 00:55 | Market agent uk-ie-au-nz
+## 2026-12-21 00:35 | Owner follow-up: kenya-easter-safari
+- Owner answers to the Monday to-dos: normal rates with a holiday-supplement note; Watamu and Diani beach hotels open in April 2027; home-page currencies only (USD, EUR, GBP).
+- /kenya-easter-safari/ updated: price wording now says normal rates plus holiday supplements; beach hotels stated as open; NZ$ flight guide and the AUD quote offer removed. Saved as the market file and a refresh file (in case the first version was already imported). validate.py PASS.
+- Recorded as owner notes in markets/queue-uk-ie-au-nz.md (the 15 Dec NZ$ note marked superseded) and two lines in FIELD_NOTES.md.
+
+## 2026-12-21 00:35 | Market agent uk-ie-au-nz
 - "A Kenya Easter Safari That Stays Ahead of the Long Rains" https://divulgeadventures.com/kenya-easter-safari/ (SEO title "Kenya Easter Safari: 4 Calm Parks Before the Long Rains"; queue row 13, focus keyword refined from "easter safari kenya"; TOPIC_BANK KE-345 marked done). Safari Themes; status publish, scheduled 2026-12-21 01:00 +03:00; review score 9; about 2,570 words; validate.py PASS.
 - Facts checked December 2026: Luton 2027 Easter dates, Irish Department of Education circular 0018/2026 (schools close 19 March, reopen 5 April), NSW 2027 calendar (autumn holidays 12-23 April), Kenya Met Department MAM 2026 forecast and onset update (peak April inland, May on the coast). Mara fee, eTA, FCDO, NHS and flight facts reused from this market's December posts with their sources. Prices from 5 Divulge trip pages at about £0.74 per US$1.
 - Images: featured + 5 body, all owner photos (none used in the last 13 days); 0 Unsplash; no credits. Credit check: no credit captions in any posts/market-*.json and no credit requirement in the rule files or validate.py, so nothing to strip.

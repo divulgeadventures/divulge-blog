@@ -6,7 +6,11 @@ check rejects it, set `skip (overlaps /<slug>/)` and take the next row. The owne
 Evidence: GSC = Google Search Console (Aug-Nov 2026), Bing = Bing Webmaster keyword research (3 months).
 Will be re-ranked with Semrush volumes in early Dec 2026.
 
-**Flight price for New Zealand travellers (owner, 15 Dec 2026):** in every post aimed at New Zealand travellers going to Kenya, use NZ$2,000 to NZ$3,200 per person for return flights from Auckland to Nairobi. Call it our team's planning guide (December 2026), not a quoted fare, and tell readers to check a live fare. Do not use it for other countries or other destinations.
+**Currencies (owner, 21 Dec 2026):** use only the currencies on the home page currency switcher: USD, EUR and GBP. No AUD, NZD or other currencies in posts, prices, quotes or flight guides (this replaces the AUD/NZD line in the market brief and the NZ$ flight note below).
+
+**Prices and holidays (owner, 21 Dec 2026):** quote our normal trip-page rates as they are, and say that supplements are charged over holidays (Easter, Christmas and similar). Do not invent holiday prices.
+
+~~Flight price for New Zealand travellers (owner, 15 Dec 2026):~~ (superseded 21 Dec 2026: home-page currencies only) In every post aimed at New Zealand travellers going to Kenya, use NZ$2,000 to NZ$3,200 per person for return flights from Auckland to Nairobi. Call it our team's planning guide (December 2026), not a quoted fare, and tell readers to check a live fare. Do not use it for other countries or other destinations.
 
 | # | Focus keyword | Type | Evidence / why | Differentiate from | Status |
 |---|---|---|---|---|---|

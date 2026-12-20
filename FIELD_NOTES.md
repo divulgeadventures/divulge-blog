@@ -16,4 +16,6 @@ Format: one bullet per note, newest first.
 `- YYYY-MM-DD | place/topic | the note`
 
 ---
+- 2026-12-21 | Kenya coast beach hotels | The Watamu and Diani beach hotels we use are open over Easter and in April 2027 (confirmed by the owner).
+- 2026-12-21 | holiday supplements | Our trip pages show normal rates; lodges charge supplements over holidays such as Easter and Christmas, added in the written quote (confirmed by the owner).
 - 2026-12-16 | guide languages | Divulge can offer German-speaking and Dutch-speaking guides (confirmed by the owner). Ask travellers to request the language when they enquire.
