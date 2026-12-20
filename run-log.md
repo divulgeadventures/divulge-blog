@@ -4,6 +4,27 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-20 20:14 Trip Optimiser
+- Done (Rank Math 90+ pass, existing files updated): 16 Day Kenya Migrant Birding Safari (11883, "Kenya migrant birding safari", birding-kenya-16-day-kenya-migrant-birding-safari.json), 14 Day Southern Kenya Birding Safari (11881, "southern Kenya birding safari", birding-kenya-14-day-southern-kenya-birding-safari.json). Both pass validate_trip.py and trip_rankmath_check.py (about 2,990 and 3,000 words; density 0.64% and 0.63%). Slugs unchanged, no force_slug.
+- Catch-up: 19 Dec has no Trip Optimiser run, but this run took 2 trips, not 3: no runs are logged on 17, 18 or 19 Dec, which points to the usage limit, so the catch-up was skipped as the task allows.
+- Prices as shown on the pages: Migrant from USD 5,550 (Luxury 8,630, Premium Luxury 13,490); Southern from USD 4,690 (Luxury 7,360, Premium Luxury 11,570).
+- Photos: Migrant 6 owner + 0 Unsplash (featured: saddle-billed storks), plus 2 owner photos in the overview (Mara River marabou stork, Rift Valley flamingos). Southern 7 owner + 0 Unsplash (featured: elephant herd in front of Kilimanjaro), plus 2 owner photos in the overview (Watamu beach, Tsavo red elephants). Old Unsplash copies replaced by the Media Library files. Chosen from titles and alt text, not viewed. No credits; WhatsApp CTA uses the official logo.
+- Fixed:
+  - Migrant itinerary (built on the 16 Dec lodges-11883 file), word for word except "Overnight at <lodge>" added on Days 2, 5, 6, 7, 8, 9, 10, 11, 13 and 15, from the page's lodge list and neighbouring days; Day 12 "Mara Serena Lodge or Mara West Camp" now Mara Serena Lodge only (one lodge per night).
+  - Migrant: white-cheeked turaco photo removed (not a Kenyan bird). "More than 1,000 resident species" was wrong (about 1,100 is Kenya's whole list, migrants included); fixed. "500 or more species" had no record behind it; now "can hope for 400 or more", as on the other birding trips. Featured and flamingo alt texts no longer carry another trip's keyword ("Lake Magadi birding safari").
+  - Southern itinerary, word for word except "Overnight at <lodge>" added on Days 3 (Ol Tukai Lodge), 4 (Kilaguni Serena Lodge) and 6-10 (Turtle Bay Beach Club), and the Day 8 typo "ant-eater thrush" corrected to "red-tailed ant-thrush" (the Arabuko-Sokoke forest thrush).
+  - Southern: old overview called the Taita white-eye critically endangered; it is endangered (the thrush and apalis are critically endangered). Featured image alt no longer carries the "6 day Mara Amboseli fly-in safari" keyword.
+  - No wrong tags seen on either page or their Related Trips cards.
+- Price tiers: the live price list (wp-json/dvg/v1/trip-prices) could not be opened (permission request not answered), so no tiers were checked this run. The last two runs found no untiered trips left.
+- OWNER to decide:
+  - Southern Day 5: the page says only "a lodge near the hills" for the Taita Hills night. Please name the lodge.
+  - Ol Tukai Lodge (Southern, 2 nights) is Luxury by your 15 Dec answer but sits in the Mid-range price. Name and price kept.
+  - Soi Lodge at Lake Baringo (Migrant, 2 nights): still waiting for your answer from 16 Dec (keep it, or use Lake Bogoria Spa Resort). Name kept.
+  - Migrant Day 1: the page names no Nairobi hotel ("your Nairobi hotel"); kept as is. Other birding trips use Boma Hotel if you want it named.
+- Checks: no fee figure quoted in either overview; both link Kenya Wildlife Service and Nature Kenya without a "checked" date (official pages not opened this run). The imports had not been checked on the live site when this was written.
+- Could not open: https://divulgeadventures.com/wp-json/dvg/v1/trip-prices (permission not answered).
+- Next: R40 14-day-kenya-birding-tour (11878), R41 kenya-birding-and-wildlife-safari (11861).
+
 ## 2026-12-20 18:55 | Failed
 - Nothing published. Today's job was New post 1 (no new posts exist for 17, 18, 19 or 20 Dec, so 2 catch-up posts are also owed; the refresh waits behind them). Topic: next owner idea in the sprint, "Katavi National Park guide" (bank row TZ-206), left as todo.
 - Why: none of the official pages needed to verify the facts could be opened in this unattended run. Every fetch of tanzaniaparks.go.tz (Katavi page, General Brochure PDF, tariff PDF and tariff page), Wikipedia, foxesafrica.com and flysal.com stopped on a permission request nobody was there to answer. Without TANAPA's fee, the park's size and access, and confirmation that the camps are open, the post would rest on memory, so it was not written.
