@@ -452,3 +452,5 @@ EXISTING CONTENT SCORES (owner, 7 Dec 2026): published posts and pages that scor
 - https://divulgeadventures.com/tanzania-safari-from-the-us/ (tanzania safari from the us)
 - https://divulgeadventures.com/kilimanjaro-trek-from-india/ (kilimanjaro trek)
 - https://divulgeadventures.com/zanzibar-package-from-india/ (zanzibar package)
+- https://divulgeadventures.com/pemba-island/ (pemba island)
+- https://divulgeadventures.com/kilimanjaro-climb-from-france/ (kilimanjaro climb from france)

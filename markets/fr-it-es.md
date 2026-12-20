@@ -1,5 +1,19 @@
 # France, Italy & Spain market agent reports (newest first)
 
+## 2026-12-21 (Monday report)
+2026-12-21: https://divulgeadventures.com/pemba-island/ (pemba island), score 9
+2026-12-21 (catch-up for 19 Dec): https://divulgeadventures.com/kilimanjaro-climb-from-france/ (kilimanjaro climb from france), score 9
+- Top 5 checked, "pemba island": safari and beach tour operators' destination pages (several UK and South African operators, one per lodge), a dive-travel platform's Pemba page, and two Pemba lodges' own blog or FAQ pages. "kilimanjaro park fees 2026": Kilimanjaro climbing operators' fee and cost breakdown pages.
+- What they do better: one page per lodge with photos and bookable prices, dive-site lists with depths, and fee tables updated every season. What nobody covers well: the September 2025 Pemba Channel fee, the one-policy insurance rule from October 2026, the endemic birds and flying fox with sources, euro costs, and a climb planned around the Paris nonstop's 21:25 landing.
+- Our gaps for FR/IT/ES: no Pemba or Mafia trip page (both posts sell a "tailor-made extension"), no euro prices on trip pages, the climb pages show "From $" with no euro line, and no French-speaking climb guide confirmed in FIELD_NOTES.md.
+- To-dos for the owner:
+  1. Add a fixed "Tanzania safari plus Pemba" (or "plus Zanzibar and Pemba") trip, so /pemba-island/ and /mafia-island/ have a page to book.
+  2. Add a euro "from" price next to USD on the six Kilimanjaro climb pages; French searchers compare in euros.
+  3. Tell us in FIELD_NOTES.md whether you can offer French-, Italian- or Spanish-speaking guides on Kilimanjaro and on safari; the posts would then say so.
+  4. Paste the new /fr/, /it/ and /es/ titles and meta descriptions for the two new posts (translations/*.md, status "to paste").
+  5. Upload a few owner photos of Zanzibar's north coast and Pemba if you have them; the island posts lean on stock images.
+- Next queue row: 19, "usambara mountains" (6 new rows added today, 19-24).
+
 2026-12-15: https://divulgeadventures.com/mafia-island/ (mafia island), score 9
 2026-12-13 (catch-up for 11 Dec): https://divulgeadventures.com/mombasa-old-town/ (mombasa old town), score 9
 2026-12-13: https://divulgeadventures.com/lamu-island-guide/ (lamu island), score 9

@@ -1496,3 +1496,13 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/07/zanzibar-beach-holidays-1.jpg | zanzibar-package-from-india
 2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2025/11/4558-x-3248divulge_adventures-scaled.jpg | zanzibar-package-from-india
 2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/11/zanzibar-destination-wedding.jpg | zanzibar-package-from-india
+2026-12-21 | https://images.unsplash.com/photo-1728042743603-e84b7f033050?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Mnx8dHJvcGljYWwlMjBpc2xhbmQlMjBhZXJpYWwlMjB0dXJxdW9pc2V8ZW58MHwwfHx8MTc5NzgwMTcwNHwy&ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | pemba-island
+2026-12-21 | https://images.unsplash.com/photo-1496196614460-48988a57fccf?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Mnx8Z3JlZW4lMjBzZWElMjB0dXJ0bGV8ZW58MHwwfHx8MTc5NzgwMTcwMHwy&ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | pemba-island
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/12/zanzibar-holidays.jpg | pemba-island
+2026-12-21 | https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8Y29yYWwlMjByZWVmJTIwZGl2ZXJ8ZW58MHwwfHx8MTc5NzgwMTY5OXwy&ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | pemba-island
+2026-12-21 | https://images.unsplash.com/photo-1696766418617-e23603fe88b5?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Mnx8Zmx5aW5nJTIwZm94JTIwYmF0fGVufDB8MHx8fDE3OTc4MDE3MDR8Mg&ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | pemba-island
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/11/mt-kilimanjaro-climb.jpeg | kilimanjaro-climb-from-france
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/11/machame-route-mt-kilimanjaro.jpeg | kilimanjaro-climb-from-france
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/11/lemesho-route-uhuru-peak-mt-kilimanjaro.jpeg | kilimanjaro-climb-from-france
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/11/mt-kilimanjaro-hike.jpeg | kilimanjaro-climb-from-france
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/11/Lemosho-Route-8-Day-Climb.jpeg | kilimanjaro-climb-from-france

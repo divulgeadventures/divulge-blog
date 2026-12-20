@@ -27,3 +27,11 @@ Paste each into GTranslate's editor on the /fr/ page, then change "to paste" to 
 ### /fr/mafia-island/ (2026-12-15) | status: pasted 2026-12-16
 - Title (max 60 characters): Île de Mafia, Tanzanie : requins-baleines et safari
 - Meta description (max 155 characters): Île de Mafia en Tanzanie : quand voir les requins-baleines, vols depuis Paris, droits du parc marin, où dormir et prix en euros. À combiner avec un safari.
+
+### /fr/pemba-island/ (2026-12-21) | status: to paste
+- Title (max 60 characters): Île de Pemba, Tanzanie : plongée, Zanzibar et safari
+- Meta description (max 155 characters): Île de Pemba en Tanzanie : meilleurs mois pour plonger, vols de 30 minutes depuis Zanzibar, Misali et prix en euros. À combiner avec un safari tanzanie.
+
+### /fr/kilimanjaro-climb-from-france/ (2026-12-21) | status: to paste
+- Title (max 60 characters): Kilimandjaro depuis la France : vol Paris, voies et prix
+- Meta description (max 155 characters): Ascension du Kilimandjaro depuis la France : vol direct Paris, meilleures voies, prix en euros avec droits du parc, vacances scolaires et préparation.

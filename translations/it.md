@@ -27,3 +27,11 @@ Paste each into GTranslate's editor on the /it/ page, then change "to paste" to 
 ### /it/mafia-island/ (2026-12-15) | status: pasted 2026-12-16
 - Title (max 60 characters): Isola di Mafia, Tanzania: squali balena, mare e safari
 - Meta description (max 155 characters): Isola di Mafia in Tanzania: quando vedere gli squali balena, voli da Milano via Zanzibar, tassa del parco marino, dove dormire e prezzi in euro.
+
+### /it/pemba-island/ (2026-12-21) | status: to paste
+- Title (max 60 characters): Isola di Pemba, Tanzania: immersioni, mare e safari
+- Meta description (max 155 characters): Isola di Pemba in Tanzania: mesi migliori per le immersioni, voli di 30 minuti da Zanzibar, Misali e prezzi in euro. Da unire a un viaggio safari.
+
+### /it/kilimanjaro-climb-from-france/ (2026-12-21) | status: to paste
+- Title (max 60 characters): Scalare il Kilimanjaro: volo da Parigi, vie e prezzi
+- Meta description (max 155 characters): Scalare il Kilimanjaro: volo diretto da Parigi, le vie migliori, prezzi in euro con tasse del parco incluse, stagioni giuste e allenamento.

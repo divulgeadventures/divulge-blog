@@ -27,3 +27,11 @@ Paste each into GTranslate's editor on the /es/ page, then change "to paste" to 
 ### /es/mafia-island/ (2026-12-15) | status: pasted 2026-12-16
 - Title (max 60 characters): Isla de Mafia, Tanzania: tiburón ballena, playa y safari
 - Meta description (max 155 characters): Isla de Mafia en Tanzania: cuándo ver el tiburón ballena, vuelos desde Madrid vía Zanzíbar, tasa del parque marino, dónde dormir y precios en euros.
+
+### /es/pemba-island/ (2026-12-21) | status: to paste
+- Title (max 60 characters): Isla de Pemba, Tanzania: buceo, playa y safari
+- Meta description (max 155 characters): Isla de Pemba en Tanzania: mejores meses para bucear, vuelos de 30 minutos desde Zanzíbar, Misali y precios en euros. Combínala con un safari.
+
+### /es/kilimanjaro-climb-from-france/ (2026-12-21) | status: to paste
+- Title (max 60 characters): Subir el Kilimanjaro: vuelo desde París, rutas y precios
+- Meta description (max 155 characters): Subir el Kilimanjaro: vuelo directo desde París, las mejores rutas, precios en euros con tasas del parque, temporadas y entrenamiento.
