@@ -458,3 +458,4 @@ EXISTING CONTENT SCORES (owner, 7 Dec 2026): published posts and pages that scor
 - https://divulgeadventures.com/katavi-national-park/ (katavi national park)
 - https://divulgeadventures.com/kenya-safari-in-october/ (kenya safari in october)
 - https://divulgeadventures.com/migration-safari-from-the-uk/ (migration safari from the uk)
+- https://divulgeadventures.com/gombe-stream-national-park/ (gombe stream national park)

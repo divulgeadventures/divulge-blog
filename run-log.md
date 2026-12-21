@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-21 18:48 | New post 3 (catch-up for 19 Dec)
+- "Gombe Stream National Park Puts You an Hour From Jane Goodall's Chimps, if You Plan the Boat and the Climb" https://divulgeadventures.com/gombe-stream-national-park/ (SEO title "Gombe Stream National Park: Honest Chimp Guide, 2 Nights"). Tanzania, Destination Tips; card sprint owner idea (bank row TZ-205 done; TZ-179 and TZ-232 set to skip as covered). Status publish, review score 9, scheduled 2026-12-21 19:00 +03:00; about 3,100 words; validate.py PASS. Second Tanzania post today because every remaining sprint idea is Kenya or Tanzania.
+- Facts (checked December 2026): TANAPA tariff PDF (labelled 2023/24, newest full schedule online: Gombe US$100 + 18% VAT adult, US$20 child, rest house, hostel, concession and boat fees), Jane Goodall Institute Gombe fact sheet (April 2026), UNESCO Gombe-Masito-Ugalla biosphere page (core zone 5,640 ha), TravelHealthPro Tanzania (malaria below 1,800 m). Boat times, chimp rules and lodge season from Lonely Planet and Africa Geographic, written as approximate. Trips linked: 8-day midrange Tanzania safari, 6-day Uganda chimpanzee trekking safari.
+- Images: Unsplash featured + 5 body images; 1 owner photo (Kibale chimpanzee, in the Gombe vs Kibale comparison section) and 4 Unsplash (chimpanzee, lakeshore motorboat, olive baboon, red colobus). No credits. No field notes fit.
+- Today's target of 4 (2 + 2 catch-up) still owes New post 4 (catch-up for 20 Dec); the refresh (diani-beach) was not done this run because a catch-up post was owed first.
+- Could not open: https://news.janegoodall.org/2025/07/08/gombe-chimpanzee-research-65-year/ (redirected to a news listing).
+
 ## 2026-12-21 15:25 | Market agent asia-gulf: nothing to do (duplicate run)
 - Scheduled run fired at 15:23 after today's asia-gulf work was already done: normal post /kilimanjaro-trek-from-india/ and the catch-up for 19 Dec /zanzibar-package-from-india/ (both 00:32 runs). No new post written.
 - Catch-up: none owed (19 Dec caught up; 20 Dec is an even date). Credit check: no photo credit captions in posts/market-*.json.
@@ -986,27 +993,3 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 - Images: featured + 4 body, all owner photos, 0 Unsplash; no captions or credits. Credit check: no rule file or validate.py requires a credit; no posts/market-*.json has one. No field notes available. No catch-up needed (29 and 30 Nov have asia-gulf entries). No indexing brake (research/gsc-weekly.md does not exist).
 - Could not open: divulgeadventures.com images from the sandbox (alt text written from Media Library titles).
 
-## 2026-12-01 13:35 Trip Optimiser
-- Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run, as the scheduled task says to stop here). Catch-up not needed (queue empty).
-- Could not open: none.
-
-## 2026-12-01 13:29 | Market agent fr-it-es
-- "A Tanzania Safari From France Starts With an Evening Landing at Kilimanjaro" https://divulgeadventures.com/tanzania-safari-from-france/ (SEO title "Tanzania Safari From France: 5 School Breaks That Work Best"; queue row 0 "tanzania safari from france", Safari Planning Tips; no TOPIC_BANK row matched). Status publish, scheduled 2026-12-01 15:00 +03:00 (08:00, 10:00, 11:00, 13:00, 14:00 taken); review score 9.
-- Angle kept apart from /tanzania-safari-guide/ and today's Germany post: Air France CDG-Kilimanjaro nonstop (about 6x weekly, 10:35-21:25, 8h50, flightconnections; AF874 continues to Zanzibar per the kvikr schedule listing, checked December 2026) and what the evening landing means for day one; all five 2026-27 French school breaks by zone (Onisep calendar) matched to the herds; EUR prices of 4 trips (5-day northern, 8-day migration, Machame climb, 11-day safari + Zanzibar) at ECB 1.0894 (30 Nov). Visa US$50 (visa.immigration.go.tz), US$44 NIC inbound insurance 92 days (Clyde & Co) and one-policy-by-first-entry for Zanzibar combos (TourMaG, Oct 2026). OWNER CHECK: the post says guides work in English and French-speaking guides are "checked on request"; confirm what we can offer.
-- Images: featured + 5 body, all owner photos (none used in the last 14 days or today), 0 Unsplash; no captions or credits. Credit check: no rule file or validate.py requires a credit and no posts/market-*.json has one, so nothing to strip. No field notes available. Dropped the review-badge line (validate.py flags its bold text). Added toulouse, printemps to spelling-allowlist.txt. Keyword density 1.15% because validate.py still requires 1.05-1.3%.
-- Catch-up: none owed (29 and 30 Nov both have fr-it-es entries). Indexing brake: research/gsc-weekly.md does not exist, no pause.
-- Could not open: diplomatie.gouv.fr Tanzania page, airfrance.fr Tanzania fares page and the Air France winter 2026-27 news page (client errors; France Diplomatie linked without quoting it).
-
-## 2026-12-01 12:48 | New post 2
-- "Is Mara Sopa Lodge the Right Base for Your Masai Mara Safari?" https://divulgeadventures.com/mara-sopa-lodge/ (SEO title "Mara Sopa Lodge: 99 Hillside Rooms, Honest Pros and Cons").
-- Kenya, owner idea from TOPIC_IDEAS.md (bank row KE-187), Accommodation Guide; status publish, review score 9; scheduled 2026-12-01 14:00 Nairobi. Rwanda was the cycle step but has no group row, so the oldest owner idea came first. No catch-up owed (29 Nov has 2 catch-up entries, 30 Nov has 2 posts).
-- Facts from the lodge's official pages (99 rooms incl. 12 suites, honeymoon suite, 4 interconnecting; just under 1 km outside the reserve, Oloolaimutia/Sekenani gates; 250 km from Nairobi; Keekorok airstrip). The lodge's pages disagree on drive time (4 vs 6 hours), said so in the post. Mara reserve fee US$100/200 by season, linked to Narok County (checked December 2026). No room rates quoted (the lodge publishes none); prices from the Sopa circuit and 10-day Kenya-Tanzania trip pages. No field notes available.
-- Images: featured + 4 body; featured + 3 body owner photos (last used 15-18 Nov, none today), 1 body from Unsplash. No credits. Keyword density is 1.16% because validate.py still requires 1.05-1.3% (the owner's 0.8-1% rule cannot pass the validator). Added dik, diks to spelling-allowlist.txt; dropped the review-badge line because validate.py flags its bold text.
-- Could not open: none (WebFetch not directly available; pages read through a fetch helper).
-
-## 2026-12-01 12:20 | Market agent dach-nl-be
-- "Flying From Frankfurt, Zurich or Amsterdam? A Tanzania Safari From Germany With a Zanzibar Finish" https://divulgeadventures.com/tanzania-safari-from-germany/ (SEO title "Tanzania Safari From Germany: Best Flights, Euro Prices"; queue row 0 "tanzania safari and zanzibar from germany", focus keyword refined to "tanzania safari from germany" because the 6-word phrase cannot reach the 1.05% density without stuffing; TOPIC_BANK TZ-140 marked done). Status publish, scheduled 2026-12-01 13:00 +03:00 (08:00, 10:00, 11:00 taken); review score 9.
-- Facts: Condor winter timetable (updated 30 Nov 2026) lists Frankfurt-Zanzibar Fri/Sun plus some Tue and no Kilimanjaro this winter; Edelweiss Zurich-Kilimanjaro 2x weekly, about 8h15, and KLM Amsterdam-Kilimanjaro about 5x weekly, about 8h45 (route listings, checked December 2026); Tanzania eVisa US$50 single entry (visa.immigration.go.tz); inbound insurance US$44 mainland (NIC, GN 256 of 2026) and Zanzibar (ZIC), gov.uk entry requirements. EUR at ECB 1.0894 (30 Nov 2026), CHF at 0.84 per US$ (ECB cross, 27 Nov 2026). Prices from 5 Tanzania trip pages. OWNER CHECK: the post says guides are English or bilingual and German-speaking guides are "on request"; confirm what we can offer.
-- Images: featured + 4 body, all owner photos (none used in the last 14 days or today); no captions or credits. Credit check: no rule file or validate.py requires a credit and no posts/market-*.json has one, so nothing to strip. No field notes available.
-- Indexing brake: research/gsc-weekly.md does not exist, so no pause. Catch-up: 29 and 30 Nov both have dach-nl-be entries, none missed.
-- Could not open: flyedelweiss.com timetable pages and klm.nl Kilimanjaro page (client errors); used flightconnections route listings instead.

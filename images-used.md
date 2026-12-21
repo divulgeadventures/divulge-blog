@@ -1530,3 +1530,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/10/giraffe-feeding-on-tree-tops-in-samburu-scaled.jpg | kenya-safari-in-october
 2026-12-21 | https://images.unsplash.com/photo-1521651201144-634f700b36ef?ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | kenya-safari-in-october
 2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/10/lilac-breasted-roller-showing-its-colours.jpg | kenya-safari-in-october
+2026-12-21 | https://images.unsplash.com/photo-1707658247333-4502df290598 | gombe-stream-national-park
+2026-12-21 | https://images.unsplash.com/photo-1531570325967-4b8fcb7e120d | gombe-stream-national-park
+2026-12-21 | https://images.unsplash.com/photo-1789587871554-dfd6d2c0b7fe | gombe-stream-national-park
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/10/chimpanzee-in-the-dense-forest-of-kibale.jpg | gombe-stream-national-park
+2026-12-21 | https://images.unsplash.com/photo-1725243354926-031c5e1dfe36 | gombe-stream-national-park
+2026-12-21 | https://images.unsplash.com/photo-1766002469757-ac3604e45314 | gombe-stream-national-park
