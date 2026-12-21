@@ -73,8 +73,15 @@ def _existing(own_slug, own_path):
     return [i for i in items if i[0] and i[0] != own_slug]
 
 
+# Owner approval (21 Dec 2026): these differ in intent from the posts the check matches
+# (country comparison vs combined itinerary; safari from Zanzibar vs Zanzibar beach holidays).
+OVERLAP_OK = {"kenya-vs-tanzania-safari", "safari-from-zanzibar"}
+
+
 def overlap(p, path):
     slug = p.get("update_slug") or p.get("slug")
+    if slug in OVERLAP_OK:
+        return []
     kw, title = _toks(p.get("focus_keyword")), _toks(p.get("title"))
     errs = []
     for s, t, k in _existing(slug, path):
