@@ -4,6 +4,24 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-21 12:20 Trip Optimiser
+- Done (Rank Math 90+ pass, existing files updated): 14 Day Kenya Birding Tour (11878, "14 day Kenya birding tour", birding-kenya-14-day-kenya-birding-tour.json), 15 Day Kenya Birding and Wildlife Safari (11861, "Kenya birding and wildlife safari", birding-kenya-kenya-birding-and-wildlife-safari.json). Both pass validate_trip.py and trip_rankmath_check.py (about 3,110 and 3,230 words; density 0.61% and 0.68%). Keyword for 11878 starts with "14 day" because "Kenya birding tour" is 3 words and close to the "Kenya birding tours" post. Slugs unchanged, no force_slug.
+- Catch-up: 20 Dec has only 2 Trip Optimiser runs, but this run took 2 trips, not 3: runs on 17-19 Dec failed on the usage limit and one 20 Dec run failed, so the limit still looks close.
+- Prices as shown on the pages: Birding Tour from USD 4,700 (Luxury 7,370, Premium Luxury 11,580); Birding and Wildlife from USD 5,140 (Luxury 8,020, Premium Luxury 12,550).
+- Photos: Birding Tour 7 owner + 0 Unsplash (featured: green and blue turaco), plus 2 owner photos in the overview (Kakamega Forest, Lake Naivasha pelican). Birding and Wildlife 7 owner + 0 Unsplash (featured: Hartlaub's turaco), plus 2 owner photos in the overview (Kakamega Forest, Rift Valley flamingos). Old Unsplash copies in both files replaced by the Media Library files. Chosen from titles and alt text, not viewed. No credits; WhatsApp CTA uses the official logo.
+- Fixed:
+  - Birding Tour itinerary, word for word except "Overnight at <lodge>" added on Days 2 (Lake Naivasha Country Club), 3-4 (Soi Lodge), 5-7 (Rondo Retreat), 10 (Naro Moru River Lodge), 11-12 (Samburu Sopa Lodge) and 13 (Serena Mountain Lodge).
+  - Birding and Wildlife itinerary (built on the 16 Dec lodges-11861 file with Lake Bogoria Spa Resort), word for word except "Overnight at <lodge>" added on Days 2 (Serena Mountain Lodge), 6-7 (Rondo Retreat), 10-11 (Lake Naivasha Country Club) and 12-14 (Sarova Mara Camp).
+  - Old overviews and FAQs: "most groups record 450 to 550 species" (Birding Tour) and "often more than 450 species" (Birding and Wildlife) had no record behind them; now "can hope for 400 or more", as on the other birding trips. Grey parrot in Kakamega is now noted as rare in Kenya ("treat it as a bonus"). Birding Tour meta description said "Price on request" on a priced trip; now "From USD 4,700". Old one-line FAQ answers replaced with full answers in <p> tags. The two trips now link to each other.
+  - No wrong tags seen on either page or their Related Trips cards.
+- Price tiers: the live price list (wp-json/dvg/v1/trip-prices) could not be opened (permission request not answered), so no tiers were checked this run. The 20 Dec 14:30 run found no untiered trips left.
+- OWNER to decide:
+  - Soi Lodge at Lake Baringo (Birding Tour, 2 nights): still waiting for your answer from 16 Dec (keep it, or use Lake Bogoria Spa Resort as on 11861). Name kept.
+  - Birding Tour Day 1 names no Nairobi hotel ("Overnight in Nairobi") and Day 8 says only "a tented camp" in Kisumu. Please name both (11861 uses Nairobi Safari Club and Sunset Hotel Kisumu if you want the same). Kept as is.
+- Checks: no fee figure quoted in either overview; both link Kenya Wildlife Service and Nature Kenya without a "checked" date (official pages not opened this run). The imports had not been checked on the live site when this was written.
+- Could not open: https://divulgeadventures.com/wp-json/dvg/v1/trip-prices (permission not answered).
+- Next: R42 9-day-rift-valley-birding-safari (11859), R43 9-day-kenya-coast-birding-safari (11854).
+
 ## 2026-12-21 08:55 | New post 1
 - "A Practical Guide to Katavi National Park for Travellers Who Want Tanzania Without the Crowds" https://divulgeadventures.com/katavi-national-park/ (SEO title "Katavi National Park: Best Months, Park Fees and Flights"). Tanzania, Destination Tips; next owner idea in the card sprint (bank row TZ-206 done; TZ-107 and TZ-180 marked covered by it). Status publish, review score 9, scheduled 2026-12-21 10:00 +03:00; about 2,800 words; validate.py PASS.
 - Today's target: 2 + 2 catch-up (no general posts on 19 or 20 Dec; the market agents' catch-ups do not count) = 4. The next runs should write New posts 2-4 (Gombe Stream is the next sprint idea, but today already has Tanzania, so a Kenya sprint line comes next); the refresh waits until the catch-ups are done.
