@@ -4,6 +4,10 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-21 15:25 | Market agent asia-gulf: nothing to do (duplicate run)
+- Scheduled run fired at 15:23 after today's asia-gulf work was already done: normal post /kilimanjaro-trek-from-india/ and the catch-up for 19 Dec /zanzibar-package-from-india/ (both 00:32 runs). No new post written.
+- Catch-up: none owed (19 Dec caught up; 20 Dec is an even date). Credit check: no photo credit captions in posts/market-*.json.
+
 ## 2026-12-21 14:14 Trip Optimiser
 - Done (Rank Math 90+ pass, existing files updated): 9 Day Rift Valley Birding Safari (11859, "9 day rift valley birding safari", birding-kenya-9-day-rift-valley-birding-safari.json), 9 Day Kenya Coast Birding Safari (11854, "9 day kenya coast birding safari", birding-kenya-9-day-kenya-coast-birding-safari.json). Both pass validate_trip.py and trip_rankmath_check.py (about 3,130 and 2,960 words; density 0.64% each). Slugs unchanged, no force_slug.
 - Catch-up: 20 Dec has only 2 Trip Optimiser runs, but this run took 2 trips, not 3, because the usage limit still looks close (runs failed on 17-19 Dec and one on 20 Dec).
