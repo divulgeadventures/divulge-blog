@@ -54,8 +54,8 @@ Every trip below scored under 90 in Rank Math on 7 Dec 2026 (most 45-67). Work t
 | R39 | Kenya | 14-day-southern-kenya-birding-safari | 11881 | done 2026-12-20 | southern Kenya birding safari | birding-kenya-14-day-southern-kenya-birding-safari.json |
 | R40 | Kenya | 14-day-kenya-birding-tour | 11878 | done 2026-12-21 | 14 day Kenya birding tour | birding-kenya-14-day-kenya-birding-tour.json |
 | R41 | Kenya | kenya-birding-and-wildlife-safari | 11861 | done 2026-12-21 | Kenya birding and wildlife safari | birding-kenya-kenya-birding-and-wildlife-safari.json |
-| R42 | Kenya | 9-day-rift-valley-birding-safari | 11859 | todo |  |  |
-| R43 | Kenya | 9-day-kenya-coast-birding-safari | 11854 | todo |  |  |
+| R42 | Kenya | 9-day-rift-valley-birding-safari | 11859 | done 2026-12-21 | 9 day rift valley birding safari | birding-kenya-9-day-rift-valley-birding-safari.json |
+| R43 | Kenya | 9-day-kenya-coast-birding-safari | 11854 | done 2026-12-21 | 9 day kenya coast birding safari | birding-kenya-9-day-kenya-coast-birding-safari.json |
 | R44 | Kenya | 8-day-calving-season-photo-safari | 11846 | todo |  |  |
 | R45 | Kenya | great-migration-photography-safari | 11835 | todo |  |  |
 | R46 | Kenya | 7-day-kenya-wildlife-photography-safari | 11827 | todo |  |  |

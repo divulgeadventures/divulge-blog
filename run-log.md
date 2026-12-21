@@ -4,6 +4,24 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-21 14:14 Trip Optimiser
+- Done (Rank Math 90+ pass, existing files updated): 9 Day Rift Valley Birding Safari (11859, "9 day rift valley birding safari", birding-kenya-9-day-rift-valley-birding-safari.json), 9 Day Kenya Coast Birding Safari (11854, "9 day kenya coast birding safari", birding-kenya-9-day-kenya-coast-birding-safari.json). Both pass validate_trip.py and trip_rankmath_check.py (about 3,130 and 2,960 words; density 0.64% each). Slugs unchanged, no force_slug.
+- Catch-up: 20 Dec has only 2 Trip Optimiser runs, but this run took 2 trips, not 3, because the usage limit still looks close (runs failed on 17-19 Dec and one on 20 Dec).
+- Prices as shown on the pages (tiers already set): Rift Valley from USD 3,280 (Luxury 4,930, Premium Luxury 7,520); Kenya Coast from USD 2,600 (Luxury 4,250, Premium Luxury 6,840). Both match the quick method for 8 lodge nights.
+- Photos: Rift Valley 7 owner + 0 Unsplash (featured: flamingos wading in a Rift Valley lake), plus 2 owner photos in the overview (Hell's Gate, Lake Naivasha pelican). Kenya Coast 7 owner + 0 Unsplash (featured: Fischer's turaco), plus 2 owner photos in the overview (Watamu beach, Fischer's turaco). Old Unsplash copies in both files replaced by the Media Library files. Chosen from titles and alt text, not viewed. "Taveta golden weaver" alt shortened to "Weaver nests hanging from a palm" (Taveta is inland, not on this route). No credits; WhatsApp CTA uses the official logo.
+- Fixed:
+  - Rift Valley itinerary, word for word except "Overnight at <lodge>" added on Days 1 (Nairobi Safari Club), 2 (Lake Elementaita Lodge), 5 (Lake Nakuru Lodge), 7 and 8 (Mara Sopa Lodge).
+  - Coast itinerary, word for word except "Overnight at <lodge>" added on Days 1 (Nairobi Boma Hotel), 2 (Shimba Hills Lodge) and 4-8 (Turtle Bay Beach Club).
+  - Old overviews: Rift Valley FAQ "most guests record between 250 and 350 species" had no record behind it; now "can hope for 250 or more". Both old meta descriptions said "Price on request" on priced trips; now "From USD 3,280" and "From USD 2,600". Old one-line FAQ answers replaced with full answers in <p> tags. The two trips now link to each other.
+  - No wrong tags seen on either page or their Related Trips cards (cards are Mount Kenya, photography, Solio and budget trips, chosen by destination).
+- Price tiers: the live price list (wp-json/dvg/v1/trip-prices) could not be opened (permission request not answered), so no new tiers this run. The 20 Dec 14:30 run found no untiered trips left.
+- OWNER to decide:
+  - Kenya Coast: Day 2 "Fly or drive to Mombasa" and Day 9 "flight to Nairobi" from Mombasa or Malindi, but the includes and excludes do not say whether the domestic flights are in the USD 2,600 price. Please say which, so the page can state it.
+  - Kenya Coast: please confirm Shimba Hills Lodge is taking bookings (name kept as on the page).
+- Checks: no fee figure quoted in either overview; both link Kenya Wildlife Service and Nature Kenya without a "checked" date (official pages not opened this run). Imports not yet checked on the live site.
+- Could not open: https://divulgeadventures.com/wp-json/dvg/v1/trip-prices (permission not answered).
+- Next: R44 8-day-calving-season-photo-safari (11846), R45 great-migration-photography-safari (11835).
+
 ## 2026-12-21 13:25 | Market agent fr-it-es: nothing to do (duplicate run)
 - Scheduled run fired at 13:23 after today's fr-it-es work was already done: normal post /pemba-island/ (01:30 run) and the catch-up for 19 Dec /kilimanjaro-climb-from-france/ (01:40 run). No new post written.
 - Catch-up: none owed (19 Dec caught up; 20 Dec is an even date). Credit check: no photo credit captions in posts/market-*.json.
