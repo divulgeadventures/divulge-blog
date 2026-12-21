@@ -279,3 +279,22 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-12-21 | MARKET dach-nl-be | Safari Planning Tips | mount kenya climb | mount-kenya-climb
 2026-12-21 | Kenya KE-102 | Destination Tips | kenya safari in october | kenya-safari-in-october
 2026-12-21 | Tanzania TZ-205 | Destination Tips | gombe stream national park | gombe-stream-national-park
+
+2026-12-21 | GUEST-WRITER | Great Migration & River Crossing | masai mara vs serengeti | masai-mara-vs-serengeti
+2026-12-21 | GUEST-WRITER | Safari Planning Tips | private vs group safari | private-vs-group-safari
+2026-12-21 | GUEST-WRITER | Great Migration & River Crossing | tanzania safari in february and march | tanzania-safari-in-february-and-march
+2026-12-21 | GUEST-WRITER | Safari Planning Tips | how many days for a safari | how-many-days-for-a-safari
+2026-12-21 | GUEST-WRITER | Safari Planning Tips | how to choose a safari operator | how-to-choose-a-safari-operator
+2026-12-21 | GUEST-WRITER | Safari Planning Tips | kilimanjaro airport layover | kilimanjaro-airport-layover
+2026-12-21 | GUEST-WRITER | Safari Themes | kilimanjaro and safari | kilimanjaro-and-safari
+2026-12-21 | GUEST-WRITER | Destination Tips | safari from arusha | safari-from-arusha
+2026-12-21 | GUEST-WRITER | Destination Tips | lake manyara safari | lake-manyara-safari
+2026-12-21 | GUEST-WRITER | Destination Tips | amboseli vs tarangire | amboseli-vs-tarangire
+2026-12-21 | GUEST-WRITER | Destination Tips | tsavo east vs tsavo west | tsavo-east-vs-tsavo-west
+2026-12-21 | GUEST-WRITER | Safari Planning Tips | is tanzania safe for tourists | is-tanzania-safe-for-tourists
+2026-12-21 | GUEST-WRITER | Safari Planning Tips | kenya safari in march, april and may | kenya-safari-in-march-april-and-may
+2026-12-21 | GUEST-WRITER | Great Migration & River Crossing | tanzania safari from june to october | tanzania-safari-from-june-to-october
+2026-12-21 | GUEST-WRITER | Safari Planning Tips | tanzania safari in april and may | tanzania-safari-in-april-and-may
+2026-12-21 | GUEST-WRITER | Safari Planning Tips | kenya safari in june | kenya-safari-in-june
+2026-12-21 | GUEST-WRITER | Safari Planning Tips | tanzania safari in november | tanzania-safari-in-november
+2026-12-21 | GUEST-WRITER | Safari Planning Tips | kenya safari in november | kenya-safari-in-november
