@@ -1523,3 +1523,10 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/11/mt-kenya-naro-moru-to-rutundu.jpg | mount-kenya-climb
 2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/11/MOUNTKK.jpg | mount-kenya-climb
 2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/11/1-10-day-mt-kenya-trek-and-safari.jpg | mount-kenya-climb
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/10/kenya-honeymoon-safari.jpg | kenya-safari-in-october
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/02/Mara-Wildebeest-Migration.jpg | kenya-safari-in-october
+2026-12-21 | https://images.unsplash.com/photo-1502088513349-3ff6482aa816?ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | kenya-safari-in-october
+2026-12-21 | https://images.unsplash.com/photo-1754424583942-475b6b1ea327?ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | kenya-safari-in-october
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/10/giraffe-feeding-on-tree-tops-in-samburu-scaled.jpg | kenya-safari-in-october
+2026-12-21 | https://images.unsplash.com/photo-1521651201144-634f700b36ef?ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | kenya-safari-in-october
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/10/lilac-breasted-roller-showing-its-colours.jpg | kenya-safari-in-october

@@ -277,3 +277,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-12-21 | Tanzania TZ-206 | Destination Tips | katavi national park | katavi-national-park
 2026-12-21 | MARKET uk-ie-au-nz | Great Migration & River Crossing | migration safari from the uk | migration-safari-from-the-uk
 2026-12-21 | MARKET dach-nl-be | Safari Planning Tips | mount kenya climb | mount-kenya-climb
+2026-12-21 | Kenya KE-102 | Destination Tips | kenya safari in october | kenya-safari-in-october

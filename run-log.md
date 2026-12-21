@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-21 13:20 | New post 2
+- "Kenya Safari in October: Late Herds, the First Short Rains and Quieter Camps" https://divulgeadventures.com/kenya-safari-in-october/ (SEO title "Kenya Safari in October: Best 4 Parks Before the Rains"). Kenya, Destination Tips; next Kenya line of the card sprint (owner idea, bank row KE-102 done). Status publish, review score 9, scheduled 2026-12-21 14:00 +03:00; about 2,700 words; validate.py PASS.
+- Facts (checked December 2026): Kenya Met OND 2026 seasonal outlook (short-rain onset by county) and October 2026 agromet bulletin (September 2026 rainfall: Mombasa 244.6 mm, Malindi 138.9 mm, Narok 2.9 mm); Mara Triangle October and November 2025 reports (herds back early October, a few thousand until the 30th, most gone early November; 7,023 overseas visitors in October 2025); Narok and KWS fees as in this month's posts; whale shark months from a 2021 Standard article; migrant birds from a KenyaBirdsNet post. Divulge trips linked: 16 day migrant birding safari, 6 day Mara and Amboseli fly-in.
+- Images: featured + 6 body; 4 owner photos (Masai Mara acacia sunset, Mara Triangle wildebeest, Samburu giraffe, lilac-breasted roller) and 3 Unsplash (Maasai Mara track, storm clouds over savanna, two elephants). No credits. No field notes fit.
+- Today's target is still 4 (2 + 2 catch-up for 19 and 20 Dec): the 18:48 run should write New post 3; post 4 and the refresh are still owed.
+- Could not open: none (the October 2026 bulletin holds September readings, not October ones; the Mara Triangle fee table is an image, so fees were taken from this month's verified posts).
+
 ## 2026-12-21 11:45 | Market agent dach-nl-be (catch-up for 19 Dec)
 - "Point Lenana in Four or Five Days: Planning a Mount Kenya Climb From Europe" https://divulgeadventures.com/mount-kenya-climb/ (SEO title "Mount Kenya Climb: 4 Routes to Point Lenana, Clear Prices"; queue row 17, focus keyword refined to "mount kenya climb"; TOPIC_BANK KE-024 marked done). Safari Planning Tips; status publish, scheduled 2026-12-21 12:00 +03:00; review score 9; about 3,200 words; validate.py PASS. First Mount Kenya post on the site.
 - Why a catch-up: 19 Dec (odd date) had no dach-nl-be entry and is still inside the 2-day window today (the 00:26 run skipped it); today's normal post is the 00:26 entry. 20 Dec is even, so nothing else is owed.
@@ -976,36 +983,3 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 - Images: featured + 4 body, all owner photos (none used in the last 14 days or today); no captions or credits. Credit check: no rule file or validate.py requires a credit and no posts/market-*.json has one, so nothing to strip. No field notes available.
 - Indexing brake: research/gsc-weekly.md does not exist, so no pause. Catch-up: 29 and 30 Nov both have dach-nl-be entries, none missed.
 - Could not open: flyedelweiss.com timetable pages and klm.nl Kilimanjaro page (client errors); used flightconnections route listings instead.
-
-## 2026-12-01 09:55 | Market agent uk-ie-au-nz
-- "Planning Safari Holidays in 2027? Match Each Month to the Right Country" https://divulgeadventures.com/safari-holidays-2027/ (SEO title "Safari Holidays 2027: Best Month in 6 Countries, in GBP"; queue row 0, focus keyword "safari holidays 2027", Safari Planning Tips; no TOPIC_BANK row matched). Status publish, scheduled 2026-12-01 11:00 +03:00 (08:00 and 10:00 taken); review score 9.
-- Year in title and slug: the queue row allows the year in this title, but validate.py banned any year, so validate.py now has a one-slug exception (YEAR_OK_SLUGS = safari-holidays-2027). The slug also carries the year so the keyword is in the URL. OWNER CHECK: the URL will need a redirect or refresh for 2028.
-- Facts: Stockport 2026-27 term dates as the UK example (checked December 2026); Uganda gorilla permit US$1,000 from 1 Jan 2027 (UWA Jan 2027-June 2028 tariff, per earlier November checks; UWA PDF could not be opened this run); Rwanda US$1,500 and 30% Nov-May discount (RDB, checked October 2026); Mara fee US$100/200 by season (Narok, November 2026); Kenya eTA, Heathrow flights and FCDO from November checks. GBP at 0.765 per USD (OFX mid-market, 25 Nov 2026). Trip prices from six trip pages (mid-range, low season).
-- Images: featured + 5 body; 4 body owner photos (none used in the last 14 days), featured + 1 body Unsplash. No captions or credits; no existing market post had any credit to strip. No field notes available.
-- Catch-up: none written. 29 Nov has its entry; 30 Nov only has "Market agent uk-ie-au-nz (catch-up for 27 Nov)", which matches the rule's wording for a dated entry, so 30 Nov was not counted as missed. OWNER CHECK: if that run was meant as the 27 Nov catch-up only, the normal 30 Nov post is still owed.
-- Could not open: ugandawildlife.org UWA-Revised-Conservation-Tariff.pdf (permission not answered).
-
-## 2026-12-01 08:48 | New post 1
-- "How to Plan Sossusvlei Around the Sunrise Gate, Deadvlei and Big Daddy" https://divulgeadventures.com/sossusvlei-guide/ (SEO title "Sossusvlei Guide: 5 Best Sights, Gate Times and Fees").
-- Namibia (cycle step 8, no Namibia group row left), SEMRUSH row NA-078, Destination Tips; status publish, review score 9; scheduled 2026-12-01 10:00 Nairobi. Rows NA-003, NA-121, NA-202 and NA-230 set to skip (covered by this post: same guide intent, how-to-get-there, map/gates and gate times). No catch-up owed (29 and 30 Nov each have 2 posts or catch-up entries).
-- Facts: park fees N$280 per foreign adult, N$180 child 9-15, N$60 car, from the April 2026 Government Gazette No. 8877 (checked December 2026); Sossus Dune Lodge 25 chalets and early dune access from NWR; visa rule from the Ministry of Home Affairs fact sheet (fee not quoted, it is reviewed yearly); dune heights and Deadvlei tree age from Wilderness and BBC Wildlife (age estimates differ, said so in the post). Trip prices from the 3-day desert, 5-day camping and 7-day luxury trip pages. No field notes available.
-- Images: featured + 5 body; 4 body from the owner's Media Library (none used in the last 14 days), featured + 1 body from Unsplash. No credits.
-- Could not open: whc.unesco.org/en/list/1430 and en.wikipedia.org/wiki/Sossusvlei (permission not answered); WebFetch not directly available, pages read through a fetch helper.
-
-## 2026-12-01 08:33 Trip Optimiser
-- Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run, as the scheduled task says to stop here). Catch-up not needed (queue empty).
-- Could not open: none.
-
-## 2026-12-01 07:40 | Market agent us-canada
-- "A Luxury Tanzania Safari From the US, Priced Tier by Tier With the Lodges That Fit" https://divulgeadventures.com/luxury-tanzania-safari/ (queue row 0, focus keyword "luxury tanzania safari", Accommodation Guide; bank row TZ-308 marked done). Status publish, scheduled 2026-12-01 08:00 +03:00; review score 9.
-- Facts: Luxury/Premium Luxury prices from six Tanzania trip pages; US$100 US-citizen visa (Tanzania Embassy Washington) and State Dept "increased caution" wording checked December 2026; Ngorongoro US$70.80 per adult and US$295 per vehicle from a published fee table that matches the 30 Nov post (official NCAA page not reachable this run). Serengeti fee left as a link because sources disagree (US$82.60 vs US$70.80). OWNER CHECK if you want a Serengeti figure added.
-- Images: featured + 5 body, all owner photos (no Unsplash, no credits). Catch-up: not needed (29 and 30 Nov both logged).
-- Could not open: ncaa.go.tz/tariffs and tanzaniaparks.go.tz (permission not answered); immigration.go.tz (JavaScript-only page).
-
-## 2026-11-30 18:48 | New post 2 (catch-up for 29 Nov)
-- "Kyambura Gorge Lodge Sits on the Rim of Uganda's Sunken Chimp Forest" – https://divulgeadventures.com/kyambura-gorge-lodge/
-- Uganda, owner idea (Kyambura Gorge Lodge review, also bank row UG-105), Accommodation Guide; status publish, review score 9; scheduled for 20:00 Nairobi time. Picked Kyambura over the older Mara Sopa idea so today's two posts cover different countries (post 1 was Kenya); Mara Sopa, Kilaguni and Voi ideas stay next in line.
-- Catch-up count: only 29 Nov is inside the window (the rule starts at 29 Nov), so today's target was 3, not 4; with this post 29 Nov is fully caught up. Today's daily refresh was not done: the rule puts an owed catch-up post first, and this was the last run of the day.
-- Facts: lodge details from the owner's fact sheet (May 2024) and March 2026 lodge post (8 bandas, inclusions, under-15 chimp rule, access times); UWA fees (QENP entry US$40, Kyambura chimps US$100, launch US$30, guide US$25) from the UWA tariff PDFs as linked and checked on 26 Nov; 2027 chimp permit not given as a figure because sources differ (UWA revised tariff US$240 per the 26 Nov run, two operator blogs and the lodge say US$200). OWNER CHECK if you want the 2027 figure added. Trip price (from USD 5,400 low season) taken from the 8-day luxury trip page.
-- Images: featured + 1 body from the owner's Media Library, 4 body from Unsplash (savannah elephant, coffee plant, chimpanzee, tree-resting lion; none labelled as Kyambura). No credits.
-- Could not open: ugandawildlife.org homepage and Queen Elizabeth park page (permission not answered); UWA's 2027 tariff PDF not re-opened this run.
