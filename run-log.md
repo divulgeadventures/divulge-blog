@@ -4,6 +4,25 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-21 20:20 Trip Optimiser
+- Done (Rank Math 90+ pass, existing files updated): 8 Day Tanzania Calving Season Photo Safari (11846, "8 day calving season photo safari", photo-tanzania-8-day-calving-season-photo-safari.json), 5 Day Great Migration Photography Safari (11835, "great migration photography safari", photo-kenya-great-migration-photography-safari.json). Both pass validate_trip.py and trip_rankmath_check.py (about 3,140 and 2,930 words; density 0.67% and 0.75%). Slugs unchanged, no force_slug.
+- Catch-up: 20 Dec has only 2 Trip Optimiser runs, but this run took 2 trips, not 3, because the usage limit still looks close (same reason as the earlier runs today).
+- Prices as shown on the pages (tiers already set): Calving from USD 2,770 (Luxury 4,210, Premium Luxury 6,480; 7 lodge nights); Great Migration from USD 1,700 (Luxury 2,530, Premium Luxury 3,820; 4 lodge nights). Both match the quick method.
+- Photos: Calving 7 owner + 0 Unsplash (featured: wildebeest herd heading across the Serengeti), plus 2 owner photos in the overview (Tarangire elephants, Ngorongoro rhinos). Great Migration 7 owner + 0 Unsplash (featured: wildebeest crossing the Mara River), plus 2 owner photos in the overview (crocodiles at a crossing, Mara wildebeest herds). Old Unsplash copies in both files replaced by the Media Library files; all live gallery photos kept. Chosen from titles and alt text, not viewed. Wrong prefixes removed from alts ("10 day masai mara serengeti safari:", "Kenya and Tanzania birding safari:"). No credits; WhatsApp CTA uses the official logo.
+- Fixed:
+  - Calving old overview and highlights said "a full day on the Ngorongoro Crater floor", but the itinerary has a sunrise descent and picnic lunch, then the drive to Ndutu; now "sunrise descent". The new overview also names the Ngorongoro Conservation Area Authority, which manages most of Ndutu, alongside TANAPA.
+  - Both old files' meta descriptions and price boxes said "Price on request" on priced trips; now "From USD 2,770" and "From USD 1,700" with the three tiers.
+  - Great Migration FAQ "flights from Nairobi take about 45 minutes" now "about an hour" (Nairobi to Mara scheduled flights usually take 45-60 minutes with stops).
+  - Queue row R44 said Kenya; the trip is a Tanzania trip (destination 31, breadcrumb Trips > Tanzania). Row corrected.
+  - No wrong tags seen on either page or their Related Trips cards (Lemosho, Kenya-Tanzania birding, Tanzania and Zanzibar; Mt Kenya lakes trek).
+- Price tiers: the live price list (wp-json/dvg/v1/trip-prices) could not be opened (permission request not answered), so no new tiers this run. The 20 Dec 14:30 run found no untiered trips left.
+- OWNER to decide:
+  - Calving (11846): the page names no lodge for any of the 7 nights (Arusha, Karatu, 3 Ndutu, 2 central Serengeti). Please give the mid-range lodges so the itinerary can say "Overnight at <lodge>".
+  - Great Migration (11835): the page names no camp for the 4 Mara River nights. Please give the camp name.
+- Checks: no fee figure quoted in either overview; official links (TANAPA, NCAA, Narok County, Magical Kenya) given without a "checked" date (not opened this run). Imports not yet checked on the live site.
+- Could not open: https://divulgeadventures.com/wp-json/dvg/v1/trip-prices (permission not answered).
+- Next: R46 7-day-kenya-wildlife-photography-safari (11827), R47 5-day-kenya-bird-photography-safari (11820).
+
 ## 2026-12-21 18:48 | New post 3 (catch-up for 19 Dec)
 - "Gombe Stream National Park Puts You an Hour From Jane Goodall's Chimps, if You Plan the Boat and the Climb" https://divulgeadventures.com/gombe-stream-national-park/ (SEO title "Gombe Stream National Park: Honest Chimp Guide, 2 Nights"). Tanzania, Destination Tips; card sprint owner idea (bank row TZ-205 done; TZ-179 and TZ-232 set to skip as covered). Status publish, review score 9, scheduled 2026-12-21 19:00 +03:00; about 3,100 words; validate.py PASS. Second Tanzania post today because every remaining sprint idea is Kenya or Tanzania.
 - Facts (checked December 2026): TANAPA tariff PDF (labelled 2023/24, newest full schedule online: Gombe US$100 + 18% VAT adult, US$20 child, rest house, hostel, concession and boat fees), Jane Goodall Institute Gombe fact sheet (April 2026), UNESCO Gombe-Masito-Ugalla biosphere page (core zone 5,640 ha), TravelHealthPro Tanzania (malaria below 1,800 m). Boat times, chimp rules and lodge season from Lonely Planet and Africa Geographic, written as approximate. Trips linked: 8-day midrange Tanzania safari, 6-day Uganda chimpanzee trekking safari.
