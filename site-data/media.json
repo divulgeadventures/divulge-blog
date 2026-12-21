@@ -1,5 +1,33 @@
 [
  {
+  "id": 15372,
+  "url": "https://divulgeadventures.com/wp-content/uploads/2026/12/lake-manyara-safari.jpg",
+  "alt": "",
+  "title": "Lake Manyara safari – a giraffe in dry savanna",
+  "date": "2026-12-21"
+ },
+ {
+  "id": 15370,
+  "url": "https://divulgeadventures.com/wp-content/uploads/2026/12/safari-from-arusha.jpg",
+  "alt": "Safari from Arusha – a dirt road with a view over the Ngorongoro Crater",
+  "title": "Safari from Arusha – a dirt road with a view over the Ngorongoro Crater",
+  "date": "2026-12-21"
+ },
+ {
+  "id": 15364,
+  "url": "https://divulgeadventures.com/wp-content/uploads/2026/12/tanzania-safari-in-february-and-march.jpg",
+  "alt": "Tanzania safari in February and March – zebras grazing on the dry plains",
+  "title": "Tanzania safari in February and March – zebras grazing on the dry plains",
+  "date": "2026-12-21"
+ },
+ {
+  "id": 15358,
+  "url": "https://divulgeadventures.com/wp-content/uploads/2026/12/gombe-stream-national-park.jpg",
+  "alt": "",
+  "title": "Gombe Stream National Park – a young chimpanzee sitting on a tree branch",
+  "date": "2026-12-21"
+ },
+ {
   "id": 15320,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/12/katavi-national-park.jpg",
   "alt": "Katavi National Park – a lioness with cubs lying in the grass",
@@ -72,7 +100,7 @@
  {
   "id": 15234,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/12/kenya-safari-in-august.jpg",
-  "alt": "Kenya safari in August – a wildebeest herd crossing a river in the savanna",
+  "alt": "Wildebeest herd crossing a river in the savanna",
   "title": "Kenya safari in August – a wildebeest herd crossing a river in the savanna",
   "date": "2026-12-15"
  },
@@ -163,7 +191,7 @@
  {
   "id": 14968,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/12/watamu-holiday-guide.jpg",
-  "alt": "",
+  "alt": "Watamu beach with a boat and palm trees on the Kenya coast",
   "title": "Watamu – a beach with a boat and palm trees",
   "date": "2026-12-07"
  },
@@ -303,7 +331,7 @@
  {
   "id": 13739,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/11/wooden-boat-on-the-beach-at-malindi-kenya-coast.jpg",
-  "alt": "Wasini island and kisite dolphin tour: a wooden boat on the Kenya coast",
+  "alt": "Wooden boat on the beach on the Kenya coast",
   "title": "Wooden boat on the beach at Malindi on the Kenya coast",
   "date": "2026-11-24"
  },
@@ -348,6 +376,13 @@
   "alt": "Tsavo east day trip from Mombasa: safari vehicles on a game drive in Tsavo",
   "title": "Group safari cost per person – a line of safari vehicles on a dirt road in Tsavo East",
   "date": "2026-11-24"
+ },
+ {
+  "id": 13543,
+  "url": "https://divulgeadventures.com/wp-content/uploads/2026/11/gorilla-trekking-for-seniors-rwanda.jpg",
+  "alt": "Gorilla trekking for seniors – a mountain gorilla in a field of grass in Rwanda",
+  "title": "Gorilla trekking for seniors – a mountain gorilla in a field of grass in Rwanda",
+  "date": "2026-11-23"
  },
  {
   "id": 13540,
@@ -2235,7 +2270,7 @@
  {
   "id": 11858,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/taveta-golden-weaver-nests-hanging-from-a-palm.jpg",
-  "alt": "Taveta golden weaver nests hanging from a palm",
+  "alt": "Weaver nests hanging from a palm",
   "title": "Taveta golden weaver nests hanging from a palm",
   "date": "2026-10-19"
  },
@@ -2249,21 +2284,21 @@
  {
   "id": 11856,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/fischers-turaco-a-coastal-forest-speciality.jpg",
-  "alt": "Fischer's turaco, a coastal forest speciality",
+  "alt": "9 day Kenya coast birding safari: Fischer's turaco, a coastal forest speciality",
   "title": "Fischer’s turaco, a coastal forest speciality",
   "date": "2026-10-19"
  },
  {
   "id": 11853,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/wildebeest-herd-kicking-up-dust-on-the-dry-savanna.jpg",
-  "alt": "Wildebeest herd kicking up dust on the dry savanna",
+  "alt": "Wildebeest herd kicking up dust on the savanna",
   "title": "Wildebeest herd kicking up dust on the dry savanna",
   "date": "2026-10-19"
  },
  {
   "id": 11852,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/large-flock-of-flamingos-in-the-serengeti-tanzania.jpg",
-  "alt": "Kenya and Tanzania birding safari: large flock of flamingos in northern Tanzania",
+  "alt": "Large flock of flamingos in northern Tanzania",
   "title": "Large flock of flamingos in the Serengeti, Tanzania",
   "date": "2026-10-19"
  },
@@ -2277,14 +2312,14 @@
  {
   "id": 11849,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/wildebeest-and-zebras-grazing-on-the-serengeti-plains.jpg",
-  "alt": "10 day masai mara serengeti safari: wildebeest and zebras grazing on the Serengeti plains",
+  "alt": "Wildebeest and zebras grazing on the Serengeti plains",
   "title": "Wildebeest and zebras grazing on the Serengeti plains",
   "date": "2026-10-19"
  },
  {
   "id": 11848,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/wildebeest-herd-heading-across-the-serengeti-during-the-migration.jpg",
-  "alt": "Wildebeest herd heading across the Serengeti during the migration",
+  "alt": "8 day calving season photo safari: wildebeest herd heading across the Serengeti plains",
   "title": "Wildebeest herd heading across the Serengeti during the migration",
   "date": "2026-10-19"
  },
@@ -2326,7 +2361,7 @@
  {
   "id": 11837,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/wildebeest-crossing-the-mara-river-during-the-great-migration.jpg",
-  "alt": "Wildebeest crossing the Mara River during the Great Migration",
+  "alt": "Great Migration photography safari: wildebeest crossing the Mara River",
   "title": "Wildebeest crossing the Mara River during the Great Migration",
   "date": "2026-10-19"
  },
@@ -2375,7 +2410,7 @@
  {
   "id": 11825,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/flamingos-wading-in-a-rift-valley-lake.jpg",
-  "alt": "Flamingos wading in a Rift Valley lake",
+  "alt": "9 day Rift Valley birding safari: flamingos wading in a Rift Valley lake",
   "title": "Flamingos wading in a Rift Valley lake",
   "date": "2026-10-19"
  },
@@ -2494,7 +2529,7 @@
  {
   "id": 11783,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/serengeti-in-january.jpg",
-  "alt": "Serengeti in January – a wildebeest standing in a grassy field with its calf",
+  "alt": "Wildebeest standing in a grassy field with its calf in the Serengeti",
   "title": "Serengeti in January – a wildebeest standing in a grassy field with its calf",
   "date": "2026-10-17"
  },
