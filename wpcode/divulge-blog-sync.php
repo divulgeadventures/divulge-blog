@@ -163,7 +163,7 @@ if ( ! function_exists( 'dvg_blog_sync_run' ) ) {
 			return strcmp( $a['name'] ?? '', $b['name'] ?? '' );
 		} );
 
-		// Shared hosting: handle at most 8 new files per run and save progress after each one,
+		// Shared hosting: handle at most 3 new files per run (photos are compressed on import and the host stops requests at 30 s) and save progress after each one,
 		// so a big batch never times out (HTTP 503) and the next run carries on where this one stopped.
 		if ( function_exists( 'set_time_limit' ) ) {
 			@set_time_limit( 300 );
@@ -174,7 +174,7 @@ if ( ! function_exists( 'dvg_blog_sync_run' ) ) {
 			if ( '.json' !== substr( $name, -5 ) || in_array( $name, $done, true ) ) {
 				continue;
 			}
-			if ( $handled >= 8 ) {
+			if ( $handled >= 3 ) {
 				$log[] = 'More files waiting: they will be handled in the next run.';
 				break;
 			}
