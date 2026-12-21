@@ -4,7 +4,7 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
-## 2026-12-21 09:30 | New post 1
+## 2026-12-21 08:55 | New post 1
 - "A Practical Guide to Katavi National Park for Travellers Who Want Tanzania Without the Crowds" https://divulgeadventures.com/katavi-national-park/ (SEO title "Katavi National Park: Best Months, Park Fees and Flights"). Tanzania, Destination Tips; next owner idea in the card sprint (bank row TZ-206 done; TZ-107 and TZ-180 marked covered by it). Status publish, review score 9, scheduled 2026-12-21 10:00 +03:00; about 2,800 words; validate.py PASS.
 - Today's target: 2 + 2 catch-up (no general posts on 19 or 20 Dec; the market agents' catch-ups do not count) = 4. The next runs should write New posts 2-4 (Gombe Stream is the next sprint idea, but today already has Tanzania, so a Kenya sprint line comes next); the refresh waits until the catch-ups are done.
 - Facts (checked December 2026): TANAPA General Brochure (4,471 sq km, July-October access, flights, road distances, Katabi tamarind tree), TANAPA tariff PDF (labelled 2023/24, the latest online: entry US$30 + VAT, concession, walking, night drive and campsite fees), Safari Air Link 2026-2027 timetable (Katavi Mon/Thu 1 Jun-31 Oct, on request Nov-Feb, 23 kg soft bags), BirdLife IBA factsheet, Wikipedia and Africa Geographic for background. Camps named only from listing pages; the post says we confirm each camp is open before booking.
