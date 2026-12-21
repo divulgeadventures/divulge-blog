@@ -1512,3 +1512,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-21 | https://images.unsplash.com/photo-1516466094808-e1b2ab1694bc | katavi-national-park
 2026-12-21 | https://images.unsplash.com/photo-1695302938665-1853a2c35994 | katavi-national-park
 2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/01/divulge_adventures_safari-98-scaled.jpg | katavi-national-park
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/12/kenya-safari-in-august.jpg | migration-safari-from-the-uk
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/11/divulge-adventures-masai-mara-national-reserve-narok-county-kenya-africa-83_7_11zon.jpg | migration-safari-from-the-uk
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/12/safari-holidays-2027.jpg | migration-safari-from-the-uk
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/05/Mara-Triangle.webp | migration-safari-from-the-uk
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/12/jkia-to-wilson-airport-transfer.jpg | migration-safari-from-the-uk

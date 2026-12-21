@@ -1,6 +1,7 @@
 # UK, Ireland, Australia & NZ market agent reports (newest first)
 
 ## 2026-12-21 (Monday report)
+2026-12-21: https://divulgeadventures.com/migration-safari-from-the-uk/ (migration safari from the uk), score 9 (catch-up for 19 Dec)
 2026-12-21: https://divulgeadventures.com/kenya-easter-safari/ (kenya easter safari), score 9
 - Top results for "easter safari kenya": Nairobi-based operators' fixed Easter Masai Mara packages (2-4 days, KES or USD) and expat event listings; for UK searches ("easter safari kenya holiday deals"), UK package-holiday sellers and deal sites with one GBP price including Heathrow flights, often a Mombasa beach extension. What they do better: a single all-in GBP price with flights, fixed departure dates, sale codes and financial protection. None of them explains the long rains by region or the 2027 school dates.
 - Our gaps for these markets: no GBP/EUR/AUD prices on trip pages; trip prices are April-May low-season rates, so late-March Easter (2027) dates have no published price; no "Easter" or school-holiday departures on any trip page.

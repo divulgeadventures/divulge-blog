@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-21 09:55 | Market agent uk-ie-au-nz (catch-up for 19 Dec)
+- "School Holidays and the Mara River: Timing Your Great Migration Trip From Britain and Ireland" https://divulgeadventures.com/migration-safari-from-the-uk/ (SEO title "Migration Safari From the UK: 5 Best Summer Weeks"; queue row 14, focus keyword refined to "migration safari from the uk"; no matching TOPIC_BANK row). Great Migration & River Crossing; status publish, scheduled 2026-12-21 11:00 +03:00 (10:00 taken); review score 9; about 2,600 words; validate.py PASS.
+- Why a catch-up: 19 Dec (odd date) had no uk-ie-au-nz entry and is still inside the 2-day window today; today's normal post is the 00:35 entry (/kenya-easter-safari/). 20 Dec is even, so nothing else is owed.
+- Facts (checked December 2026): Stockport Council 2027 summer break-up (secondary 21 July, primary 28 July), South Lanarkshire (25 June 2027), FCDO safety and security and regional risks pages (Masai Mara and Nairobi not in the against-travel lists; protests common in Nairobi). Election date, Mara Conservancy crossing reports, Narok fee, eTA, FCDO entry, NHS malaria and Heathrow flights reused from this month's posts with their sources. Irish summer dates not published officially (circular 0018/2026 covers only Christmas, Easter and mid-terms). Prices from 4 Divulge trip pages at about £0.74 per US$1; USD and GBP only (owner currency rule).
+- Images: featured + 4 body, all owner photos (none used since 6 Dec); 0 Unsplash; no captions or credits. Credit check: no credit captions in posts/market-*.json and no credit requirement in the rule files or validate.py.
+- Could not open: nothing blocked.
+
 ## 2026-12-21 12:20 Trip Optimiser
 - Done (Rank Math 90+ pass, existing files updated): 14 Day Kenya Birding Tour (11878, "14 day Kenya birding tour", birding-kenya-14-day-kenya-birding-tour.json), 15 Day Kenya Birding and Wildlife Safari (11861, "Kenya birding and wildlife safari", birding-kenya-kenya-birding-and-wildlife-safari.json). Both pass validate_trip.py and trip_rankmath_check.py (about 3,110 and 3,230 words; density 0.61% and 0.68%). Keyword for 11878 starts with "14 day" because "Kenya birding tour" is 3 words and close to the "Kenya birding tours" post. Slugs unchanged, no force_slug.
 - Catch-up: 20 Dec has only 2 Trip Optimiser runs, but this run took 2 trips, not 3: runs on 17-19 Dec failed on the usage limit and one 20 Dec run failed, so the limit still looks close.
