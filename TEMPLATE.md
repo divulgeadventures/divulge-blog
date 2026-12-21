@@ -130,12 +130,15 @@ Table style (copy exactly; every <th> carries its own light background and dark 
 </div>
 <p class="divulge-reviews" style="margin:10px 0; font-size:14px; text-align:center; line-height:1.8;"><a href="https://www.tripadvisor.com/Attraction_Review-g294207-d21179070-Reviews-Divulge_Adventures-Nairobi.html" target="_blank" rel="noopener" style="color:#043D0E; text-decoration:none;"><span style="color:#C97A3D;">&#9733;&#9733;&#9733;&#9733;&#9733;</span> <strong>4.9/5</strong> on TripAdvisor</a> <span style="color:#C97A3D;">&middot;</span> <a href="https://www.safaribookings.com/reviews/p5368" target="_blank" rel="noopener" style="color:#043D0E; text-decoration:none;"><span style="color:#C97A3D;">&#9733;&#9733;&#9733;&#9733;&#9733;</span> <strong>5.0/5</strong> on SafariBookings</a></p>
 
-### WhatsApp CTA (very end). Replace [POST_TOPIC] with the topic URL-encoded (spaces as %20):
+### WhatsApp CTA (very end). Replace [POST_TOPIC] with the topic URL-encoded (spaces as %20). Owner's design (22 Dec 2026): pill button with the official green WhatsApp logo in a white circle, caption with a click-to-call number:
 
-<div style="background-color:#eef4ef; border:2px solid #043D0E; border-radius:10px; padding:22px; text-align:center; margin:25px 0;">
-  <p style="margin:0 0 14px 0; font-size:17px; font-weight:bold; color:#1b1b1b;">[Question hook tied to the post, e.g. "Not sure which month suits your migration safari?"]</p>
-  <p style="margin:0 0 16px 0; font-size:14px; color:#333333; line-height:1.6;">Chat with a Divulge Adventures safari consultant on WhatsApp for honest advice, a quick answer and a quote built around you.</p>
-  <a href="https://wa.me/254706223888?text=Hi%20Divulge%20Adventures%2C%20I%20just%20read%20your%20post%20on%20[POST_TOPIC]" target="_blank" style="display:inline-block; background-color:#25D366; color:#ffffff; padding:12px 28px; border-radius:30px; text-decoration:none; font-weight:bold; font-size:15px;">Chat on WhatsApp</a>
+<div style="background:#f2f6ef;border:1px solid #e2e8dc;border-radius:16px;padding:32px 20px;text-align:center;max-width:700px;margin:32px auto;">
+  <p style="font-size:18px;font-weight:700;color:#1a2e2a;margin:0 0 20px 0;line-height:1.4;">[Question hook tied to the post, e.g. "Not sure which month suits your migration safari? Ask us on WhatsApp."]</p>
+  <a href="https://wa.me/254706223888?text=Hi%20Divulge%20Adventures%2C%20I%20just%20read%20your%20post%20on%20[POST_TOPIC]" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:12px;background:#25D366;color:#ffffff;text-decoration:none;font-weight:700;font-size:16px;line-height:1;padding:10px 26px 10px 10px;border-radius:50px;box-shadow:0 4px 12px rgba(37,211,102,0.35);white-space:nowrap;">
+    <span style="display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;background:#ffffff;border-radius:50%;flex-shrink:0;"><img src="https://divulgeadventures.com/wp-content/uploads/2026/12/whatsapp-logo-green.png" alt="WhatsApp" width="28" height="28" style="display:block;width:28px;height:28px;" /></span>
+    <span>Book Instantly on WhatsApp</span>
+  </a>
+  <p style="font-size:13px;color:#5b6b66;margin:12px 0 0 0;">Free, tailor-made quote · Usually replies within minutes · <a href="tel:+254706223888" style="color:#1a2e2a;font-weight:600;text-decoration:underline;">+254 706 223 888</a></p>
 </div>
 
 ### In-content image:
