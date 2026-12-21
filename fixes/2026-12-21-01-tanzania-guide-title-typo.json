@@ -1,0 +1,11 @@
+{
+ "note": "21 Dec 2026: fix typos in the H1/post title of the Tanzania budget safari post (Eperience -> Experience, 'A budget' -> 'a Budget'). Slug and Rank Math SEO title unchanged.",
+ "changes": [
+  {
+   "type": "post",
+   "id": 10111,
+   "expect_title": "Tanzania Safari Guide: How to Eperience Magical Wildlife on A budget",
+   "title": "Tanzania Safari Guide: How to Experience Magical Wildlife on a Budget"
+  }
+ ]
+}
