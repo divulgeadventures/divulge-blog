@@ -4,6 +4,11 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-21 13:25 | Market agent fr-it-es: nothing to do (duplicate run)
+- Scheduled run fired at 13:23 after today's fr-it-es work was already done: normal post /pemba-island/ (01:30 run) and the catch-up for 19 Dec /kilimanjaro-climb-from-france/ (01:40 run). No new post written.
+- Catch-up: none owed (19 Dec caught up; 20 Dec is an even date). Credit check: no photo credit captions in posts/market-*.json.
+- Next queue row: 19, "usambara mountains".
+
 ## 2026-12-21 13:20 | New post 2
 - "Kenya Safari in October: Late Herds, the First Short Rains and Quieter Camps" https://divulgeadventures.com/kenya-safari-in-october/ (SEO title "Kenya Safari in October: Best 4 Parks Before the Rains"). Kenya, Destination Tips; next Kenya line of the card sprint (owner idea, bank row KE-102 done). Status publish, review score 9, scheduled 2026-12-21 14:00 +03:00; about 2,700 words; validate.py PASS.
 - Facts (checked December 2026): Kenya Met OND 2026 seasonal outlook (short-rain onset by county) and October 2026 agromet bulletin (September 2026 rainfall: Mombasa 244.6 mm, Malindi 138.9 mm, Narok 2.9 mm); Mara Triangle October and November 2025 reports (herds back early October, a few thousand until the 30th, most gone early November; 7,023 overseas visitors in October 2025); Narok and KWS fees as in this month's posts; whale shark months from a 2021 Standard article; migrant birds from a KenyaBirdsNet post. Divulge trips linked: 16 day migrant birding safari, 6 day Mara and Amboseli fly-in.
