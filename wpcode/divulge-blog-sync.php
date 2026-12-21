@@ -163,10 +163,24 @@ if ( ! function_exists( 'dvg_blog_sync_run' ) ) {
 			return strcmp( $a['name'] ?? '', $b['name'] ?? '' );
 		} );
 
+		// Shared hosting: handle at most 8 new files per run and save progress after each one,
+		// so a big batch never times out (HTTP 503) and the next run carries on where this one stopped.
+		if ( function_exists( 'set_time_limit' ) ) {
+			@set_time_limit( 300 );
+		}
+		$handled = 0;
 		foreach ( $files as $f ) {
 			$name = $f['name'] ?? '';
 			if ( '.json' !== substr( $name, -5 ) || in_array( $name, $done, true ) ) {
 				continue;
+			}
+			if ( $handled >= 8 ) {
+				$log[] = 'More files waiting: they will be handled in the next run.';
+				break;
+			}
+			$handled++;
+			if ( $handled > 1 ) {
+				update_option( 'dvg_synced_files', array_values( array_unique( $done ) ), false );
 			}
 
 			$raw = dvg_gh_get( $f['url'], true );
