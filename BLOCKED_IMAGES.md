@@ -6,16 +6,8 @@ https://divulgeadventures.com/wp-content/uploads/2026/09/image-34.png
 https://divulgeadventures.com/wp-content/uploads/2026/09/image-33.png
 
 
-# Show other companies' vehicles, aircraft or branding (owner rule, 21 Dec 2026): never use. Only Divulge Adventures branding may appear.
-https://divulgeadventures.com/wp-content/uploads/2026/12/masai-mara-with-kids.jpg
-https://divulgeadventures.com/wp-content/uploads/2026/12/tanzania-safari-holidays.jpg
-https://divulgeadventures.com/wp-content/uploads/2026/12/safari-holidays-2027.jpg
-https://divulgeadventures.com/wp-content/uploads/2026/11/group-safari-cost-per-person.jpg
-https://divulgeadventures.com/wp-content/uploads/2026/11/kenya-safari-for-seniors.jpg
-https://divulgeadventures.com/wp-content/uploads/2026/11/tanzania-ground-handler.jpg
-https://divulgeadventures.com/wp-content/uploads/2026/11/botswana-photography-safari-groups.jpg
-https://divulgeadventures.com/wp-content/uploads/2026/10/tipping-in-kenya.jpg
-https://divulgeadventures.com/wp-content/uploads/2026/12/jkia-to-wilson-airport-transfer.jpg
+# Show another business's VISIBLE branding (owner rule, 21 Dec 2026): never use. Only Divulge Adventures branding may appear.
+# Photos where a vehicle or aircraft appears but no logo or name can be read are fine (owner checked 9 such photos, 21 Dec 2026).
 https://divulgeadventures.com/wp-content/uploads/2026/05/Mara-Naboisho-Conservancy.2.jpg
 https://images.unsplash.com/photo-1516426122078-c23e76319801?ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max
 https://images.unsplash.com/photo-1516497084411-042e90c17be1?ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max

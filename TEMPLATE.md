@@ -7,11 +7,11 @@
 > (quality_gates.py) enforces all of this plus an overlap check against existing posts.
 
 
-> **BRANDING (owner rule, 21 Dec 2026):** never use a photo that shows another business's branding: safari vehicles
-> or spare-wheel covers of other operators, branded park gates with tour vehicles, airline-branded aircraft, balloon
-> operators, lodge signage or logos. The only brand allowed in any image is Divulge Adventures. Skip Unsplash photos
-> posted by tour operators, airlines, lodges or balloon companies, and any photo with a vehicle that is not Divulge's.
-> Pure wildlife and landscape photos are safe. BLOCKED_IMAGES.md lists photos already rejected.
+> **BRANDING (owner rule, 21 Dec 2026):** never use a photo where another business's name or logo is VISIBLE:
+> branded spare-wheel covers, door or roof signs on tour vehicles, airline names, balloon or lodge logos and signage.
+> The only brand that may be visible in any image is Divulge Adventures. A vehicle or aircraft with no readable
+> branding is fine. Unsplash photos posted by tour operators often show their branding, so check them closely.
+> BLOCKED_IMAGES.md lists photos already rejected.
 
 Divulge Adventures Ltd is a Nairobi-based safari tour agency running tailor-made safaris in Kenya, Tanzania, Uganda, Rwanda, Namibia and Botswana, plus mountain climbs (Kilimanjaro, Mount Kenya), short excursions from Nairobi and corporate team building. Readers are mostly international travellers (UK, US, Europe, Asia) planning a first or repeat safari, plus Nairobi residents and companies for day trips and team building. The goal of every post: rank on Google and be quoted by AI answer engines, then turn readers into WhatsApp or proposal-form enquiries.
 
