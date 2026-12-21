@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-21 09:30 | New post 1
+- "A Practical Guide to Katavi National Park for Travellers Who Want Tanzania Without the Crowds" https://divulgeadventures.com/katavi-national-park/ (SEO title "Katavi National Park: Best Months, Park Fees and Flights"). Tanzania, Destination Tips; next owner idea in the card sprint (bank row TZ-206 done; TZ-107 and TZ-180 marked covered by it). Status publish, review score 9, scheduled 2026-12-21 10:00 +03:00; about 2,800 words; validate.py PASS.
+- Today's target: 2 + 2 catch-up (no general posts on 19 or 20 Dec; the market agents' catch-ups do not count) = 4. The next runs should write New posts 2-4 (Gombe Stream is the next sprint idea, but today already has Tanzania, so a Kenya sprint line comes next); the refresh waits until the catch-ups are done.
+- Facts (checked December 2026): TANAPA General Brochure (4,471 sq km, July-October access, flights, road distances, Katabi tamarind tree), TANAPA tariff PDF (labelled 2023/24, the latest online: entry US$30 + VAT, concession, walking, night drive and campsite fees), Safari Air Link 2026-2027 timetable (Katavi Mon/Thu 1 Jun-31 Oct, on request Nov-Feb, 23 kg soft bags), BirdLife IBA factsheet, Wikipedia and Africa Geographic for background. Camps named only from listing pages; the post says we confirm each camp is open before booking.
+- Images: featured + 5 body; 1 owner photo (Ruaha NP, last used Oct), 5 Unsplash (3 described as Katavi, 1 Tanzania airstrip, 1 generic hippo). No credits. No field notes fit.
+- Could not open: wetu.com Mbali Mbali Katavi brochure (page removed).
+
 ## 2026-12-21 00:35 | Owner follow-up: kenya-easter-safari
 - Owner answers to the Monday to-dos: normal rates with a holiday-supplement note; Watamu and Diani beach hotels open in April 2027; home-page currencies only (USD, EUR, GBP).
 - /kenya-easter-safari/ updated: price wording now says normal rates plus holiday supplements; beach hotels stated as open; NZ$ flight guide and the AUD quote offer removed. Saved as the market file and a refresh file (in case the first version was already imported). validate.py PASS.
@@ -962,70 +969,3 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 - Facts: lodge details from the owner's fact sheet (May 2024) and March 2026 lodge post (8 bandas, inclusions, under-15 chimp rule, access times); UWA fees (QENP entry US$40, Kyambura chimps US$100, launch US$30, guide US$25) from the UWA tariff PDFs as linked and checked on 26 Nov; 2027 chimp permit not given as a figure because sources differ (UWA revised tariff US$240 per the 26 Nov run, two operator blogs and the lodge say US$200). OWNER CHECK if you want the 2027 figure added. Trip price (from USD 5,400 low season) taken from the 8-day luxury trip page.
 - Images: featured + 1 body from the owner's Media Library, 4 body from Unsplash (savannah elephant, coffee plant, chimpanzee, tree-resting lion; none labelled as Kyambura). No credits.
 - Could not open: ugandawildlife.org homepage and Queen Elizabeth park page (permission not answered); UWA's 2027 tariff PDF not re-opened this run.
-
-## 2026-11-30 18:35 Trip Optimiser
-- Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run, as the scheduled task says to stop here). Catch-up not needed (queue empty). Price tiers not added (the scheduled prompt says do nothing else once the queue is empty).
-- Could not open: none.
-
-## 2026-11-30 16:55 | Market agent uk-ie-au-nz (catch-up for 27 Nov)
-- "How to Plan a Kenya and Zanzibar Holiday Around One Short Flight From Nairobi" https://divulgeadventures.com/kenya-and-zanzibar-holiday/ (queue row 6, focus keyword "kenya and zanzibar holiday", Safari Themes; TOPIC_BANK KE-259 marked done). Status publish, scheduled 2026-11-30 17:00 +03:00 (08:00, 12:00, 14:00, 15:00, 16:00 taken); review score 8. Monday report added to markets/uk-ie-au-nz.md.
-- Queue row 5 (kenya safari cost in pounds) set to skip under the 30 Nov indexing brake (reworded cost guide in another currency). No research/gsc-weekly.md, so no pause.
-- Facts checked Nov 2026: NBO-ZNZ nonstop 1h20, about 33 flights a week (flightconnections); Qatar Airways DOH-ZNZ daily; FCDO Tanzania entry (e-visa, 6-month passport, ZIC/NIC inbound insurance up to 92 days) and safety pages; TravelHealthPro Tanzania (yellow fever from risk countries, malaria on Zanzibar); Smartraveller "reconsider your need to travel", SafeTravel "exercise increased caution"; x-rates 30 Nov (1 USD = 0.7669 GBP). Kenya eTA, US$44 health cover and Tanzania US$50 visa reused from earlier November checks.
-- Images: featured + 4 body, all owner photos (none used in the last 14 days), 0 Unsplash; no captions or credits. No field notes available.
-- Could not open: sussexexpress.co.uk BA Gatwick article (fetch error; not used).
-
-## 2026-11-30 15:29 | Market agent asia-gulf
-- "Which Indian Holiday Fits a Great Migration Tour From India? Match Your Leave to the Herds" https://divulgeadventures.com/great-migration-tour-from-india/ (queue row 4, focus keyword "great migration tour from india", Great Migration & River Crossing; no TOPIC_BANK match). Status publish, scheduled 2026-11-30 16:00 +03:00 (08:00, 12:00, 14:00, 15:00 taken); review score 9. Monday report added to markets/asia-gulf.md.
-- Angle kept apart from /great-migration-month-by-month/ and the India package posts: 2027 Indian holidays from the DoPT central government list (Id-ul-Fitr 10 Mar, Id-ul-Zuha 17 May, Independence Day 15 Aug Sun, Janmashtami 25 Aug, Ganesh Chaturthi 4 Sep restricted, Dussehra 9 Oct, Diwali 29 Oct) matched to herd positions; Kenya vs Tanzania side from India; INR prices of 4 Divulge migration trips at BoE 92.915 (23 Nov). Facts checked Nov 2026: Air Tanzania Mumbai-Dar daily since 1 Jun 2026 (ATTA notice), Mara fee US$100 to US$200 from 1 July (Narok County, as in the 29 Nov check), Serengeti US$82.60 incl. VAT, eTA and yellow fever reused from the 25-29 Nov checks.
-- Images: featured + 5 body, all owner photos, 0 Unsplash, none used in the last 14 days; no captions or credits. Credit check: no rule file or validate.py requires a credit and no posts/market-*.json has one, so nothing to strip. No field notes available. Added ganesh, chaturthi to spelling-allowlist.txt. No catch-up needed (29 Nov has asia-gulf entries; earlier dates are outside the window). No indexing brake (research/gsc-weekly.md does not exist).
-- Could not open: nation.africa Air Tanzania article (robots blocked; ATTA notice used instead).
-
-## 2026-11-30 14:05 | Market agent fr-it-es
-- "Nonstop to Mombasa or One Stop to Nairobi: Planning a Kenya Safari From Italy" https://divulgeadventures.com/kenya-safari-from-italy/ (queue row 3, focus keyword "kenya safari from italy"; TOPIC_BANK KE-179 marked done)
-- Status publish, scheduled 2026-11-30 15:00 Nairobi (08:00, 12:00 and 14:00 already taken); review score 9. Monday report added to markets/fr-it-es.md. No catch-up needed (29 Nov has an fr-it-es entry; earlier dates are outside the window). No indexing brake (research/gsc-weekly.md does not exist).
-- Facts (checked Nov 2026): Viaggiare Sicuri Kenya PDF (updated 8 Oct 2026: zones, eTA, US$44 health insurance, yellow fever transit rule); Neos nonstop to Mombasa from VRN year-round and MXP/FCO/BRI/CAG/CTA seasonal (flightconnections); Etihad MXP-NBO from EUR587, Ethiopian MXP from EUR563 and FCO from EUR702; ECB rate 1.0957 (27 Nov, from the dach run); KWS Tsavo US$80; Divulge prices from site-data trips.
-- Images: featured + 5 body, all owner photos, 0 Unsplash; no captions or credits. No posts/market-*.json contains a credit and no rule file requires one, so nothing to strip. No field notes available. Added viaggiare, sicuri, nel to spelling-allowlist.txt.
-- Could not open: viaggiaresicuri.it country web page (used its official PDF instead), flightconnections NBO page, ECB page, Air France Rome-Nairobi page (all fetch errors).
-
-## 2026-11-30 13:35 Trip Optimiser
-- Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run, as the scheduled task says to stop here). Price tiers (TRIP_GUIDE "each run" rule) not added: the scheduled prompt says to do nothing else when the queue is empty and not to open divulgeadventures.com (the tiers check needs /wp-json/dvg/v1/trip-prices). Catch-up not needed (queue empty).
-- Could not open: none.
-
-## 2026-11-30 12:48 | New post 1 (catch-up for 29 Nov)
-- "Group Travel Insurance for a Safari Now Starts With Kenya's and Tanzania's Entry Cover" – https://divulgeadventures.com/group-travel-insurance-safari/
-- Kenya (cycle step 3), group row KE-390, Safari Planning Tips; status publish, review score 8; scheduled for 14:00 Nairobi time. Focus keyword refined from "travel insurance for group safari" to "group travel insurance" (the phrase people search; the long phrase could not reach the validator's density naturally). Catch-up: 29 Nov had no general posts and no run-log entries, so today's target is 4 (2 + 2 catch-up); this run wrote the first. No posts at all on 30 Nov before this run.
-- Facts checked Nov 2026: Kenya visitor health insurance ~US$44 via eTA/eCitizen from Oct 2026, High Court cleared it 7 Oct, US$50,000 gazetted minimum benefits (Fragomen, Kenyans.co.ke, VisasNews); Tanzania NIC inbound policy from 1 Oct 2026, US$44 adults / US$22 children 3-17, 10% off for 10+ adults, 92 days, EAC/SADC residents exempt (Norwegian embassy, ATTA); Zanzibar ZIC US$44 since Oct 2024 (Tanzanian embassy). OWNER CHECK: reports conflict on whether Kenya accepts a home policy instead of the Kenyan one; the post tells groups to assume everyone buys it.
-- Images: featured + 5 body, all from the owner's Media Library, 0 Unsplash; no credits. No field notes available.
-- Could not open: etakenya.go.ke/faqs (fetch permission not answered; linked as the official source), gov.uk Kenya and Tanzania entry-requirements pages (permission not answered), nation.africa court article (robots blocked).
-
-## 2026-11-30 12:05 | Market agent dach-nl-be
-- "A Sustainable Safari in Kenya Starts With Who Owns the Land You Sleep On" https://divulgeadventures.com/sustainable-safari-in-kenya/ (queue row 6; focus keyword refined from "sustainable safari kenya" to "sustainable safari in kenya" so it reads naturally at the density validate.py needs). Safari Themes; status publish, scheduled 2026-11-30 12:00 +03:00; review score 9. Kept apart from /masai-mara-sustainable-tourism/ (Mara eco lodges): conservancy model across Kenya, checking eco claims, plastics rules, routes from DACH/NL/BE, EUR/CHF prices of 3 Divulge conservancy trips (ECB 27 Nov 2026).
-- Facts checked Nov 2026: KWCA 2024 report (245 conservancies, 10.6 M ha, 15% of land, 1.3 M households, 65% of wildlife outside parks); UNEP (protected-areas single-use plastics ban from 5 Jun 2020, bag ban 2017); Magical Kenya DE (Gold eco-rated lodges, local-hiring figures); Grevy's Zebra Trust; Mara fees, KWS, KLM, Lufthansa, eTA reused from the 29 Nov checks.
-- Images: 5 owner photos (featured Amboseli elephants + 4 body: Laikipia Grevy's zebra, Tsavo East vehicles, Madaraka Express, Samburu zebra), 0 Unsplash, none used in the last 14 days; no photo credits. Credit check: nothing in MARKET_AGENT.md, TEMPLATE.md, CONTENT_MAP.md, POST_FORMAT.md or validate.py requires a credit and no posts/market-*.json has one, so nothing to strip. No field notes available. Indexing brake: research/gsc-weekly.md does not exist, so no pause. Catch-up: 29 Nov has dach-nl-be entries, none missed. Monday report in markets/dach-nl-be.md.
-- Could not open: ecotourismkenya.org (fetch permission not answered), so the eco-rating scheme is cited via Magical Kenya only.
-
-## 2026-11-30 08:05 | Weekly Search Console review
-- Not done: Claude in Chrome could not be reached (the Chrome tools were not available to this cloud run), so Search Console was not opened and no GSC data was read.
-- No queue, market or research files changed; research/gsc-weekly.md not written this week.
-- To fix: run it while Chrome with the Claude extension is open and signed in to Search Console, or set the task to "Require this computer" in the Claude desktop app.
-
-## 2026-11-30 07:41 Trip Optimiser (extra run)
-- Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run).
-- The manual run asked for the budget-to-mid-range conversion of rows C1 (13674) and C2 (13678). Not done: TRIP_QUEUE.md (owner commit 2c17593, 07:35 today) marks C1-C6 as skip and says they stay budget trips with no price tiers. If the conversion is wanted after all, set C1/C2 back to `todo` and restore the conversion note; for C2 also name the mid-range Serengeti and crater-rim lodges (Serengeti Sopa is now the luxury Serengeti Explorer; Ngorongoro Explorer opens June 2027).
-- Could not open: none.
-
-## 2026-11-30 07:39 Trip Optimiser (scheduled)
-- Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run). This run had started from the pre-07:35 queue and wrote mid-range conversions of C1 (13674) and C3 (13680) with price tiers; on push it met the owner's commit 2c17593 (budget trips kept, C1-C6 skip), so none of that work was pushed. No catch-up: the queue is empty.
-- Could not open: none.
-
-## 2026-11-30 07:40 Trip Optimiser (extra run)
-- Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run).
-- The manual run asked for the budget-to-mid-range conversion of rows C3 (3-day-budget-uganda-safari-murchison-falls, 13680) and C4 (budget-rwanda-safari, 11562). Not done: TRIP_QUEUE.md (owner commit 2c17593, 07:35 today) marks C1-C6 as skip and says the budget trips keep their titles, budget lodges, category and single price, with no tiers. To go ahead, set C3 and C4 back to `todo` and restore the conversion note above the queue table, then run again.
-
-## 2026-11-30 07:39 Trip Optimiser
-- Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run). This scheduled run started from the queue before the owner's 07:35 commit 2c17593 and wrote a mid-range conversion of C1 (13674) and C2 (13678) with price tiers; the push hit the owner's change ("budget trips stay budget, no tiers"), so that work was discarded unpushed and nothing about the budget trips changed. Catch-up for 29 Nov not needed (queue empty).
-
-## 2026-11-30 07:39 Trip Optimiser (extra run)
-- Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run).
-- The manual run asked for the budget-to-mid-range conversion of row C5 (5-day-budget-namibia-camping-safari, 13676). Not done: TRIP_QUEUE.md (owner commit 2c17593, 07:35 today) marks C1-C6 as skip and says they stay budget trips with no price tiers, and the conversion note the request refers to is no longer above the queue table. To go ahead, set C5 back to `todo` and restore the conversion note, then run again.
-

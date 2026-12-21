@@ -1506,3 +1506,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/11/lemesho-route-uhuru-peak-mt-kilimanjaro.jpeg | kilimanjaro-climb-from-france
 2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/11/mt-kilimanjaro-hike.jpeg | kilimanjaro-climb-from-france
 2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/11/Lemosho-Route-8-Day-Climb.jpeg | kilimanjaro-climb-from-france
+2026-12-21 | https://images.unsplash.com/photo-1667377532685-7048d322143e | katavi-national-park
+2026-12-21 | https://images.unsplash.com/photo-1516465675917-6856496ffa3d | katavi-national-park
+2026-12-21 | https://images.unsplash.com/photo-1562856928-b16c735cea87 | katavi-national-park
+2026-12-21 | https://images.unsplash.com/photo-1516466094808-e1b2ab1694bc | katavi-national-park
+2026-12-21 | https://images.unsplash.com/photo-1695302938665-1853a2c35994 | katavi-national-park
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/01/divulge_adventures_safari-98-scaled.jpg | katavi-national-park
