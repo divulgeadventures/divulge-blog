@@ -1,5 +1,7 @@
 # Germany, Austria, Switzerland, Netherlands & Belgium market agent reports (newest first)
 
+2026-12-21 (catch-up for 19 Dec): https://divulgeadventures.com/mount-kenya-climb/ (mount kenya climb; queue row 17), score 9
+
 ## 2026-12-21 (Monday report)
 2026-12-21: https://divulgeadventures.com/self-drive-safari-kenya/ (self drive safari; queue row 10 'self drive vs guided safari kenya'), score 9
 

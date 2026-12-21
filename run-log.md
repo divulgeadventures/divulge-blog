@@ -4,6 +4,14 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-21 11:45 | Market agent dach-nl-be (catch-up for 19 Dec)
+- "Point Lenana in Four or Five Days: Planning a Mount Kenya Climb From Europe" https://divulgeadventures.com/mount-kenya-climb/ (SEO title "Mount Kenya Climb: 4 Routes to Point Lenana, Clear Prices"; queue row 17, focus keyword refined to "mount kenya climb"; TOPIC_BANK KE-024 marked done). Safari Planning Tips; status publish, scheduled 2026-12-21 12:00 +03:00; review score 9; about 3,200 words; validate.py PASS. First Mount Kenya post on the site.
+- Why a catch-up: 19 Dec (odd date) had no dach-nl-be entry and is still inside the 2-day window today (the 00:26 run skipped it); today's normal post is the 00:26 entry. 20 Dec is even, so nothing else is owed.
+- Topic order: row 14 (Kilimanjaro climb from Germany) left `todo` for the next run, because /kilimanjaro-climb-from-france/ and /kilimanjaro-trek-from-india/ both went out today with the same EUR prices and routes, and a third one today would look mass-produced. Row 15 set to skip (overlaps /tanzania-safari-from-germany/, which already covers Amsterdam). Row 16 (German-speaking guides) left `todo`: the field note is one line, so the owner should add detail (lead time, extra cost, which trips) before it is written. 3 todo rows left (14, 16, 18).
+- Facts: Mount Kenya park fee US$70 adult / US$35 child (KWS fee PDF, as read in this morning's run; the PDF could not be opened again in this run). Flights reused from this market's posts with their sources (Lufthansa FRA, KLM/Kenya Airways AMS, Brussels Airlines BRU, no nonstop from AT/CH), eTA and US$44 health cover, NHS altitude sickness, NHS Fit for Travel malaria. Routes, camps, start times and prices from 7 Divulge trip pages; euros/francs at ECB 14 Dec (US$1.0754, CHF 0.9306 per euro). Field note used: German- and Dutch-speaking guides (16 Dec).
+- Images: featured + 5 body, all owner photos of Mount Kenya climbs (none used before), 0 Unsplash; chosen from titles, not viewed; no captions or credits. Credit check: no credit captions in posts/market-*.json and no credit requirement in the rule files or validate.py. DE/NL title and meta added to translations (to paste). Note for uk-ie-au-nz: its row 18 "mount kenya trekking holiday" now overlaps this post.
+- Could not open: KWS fee PDF and the UNESCO Mount Kenya page (fetch permission not answered); UNESCO is linked for the World Heritage status only.
+
 ## 2026-12-21 11:10 | Weekly Search Console review
 - Not done for the second week running: no data source worked, so no report, queue rows or market lines (research/gsc-weekly.md unchanged; latest report is still 7 Dec).
 - (a) Claude in Chrome: not available to this cloud scheduled run (no Chrome tools in the session).

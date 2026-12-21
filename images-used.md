@@ -1517,3 +1517,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/12/safari-holidays-2027.jpg | migration-safari-from-the-uk
 2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/05/Mara-Triangle.webp | migration-safari-from-the-uk
 2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/12/jkia-to-wilson-airport-transfer.jpg | migration-safari-from-the-uk
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/11/C-Mt-kenya-climb.jpg | mount-kenya-climb
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2025/11/DSC_0031-scaled.jpg | mount-kenya-climb
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/11/mount-Kenya-burguret-chogoria-traverse.jpg | mount-kenya-climb
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/11/mt-kenya-naro-moru-to-rutundu.jpg | mount-kenya-climb
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/11/MOUNTKK.jpg | mount-kenya-climb
+2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/11/1-10-day-mt-kenya-trek-and-safari.jpg | mount-kenya-climb

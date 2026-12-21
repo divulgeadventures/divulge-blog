@@ -26,3 +26,7 @@ Paste each into GTranslate's editor on the /nl/ page, then change "to paste" to 
 ### /nl/self-drive-safari-kenya/ (2026-12-21) | status: to paste
 - Title (max 60 characters): Kenia safari zelf rijden of met gids? 7 eerlijke punten
 - Meta description (max 155 characters): Kenia safari zelf rijden: rijbewijs, links rijden, parkkosten en wegen, vergeleken met een privé Kenia rondreis met Nederlandstalige gids.
+
+### /nl/mount-kenya-climb/ (2026-12-21) | status: to paste
+- Title (max 60 characters): Mount Kenya beklimmen: 4 routes naar Point Lenana, prijzen
+- Meta description (max 155 characters): Mount Kenya beklimmen vanuit Europa: 4 routes naar Point Lenana, vluchten naar Nairobi, beste maanden en prijzen in euro. Ideaal met een Kenia rondreis.
