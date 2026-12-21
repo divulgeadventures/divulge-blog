@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-21 11:10 | Weekly Search Console review
+- Not done for the second week running: no data source worked, so no report, queue rows or market lines (research/gsc-weekly.md unchanged; latest report is still 7 Dec).
+- (a) Claude in Chrome: not available to this cloud scheduled run (no Chrome tools in the session).
+- (b) Windsor.ai: still paused. Free plan allows 1 account but 3 Search Console properties are connected. OWNER: in Windsor, disconnect https://www.divulgeadventures.com/ and https://divulgeadventures.com/, keep sc-domain:divulgeadventures.com (or upgrade to Basic).
+- (c) Supermetrics: Google Search Console source still not signed in (NOT_AUTHENTICATED).
+- Nothing changed in Search Console, Windsor, Supermetrics or WordPress.
+
 ## 2026-12-21 09:55 | Market agent uk-ie-au-nz (catch-up for 19 Dec)
 - "School Holidays and the Mara River: Timing Your Great Migration Trip From Britain and Ireland" https://divulgeadventures.com/migration-safari-from-the-uk/ (SEO title "Migration Safari From the UK: 5 Best Summer Weeks"; queue row 14, focus keyword refined to "migration safari from the uk"; no matching TOPIC_BANK row). Great Migration & River Crossing; status publish, scheduled 2026-12-21 11:00 +03:00 (10:00 taken); review score 9; about 2,600 words; validate.py PASS.
 - Why a catch-up: 19 Dec (odd date) had no uk-ie-au-nz entry and is still inside the 2-day window today; today's normal post is the 00:35 entry (/kenya-easter-safari/). 20 Dec is even, so nothing else is owed.
