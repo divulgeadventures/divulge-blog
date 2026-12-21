@@ -35,3 +35,7 @@ Paste each into GTranslate's editor on the /es/ page, then change "to paste" to 
 ### /es/kilimanjaro-climb-from-france/ (2026-12-21) | status: to paste
 - Title (max 60 characters): Subir el Kilimanjaro: vuelo desde París, rutas y precios
 - Meta description (max 155 characters): Subir el Kilimanjaro: vuelo directo desde París, las mejores rutas, precios en euros con tasas del parque, temporadas y entrenamiento.
+
+### /es/mount-kilimanjaro/ (2026-12-21) | status: to paste | priority: high (GSC: 270 impressions for "mount kilimanjaro" at position 4.2, 0 clicks)
+- Title (max 60 characters): Monte Kilimanjaro: guía 2027 para subir, 6 rutas y costes
+- Meta description (max 155 characters): Sube al Monte Kilimanjaro: las mejores rutas, cuándo ir, dificultad, costes, equipaje, consejos de altitud y cómo añadir un safari en Tanzania.
