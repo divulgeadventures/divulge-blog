@@ -1638,3 +1638,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-22 | https://images.unsplash.com/photo-1780599265096-f648acd58387?ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | voi-wildlife-lodge
 2026-12-22 | https://divulgeadventures.com/wp-content/uploads/2026/05/lugard-Falls.jpg | voi-wildlife-lodge
 2026-12-22 | https://images.unsplash.com/photo-1745526173912-216abd5ccd09?ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | voi-wildlife-lodge
+2026-12-22 | https://divulgeadventures.com/wp-content/uploads/2026/05/close-up-of-a-mountain-gorilla-face-in-bwindi-impenetrable-forest.jpg | best-time-to-visit-uganda
+2026-12-22 | https://divulgeadventures.com/wp-content/uploads/2026/05/mountain-gorilla-eating-leaves-in-bwindi-impenetrable-forest-uganda.jpg | best-time-to-visit-uganda
+2026-12-22 | https://divulgeadventures.com/wp-content/uploads/2026/05/4-day-kidepo-valley-national-park-safari-savannah-landscape-in-kidepo-valley-nat.jpg | best-time-to-visit-uganda
+2026-12-22 | https://divulgeadventures.com/wp-content/uploads/2026/05/chimpanzee-resting-in-a-tree-in-kibale-national-park-uganda.jpg | best-time-to-visit-uganda
+2026-12-22 | https://divulgeadventures.com/wp-content/uploads/2026/05/rainbow-over-murchison-falls-on-the-nile-in-uganda.jpg | best-time-to-visit-uganda
+2026-12-22 | https://divulgeadventures.com/wp-content/uploads/2026/10/shoebill-stork-in-uganda.jpg | best-time-to-visit-uganda

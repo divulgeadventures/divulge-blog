@@ -66,13 +66,13 @@ Add one idea per line as `- [ ] your idea`. The daily task writes the oldest unc
 - [x] Kyambura Gorge Lodge, Queen Elizabeth NP review (keyword "kyambura gorge lodge"). Accommodation Guide category; honest review style (location, rooms, food, activities, who it suits, best time); no invented prices or awards; link the trips that use it and the matching destination page. — written 2026-11-30: https://divulgeadventures.com/kyambura-gorge-lodge/
 - [ ] Mountain Gorilla View Lodge, Volcanoes NP Rwanda review (keyword "mountain gorilla view lodge"). Accommodation Guide category; honest review style (location, rooms, food, activities, who it suits, best time); no invented prices or awards; link the trips that use it and the matching destination page.
 - [ ] Chobe Safari Lodge, Kasane Botswana review (keyword "chobe safari lodge"). Accommodation Guide category; honest review style (location, rooms, food, activities, who it suits, best time); no invented prices or awards; link the trips that use it and the matching destination page.
-- [ ] Kenya vs Tanzania safari (which to choose: wildlife, cost, crowds, migration timing; honest comparison)
+- [x] Kenya vs Tanzania safari (which to choose: wildlife, cost, crowds, migration timing; honest comparison) — covered 2026-12-22 by https://divulgeadventures.com/kenya-vs-tanzania-safari/
 - [ ] Uganda gorilla permit cost (UWA price, how to book, habituation vs trekking permit)
 - [ ] Botswana safari cost (budget tiers, fly-in costs, Okavango vs Chobe price)
 - [ ] Kilimanjaro climb cost (park fees, route cost differences, tips, what's included)
-- [ ] Private vs group safari (cost, flexibility, who each suits)
-- [ ] How many days do you need for a Kenya safari (3/5/7/10-day plans)
-- [ ] Best time to visit Uganda (month by month: gorillas, chimps, rains)
+- [x] Private vs group safari (cost, flexibility, who each suits) — covered 2026-12-22 by https://divulgeadventures.com/private-vs-group-safari/
+- [x] How many days do you need for a Kenya safari (3/5/7/10-day plans) — covered 2026-12-22 by https://divulgeadventures.com/how-many-days-for-a-safari/
+- [x] Best time to visit Uganda (month by month: gorillas, chimps, rains) — written 2026-12-22: https://divulgeadventures.com/best-time-to-visit-uganda/
 - [ ] Best time to visit Rwanda (month by month: gorillas, Akagera, Nyungwe)
 - [ ] Mara River crossings guide (when and where they happen, crossing points, how to plan)
 - [ ] Murchison Falls National Park guide
