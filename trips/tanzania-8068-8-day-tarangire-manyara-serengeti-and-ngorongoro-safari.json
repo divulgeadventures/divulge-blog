@@ -66,6 +66,50 @@
     "alt": "Wildlife moment from a Divulge Adventures Kenya and Tanzania safari"
    }
   ],
-  "status": "publish"
+  "status": "publish",
+  "itinerary": [
+   {
+    "label": "Day 1",
+    "title": "Arrival at Arusha",
+    "content": "<p>Arrive at Kilimanjaro International Airport. As you walk out of the airport, your personal Divulge Adventures guide greets you with a warm smile and welcome \"Karibu Tanzania\" and transfers you to Arusha (~1 hour drive) for relaxation and safari briefing. Overnight at Mt. Meru Hotel.</p>"
+   },
+   {
+    "label": "Day 2",
+    "title": "Arusha - Tarangire National Park",
+    "content": "<p>After your delicious morning breakfast, you will exit Arusha and drive to Tarangire National Park (~2.5–3 hours). Full-day game drives in this baobab-rich park, renowned for massive elephant herds and excellent predator sightings. Picnic lunch. Late afternoon transfer to the Lake Manyara escarpment area (~1 hour). Dinner and Overnight at Ngorongoro Coffee Lodge.</p>"
+   },
+   {
+    "label": "Day 3",
+    "title": "Tarangire National Park - Lake Manyara National Park",
+    "content": "<p>After your delicious morning breakfast, you will drive to Lake Manyara National Park for a game drive in a magical destination famous for tree-climbing lions, large elephant herds, soda lake flamingos, and varied habitats (groundwater forest, rift valley views). Afternoon transfer to Karatu area (~1–1.5 hours). Dinner and Overnight at Ngorongoro Coffee Lodge.</p>"
+   },
+   {
+    "label": "Day 4",
+    "title": "Lake Manyara National Park - Serengeti National Park",
+    "content": "<p>After your steamy hot breakfast, you will drive from Karatu to Serengeti (~5 hours), transiting Ngorongoro Conservation Area with scenic stops and possible wildlife viewing en route. This starts three days of extensive game drives across the endless plains, focusing on central/southern regions for calving season wildebeest herds and big cat action. Dinner and Overnight at Tamba Tented Camp.</p>"
+   },
+   {
+    "label": "Day 5",
+    "title": "Full Day in Serengeti National Park",
+    "content": "<p>Experience the ultimate Tanzania Safari with a full day exploring the vast Serengeti plains. Witness the legendary Great Migration and track the \"Big Five\" across golden savannas, with a sunrise game drive to spot elusive predators. Dinner and Overnight at Tamba Tented Camp.</p>"
+   },
+   {
+    "label": "Day 6",
+    "title": "Second Full Day in Serengeti National Park",
+    "content": "<p>Your Tanzania Safari continues with another full day on the Serengeti plains, from an early game drive to a sunset excursion near iconic acacia trees. Spend your last Serengeti night under the stars, surrounded by the incredible sounds of Africa’s most famous wilderness sanctuary. Dinner and Overnight at Tamba Tented Camp.</p>"
+   },
+   {
+    "label": "Day 7",
+    "title": "Serengeti National Park - Ngorongoro Crater",
+    "content": "<p>Morning after breakfast exit Serengeti National Park with a packed lunch and head to Ngorongoro crater (~3–4 hours). Upon arrival, descend into the crater for a game drive (picnic lunch on the floor). Exceptional density of wildlife: black rhinos, lion prides, elephants, hyenas, and more in this natural wonder. Ascend in the evening, dinner and overnight at Ngorongoro Coffee Lodge.</p>"
+   },
+   {
+    "label": "Day 8",
+    "title": "Ngorongoro Crater - Arusha",
+    "content": "<p>After your breakfast, depending on your flight time you will be transferred to Kilimanjaro Airport (~4–5 hours) for your outbound flight (suitable for evening departures; morning flights may require adjustment).</p><p>This itinerary is flexible: we can adjust for flight times, or add a hot-air balloon ride or cultural visits (e.g., a Maasai village).</p>"
+   }
+  ],
+  "duration": 8,
+  "nights": 7
  }
 ]

@@ -1,0 +1,11 @@
+{
+ "note": "22 Dec 2026, owner: correct the title of trip 8068 (stray semicolon and '&'). Slug unchanged. Its 8-tab itinerary and 8-day duration come from the trip file.",
+ "changes": [
+  {
+   "type": "post",
+   "id": 8068,
+   "expect_title": "8 Day Tanzania Safari; Tarangire, Manyara, Serengeti, & Crater",
+   "title": "8 Day Tanzania Safari: Tarangire, Manyara, Serengeti and Ngorongoro Crater"
+  }
+ ]
+}
