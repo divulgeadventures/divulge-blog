@@ -4,6 +4,9 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-22 22:55 | Owner session: lead topics widened
+- Owner: posts are for people planning, searching for and intending to book a Kenya or Tanzania safari of 4+ days, not only choosing and pricing. MARKET_AGENT.md and CONTENT_MAP.md updated (when to go, how many days, where to stay by area, getting there and how to book now fit). Two held rows are back: kenya election 2027 travel, kenya safari and dubai stopover.
+
 ## 2026-12-22 22:50 | Owner session: daily blog task also on lead topics
 - CONTENT_MAP.md "How to pick today's post": new LEADS FIRST rule (Kenya and Tanzania itineraries, costs, comparisons, safari and beach, from-country posts only). It pauses owner ideas, the daily group post and lodge or park guides until the owner lifts it. Same rule as the market agents.
 
