@@ -4,6 +4,11 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-22 22:45 | Owner session: Luxury price leads on two luxury trips
+- Owner: 8080 "7 Day Luxury Mara River Crossing Safari" leads with Luxury (USD 2,850), not Mid-range (USD 1,620). Same change for 9538 "8 Day Tanzania Luxury Safari" (USD 3,588), which the owner had already asked to lead with Luxury but still showed USD 2,160 in its headline price. All three levels stay bookable.
+- New change type tier_lead in wpcode/divulge-site-fixes.php (NOT LIVE until pasted); fixes/2026-12-22-04-luxury-trips-lead-price.json is applied right after that.
+- Trip Optimiser: on 8080 and 9538 the lead price is the Luxury one; keep it in the title, meta, overview and FAQs.
+
 ## 2026-12-22 22:40 | Owner session: push for long Kenya and Tanzania safari leads
 - wpcode/divulge-lead-boost.php (NOT LIVE until the owner pastes it in WPCode): homepage slider features six Kenya and Tanzania safaris of 7 to 12 days (replacing Rwanda and Uganda); matching trips on blog posts are 4 days or more, longer ones first, no climbs unless the post is about climbing, shown about halfway down; "the price is on request" becomes the live From price; booking and payment summary on trips of 4+ days (from the Terms page).
 - TRIP_QUEUE.md: ten long safaris moved to the top with extra lead checks.

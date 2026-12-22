@@ -21,6 +21,8 @@
  *                     Sets Mid-range, Luxury and Premium Luxury packages (low-season from prices); Mid-range becomes the "From" price.
  *  - trip_price:      { "type":"trip_price", "id":123, "source_trip":8080, "price":2070, "sale_price":0, "dry_run":true }
  *                     Gives a trip a "From" price (copies the package set-up of a priced trip). dry_run only reports.
+ *  - tier_lead:       { "type":"tier_lead", "id":123, "lead":"luxury", "expect_price":2850 }
+ *                     Shows that level's price as the trip's "From" price and puts it first. The other levels stay available.
  * Every "expect..." value is checked first; if the site does not match, that change is skipped and logged.
  */
 
@@ -34,6 +36,10 @@ if ( ! defined( 'DVG_FIX_TOKEN' ) )  define( 'DVG_FIX_TOKEN', '' ); // leave emp
 add_action( 'init', function () {
 	if ( ! wp_next_scheduled( 'dvg_site_fixes' ) ) {
 		wp_schedule_event( time() + 120, 'hourly', 'dvg_site_fixes' );
+	}
+	if ( '2' !== get_option( 'dvg_fixes_version' ) && ! get_transient( 'dvg_fixes_soon' ) ) {
+		set_transient( 'dvg_fixes_soon', 1, HOUR_IN_SECONDS );
+		wp_schedule_single_event( time() + 5, 'dvg_site_fixes', array( 'update' ) ); // run right after this snippet is updated
 	}
 } );
 add_action( 'dvg_site_fixes', 'dvg_fixes_run' );
@@ -222,6 +228,10 @@ if ( ! function_exists( 'dvg_fix_apply' ) ) {
 
 		if ( 'trip_tiers' === $type ) {
 			return dvg_fix_trip_tiers( $c );
+		}
+
+		if ( 'tier_lead' === $type ) {
+			return dvg_fix_tier_lead( $c );
 		}
 
 		return 'unknown change type "' . $type . '", skipped.';
@@ -442,7 +452,7 @@ if ( ! function_exists( 'dvg_fix_trip_tiers' ) ) {
 		update_post_meta( $id, 'dvg_tier_packages', $made );
 		update_post_meta( $id, 'packages_ids', $ids );
 		update_post_meta( $id, 'primary_package', $made['mid'] );
-		update_post_meta( $id, 'dvg_tiers', array( 'mid' => $tiers['mid'][1], 'luxury' => $tiers['luxury'][1], 'premium' => $tiers['premium'][1] ) );
+		update_post_meta( $id, 'dvg_tiers', array( 'mid' => $tiers['mid'][1], 'luxury' => $tiers['luxury'][1], 'premium' => $tiers['premium'][1] ) ); // resets any tier_lead: add a tier_lead change after it if needed
 		$from = $tiers['mid'][1];
 		update_post_meta( $id, 'wp_travel_engine_setting_trip_price', (string) $from );
 		update_post_meta( $id, 'wp_travel_engine_setting_trip_actual_price', (string) $from );
@@ -450,6 +460,38 @@ if ( ! function_exists( 'dvg_fix_trip_tiers' ) ) {
 		update_post_meta( $id, '_s_has_sale', 'no' );
 		dvg_fix_purge_caches( $id );
 		return 'trip_tiers "' . get_the_title( $id ) . '" (' . $id . '): ' . implode( ', ', $out ) . '.';
+	}
+}
+
+if ( ! function_exists( 'dvg_fix_tier_lead' ) ) {
+	function dvg_fix_tier_lead( $c ) {
+		$id    = isset( $c['id'] ) ? (int) $c['id'] : 0;
+		$lead  = isset( $c['lead'] ) ? (string) $c['lead'] : '';
+		$tiers = get_post_meta( $id, 'dvg_tiers', true );
+		$made  = get_post_meta( $id, 'dvg_tier_packages', true );
+		if ( 'trip' !== get_post_type( $id ) || ! in_array( $lead, array( 'mid', 'luxury', 'premium' ), true ) || ! is_array( $tiers ) || ! is_array( $made ) || empty( $tiers[ $lead ] ) || empty( $made[ $lead ] ) || ! get_post( (int) $made[ $lead ] ) ) {
+			return 'tier_lead ' . $id . ': needs a trip that already has that price level.';
+		}
+		$from = (int) $tiers[ $lead ];
+		if ( isset( $c['expect_price'] ) && (int) $c['expect_price'] !== $from ) {
+			return 'tier_lead ' . $id . ': skipped, ' . $lead . ' is now $' . $from . '.';
+		}
+		$ids = array( (int) $made[ $lead ] );
+		foreach ( array( 'mid', 'luxury', 'premium' ) as $k ) {
+			if ( $k !== $lead && ! empty( $tiers[ $k ] ) && ! empty( $made[ $k ] ) ) {
+				$ids[] = (int) $made[ $k ];
+			}
+		}
+		$tiers['lead'] = $lead;
+		update_post_meta( $id, 'dvg_tiers', $tiers );
+		update_post_meta( $id, 'packages_ids', $ids );
+		update_post_meta( $id, 'primary_package', (int) $made[ $lead ] );
+		update_post_meta( $id, 'wp_travel_engine_setting_trip_price', (string) $from );
+		update_post_meta( $id, 'wp_travel_engine_setting_trip_actual_price', (string) $from );
+		update_post_meta( $id, '_s_price', (string) $from );
+		update_post_meta( $id, '_s_has_sale', 'no' );
+		dvg_fix_purge_caches( $id );
+		return 'tier_lead "' . get_the_title( $id ) . '" (' . $id . '): leads with ' . $lead . ', from $' . $from . '.';
 	}
 }
 
@@ -467,7 +509,11 @@ if ( ! function_exists( 'dvg_tiers_table' ) ) {
 			$h  .= '<style>.dvg-tier{transition:border-color .25s,transform .25s,box-shadow .25s}.dvg-tier-row:hover .dvg-tier{border-color:#e3e3e3!important}.dvg-tier-row .dvg-tier:hover{border-color:' . $o . '!important;transform:translateY(-3px);box-shadow:0 8px 20px rgba(4,61,14,.12)}.dvg-tier-row .dvg-tier.is-sel{border-color:' . $o . '!important;background:#fdf6f0}.dvg-tier-pick{display:block;margin-top:6px;font-size:12px;font-weight:600;color:' . $o . '}</style><script>document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".dvg-tier");if(!b){return;}var row=b.parentNode;row.querySelectorAll(".dvg-tier").forEach(function(x){x.classList.remove("is-sel");x.style.borderColor="#e3e3e3";});b.classList.add("is-sel");var line="Preferred safari style: "+b.getAttribute("data-style")+" (from $"+b.getAttribute("data-price")+" per adult)";var w=document.getElementById("wte_enquiry_form_scroll_wrapper")||document.getElementById("dvg-enquiry");if(!w){return;}var ta=w.querySelector("textarea");if(ta){var v=ta.value.replace(/^Preferred safari style:[^\n]*\n?/,"");ta.value=line+"\n"+v;}w.querySelectorAll("input").forEach(function(f){if(/subject/i.test((f.name||"")+(f.id||""))&&f.type!=="hidden"){f.value=f.value.replace(/ \| .*$/,"")+" | "+b.getAttribute("data-style");}});w.scrollIntoView({behavior:"smooth",block:"start"});var n=w.querySelector("input[name=name]")||w.querySelector("input:not([type=hidden]):not([readonly]):not([name=website]):not([name*=subject])");if(n){setTimeout(function(){n.focus({preventScroll:true});},600);}});document.addEventListener("keydown",function(e){if((e.key==="Enter"||e.key===" ")&&e.target.classList&&e.target.classList.contains("dvg-tier")){e.preventDefault();e.target.click();}});</script>';
 		}
 		$h .= '<div class="dvg-tier-row" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px">';
-		foreach ( array( 'mid' => 'Mid-range', 'luxury' => 'Luxury', 'premium' => 'Premium Luxury' ) as $k => $label ) {
+		$levels = array( 'mid' => 'Mid-range', 'luxury' => 'Luxury', 'premium' => 'Premium Luxury' );
+		if ( ! empty( $tiers['lead'] ) && isset( $levels[ $tiers['lead'] ] ) ) {
+			$levels = array( $tiers['lead'] => $levels[ $tiers['lead'] ] ) + $levels; // the leading level comes first
+		}
+		foreach ( $levels as $k => $label ) {
 			if ( empty( $tiers[ $k ] ) ) {
 				continue;
 			}
@@ -504,6 +550,15 @@ if ( ! function_exists( 'dvg_fixes_run' ) ) {
 		$done = is_array( $done ) ? $done : array();
 		$hist = get_option( 'dvg_fixes_log', array() );
 		$hist = is_array( $hist ) ? $hist : array();
+		if ( '2' !== get_option( 'dvg_fixes_version' ) ) {
+			// Files an older version of this snippet did not understand are tried again once.
+			foreach ( $hist as $h ) {
+				if ( isset( $h['file'], $h['results'] ) && false !== strpos( implode( ' ', (array) $h['results'] ), 'unknown change type' ) ) {
+					$done = array_values( array_diff( $done, array( $h['file'] ) ) );
+				}
+			}
+			update_option( 'dvg_fixes_version', '2', false );
+		}
 		$log  = array();
 
 		$list = dvg_fix_gh_get( sprintf( 'https://api.github.com/repos/%s/%s/contents/fixes?ref=%s', rawurlencode( DVG_FIX_OWNER ), rawurlencode( DVG_FIX_REPO ), rawurlencode( DVG_FIX_BRANCH ) ) );

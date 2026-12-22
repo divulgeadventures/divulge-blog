@@ -17,7 +17,7 @@ Every trip below scored under 90 in Rank Math on 7 Dec 2026 (most 45-67). Work t
 - Add one FAQ on entry rules for each country visited (link our Kenya eTA and Tanzania visa posts) and one on deposit and payment: 30% to 40% deposit, balance 2 to 4 weeks before the safari, full rules at https://divulgeadventures.com/terms-and-conditions/.
 - Put the WhatsApp and free quote links in the first third of the overview as well as in the price box.
 - R69 known errors: it gives January to June as the best season while the river crossings are July to October; the overview says the price is on request although the page shows from USD 3,895; day 11 names Jacaranda Hotel but the page may link to another hotel (check, and ask the owner if unclear).
-- R63 known error: the meta description says from USD 2,850 (the Luxury price) while the page's lowest price is USD 1,620; name the level next to each price.
+- R63 (owner, 22 Dec 2026): this trip leads with its Luxury price, from USD 2,850; the meta description is right. Name the level next to each price, and mention Mid-range (from USD 1,620) only as the lower option.
 
 | # | Destination | Trip slug | ID | Status | Focus keyword | File |
 |---|---|---|---|---|---|---|
