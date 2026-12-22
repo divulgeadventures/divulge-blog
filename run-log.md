@@ -4,6 +4,9 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-22 22:50 | Owner session: daily blog task also on lead topics
+- CONTENT_MAP.md "How to pick today's post": new LEADS FIRST rule (Kenya and Tanzania itineraries, costs, comparisons, safari and beach, from-country posts only). It pauses owner ideas, the daily group post and lodge or park guides until the owner lifts it. Same rule as the market agents.
+
 ## 2026-12-22 22:45 | Owner session: Luxury price leads on two luxury trips
 - Owner: 8080 "7 Day Luxury Mara River Crossing Safari" leads with Luxury (USD 2,850), not Mid-range (USD 1,620). Same change for 9538 "8 Day Tanzania Luxury Safari" (USD 3,588), which the owner had already asked to lead with Luxury but still showed USD 2,160 in its headline price. All three levels stay bookable.
 - New change type tier_lead in wpcode/divulge-site-fixes.php (NOT LIVE until pasted); fixes/2026-12-22-04-luxury-trips-lead-price.json is applied right after that.
