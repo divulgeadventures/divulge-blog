@@ -60,8 +60,8 @@ Every trip below scored under 90 in Rank Math on 7 Dec 2026 (most 45-67). Work t
 | R45 | Kenya | great-migration-photography-safari | 11835 | done 2026-12-21 | great migration photography safari | photo-kenya-great-migration-photography-safari.json |
 | R46 | Kenya | 7-day-kenya-wildlife-photography-safari | 11827 | done 2026-12-22 | kenya wildlife photography safari | photo-kenya-7-day-kenya-wildlife-photography-safari.json |
 | R47 | Kenya | 5-day-kenya-bird-photography-safari | 11820 | done 2026-12-22 | kenya bird photography safari | photo-kenya-5-day-kenya-bird-photography-safari.json |
-| R48 | Kenya | 4-day-amboseli-photography-safari | 11813 | todo |  |  |
-| R49 | Kenya | 3-day-masai-mara-photography-safari | 11806 | todo |  |  |
+| R48 | Kenya | 4-day-amboseli-photography-safari | 11813 | done 2026-12-22 | 4 day amboseli photography safari | photo-kenya-4-day-amboseli-photography-safari.json |
+| R49 | Kenya | 3-day-masai-mara-photography-safari | 11806 | done 2026-12-22 | masai mara photography safari | photo-kenya-3-day-masai-mara-photography-safari.json |
 | R50 | Kenya | 8-day-great-migration-northern-tanzania | 9539 | todo |  | tanzania-9539-8-day-northern-tanzania-great-migration-safari.json |
 | R51 | Kenya | tanzania-luxury-safari | 9538 | todo |  | tanzania-9538-8-day-serengeti-ngorongoro-and-lake-eyasi-safari.json |
 | R52 | Kenya | 8-day-midrange-tanzania-safari | 9532 | todo |  | tanzania-9532-8-day-midrange-tanzania-safari.json |

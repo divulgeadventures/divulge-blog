@@ -4,6 +4,24 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-22 14:14 Trip Optimiser
+- Done (Rank Math 90+ pass, existing files updated): 4 Day Amboseli Photography Safari (11813, "4 day amboseli photography safari", photo-kenya-4-day-amboseli-photography-safari.json), 3 Day Masai Mara Photography Safari (11806, "masai mara photography safari", photo-kenya-3-day-masai-mara-photography-safari.json). Both pass validate_trip.py and trip_rankmath_check.py (about 3,020 and 3,190 words; density 0.86% and 0.78%). Amboseli keyword takes "4 day" because the validator calls "amboseli photography safari" too broad. Slugs unchanged, no force_slug.
+- Catch-up: none owed (21 Dec has 3 Trip Optimiser runs).
+- Prices as shown on the pages (tiers already set, both match the quick method): Amboseli from USD 1,260 (Luxury 1,880, Premium Luxury 2,850; 3 lodge nights); Masai Mara from USD 890 (Luxury 1,310, Premium Luxury 1,950; 2 camp nights).
+- Photos: Amboseli 6 owner + 0 Unsplash (featured: elephants grazing below Kilimanjaro; gallery adds the gerenuk photo), plus 2 owner photos in the overview (elephant family on a trail below Kilimanjaro, gerenuk). Masai Mara 6 owner + 0 Unsplash (featured: leopard on a tree branch; gallery adds lion on golden grass), plus 2 owner photos in the overview (lion on golden grass, leopard sleeping next to its catch). Old Unsplash crops in both files replaced by the full-size Media Library files of the same photos. Wrong alt prefixes dropped ("Southern Kenya birding safari:", "3 day Amboseli fly-in safari:"). Chosen from titles and alt text, not viewed. No credits; WhatsApp CTA uses the owner's new green-logo pill design (TEMPLATE.md, 22 Dec).
+- Fixed:
+  - Both old meta descriptions said "Price on request" on priced trips; now "From USD 1,260" and "From USD 890" with the three tiers in the price box.
+  - Masai Mara overview sent readers to the Magical Kenya tourism site "for park rules and fees"; the reserve is run by Narok County, so the link now goes to Narok County Government plus our Masai Mara entrance fee guide.
+  - Old one-line FAQ answers replaced with full answers in <p> tags (5 each); both files were missing the "id" field (added).
+  - No wrong tags seen on either page or their Related Trips cards (2 day Mara from Diani, 3 day Amboseli fly-in, Nairobi layover, 9 day Rift Valley birding, 2 days Tsavo West from Diani, 4 day Hell's Gate-Naivasha-Nakuru-Mara). No title typos. No itinerary typos.
+- Price tiers: the live price list (wp-json/dvg/v1/trip-prices) could not be opened (permission request not answered), so no new tiers this run. The 20 Dec 14:30 run found no untiered trips left.
+- OWNER to decide:
+  - Amboseli (11813): the page names no lodge for any of the 3 nights ("Accommodation as per the itinerary"). Please give the mid-range Amboseli lodge so it can go into the itinerary and FAQ.
+  - Masai Mara (11806): the page names no camp for the 2 nights. Please give the mid-range Mara camp.
+- Checks: no fee figure quoted in either overview; official links (KWS, Narok County Government) given without a "checked" date (not opened this run). Imports not yet checked on the live site.
+- Could not open: https://divulgeadventures.com/wp-json/dvg/v1/trip-prices, https://www.kws.go.ke/, https://www.narok.go.ke/ (permission requests not answered).
+- Next: R50 8-day-great-migration-northern-tanzania (9539), R51 tanzania-luxury-safari (9538).
+
 ## 2026-12-22 12:56 | New post 4 (catch-up for 20 Dec)
 - "Voi Wildlife Lodge on the Edge of Tsavo East: Rooms, Waterhole and Who It Suits" https://divulgeadventures.com/voi-wildlife-lodge/ (SEO title "Voi Wildlife Lodge: Is It the Best Base for Tsavo East?"). Kenya, Accommodation Guide; owner idea (bank row KE-331 done). Status publish, review score 9, scheduled 2026-12-22 14:00 +03:00; about 2,900 words; validate.py PASS. Numbered 4 because files 2 and 3 already exist today. Today's target is 4 (2 + 2 catch-up for 20 Dec), so one more catch-up post for 20 Dec is still owed; the 18:48 run should write it before the refresh.
 - Second Kenya post today: I first tried the two non-Kenya owner ideas, but Mountain Gorilla View Lodge (Rwanda) has no official website I could find and the Chobe Safari Lodge site (chobesafarilodge.com) would not load, so neither could be described from an official source. Both stay unticked in TOPIC_IDEAS.md for a later run. Owner: if you have the Mountain Gorilla View Lodge website address, add it to the idea line.
