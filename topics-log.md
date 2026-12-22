@@ -299,3 +299,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-12-21 | GUEST-WRITER | Safari Planning Tips | tanzania safari in november | tanzania-safari-in-november
 2026-12-21 | GUEST-WRITER | Safari Planning Tips | kenya safari in november | kenya-safari-in-november
 2026-12-22 | Kenya KE-321 | Accommodation Guide | kilaguni serena | kilaguni-serena
+2026-12-22 | Kenya KE-331 | Accommodation Guide | voi wildlife lodge | voi-wildlife-lodge

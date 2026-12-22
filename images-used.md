@@ -1633,3 +1633,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-22 | https://images.unsplash.com/photo-1612738332332-66b9b8c630e2?ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | kilaguni-serena
 2026-12-22 | https://divulgeadventures.com/wp-content/uploads/2026/01/Tsavo-West-National-Park-Shetani-Lava-Flow.jpg | kilaguni-serena
 2026-12-22 | https://images.unsplash.com/photo-1613061445510-e296bfedb73e?ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | kilaguni-serena
+2026-12-22 | https://images.unsplash.com/photo-1760199078746-40ff55132b77?ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | voi-wildlife-lodge
+2026-12-22 | https://images.unsplash.com/photo-1732548314474-2aff3b4e8e55?ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | voi-wildlife-lodge
+2026-12-22 | https://images.unsplash.com/photo-1780599265096-f648acd58387?ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | voi-wildlife-lodge
+2026-12-22 | https://divulgeadventures.com/wp-content/uploads/2026/05/lugard-Falls.jpg | voi-wildlife-lodge
+2026-12-22 | https://images.unsplash.com/photo-1745526173912-216abd5ccd09?ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | voi-wildlife-lodge
