@@ -4,6 +4,14 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-22 22:40 | Owner session: push for long Kenya and Tanzania safari leads
+- wpcode/divulge-lead-boost.php (NOT LIVE until the owner pastes it in WPCode): homepage slider features six Kenya and Tanzania safaris of 7 to 12 days (replacing Rwanda and Uganda); matching trips on blog posts are 4 days or more, longer ones first, no climbs unless the post is about climbing, shown about halfway down; "the price is on request" becomes the live From price; booking and payment summary on trips of 4+ days (from the Terms page).
+- TRIP_QUEUE.md: ten long safaris moved to the top with extra lead checks.
+- MARKET_AGENT.md and the five market queues: buying topics only, 8 new long-itinerary and cost rows; general-information rows put on hold.
+- fixes/2026-12-22-03-long-trip-titles.json: titles of 9532 (double space) and 8068 (retry; the & was stored as &amp;).
+- Why: 587 clicks in 28 days, 40% from Kenya, top page is team building; no trip page had more than 2 clicks.
+- Could not open: none.
+
 ## 2026-12-22 20:45 | Owner follow-up: 9538 luxury, 8068 title and day tabs
 - 9538 "8 Day Tanzania Luxury Safari" (owner: make it luxury, lead with the Luxury price): itinerary lodges changed to Arusha Coffee Lodge (night 1), Tarangire Treetops (2), Four Seasons Safari Lodge Serengeti (3-4), Lemala Ngorongoro Tented Camp (5), The Manor at Ngorongoro, Karatu (6), Gran Meliá Arusha (7). Overview, FAQ, meta and price box now lead with USD 3,588 (Luxury); Premium Luxury 5,860 and the mid-range version 2,160 are still mentioned. Tiers unchanged. Both checks PASS.
 - 8068 "8 Day Tanzania Safari; Tarangire, Manyara, Serengeti, & Crater": title corrected to "8 Day Tanzania Safari: Tarangire, Manyara, Serengeti and Ngorongoro Crater" (fixes/2026-12-22-02-tanzania-8068-title.json, slug unchanged). The "Day 05 & 06" tab split into Day 5 and Day 6 (8 tabs), `duration` 8 and `nights` 7 set in the trip file so the card no longer says 9 days. Typos fixed ("walk ou", "exit Arush", "descent into", "Three full days" on day 4). validate_trip.py PASS. R64 (its Rank Math 90+ pass) still todo.

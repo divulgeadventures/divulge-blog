@@ -11,6 +11,14 @@ The first 10 Kenya rows are in the owner's priority order. Rwanda trips were opt
 
 Every trip below scored under 90 in Rank Math on 7 Dec 2026 (most 45-67). Work these rows top to bottom BEFORE anything else in this file, following "Rank Math 90+ pass" in TRIP_GUIDE.md. Day trips and short excursions are excluded (owner). Budget trips keep their WordPress title, budget lodges and single price; only the SEO fields and overview change.
 
+**Long safaris first (owner, 22 Dec 2026):** the site gets traffic but few leads, so the ten long Kenya and Tanzania safaris below (R69, R52, R74, R72, R63, R53, R56, R57, R76, R70) were moved to the top. Do them in this order. On each one, besides the normal checks:
+- Remove contradictions: one best-season answer everywhere (overview, FAQ, facts), the price in the text equal to the price box, and no "price is on request".
+- Say who the trip suits, what changes between Mid-range, Luxury and Premium Luxury, and that the "From" price assumes 6 guests in low season.
+- Add one FAQ on entry rules for each country visited (link our Kenya eTA and Tanzania visa posts) and one on deposit and payment: 30% to 40% deposit, balance 2 to 4 weeks before the safari, full rules at https://divulgeadventures.com/terms-and-conditions/.
+- Put the WhatsApp and free quote links in the first third of the overview as well as in the price box.
+- R69 known errors: it gives January to June as the best season while the river crossings are July to October; the overview says the price is on request although the page shows from USD 3,895; day 11 names Jacaranda Hotel but the page may link to another hotel (check, and ask the owner if unclear).
+- R63 known error: the meta description says from USD 2,850 (the Luxury price) while the page's lowest price is USD 1,620; name the level next to each price.
+
 | # | Destination | Trip slug | ID | Status | Focus keyword | File |
 |---|---|---|---|---|---|---|
 | R1 | Kenya | 4-day-masai-mara-conservancy-walking-safari | 13756 | done 2026-12-07 | masai mara conservancy walking safari | kenya-13756-4-day-masai-mara-conservancy-walking-safari.json |
@@ -64,31 +72,31 @@ Every trip below scored under 90 in Rank Math on 7 Dec 2026 (most 45-67). Work t
 | R49 | Kenya | 3-day-masai-mara-photography-safari | 11806 | done 2026-12-22 | masai mara photography safari | photo-kenya-3-day-masai-mara-photography-safari.json |
 | R50 | Kenya | 8-day-great-migration-northern-tanzania | 9539 | done 2026-12-22 | great migration northern tanzania | tanzania-9539-8-day-northern-tanzania-great-migration-safari.json |
 | R51 | Kenya | tanzania-luxury-safari | 9538 | done 2026-12-22 | luxury safari in tanzania | tanzania-9538-8-day-serengeti-ngorongoro-and-lake-eyasi-safari.json |
+| R69 | Kenya | 12-days-magical-kenya-tanzania-safari | 7380 | todo |  | kenya-7380-12-day-kenya-and-tanzania-safari.json |
 | R52 | Kenya | 8-day-midrange-tanzania-safari | 9532 | todo |  | tanzania-9532-8-day-midrange-tanzania-safari.json |
+| R74 | Kenya | 8-days-tanzania-zanzibar-classic-safari-beach | 6840 | todo |  | tanzania-6840-8-day-serengeti-and-zanzibar-safari.json |
+| R72 | Kenya | amboseli-nakuru-masai-mara-safari | 7356 | todo |  | kenya-7356-10-day-amboseli-nakuru-and-masai-mara-safari.json |
+| R63 | Kenya | 7-day-luxury-mara-river-crossing-safari | 8080 | todo |  | kenya-8080-7-day-masai-mara-river-crossing-safari.json |
 | R53 | Kenya | tanzania-safari-zanzibar-beach-safari | 9527 | todo |  | tanzania-9527-10-day-tanzania-safari-and-zanzibar-beach.json |
-| R54 | Kenya | 4-day-wildebeest-migration-safari | 9518 | todo |  | tanzania-9518-4-day-serengeti-wildebeest-migration-safari.json |
-| R55 | Kenya | tanzania-and-zanzibar-safari | 9511 | todo |  | tanzania-9511-8-day-family-tanzania-and-zanzibar-safari.json |
 | R56 | Kenya | tanzania-safari-zanzibar-beach-holiday | 9504 | todo |  | tanzania-9504-11-day-tanzania-safari-and-zanzibar-beach-holiday.json |
 | R57 | Kenya | tanzania-honeymoon-itinerary | 9499 | todo |  | tanzania-9499-9-day-tanzania-safari-and-zanzibar-honeymoon.json |
+| R76 | Kenya | 7-days-masai-mara-kenya-safari | 2762 | todo |  | kenya-2762-7-day-amboseli-nakuru-and-masai-mara-safari.json |
+| R70 | Kenya | 9-day-hells-gate-to-masai-mara-safari | 7371 | todo |  | kenya-7371-9-day-hells-gate-to-masai-mara-safari.json |
+| R54 | Kenya | 4-day-wildebeest-migration-safari | 9518 | todo |  | tanzania-9518-4-day-serengeti-wildebeest-migration-safari.json |
+| R55 | Kenya | tanzania-and-zanzibar-safari | 9511 | todo |  | tanzania-9511-8-day-family-tanzania-and-zanzibar-safari.json |
 | R58 | Kenya | 5-days-northern-tanzania-safari | 9493 | todo |  | tanzania-9493-5-day-lake-manyara-ngorongoro-and-serengeti-safari.json |
 | R59 | Kenya | northern-tanzania-safari | 9482 | todo |  | tanzania-9482-6-day-tarangire-serengeti-and-ngorongoro-safari.json |
 | R60 | Kenya | tarangire-ngorongoro-serengeti-safari | 9481 | todo |  | tanzania-9481-8-day-tarangire-ngorongoro-and-serengeti-safari.json |
 | R61 | Kenya | 11-day-kenya-special-five-and-big-five | 8130 | todo |  | kenya-8130-11-day-kenya-special-five-and-big-five-safari.json |
 | R62 | Kenya | 5-day-black-leopard-rhino-photo-safari | 8112 | todo |  | kenya-8112-5-day-black-leopard-and-rhino-photography-safari.json |
-| R63 | Kenya | 7-day-luxury-mara-river-crossing-safari | 8080 | todo |  | kenya-8080-7-day-masai-mara-river-crossing-safari.json |
 | R64 | Kenya | 8-day-tanzania-safari-premium-parks | 8068 | todo |  | tanzania-8068-8-day-tarangire-manyara-serengeti-and-ngorongoro-safari.json |
 | R65 | Kenya | 5-day-best-of-kenya-birding-safari | 7883 | todo |  | kenya-7883-5-day-kenya-birding-safari.json |
 | R66 | Kenya | 7-day-ol-pejeta-meru-and-samburu-safari | 7473 | todo |  | kenya-7473-7-day-ol-pejeta-meru-and-samburu-safari.json |
 | R67 | Kenya | 7-day-best-of-solio-game-reserve-naivasha-and-masai-mara-triangle | 7467 | todo |  | kenya-7467-7-day-solio-naivasha-and-masai-mara-safari.json |
 | R68 | Kenya | sopa-lodges-circuit-amboseli-to-mara | 7460 | todo |  | kenya-7460-7-day-kenya-sopa-lodges-safari.json |
-| R69 | Kenya | 12-days-magical-kenya-tanzania-safari | 7380 | todo |  | kenya-7380-12-day-kenya-and-tanzania-safari.json |
-| R70 | Kenya | 9-day-hells-gate-to-masai-mara-safari | 7371 | todo |  | kenya-7371-9-day-hells-gate-to-masai-mara-safari.json |
 | R71 | Kenya | best-of-amboseli-masai-mara-safari | 7364 | todo |  | kenya-7364-6-day-amboseli-and-masai-mara-safari.json |
-| R72 | Kenya | amboseli-nakuru-masai-mara-safari | 7356 | todo |  | kenya-7356-10-day-amboseli-nakuru-and-masai-mara-safari.json |
 | R73 | Kenya | full-day-corporate-team-building-at-burudani-adventure-park | 6861 | todo |  | kenya-6861-full-day-corporate-team-building-at-burudani-adventure-park.json |
-| R74 | Kenya | 8-days-tanzania-zanzibar-classic-safari-beach | 6840 | todo |  | tanzania-6840-8-day-serengeti-and-zanzibar-safari.json |
 | R75 | Kenya | 4-day-naivasha-nakuru-masai-mara-safari | 6824 | todo |  | kenya-6824-4-day-naivasha-nakuru-and-masai-mara-safari.json |
-| R76 | Kenya | 7-days-masai-mara-kenya-safari | 2762 | todo |  | kenya-2762-7-day-amboseli-nakuru-and-masai-mara-safari.json |
 | R77 | Kenya | 8-day-kilimanjaro-marangu-route | 12545 | todo |  |  |
 | R78 | Kenya | mount-kenya-north-face-climb-via-kamweti | 12529 | todo |  |  |
 | R79 | Kenya | 10-days-mount-kenya-trek-and-safari | 12527 | todo |  |  |

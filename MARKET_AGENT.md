@@ -27,6 +27,8 @@ GTranslate Pro now serves indexed translations of every page at /es/, /de/, /fr/
 - Never translate prices, trip names in links or URLs. The owner (or an owner session) pastes these into GTranslate's editor and changes the status to "pasted".
 
 ## 2. Pick the topic (from the queue, in priority order)
+- LEADS FIRST (owner, 22 Dec 2026; comes before every other rule here): only write topics a traveller searches when choosing or pricing a Kenya or Tanzania safari, above all trips of 7 days or more: itineraries by number of days, costs, packages, comparisons, safari and beach, honeymoon, family, and from-country planning. Do not write new general-information posts (tipping, packing, visas, health, single small parks, beaches, forests, day trips), and add none to the queue. Rows marked `hold` stay on hold until the owner lifts this.
+- Every such post must link 2 matching trip pages of 7 days or more (4 days is the minimum, never shorter) with their From prices, the first one within the first 300 words, and offer the free quote (https://divulgeadventures.com/safari-proposal-request/) before the halfway point.
 - KENYA AND TANZANIA FIRST (owner, 8 Dec 2026): take the first row with status `todo` in markets/queue-<GROUP>.md whose topic is about Kenya or Tanzania (including Zanzibar, Kilimanjaro, Mount Kenya, the Kenya coast and Kenya-Tanzania combinations). Only when no such row is left, take the first other `todo` row (Uganda, Rwanda, Botswana, Namibia, general Africa).
 - If it overlaps a published post (same search intent) or a REFRESH_QUEUE.md row, set its status to
   `skip (overlaps /<slug>/)` and take the next row. Follow the row's "Differentiate from" note.

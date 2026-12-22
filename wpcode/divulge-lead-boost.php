@@ -8,7 +8,8 @@
  *    activation and then daily, so it also catches any trip changed later. Originals are backed up.
  * 2. Trip pages: a trust line under the review bar (TRA licence, 7th place free for groups, pay separately).
  * 3. Blog posts: hides the sitewide "Featured Trips" widget (it always showed the same Rwanda trips) and
- *    shows 3 safaris that match the post, with prices; trip boxes that link one trip also get its price.
+ *    shows 3 safaris of 4 days or more that match the post (longer ones first, no climbs unless the post is
+ *    about climbing), with prices; trip boxes that link one trip also get its price.
  * 4. Free "Kenya & Tanzania Safari Price Guide 2027" (PDF) signup box on blog posts, and anywhere with
  *    the shortcode [divulge_guide]. The guide is emailed, bookings@ gets each lead, and the lead is
  *    recorded in Matomo ("Lead" / "Guide download") and the Meta Pixel (Lead).
@@ -23,6 +24,9 @@
  *    "Unfinished quote request" email after 45 minutes with their details.
  * 9. Homepage: a short quote form with a wildlife photo beside the free guide form. Requests go to bookings@
  *    and the client gets a confirmation email.
+ * 10. Homepage slider: features six long Kenya and Tanzania safaris (runs once; afterwards change them with the
+ *    "Featured" tick box on each trip, or in the slider's own settings in Elementor).
+ * 11. Trip pages of 4 days or more: a short booking and payment summary, taken from the Terms and Conditions page.
  * Team building packages are excluded from all of the above (and put back as they were).
  * Tools > Divulge Lead Boost: run the price fix now, see the log, download subscribers (CSV).
  * Public read-only log (no emails): /wp-json/dvg/v1/lead-boost-log
@@ -44,7 +48,7 @@ function dvg_lb_price( $id ) {
 
 // True when text still has old "price on request" wording (or a leftover "we quote personally" sentence).
 function dvg_lb_needs( $s ) {
-	return is_string( $s ) && ( stripos( $s, 'price on request' ) !== false || stripos( $s, 'one fixed price' ) !== false || stripos( $s, 'quote every group personally' ) !== false );
+	return is_string( $s ) && ( stripos( $s, 'price on request' ) !== false || stripos( $s, 'price is on request' ) !== false || stripos( $s, 'one fixed price' ) !== false || stripos( $s, 'quote every group personally' ) !== false );
 }
 
 function dvg_lb_fix_text( $html, $p ) {
@@ -66,6 +70,11 @@ function dvg_lb_fix_text( $html, $p ) {
 	);
 	$html = preg_replace( '/Price on request;/iu', 'From USD ' . $p . ' per adult sharing;', $html );
 	$html = preg_replace( '/Price on request\./iu', $box, $html );
+	// "The price is on request" inside a sentence.
+	$html = preg_replace_callback( '/\b(the )?price is on request(, so we )?/iu', function ( $m ) use ( $p ) {
+		$cap = 'T' === substr( $m[0], 0, 1 ) || 'P' === substr( $m[0], 0, 1 );
+		return ( $cap ? 'Prices' : 'prices' ) . ' start from USD ' . $p . ' per adult sharing' . ( empty( $m[2] ) ? '' : ', and we ' );
+	}, $html );
 	$html = preg_replace( '/price on request/iu', 'from USD ' . $p . ' per adult sharing', $html );
 	return $html;
 }
@@ -219,6 +228,123 @@ add_filter( 'the_content', function ( $content ) {
 	return $line . $content;
 }, 9 );
 
+/* ---------- 11. Booking terms on trips of 4 days or more (from /terms-and-conditions/) ---------- */
+
+add_filter( 'the_content', function ( $content ) {
+	static $done = false;
+	if ( $done || is_admin() || is_feed() || ! is_singular( 'trip' ) || ! in_the_loop() || ! is_main_query() || dvg_lb_is_tb( get_the_ID() ) || dvg_lb_trip_days( get_the_ID() ) < 4 ) {
+		return $content;
+	}
+	$done = true;
+	return $content . '<div class="dvg-terms-box" style="background-color:#f6efe7; border-left:5px solid #C97A3D; border-radius:6px; padding:16px 20px; margin:25px 0; color:#333333; font-size:15px; line-height:1.7;">'
+		. '<p style="margin:0 0 8px; font-size:17px; font-weight:bold; color:#043D0E;">Booking and payment at a glance</p>'
+		. '<ul style="margin:0 0 10px 18px; padding:0;">'
+		. '<li><strong>Quote:</strong> free, tailor-made for your dates and group.</li>'
+		. '<li><strong>Deposit:</strong> 30% to 40% to confirm your booking.</li>'
+		. '<li><strong>Balance:</strong> due 2 to 4 weeks before the safari starts.</li>'
+		. '<li><strong>Cancellation:</strong> the deposit is not refundable. Charges are 50% at 60 to 90 days before departure, 75% at 31 to 59 days and 100% at 30 days or less, so we recommend travel insurance.</li>'
+		. '</ul><p style="margin:0;"><a href="https://divulgeadventures.com/terms-and-conditions/" style="color:#043D0E; font-weight:bold;">Read the full booking terms</a></p></div>';
+}, 35 );
+
+/* ---------- 10. Homepage slider: long Kenya and Tanzania safaris ---------- */
+
+if ( ! defined( 'DVG_LB_HOME_SET' ) ) define( 'DVG_LB_HOME_SET', '2026-12-22' ); // change the date to apply the list below again
+
+function dvg_lb_home_trips() {
+	return array(
+		'12-days-magical-kenya-tanzania-safari',
+		'10-day-kenya-tanzania-safari-masai-mara-serengeti',
+		'8-day-midrange-tanzania-safari',
+		'8-days-tanzania-zanzibar-classic-safari-beach',
+		'amboseli-nakuru-masai-mara-safari',
+		'7-day-luxury-mara-river-crossing-safari',
+	);
+}
+
+// Swaps a list of trip IDs in the slider's settings (only used if the slider lists trips by hand).
+function dvg_lb_home_walk( $els, $ids, &$log ) {
+	foreach ( $els as $i => $el ) {
+		if ( isset( $el['widgetType'] ) && 0 === strpos( $el['widgetType'], 'wptravelengine-trips-slider' ) && isset( $el['settings'] ) && is_array( $el['settings'] ) ) {
+			foreach ( $el['settings'] as $k => $v ) {
+				if ( ! is_array( $v ) || ! $v || count( array_filter( $v, 'is_numeric' ) ) !== count( $v ) ) {
+					continue;
+				}
+				$trips = array_filter( $v, function ( $x ) {
+					return 'trip' === get_post_type( (int) $x );
+				} );
+				if ( count( $trips ) === count( $v ) ) {
+					$els[ $i ]['settings'][ $k ] = array_map( 'strval', $ids );
+					$log[] = 'slider list "' . $k . '" updated';
+				}
+			}
+		}
+		if ( ! empty( $el['elements'] ) && is_array( $el['elements'] ) ) {
+			$els[ $i ]['elements'] = dvg_lb_home_walk( $el['elements'], $ids, $log );
+		}
+	}
+	return $els;
+}
+
+add_action( 'init', function () {
+	if ( get_option( 'dvg_lb_home_set' ) === DVG_LB_HOME_SET || ! post_type_exists( 'trip' ) ) {
+		return;
+	}
+	update_option( 'dvg_lb_home_set', DVG_LB_HOME_SET );
+	$ids = array();
+	foreach ( dvg_lb_home_trips() as $slug ) {
+		$t = get_page_by_path( $slug, OBJECT, 'trip' );
+		if ( $t && 'publish' === $t->post_status ) {
+			$ids[] = (int) $t->ID;
+		}
+	}
+	$log = array( 'trips found: ' . implode( ', ', $ids ) );
+	if ( count( $ids ) < 4 ) {
+		$log[] = 'stopped: fewer than 4 trips found, nothing changed';
+		update_option( 'dvg_lb_home_log', $log, false );
+		return;
+	}
+	$key = 'wp_travel_engine_featured_trip';
+	$old = get_page_by_path( '8-days-rwanda-safari', OBJECT, 'trip' ); // was in the slider: shows how "Featured" is stored
+	if ( $old ) {
+		foreach ( get_post_meta( $old->ID ) as $k => $v ) {
+			if ( false !== stripos( $k, 'featured' ) && 'yes' === $v[0] ) {
+				$key = $k;
+			}
+		}
+	}
+	$log[] = 'featured field: ' . $key;
+	$was = get_posts( array( 'post_type' => 'trip', 'post_status' => 'any', 'numberposts' => -1, 'fields' => 'ids', 'meta_key' => $key, 'meta_value' => 'yes' ) );
+	if ( ! get_option( 'dvg_lb_home_backup' ) ) {
+		update_option( 'dvg_lb_home_backup', $was, false ); // trips featured before this change
+	}
+	foreach ( array_diff( $was, $ids ) as $id ) {
+		delete_post_meta( $id, $key );
+		clean_post_cache( $id );
+	}
+	foreach ( $ids as $id ) {
+		update_post_meta( $id, $key, 'yes' );
+		clean_post_cache( $id );
+	}
+	$log[] = 'featured before: ' . ( $was ? implode( ', ', $was ) : 'none found' );
+	$front = (int) get_option( 'page_on_front' );
+	$data  = $front ? json_decode( (string) get_post_meta( $front, '_elementor_data', true ), true ) : null;
+	if ( is_array( $data ) ) {
+		$n   = count( $log );
+		$new = dvg_lb_home_walk( $data, $ids, $log );
+		if ( count( $log ) > $n ) {
+			update_post_meta( $front, '_dvg_lb_home_elementor_backup', wp_slash( wp_json_encode( $data ) ) );
+			update_post_meta( $front, '_elementor_data', wp_slash( wp_json_encode( $new ) ) );
+		}
+	}
+	update_option( 'dvg_lb_home_log', $log, false );
+	dvg_lb_run_prices(); // also fixes the "price is on request" sentences straight away
+	if ( function_exists( 'dvg_fix_purge_caches' ) ) {
+		dvg_fix_purge_caches();
+	} else {
+		do_action( 'litespeed_purge_all' );
+	}
+}, 99 );
+
 /* ---------- 3. Blog posts: matching trips with prices ---------- */
 
 function dvg_lb_countries() {
@@ -266,8 +392,25 @@ function dvg_lb_days( $title ) {
 	return preg_match( '/(\d+)\s*-?\s*days?/i', $title, $m ) ? (int) $m[1] : 0;
 }
 
+// Trip length: from the title, or the trip's own duration setting.
+function dvg_lb_trip_days( $trip_id ) {
+	$d = dvg_lb_days( get_the_title( $trip_id ) );
+	if ( ! $d ) {
+		$set = get_post_meta( $trip_id, 'wp_travel_engine_setting', true );
+		if ( is_array( $set ) && ! empty( $set['trip_duration'] ) && ( empty( $set['trip_duration_unit'] ) || 'days' === $set['trip_duration_unit'] ) ) {
+			$d = (int) $set['trip_duration'];
+		}
+	}
+	return $d;
+}
+
+// Mountain climbs and treks (gorilla and chimp trekking do not count).
+function dvg_lb_is_climb( $text ) {
+	return (bool) preg_match( '/climb|kilimanjaro .*route|(mount|mt\.?) (kenya|meru)|lemosho|machame|marangu|rongai|margherita|rwenzori|lakes trek|chogoria|sirimon/i', $text );
+}
+
 function dvg_lb_match_trips( $post_id ) {
-	$key  = 'dvg_lb_mt4_' . $post_id;
+	$key  = 'dvg_lb_mt5_' . $post_id;
 	$hit  = get_transient( $key );
 	if ( is_array( $hit ) ) {
 		return $hit;
@@ -288,18 +431,21 @@ function dvg_lb_match_trips( $post_id ) {
 		$q['tax_query'] = array( array( 'taxonomy' => 'destination', 'field' => 'term_id', 'terms' => $terms ) );
 	}
 	$words   = $best ? dvg_lb_countries()[ $best ] : array();
-	$daytrip = ( strpos( $title, 'day trip' ) !== false || strpos( $title, 'excursion' ) !== false );
+	$climb   = preg_match( '/climb|conquer|hiking|trekking|^(mount|mt\.?) |(kilimanjaro|mount kenya) routes?/i', $title ) && ! preg_match( '/gorilla|chimp/i', $title );
 	$scored  = array();
 	foreach ( get_posts( $q ) as $tid ) {
 		if ( '' === dvg_lb_price( $tid ) || dvg_lb_is_tb( $tid ) ) {
 			continue;
 		}
 		$tt   = strtolower( get_the_title( $tid ) );
-		$days = dvg_lb_days( $tt );
-		if ( ! $daytrip && $days > 0 && $days < 3 ) {
-			continue;
+		$days = dvg_lb_trip_days( $tid );
+		if ( $days < 4 || ( ! $climb && dvg_lb_is_climb( $tt ) ) ) {
+			continue; // Owner, 22 Dec 2026: only trips of 4 days or more.
 		}
-		$s = 0;
+		$s = $days >= 7 ? 5 : 0; // longer safaris first
+		if ( $climb && dvg_lb_is_climb( $tt ) ) {
+			$s += 12;
+		}
 		foreach ( $words as $w ) {
 			if ( strpos( $tt, $w ) !== false ) {
 				$s += strpos( $title, $w ) !== false ? 10 : ( substr_count( $body, $w ) > 1 ? 2 : 0 );
@@ -330,7 +476,7 @@ function dvg_lb_trip_cards( $post_id ) {
 		$url   = get_permalink( $tid );
 		$img   = get_the_post_thumbnail_url( $tid, 'medium_large' );
 		$name  = get_the_title( $tid );
-		$days  = dvg_lb_days( $name );
+		$days  = dvg_lb_trip_days( $tid );
 		$cards .= '<div style="flex:1 1 220px; background:#ffffff; border:1px solid #e3d6c6; border-radius:10px; overflow:hidden; display:flex; flex-direction:column;">'
 			. ( $img ? '<a href="' . esc_url( $url ) . '"><img src="' . esc_url( $img ) . '" alt="' . esc_attr( $name ) . '" loading="lazy" style="width:100%; height:160px; object-fit:cover; display:block; margin:0;" /></a>' : '' )
 			. '<div style="padding:14px; display:flex; flex-direction:column; flex:1;">'
@@ -387,7 +533,9 @@ add_filter( 'the_content', function ( $content ) {
 	if ( strpos( $content, 'dvg-guide-box' ) === false ) {
 		$content = dvg_lb_insert( $content, dvg_lb_guide_box(), 2 );
 	}
-	return dvg_lb_insert( $content, dvg_lb_east_africa_box( $id ) . dvg_lb_trip_cards( $id ), -1 );
+	// Trips about halfway down the post, where more readers see them; the East Africa links stay near the end.
+	$content = dvg_lb_insert( $content, dvg_lb_east_africa_box( $id ), -1 );
+	return dvg_lb_insert( $content, dvg_lb_trip_cards( $id ), max( 3, (int) floor( preg_match_all( '#<h2[\s>]#i', $content ) / 2 ) ) );
 }, 30 );
 
 // Guide box at the end of the homepage and the Group Safaris pages.
@@ -1031,6 +1179,7 @@ add_action( 'rest_api_init', function () {
 			$log = get_option( 'dvg_lb_log', array() );
 			return array(
 				'runs'                => $log,
+				'homepage_trips'      => get_option( 'dvg_lb_home_log', array() ),
 				'featured_widget_hidden' => get_option( 'dvg_lb_widget_hidden', '' ),
 				'guides'              => dvg_lb_guide_map(),
 				'unfinished_quotes'   => count( get_option( 'dvg_lb_partials', array() ) ),
