@@ -4,6 +4,25 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-22 09:20 Trip Optimiser
+- Done (Rank Math 90+ pass, existing files updated): 7 Day Kenya Wildlife Photography Safari (11827, "kenya wildlife photography safari", photo-kenya-7-day-kenya-wildlife-photography-safari.json), 5 Day Kenya Bird Photography Safari (11820, "kenya bird photography safari", photo-kenya-5-day-kenya-bird-photography-safari.json). Both pass validate_trip.py and trip_rankmath_check.py (about 3,220 and 3,140 words; density 0.75% and 0.77%). Slugs unchanged, no force_slug.
+- Catch-up: none owed (21 Dec has 3 Trip Optimiser runs).
+- Prices as shown on the pages (tiers already set): Wildlife from USD 2,890 (Luxury 4,130, Premium Luxury 6,070; 6 lodge nights); Bird from USD 1,630 (Luxury 2,460, Premium Luxury 3,750; 4 lodge nights). Both match the quick method.
+- Photos: Wildlife 7 owner + 0 Unsplash (featured: young giraffe at sunrise in Samburu), plus 2 owner photos in the overview (Samburu reserve, Rothschild's giraffes at Nakuru). Bird 6 owner + 0 Unsplash (featured: flamingos taking flight over Lake Nakuru), plus 2 owner photos in the overview (white pelican on Lake Naivasha, Lake Nakuru shore). Old Unsplash crops in the Wildlife file replaced by the full-size Media Library files; all live gallery photos kept. "9 day Rift Valley birding safari:" prefix removed from the flamingo alt. Chosen from titles and alt text, not viewed. No credits; WhatsApp CTA uses the official logo.
+- Fixed:
+  - Both old meta descriptions/price text said "Price on request" on priced trips; now "From USD 2,890" and "From USD 1,630" with the three tiers.
+  - Bird FAQ "Most guests see between 200 and 300 species in five days" had no record behind it; now "keen birders usually see well over 150 species".
+  - Bird FAQ "The Mara is a short drive from Lake Naivasha"; now "about 4 to 5 hours by road".
+  - Old one-line FAQ answers replaced with full answers in <p> tags; Wildlife file was missing its "id" field (added).
+  - No wrong tags seen on either page or their Related Trips cards (Nairobi layover, 7 day Amboseli-Nakuru-Mara, southern Kenya birding, Mara from Mombasa, Kenya turaco birding). No title typos.
+- Price tiers: the live price list (wp-json/dvg/v1/trip-prices) could not be opened (permission request not answered), so no new tiers this run. The 20 Dec 14:30 run found no untiered trips left.
+- OWNER to decide:
+  - Wildlife (11827): the page names no lodge for any of the 6 nights (2 Samburu, 1 Ol Pejeta, 1 Lake Nakuru, 2 Masai Mara). Please give the mid-range lodges (for Samburu, Ashnil Samburu Camp as on the other trips?).
+  - Bird (11820): the page names no lodge for the 4 nights (Naivasha, Nakuru, 2 at Lake Baringo). Days 3-4 base you at a Lake Baringo lodge; with Lake Baringo Club closed, should these 2 nights move to Lake Bogoria Spa Resort with Baringo as a day visit (would change the Day 3 and 4 text)? Page text kept until you say.
+- Checks: no fee figure quoted in either overview; official links (KWS, Ol Pejeta Conservancy, Nature Kenya) given without a "checked" date (not opened this run). Imports not yet checked on the live site.
+- Could not open: https://divulgeadventures.com/wp-json/dvg/v1/trip-prices (permission not answered).
+- Next: R48 4-day-amboseli-photography-safari (11813), R49 3-day-masai-mara-photography-safari (11806).
+
 ## 2026-12-22 09:45 | New post 2
 - "Staying at Kilaguni Serena? What the Waterhole, Rooms and Tsavo West Drives Are Really Like" https://divulgeadventures.com/kilaguni-serena/ (SEO title "Kilaguni Serena Review: Honest Guide to a Tsavo Classic"). Kenya, Accommodation Guide; owner idea (bank row KE-321 done). Status publish, review score 9, scheduled 2026-12-22 10:00 +03:00; about 3,100 words; validate.py PASS. Numbered 2 because the owner's guest post (2026-12-22-3, masai-mara-vs-serengeti) already counts as one of today's files.
 - Card sprint finished: the 15 remaining "Kenya/Tanzania safari in <Month>" ideas are covered by the owner's scheduled guest posts (june-to-october, kenya-safari-in-june, the November pair, march-april-and-may, february-and-march, april-and-may), so they were ticked in TOPIC_IDEAS.md as covered instead of being written again. Owner: untick any you still want as a separate post.

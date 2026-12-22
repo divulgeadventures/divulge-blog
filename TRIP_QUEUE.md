@@ -58,8 +58,8 @@ Every trip below scored under 90 in Rank Math on 7 Dec 2026 (most 45-67). Work t
 | R43 | Kenya | 9-day-kenya-coast-birding-safari | 11854 | done 2026-12-21 | 9 day kenya coast birding safari | birding-kenya-9-day-kenya-coast-birding-safari.json |
 | R44 | Tanzania | 8-day-calving-season-photo-safari | 11846 | done 2026-12-21 | 8 day calving season photo safari | photo-tanzania-8-day-calving-season-photo-safari.json |
 | R45 | Kenya | great-migration-photography-safari | 11835 | done 2026-12-21 | great migration photography safari | photo-kenya-great-migration-photography-safari.json |
-| R46 | Kenya | 7-day-kenya-wildlife-photography-safari | 11827 | todo |  |  |
-| R47 | Kenya | 5-day-kenya-bird-photography-safari | 11820 | todo |  |  |
+| R46 | Kenya | 7-day-kenya-wildlife-photography-safari | 11827 | done 2026-12-22 | kenya wildlife photography safari | photo-kenya-7-day-kenya-wildlife-photography-safari.json |
+| R47 | Kenya | 5-day-kenya-bird-photography-safari | 11820 | done 2026-12-22 | kenya bird photography safari | photo-kenya-5-day-kenya-bird-photography-safari.json |
 | R48 | Kenya | 4-day-amboseli-photography-safari | 11813 | todo |  |  |
 | R49 | Kenya | 3-day-masai-mara-photography-safari | 11806 | todo |  |  |
 | R50 | Kenya | 8-day-great-migration-northern-tanzania | 9539 | todo |  | tanzania-9539-8-day-northern-tanzania-great-migration-safari.json |
