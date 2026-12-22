@@ -1627,3 +1627,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/11/elephant-walking-across-the-grass-in-tsavo-east-national-park.jpg | kenya-safari-in-november
 2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/12/maasai-sundowner-masai-mara-escarpment.jpg | kenya-safari-in-november
 2026-12-21 | https://divulgeadventures.com/wp-content/uploads/2026/10/lilac-breasted-roller-perched-on-a-broken-branch.jpg | kenya-safari-in-november
+2026-12-22 | https://images.unsplash.com/photo-1577115025117-af4768ae5447?ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | kilaguni-serena
+2026-12-22 | https://divulgeadventures.com/wp-content/uploads/2026/01/tsavo-west-national-park-kenya.jpg | kilaguni-serena
+2026-12-22 | https://images.unsplash.com/photo-1777794949570-4b56da4348b7?ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | kilaguni-serena
+2026-12-22 | https://images.unsplash.com/photo-1612738332332-66b9b8c630e2?ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | kilaguni-serena
+2026-12-22 | https://divulgeadventures.com/wp-content/uploads/2026/01/Tsavo-West-National-Park-Shetani-Lava-Flow.jpg | kilaguni-serena
+2026-12-22 | https://images.unsplash.com/photo-1613061445510-e296bfedb73e?ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | kilaguni-serena

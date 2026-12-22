@@ -4,6 +4,14 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-22 09:45 | New post 2
+- "Staying at Kilaguni Serena? What the Waterhole, Rooms and Tsavo West Drives Are Really Like" https://divulgeadventures.com/kilaguni-serena/ (SEO title "Kilaguni Serena Review: Honest Guide to a Tsavo Classic"). Kenya, Accommodation Guide; owner idea (bank row KE-321 done). Status publish, review score 9, scheduled 2026-12-22 10:00 +03:00; about 3,100 words; validate.py PASS. Numbered 2 because the owner's guest post (2026-12-22-3, masai-mara-vs-serengeti) already counts as one of today's files.
+- Card sprint finished: the 15 remaining "Kenya/Tanzania safari in <Month>" ideas are covered by the owner's scheduled guest posts (june-to-october, kenya-safari-in-june, the November pair, march-april-and-may, february-and-march, april-and-may), so they were ticked in TOPIC_IDEAS.md as covered instead of being written again. Owner: untick any you still want as a separate post.
+- Catch-up: 20 Dec still shows a shortfall of 2 (no posts dated 20 Dec), so today's target is 4 (2 + 2 catch-up for 20 Dec); the 12:48 and 18:48 runs pick up the rest while the 2-day window lasts.
+- Facts (checked December 2026): lodge details and activity prices from serenahotels.com/kilaguni; Tsavo West fees, size, gates and airstrips from the KWS park page; malaria pointer to NHS Fit for Travel. No room rates quoted. Field note used: holiday supplements (2026-12-21). Trips linked: 7-day Tsavo and Watamu bush and beach safari (2 nights at Kilaguni), 14-day southern Kenya birding safari.
+- Images: Unsplash featured + 5 body images; 2 owner photos (Tsavo West landscape, Shetani lava flow) and 3 Unsplash (elephants at a waterhole, submerged hippo, Kilimanjaro from Amboseli). No credits.
+- Could not open: https://kws.go.ke/wp-content/uploads/2026/05/KWS-Conservation-Fee-October-2025.pdf (permission request not answered; the same Tsavo West rates were read on the KWS park page instead). The old KWS fee PDF link (kws.go.ke/sites/default/files/2025-09/...) now serves the Safari Resources page, not the PDF; it is used in about 36 older posts.
+
 ## 2026-12-21 20:20 Trip Optimiser
 - Done (Rank Math 90+ pass, existing files updated): 8 Day Tanzania Calving Season Photo Safari (11846, "8 day calving season photo safari", photo-tanzania-8-day-calving-season-photo-safari.json), 5 Day Great Migration Photography Safari (11835, "great migration photography safari", photo-kenya-great-migration-photography-safari.json). Both pass validate_trip.py and trip_rankmath_check.py (about 3,140 and 2,930 words; density 0.67% and 0.75%). Slugs unchanged, no force_slug.
 - Catch-up: 20 Dec has only 2 Trip Optimiser runs, but this run took 2 trips, not 3, because the usage limit still looks close (same reason as the earlier runs today).
@@ -999,16 +1007,3 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 ## 2026-12-01 18:35 Trip Optimiser
 - Trip queue finished (no `todo` rows left in TRIP_QUEUE.md; nothing else done this run, as the scheduled task says to stop here). Catch-up not needed (queue empty).
 - Could not open: none.
-
-## 2026-12-01 17:05 | Market agent uk-ie-au-nz (catch-up for 28 Nov)
-- "How Long Should Tanzania Safari Holidays Be? Lengths, Pounds and Flights From the UK" https://divulgeadventures.com/tanzania-safari-holidays/ (SEO title "Tanzania Safari Holidays: 3 Best Trip Lengths in GBP"; queue row 0 SEMRUSH "tanzania safari holidays"; TOPIC_BANK TZ-013 marked done). Status publish, scheduled 2026-12-01 17:00 +03:00 (08:00, 10:00, 11:00, 13:00, 14:00, 15:00, 16:00 taken); review score 9. Extra catch-up post replacing the missed 28 Nov UK run.
-- Angle kept apart from today's Germany/France posts and /tanzania-safari-guide/: three UK trip lengths with our published USD prices shown in GBP (at an assumed £0.76/US$, €0.86 for Irish readers), one-stop Heathrow-Kilimanjaro routes and journey times (flightroutes.com), BA Gatwick-Kilimanjaro-Zanzibar Mon/Thu/Sat from 29 May 2027 (Wanderlust/Africanews), UK school breaks vs the herds, GOV.UK entry + safety pages, visa.immigration.go.tz (US$50), afyamsafiri health form. All checked Dec 2026.
-- Images: Unsplash featured + 3 owner photos + 2 Unsplash in the body; no captions or credits. No field notes available. No indexing brake (research/gsc-weekly.md does not exist). Dropped the review-badge line (validate.py flags its bold text).
-- Could not open: flightsfrom.com NBO-JRO; divulgeadventures.com images from the sandbox (alt text from Media Library titles).
-
-## 2026-12-01 15:55 | Market agent asia-gulf
-- "Sorting Your Kenya Visa From India Without an Agent, From eTA Form to Yellow Fever Card" https://divulgeadventures.com/kenya-visa-for-indians/ (queue row 0 SEMRUSH, focus keyword "kenya visa for indians", Safari Planning Tips; no TOPIC_BANK match). Status publish, scheduled 2026-12-01 16:00 +03:00; review score 9. Row 5 "kenya visa eta for indians" set to skip (overlaps this post).
-- Facts checked Nov 2026: eTA FAQs (from US$30, +US$100 expedited, ~72 h, documents), GOV.UK Kenya entry requirements (insurance from 5 Oct 2026, 90 days, foreign policies not accepted), eCitizen insurance portal, High Commission of India Nairobi (YF certificate for arrivals from Kenya, 10 days), MoHFW IHPOE (quarantine up to 6 days, Rs 300 per dose, lifetime validity). Insurance premium US$44 + US$1 from a news report of the portal (not shown on an official page). INR at about 93/USD.
-- Images: featured + 4 body, all owner photos, 0 Unsplash; no captions or credits. Credit check: no rule file or validate.py requires a credit; no posts/market-*.json has one. No field notes available. No catch-up needed (29 and 30 Nov have asia-gulf entries). No indexing brake (research/gsc-weekly.md does not exist).
-- Could not open: divulgeadventures.com images from the sandbox (alt text written from Media Library titles).
-
