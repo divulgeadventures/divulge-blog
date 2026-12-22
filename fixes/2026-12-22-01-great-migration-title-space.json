@@ -1,0 +1,11 @@
+{
+ "note": "22 Dec 2026: remove the double space in the title of trip 9539. Slug unchanged.",
+ "changes": [
+  {
+   "type": "post",
+   "id": 9539,
+   "expect_title": "8 Days  Great Migration Northern Tanzania",
+   "title": "8 Days Great Migration Northern Tanzania"
+  }
+ ]
+}

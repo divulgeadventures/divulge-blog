@@ -4,6 +4,27 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-22 20:15 Trip Optimiser
+- Done (Rank Math 90+ pass, existing files updated): 8 Days Great Migration Northern Tanzania (9539, "great migration northern tanzania", tanzania-9539-8-day-northern-tanzania-great-migration-safari.json), 8 Day Tanzania Luxury Safari (9538, "luxury safari in tanzania", tanzania-9538-8-day-serengeti-ngorongoro-and-lake-eyasi-safari.json). Both pass validate_trip.py and trip_rankmath_check.py (density 0.64% each). Old keywords used words not in the slugs; new ones use only slug words. Slugs unchanged, no force_slug.
+- Catch-up: none owed (21 Dec has 3 Trip Optimiser runs).
+- Prices as shown on the pages (tiers already set): 9539 from USD 2,526 (Luxury 3,970, Premium Luxury 6,240); 9538 from USD 2,160 (Luxury 3,588, Premium Luxury 5,860). Price boxes now show all three tiers with the "budget friendly" wording.
+- Photos: 9539 7 owner + 0 Unsplash (featured: wildebeest in the Serengeti), plus 2 owner photos in the overview (elephants with baobabs, two rhinos in the crater); the old low-resolution Unsplash baobab photo replaced by the owner's Media Library copy. 9538 7 owner + 0 Unsplash (featured: Tarangire elephants), plus 2 in the overview (Tarangire elephants, crater walls); "mara-wildebeest-migration-1.jpg" dropped (file name says Mara, trip is Tanzania) for the Serengeti herd photo. Chosen from titles and alt text, not viewed. No credits; WhatsApp CTA uses the green-logo pill (TEMPLATE.md).
+- Fixed:
+  - 9539 itinerary (new `itinerary` field, word for word except the fixes): day 2 "picinic" -> "picnic", "Farm of dream Lodge" -> "Farm of Dreams Lodge" (as in the page's own FAQ); day 3 ended with a bare "Moyo tented Camp", now "Dinner and overnight at Moyo Tented Camp."; day 4 "Moyo tented camp Serengeti" -> "Dinner and overnight at Moyo Tented Camp, Serengeti."; "Serengeti`s Name ... Therefore is home ... a lots" (days 4 and 6), "hippo's", "many others species", stray capitals and spaces, day 8 "vary much an equivalent way" and "purchasable by maker himself".
+  - 9539 title "8 Days  Great Migration Northern Tanzania" had a double space: fixes/2026-12-22-01-great-migration-title-space.json.
+  - 9538 itinerary (new `itinerary` field): "your will be received", "explore the cit.", "Africa.You", "Diner" (days 1 and 6), "pastures.Dinner", the garbled day 4 opening, "Later afternoon", "Raha wildlife resort" capitals.
+  - FAQ answers wrapped in <p> on both; old overviews linked no official source (TANAPA and NCAA added).
+  - No wrong tags seen on either page or their Related Trips cards (8068, 9481, 13079, Kilimanjaro Machame, 7 day Amboseli-Ngorongoro).
+- Price tiers: the live price list could not be opened (permission request not answered), so no new tiers this run; the 20 Dec 14:30 run found no untiered trips left.
+- OWNER to decide:
+  - 9538 "8 Day Tanzania Luxury Safari": the named lodges (Seronera Wildlife Lodge, Marera Mountain View, Kitela, Manyara Secret, Raha, Melia Arusha) are mid-range, not luxury. The overview now says these are the mid-range level and the Luxury tier upgrades them; please name the Luxury-level lodges or rename the trip.
+  - 9538 includes list says "Local flight to Zanzibar" and "2nights in Arusha", but the trip ends at Kilimanjaro Airport on day 8 with Zanzibar only as an extension, and only night 7 is clearly in Arusha (night 1 is Raha Wildlife Resort). Please confirm the includes; the overview does not mention the Zanzibar flight.
+  - 9538 keyword "luxury safari in tanzania" is close to the post "luxury-tanzania-safari" ("luxury tanzania safari"); the slug left no other choice. The trip page links to that post.
+  - 8068 "8 Day Tanzania Safari; Tarangire, Manyara, Serengeti, & Crater" shows "Duration 9 Days" on its Related Trips card but its itinerary is 8 days (queued as R64).
+- Checks: no fee figure quoted; TANAPA and NCAA linked without a "checked" date (not opened this run). Imports not yet checked on the live site.
+- Could not open: https://divulgeadventures.com/wp-json/dvg/v1/trip-prices, https://www.tanzaniaparks.go.tz/, https://www.ncaa.go.tz/ (permission requests not answered).
+- Next: R52 8-day-midrange-tanzania-safari (9532), R53 tanzania-safari-zanzibar-beach-safari (9527).
+
 ## 2026-12-22 19:25 | Owner follow-up: best-time-to-visit-uganda
 - Owner confirmed: Uganda gorilla permit US$800 for foreign non-residents, low-season rate US$600 in April, May and November. Added to FIELD_NOTES.md.
 - /best-time-to-visit-uganda/ updated before its 20:00 publish: the permit section now states these rates (no longer "provisional"; the Nile Post and US$1,000 reports removed); month table, Insider Tips, the cheapest-time FAQ and the meta description mention the low-season permit. Saved as the new-post file and a refresh file (in case the first version was already imported). validate.py PASS.
