@@ -315,9 +315,16 @@ if ( ! function_exists( 'dvg_refresh_post' ) ) {
 		$note = '';
 		if ( ! empty( $p['featured_image'] ) ) {
 			$alt = sanitize_text_field( $p['featured_image_alt'] ?? $p['title'] );
-			$img = dvg_set_featured( $id, $p['featured_image'], $alt, $slug );
-			if ( is_wp_error( $img ) ) {
-				$note = ' (featured image failed: ' . $img->get_error_message() . ')';
+			$own = ( false !== strpos( $p['featured_image'], wp_parse_url( home_url(), PHP_URL_HOST ) ) );
+			if ( $own || ! has_post_thumbnail( $id ) ) {
+				$img = dvg_set_featured( $id, $p['featured_image'], $alt, $slug );
+				if ( is_wp_error( $img ) ) {
+					$note = ' (featured image failed: ' . $img->get_error_message() . ')';
+				}
+			} else {
+				// Outside photo and the post already has a featured image: keep it. Re-downloading and
+				// compressing a full-size photo on every refresh is slow (host 30 s limit) and duplicates media.
+				update_post_meta( (int) get_post_thumbnail_id( $id ), '_wp_attachment_image_alt', $alt );
 			}
 		}
 		return 'refreshed post #' . $id . ' (' . $slug . ')' . $note . '.';
