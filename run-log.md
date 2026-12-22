@@ -4,6 +4,10 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-22 22:58 | Owner session: website changes for more enquiries
+- wpcode/divulge-lead-boost.php (NOT LIVE until pasted): short quote form near the top of trip pages and under the matching trips on blog posts; booking terms moved below the trip's enquiry form; Kenya and Tanzania pages list 7 to 12 day safaris first; quote emails say which page they came from.
+- fixes/2026-12-22-05-quote-page-wording.json (applies by itself): quote page wording (24 hours, free, no obligation) and the homepage "Plan My Safari" button now opens the quote form.
+
 ## 2026-12-22 22:55 | Owner session: lead topics widened
 - Owner: posts are for people planning, searching for and intending to book a Kenya or Tanzania safari of 4+ days, not only choosing and pricing. MARKET_AGENT.md and CONTENT_MAP.md updated (when to go, how many days, where to stay by area, getting there and how to book now fit). Two held rows are back: kenya election 2027 travel, kenya safari and dubai stopover.
 

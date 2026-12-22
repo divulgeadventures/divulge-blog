@@ -1,0 +1,46 @@
+{
+ "changes": [
+  {
+   "type": "elementor_text",
+   "page": 10268,
+   "find": "Trip Brief · Step 1 of 1",
+   "replace": "Free safari quote",
+   "count": 1
+  },
+  {
+   "type": "elementor_text",
+   "page": 10268,
+   "find": "No packages, no fixed departures. Fill in what you know — we'll reply within 48 hours with a real itinerary built around it.",
+   "replace": "Tell us what you know so far. Within 24 hours we'll send you a free tailor-made itinerary with a clear price. Nothing to pay and no obligation.",
+   "count": 1
+  },
+  {
+   "type": "elementor_text",
+   "page": 10268,
+   "find": "A guide will reply within 48 hours with a route built around it.",
+   "replace": "We will reply within 24 hours with your itinerary and price.",
+   "count": 1
+  },
+  {
+   "type": "elementor_text",
+   "page": 10268,
+   "find": "Destination &amp; dates → Party size → What you want to see → Contact",
+   "replace": "Your details → Your trip → Your free quote",
+   "count": 1
+  },
+  {
+   "type": "elementor_text",
+   "page": 10268,
+   "find": "Where should the route go?",
+   "replace": "Where should we send your quote?",
+   "count": 1
+  },
+  {
+   "type": "elementor_text",
+   "page": "front",
+   "find": "href=\"/contact-divulge-adventures/\">Plan My Safari",
+   "replace": "href=\"/safari-proposal-request/\">Plan My Safari",
+   "count": 1
+  }
+ ]
+}

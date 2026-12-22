@@ -27,6 +27,9 @@
  * 10. Homepage slider: features six long Kenya and Tanzania safaris (runs once; afterwards change them with the
  *    "Featured" tick box on each trip, or in the slider's own settings in Elementor).
  * 11. Trip pages of 4 days or more: a short booking and payment summary, taken from the Terms and Conditions page.
+ * 12. Short quote form (name, email, WhatsApp, when, travellers) near the top of every trip page and under the
+ *     matching trips on blog posts. Goes to bookings@ like the homepage form.
+ * 13. Kenya and Tanzania pages list safaris of 7 to 12 days first, then 4 to 6 days; day trips and climbs come last.
  * Team building packages are excluded from all of the above (and put back as they were).
  * Tools > Divulge Lead Boost: run the price fix now, see the log, download subscribers (CSV).
  * Public read-only log (no emails): /wp-json/dvg/v1/lead-boost-log
@@ -220,7 +223,7 @@ add_filter( 'the_content', function ( $content ) {
 	$done  = true;
 	$tick  = '<span style="color:#C97A3D; font-weight:bold;">&#10003;</span> ';
 	$items = array(
-		'Licensed tour operator, TRA ' . DVG_LB_LICENCE,
+		'Licensed tour operator, No. ' . DVG_LB_LICENCE,
 		'Groups: every 7th place free',
 		'Travellers can pay separately',
 	);
@@ -236,7 +239,8 @@ add_filter( 'the_content', function ( $content ) {
 		return $content;
 	}
 	$done = true;
-	return $content . '<div class="dvg-terms-box" style="background-color:#f6efe7; border-left:5px solid #C97A3D; border-radius:6px; padding:16px 20px; margin:25px 0; color:#333333; font-size:15px; line-height:1.7;">'
+	// Hidden here (this spot is above the overview) and moved below the enquiry form by the script in the footer.
+	return $content . '<div class="dvg-terms-box" hidden style="background-color:#f6efe7; border-left:5px solid #C97A3D; border-radius:6px; padding:16px 20px; margin:25px 0; color:#333333; font-size:15px; line-height:1.7;">'
 		. '<p style="margin:0 0 8px; font-size:17px; font-weight:bold; color:#043D0E;">Booking and payment at a glance</p>'
 		. '<ul style="margin:0 0 10px 18px; padding:0;">'
 		. '<li><strong>Quote:</strong> free, tailor-made for your dates and group.</li>'
@@ -246,9 +250,115 @@ add_filter( 'the_content', function ( $content ) {
 		. '</ul><p style="margin:0;"><a href="https://divulgeadventures.com/terms-and-conditions/" style="color:#043D0E; font-weight:bold;">Read the full booking terms</a></p></div>';
 }, 35 );
 
+/* ---------- 12. Short quote form on trips and blog posts ---------- */
+
+function dvg_lb_quick_box( $dest = '', $trip = false ) {
+	$wrap = '<div id="dvg-quick" class="dvg-quick-box" style="background-color:#f6efe7; border:1px solid #e3d6c6; border-top:5px solid #C97A3D; border-radius:10px; padding:20px; margin:22px 0; color:#333333;">';
+	if ( isset( $_GET['dvg_quick'] ) && 'ok' === $_GET['dvg_quick'] ) {
+		return $wrap . '<p style="margin:0 0 8px; font-size:19px; font-weight:bold; color:#043D0E;">Thank you, your request is with our team</p>'
+			. '<p style="margin:0 0 14px; font-size:15px; line-height:1.6;">We will send your free itinerary and price within 24 hours. Can’t wait? Chat with us now.</p>'
+			. '<a href="https://wa.me/254706223888" target="_blank" rel="noopener" style="display:inline-block; background-color:#25D366; color:#ffffff; padding:12px 26px; border-radius:30px; text-decoration:none; font-weight:bold;">Chat on WhatsApp</a>'
+			. '<script>window._paq=window._paq||[];_paq.push(["trackEvent","Lead","Quote form submitted",location.pathname]);if(typeof gtag==="function"){gtag("event","generate_lead",{form:"quick quote"});}if(typeof fbq==="function"){fbq("track","Lead",{content_name:"Quick quote"});}</script></div>';
+	}
+	$in  = 'width:100%; box-sizing:border-box; padding:11px 12px; border-radius:6px; border:1px solid #d9c9b5; margin:0; font-size:16px; color:#1b1b1b; background:#ffffff;';
+	$sel = function ( $name, $first, $opts ) use ( $in ) {
+		$o = '<option value="">' . $first . '</option>';
+		foreach ( $opts as $x ) {
+			$o .= '<option>' . esc_html( $x ) . '</option>';
+		}
+		return '<select name="' . $name . '" aria-label="' . esc_attr( $first ) . '" style="' . $in . '">' . $o . '</select>';
+	};
+	return $wrap
+		. '<p style="margin:0 0 4px; font-size:19px; font-weight:bold; line-height:1.35; color:#043D0E;">' . ( $trip ? 'Get your exact price for this safari' : 'Want a price for your own dates?' ) . '</p>'
+		. '<p style="margin:0 0 14px; font-size:15px; line-height:1.55;">Free tailor-made itinerary within 24 hours. Nothing to pay and no obligation.</p>'
+		. '<form method="post" action="' . esc_url( admin_url( 'admin-post.php' ) ) . '">'
+		. '<input type="hidden" name="action" value="dvg_quick" /><input type="hidden" name="back" class="dvg-back" value="' . esc_url( get_permalink() ) . '" /><input type="hidden" name="lang" class="dvg-lang" value="en" />'
+		. ( $trip ? '<input type="hidden" name="dest" value="' . esc_attr( $dest ) . '" />' : '' )
+		. '<input type="text" name="website" value="" tabindex="-1" autocomplete="off" style="position:absolute; left:-9999px;" aria-hidden="true" />'
+		. '<div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:10px; margin:0 0 12px;">'
+		. '<input type="text" name="qname" placeholder="Your name" aria-label="Your name" autocomplete="name" required style="' . $in . '" />'
+		. '<input type="email" name="email" placeholder="Email address" aria-label="Email address" autocomplete="email" required style="' . $in . '" />'
+		. '<input type="tel" name="wa" placeholder="WhatsApp (optional)" aria-label="WhatsApp number, optional" autocomplete="tel" style="' . $in . '" />'
+		. ( $trip ? '' : $sel( 'dest', 'Where to?', array( 'Kenya', 'Tanzania', 'Kenya & Tanzania', 'Uganda', 'Rwanda', 'Botswana', 'Namibia', 'Not sure yet' ) ) )
+		. $sel( 'when', 'When?', array( 'Jan - Mar 2027', 'Apr - Jun 2027', 'Jul - Oct 2027', 'Nov - Dec 2027', '2028 or later', 'Not sure yet' ) )
+		. $sel( 'pax', 'How many travellers?', array( '1', '2', '3-4', '5-6', '7-12', '13+' ) )
+		. '</div>'
+		. '<label style="display:block; font-size:13px; line-height:1.5; margin:0 0 12px;"><input type="checkbox" name="agree" value="1" required style="margin-right:6px;" />I agree to the <a href="https://divulgeadventures.com/privacy-policy/" target="_blank" rel="noopener" style="color:#043D0E;">privacy policy</a>.</label>'
+		. '<button type="submit" style="width:100%; background-color:#C97A3D; color:#ffffff; padding:14px 24px; border:0; border-radius:30px; font-weight:bold; font-size:16px; cursor:pointer;">Get My Free Quote</button>'
+		. '</form></div>';
+}
+
+// Trip pages: right under the short introduction, above the Overview tabs.
+add_filter( 'the_content', function ( $content ) {
+	static $done = false;
+	if ( $done || is_admin() || is_feed() || ! is_singular( 'trip' ) || ! in_the_loop() || ! is_main_query() || dvg_lb_is_tb( get_the_ID() ) ) {
+		return $content;
+	}
+	$done = true;
+	return $content . dvg_lb_quick_box( get_the_title(), true );
+}, 34 );
+
+// Moves the booking terms below the trip's enquiry form.
+add_action( 'wp_footer', function () {
+	if ( is_singular( 'trip' ) ) {
+		echo '<script>(function(){var b=document.querySelector(".dvg-terms-box"),f=document.getElementById("wte_enquiry_form_scroll_wrapper");if(b&&f&&f.parentNode){f.parentNode.insertBefore(b,f.nextSibling);b.hidden=false;}})();</script>';
+	}
+}, 60 );
+
+/* ---------- 13. Kenya and Tanzania pages: long safaris first ---------- */
+
+function dvg_lb_trip_order( $term_id ) {
+	$key = 'dvg_lb_order_' . $term_id;
+	$ids = get_transient( $key );
+	if ( is_array( $ids ) && $ids ) {
+		return $ids;
+	}
+	$score = array();
+	foreach ( get_posts( array( 'post_type' => 'trip', 'post_status' => 'publish', 'numberposts' => -1, 'fields' => 'ids', 'tax_query' => array( array( 'taxonomy' => 'destination', 'field' => 'term_id', 'terms' => $term_id ) ) ) ) as $id ) {
+		$t = get_the_title( $id );
+		$d = dvg_lb_trip_days( $id );
+		if ( dvg_lb_is_tb( $id ) || $d < 2 ) {
+			$s = 0;
+		} elseif ( dvg_lb_is_climb( $t ) ) {
+			$s = 10;
+		} elseif ( $d < 4 ) {
+			$s = 20;
+		} elseif ( preg_match( '/birding|student|study tour|incentive|club|golf|budget/i', $t ) ) {
+			$s = 30;
+		} else {
+			$s = ( $d >= 7 && $d <= 12 ) ? 60 : ( $d < 7 ? 50 : 40 );
+		}
+		if ( 'yes' === get_post_meta( $id, 'wp_travel_engine_featured_trip', true ) ) {
+			$s += 5;
+		}
+		$score[ $id ] = $s * 1000000 + $id;
+	}
+	arsort( $score );
+	$ids = array_keys( $score );
+	set_transient( $key, $ids, 12 * HOUR_IN_SECONDS );
+	return $ids;
+}
+
+add_action( 'pre_get_posts', function ( $q ) {
+	if ( is_admin() || ! $q->is_main_query() || ! $q->is_tax( 'destination' ) || ! empty( $_GET['wte_orderby'] ) ) {
+		return;
+	}
+	$slug = (string) $q->get( 'destination' );
+	if ( ! preg_match( '/kenya|tanzania/i', $slug ) ) {
+		return;
+	}
+	$term = get_term_by( 'slug', basename( $slug ), 'destination' );
+	$ids  = $term ? dvg_lb_trip_order( (int) $term->term_id ) : array();
+	if ( $ids ) {
+		$q->set( 'post__in', $ids );
+		$q->set( 'orderby', 'post__in' );
+		$q->set( 'meta_key', '' );
+	}
+}, 999 );
+
 /* ---------- 10. Homepage slider: long Kenya and Tanzania safaris ---------- */
 
-if ( ! defined( 'DVG_LB_HOME_SET' ) ) define( 'DVG_LB_HOME_SET', '2026-12-22' ); // change the date to apply the list below again
+if ( ! defined( 'DVG_LB_HOME_SET' ) ) define( 'DVG_LB_HOME_SET', '2026-12-22b' ); // change the date to apply the list below again
 
 function dvg_lb_home_trips() {
 	return array(
@@ -535,7 +645,7 @@ add_filter( 'the_content', function ( $content ) {
 	}
 	// Trips about halfway down the post, where more readers see them; the East Africa links stay near the end.
 	$content = dvg_lb_insert( $content, dvg_lb_east_africa_box( $id ), -1 );
-	return dvg_lb_insert( $content, dvg_lb_trip_cards( $id ), max( 3, (int) floor( preg_match_all( '#<h2[\s>]#i', $content ) / 2 ) ) );
+	return dvg_lb_insert( $content, dvg_lb_trip_cards( $id ) . ( preg_match( '/team[\s-]*building/i', get_the_title( $id ) ) ? '' : dvg_lb_quick_box() ), max( 3, (int) floor( preg_match_all( '#<h2[\s>]#i', $content ) / 2 ) ) );
 }, 30 );
 
 // Guide box at the end of the homepage and the Group Safaris pages.
@@ -676,8 +786,8 @@ function dvg_lb_quick_submit() {
 	$all[] = $row;
 	update_option( 'dvg_lb_quick', array_slice( $all, -2000 ), false );
 	$wa_link = $wa ? '<a href="https://wa.me/' . preg_replace( '/[^0-9]/', '', $wa ) . '">' . esc_html( $wa ) . '</a>' : 'not given';
-	wp_mail( 'bookings@divulgeadventures.com', 'New quote request (homepage): ' . ( $name ? $name : $email ),
-		'<p>Name: ' . esc_html( $name ) . '<br />Email: ' . esc_html( $email ) . '<br />WhatsApp: ' . $wa_link . '<br />Destination: ' . esc_html( $row['dest'] ? $row['dest'] : 'not given' ) . '<br />Travelling: ' . esc_html( $row['when'] ? $row['when'] : 'not given' ) . '<br />Travellers: ' . esc_html( $row['pax'] ? $row['pax'] : 'not given' ) . '<br />Language: ' . esc_html( strtoupper( $row['lang'] ? $row['lang'] : 'en' ) ) . '</p><p>Reply to this email to answer the client directly.</p>',
+	wp_mail( 'bookings@divulgeadventures.com', 'New quote request (website): ' . ( $name ? $name : $email ),
+		'<p>Name: ' . esc_html( $name ) . '<br />Email: ' . esc_html( $email ) . '<br />WhatsApp: ' . $wa_link . '<br />Destination: ' . esc_html( $row['dest'] ? $row['dest'] : 'not given' ) . '<br />Travelling: ' . esc_html( $row['when'] ? $row['when'] : 'not given' ) . '<br />Travellers: ' . esc_html( $row['pax'] ? $row['pax'] : 'not given' ) . '<br />Language: ' . esc_html( strtoupper( $row['lang'] ? $row['lang'] : 'en' ) ) . '<br />Sent from: ' . esc_url( $back ) . '</p><p>Reply to this email to answer the client directly.</p>',
 		array( 'Content-Type: text/html; charset=UTF-8', 'From: Divulge Website <bookings@divulgeadventures.com>', 'Reply-To: ' . $email ) );
 	$GLOBALS['dvg_lb_mail'] = true;
 	wp_mail( $email, 'We have received your safari request',
@@ -1183,6 +1293,7 @@ add_action( 'rest_api_init', function () {
 				'featured_widget_hidden' => get_option( 'dvg_lb_widget_hidden', '' ),
 				'guides'              => dvg_lb_guide_map(),
 				'unfinished_quotes'   => count( get_option( 'dvg_lb_partials', array() ) ),
+				'quick_quotes'        => count( get_option( 'dvg_lb_quick', array() ) ),
 				'guide_subscribers'   => count( get_option( 'dvg_lb_subs', array() ) ),
 			);
 		},
