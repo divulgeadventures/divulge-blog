@@ -1675,3 +1675,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_safari-32-scaled.jpg | kenya-safari-and-beach-itinerary
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/11/wooden-boat-on-the-beach-at-malindi-kenya-coast.jpg | kenya-safari-and-beach-itinerary
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2025/11/IMG_5961_1_11zon-scaled.jpg | kenya-safari-and-beach-itinerary
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/kenya-safari-cost.jpg | 8-day-kenya-and-tanzania-itinerary
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/kenya-safari-in-january.jpg | 8-day-kenya-and-tanzania-itinerary
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2025/12/gerenuk-antelope-in-amboseli-national-park-kenya.jpg | 8-day-kenya-and-tanzania-itinerary
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/11/tanzania-school-trip.jpg | 8-day-kenya-and-tanzania-itinerary
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/12/lake-manyara-safari.jpg | 8-day-kenya-and-tanzania-itinerary
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/flamingos-in-amboseli-national-park-kenya.jpg | 8-day-kenya-and-tanzania-itinerary

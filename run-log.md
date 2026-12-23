@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-23 15:55 | Market agent asia-gulf
+- "One Week of Leave? An 8 Day Kenya and Tanzania Itinerary for Travellers From India and the Gulf" https://divulgeadventures.com/8-day-kenya-and-tanzania-itinerary/ (SEO title "8 Day Kenya and Tanzania Itinerary: Best Week From India"; queue row 0 LEADS; no TOPIC_BANK match, KE-050 is Kenya only). Status publish, scheduled 2026-12-23 16:00 +03:00; review score 9; about 2,830 words; validate.py PASS.
+- Built on /trip/7-day-kenya-tanzania-safari-amboseli-ngorongoro/ (from USD 2,540) with a Dar es Salaam finish for the daily Mumbai flight or a second Tarangire night for Gulf residents; second trip /trip/10-day-kenya-tanzania-safari-masai-mara-serengeti/ (USD 4,770). INR at 92, AED at 3.6725. Field note used: 2026-12-21 holiday supplements.
+- Images: 6 owner (featured + 5 body), 0 Unsplash, no credits. Sources: Emirates (3 daily DXB-NBO, EK717 times), ATTA, NCAA, TANAPA, Kenya eTA FAQs, Tanzania Immigration, High Commission of India Nairobi, Tanzania tourism office London, Business Today, Qatar Airways.
+- Catch-up: none owed (22 Dec is even, not scheduled; 21 Dec has its asia-gulf entries). Indexing brake: latest GSC report is 7 Dec (older than 8 days), no warning.
+- Could not open: flightsfrom.com route pages (fetch blocked); Mumbai-Nairobi frequency reused from the 15 Dec verified post.
+
 ## 2026-12-23 14:30 Trip Optimiser
 - Done (Rank Math 90+ pass, long-safari checks, existing files updated): 8 Days Tanzania & Zanzibar Safari & Beach (6840, "8 day tanzania zanzibar safari", tanzania-6840-8-day-serengeti-and-zanzibar-safari.json), 10 Day Amboseli, Nakuru & Masai Mara Safari (7356, "amboseli nakuru masai mara safari", kenya-7356-10-day-amboseli-nakuru-and-masai-mara-safari.json). Both pass validate_trip.py and trip_rankmath_check.py (about 3,340 and 4,750 words; density 0.81% and 0.61%). Old keywords had "and" or "serengeti", which are not in the slugs. Slugs unchanged, no force_slug.
 - Catch-up: none owed (22 Dec has 3 Trip Optimiser runs).

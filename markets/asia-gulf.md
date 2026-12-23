@@ -1,5 +1,7 @@
 # India, Malaysia, Sri Lanka & Gulf market agent reports (newest first)
 
+2026-12-23: https://divulgeadventures.com/8-day-kenya-and-tanzania-itinerary/ (8 day kenya and tanzania itinerary), score 9
+
 ## 2026-12-21 (Monday report)
 2026-12-21: https://divulgeadventures.com/kilimanjaro-trek-from-india/ (kilimanjaro trek), score 9
 2026-12-21: https://divulgeadventures.com/zanzibar-package-from-india/ (zanzibar package, catch-up for 19 Dec), score 9
