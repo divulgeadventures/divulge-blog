@@ -1670,3 +1670,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2025/11/6000-x-4000divulge_adventures-2-1-scaled.jpg | tanzania-safari-and-zanzibar
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2027/01/tanzania-safari-from-june-to-october.jpg | tanzania-safari-and-zanzibar
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/05/white-sand-beach-with-palm-trees-and-a-wooden-pier-in-zanzibar.jpg | tanzania-safari-and-zanzibar
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/11/kenya-yoga-retreat.jpg | kenya-safari-and-beach-itinerary
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2025/11/4527-x-2741divulge_adventures_1-5-scaled.jpg | kenya-safari-and-beach-itinerary
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_safari-32-scaled.jpg | kenya-safari-and-beach-itinerary
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/11/wooden-boat-on-the-beach-at-malindi-kenya-coast.jpg | kenya-safari-and-beach-itinerary
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2025/11/IMG_5961_1_11zon-scaled.jpg | kenya-safari-and-beach-itinerary

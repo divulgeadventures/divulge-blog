@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-23 13:50 | Market agent fr-it-es
+- "Which Kenya Safari and Beach Itinerary Fits 9, 10 or 12 Days From Paris, Milan or Madrid?" https://divulgeadventures.com/kenya-safari-and-beach-itinerary/ (SEO title "Kenya Safari and Beach Itinerary: 10 Easy Days in Euros"). Status publish, scheduled 2026-12-23 14:00 +03:00; review score 9; validate.py PASS; translation blocks added to fr.md, it.md and es.md.
+- Queue: row 0 "10 day tanzania and zanzibar itinerary" set to skip (overlaps /tanzania-safari-and-zanzibar/, rewritten today with day-by-day 8 to 11 day routes). Only 2 todo rows were left, so 6 new lead rows added (25-30). Next row: 25, "7 day tanzania safari itinerary".
+- Images: 5, all owner photos, no credits; no Unsplash. Field notes: holiday supplements, Kenya coast beach hotels. Credit check: no photo credit captions in posts/market-*.json.
+- Catch-up: none owed (21 Dec done; 22 Dec is an even date). Indexing brake: latest research/gsc-weekly.md report is 7 Dec, older than 8 days, no pause.
+- Could not open: flightconnections.com Mombasa page (permission not answered); Neos Mombasa facts reused from our 7 Dec Watamu post (checked November 2026).
+
 ## 2026-12-23 13:00 | Refresh (temporary rewrites task)
 - "Bush First, Beach After: How to Plan a Tanzania Safari and Zanzibar in 8 to 11 Days" https://divulgeadventures.com/tanzania-safari-and-zanzibar/ (SEO title "Tanzania Safari and Zanzibar: Perfect Trips of 8-11 Days"; focus keyword "tanzania safari and zanzibar"). First of the six booking-intent rewrites; review score 9; about 2,530 words; validate.py PASS. 5 of the six left.
 - Four routes from our own trips: 8 day family fly-in (US$4,120), 9 day honeymoon (US$3,242), 10 day (US$6,130), 11 day (US$3,908), each at three levels. Flight times and fares from the Flightlink (to May 2027) and Coastal timetables; visa and insurance from Tanzania Immigration, GOV.UK and the embassy in Rome; temperatures from WMO data (all checked December 2026). Field notes: holiday supplements, guide languages.

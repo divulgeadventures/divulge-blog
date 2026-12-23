@@ -105,3 +105,7 @@ Paste each into GTranslate's editor on the /fr/ page, then change "to paste" to 
 ### /fr/trip/8-day-great-migration-northern-tanzania/ (2026-12-21) | status: pasted 2026-12-21
 - Title (max 60 characters): Safari 8 jours en Tanzanie : Grande Migration et cratère
 - Meta description (max 155 characters): Safari de 8 jours en Tanzanie du Nord : 3 nuits dans le Serengeti pour la Grande Migration, cratère du Ngorongoro, Tarangire et lac Eyasi. Dès USD 2,526.
+
+### /fr/kenya-safari-and-beach-itinerary/ (2026-12-23) | status: to paste
+- Title (max 60 characters): Safari Kenya et plage : itinéraire de 10 jours en euros
+- Meta description (max 155 characters): Safari kenya et plage en 10 jours : Masai Mara et Diani ou Tsavo et Watamu, jour par jour, prix en euros, vols depuis Paris. Circuit kenya de 9 à 12 jours.

@@ -1,5 +1,7 @@
 # France, Italy & Spain market agent reports (newest first)
 
+2026-12-23: https://divulgeadventures.com/kenya-safari-and-beach-itinerary/ (kenya safari and beach itinerary), score 9
+
 ## 2026-12-21 (Monday report)
 2026-12-21: https://divulgeadventures.com/pemba-island/ (pemba island), score 9
 2026-12-21 (catch-up for 19 Dec): https://divulgeadventures.com/kilimanjaro-climb-from-france/ (kilimanjaro climb from france), score 9

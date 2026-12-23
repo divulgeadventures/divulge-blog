@@ -39,3 +39,7 @@ Paste each into GTranslate's editor on the /es/ page, then change "to paste" to 
 ### /es/mount-kilimanjaro/ (2026-12-21) | status: to paste | priority: high (GSC: 270 impressions for "mount kilimanjaro" at position 4.2, 0 clicks)
 - Title (max 60 characters): Monte Kilimanjaro: guía 2027 para subir, 6 rutas y costes
 - Meta description (max 155 characters): Sube al Monte Kilimanjaro: las mejores rutas, cuándo ir, dificultad, costes, equipaje, consejos de altitud y cómo añadir un safari en Tanzania.
+
+### /es/kenya-safari-and-beach-itinerary/ (2026-12-23) | status: to paste
+- Title (max 60 characters): Safari en Kenia y playa: itinerario de 10 días en euros
+- Meta description (max 155 characters): Viaje a Kenia con safari y playa en 10 días: Masai Mara y Diani o Tsavo y Watamu, día a día, precios en euros y vuelos desde Madrid. Rutas de 9 a 12 días.

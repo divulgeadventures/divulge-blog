@@ -306,3 +306,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-12-23 | MARKET uk-ie-au-nz | Safari Planning Tips | two week kenya and tanzania itinerary | two-week-kenya-and-tanzania-itinerary
 2026-12-23 | MARKET dach-nl-be | Safari Planning Tips | 14 day kenya safari | 14-day-kenya-safari
 2026-12-23 | REFRESH | Destination Tips | tanzania safari and zanzibar | tanzania-safari-and-zanzibar
+2026-12-23 | MARKET fr-it-es | Safari Planning Tips | kenya safari and beach itinerary | kenya-safari-and-beach-itinerary
