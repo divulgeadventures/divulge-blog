@@ -5,7 +5,7 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 ---
 
 ## 2026-12-23 22:35 | Market agent asia-gulf (OWNER SPRINT, post 3)
-- "A Kenya Holiday in Diwali Week, With Real Dates, Weather and Two Safari Routes From India" https://divulgeadventures.com/kenya-holiday-in-diwali/ (SEO title "Kenya Holiday in Diwali: Best 7 Day Safari Plan"; queue row 17; no TOPIC_BANK match). Status publish, scheduled 2026-12-24 04:00 +03:00 (03:00 taken); review score 8; about 2,100 words; validate.py PASS. Added "diyas" and "mithai" to spelling-allowlist.txt.
+- "A Kenya Holiday in Diwali Week, With Real Dates, Weather and Two Safari Routes From India" https://divulgeadventures.com/kenya-holiday-in-diwali/ (SEO title "Kenya Holiday in Diwali: Best 7 Day Safari Plan"; queue row 17; no TOPIC_BANK match). Status publish, scheduled 2026-12-24 05:00 +03:00 (03:00 and 04:00 taken); review score 8; about 2,100 words; validate.py PASS. Added "diyas" and "mithai" to spelling-allowlist.txt.
 - Built on /trip/7-days-masai-mara-kenya-safari/ (USD 2,711) and /trip/4-day-naivasha-nakuru-masai-mara-safari/ (USD 1,627). Differs from /great-migration-tour-from-india/ (crossing months): Diwali 2027 leave maths, before/around/after plans, late-October weather and herd departure. Field note: holiday supplements.
 - Images: 5 owner (featured + 4 body), 0 Unsplash, no credits. Sources: Government of India 2027 holiday circular (Diwali Fri 29 Oct 2027), Kenya Met Department OND 2026 outlook, Mara Triangle November 2025 report, Narok County (US$200 Jul-Dec), Kenya Airways, Kenya eTA, High Commission of India Nairobi, Business Today.
 - Competitor check: top results are fixed Diwali group packages with veg/Jain meals but no weather, migration or leave detail.
