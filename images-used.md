@@ -1681,3 +1681,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/11/tanzania-school-trip.jpg | 8-day-kenya-and-tanzania-itinerary
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/12/lake-manyara-safari.jpg | 8-day-kenya-and-tanzania-itinerary
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/flamingos-in-amboseli-national-park-kenya.jpg | 8-day-kenya-and-tanzania-itinerary
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/elephants-grazing-below-mount-kilimanjaro-in-amboseli-1-scaled.jpg | amboseli-national-park
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2025/11/divulge_adventures_safari-415-scaled.jpg | amboseli-national-park
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/12/wheelchair-accessible-safari-kenya.jpg | amboseli-national-park
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2025/11/divulge_adventures_safari-407-scaled.jpg | amboseli-national-park
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2025/11/IMG_5895-scaled.jpg | amboseli-national-park

@@ -308,3 +308,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-12-23 | REFRESH | Destination Tips | tanzania safari and zanzibar | tanzania-safari-and-zanzibar
 2026-12-23 | MARKET fr-it-es | Safari Planning Tips | kenya safari and beach itinerary | kenya-safari-and-beach-itinerary
 2026-12-23 | MARKET asia-gulf | Safari Planning Tips | 8 day kenya and tanzania itinerary | 8-day-kenya-and-tanzania-itinerary
+2026-12-23 | REFRESH | Destination Tips | amboseli national park | amboseli-national-park
