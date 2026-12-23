@@ -55,3 +55,7 @@ Paste each into GTranslate's editor on the /es/ page, then change "to paste" to 
 ### /es/masai-mara-and-amboseli-safari-itinerary/ (2026-12-23) | status: to paste
 - Title (max 60 characters): Safari en Masai Mara y Amboseli: itinerario de 6 días
 - Meta description (max 155 characters): Safari en Kenia por Masai Mara y Amboseli en 6 días: por carretera o en avioneta, día a día, precios en euros, mejores meses y playa.
+
+### /es/kenya-and-tanzania-honeymoon/ (2026-12-23) | status: to paste
+- Title (max 60 characters): Luna de miel en Kenia y Tanzania: 3 rutas en euros
+- Meta description (max 155 characters): Luna de miel en Kenia y Tanzania en 12 a 14 días: 3 rutas por Masai Mara, Serengeti y Zanzíbar, precios en euros y los mejores meses.

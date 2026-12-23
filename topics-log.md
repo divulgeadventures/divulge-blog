@@ -324,3 +324,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-12-23 | MARKET fr-it-es | Safari Planning Tips | private tanzania safari cost | private-tanzania-safari-cost
 2026-12-23 | MARKET uk-ie-au-nz | Safari Themes | october half term safari | october-half-term-safari
 2026-12-23 | MARKET fr-it-es | Safari Planning Tips | masai mara and amboseli safari itinerary | masai-mara-and-amboseli-safari-itinerary
+2026-12-23 | MARKET fr-it-es | Safari Themes | kenya and tanzania honeymoon | kenya-and-tanzania-honeymoon

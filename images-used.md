@@ -1762,3 +1762,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/05/Nashulai-Masai-Conservancy-2.jpg | masai-mara-and-amboseli-safari-itinerary
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2025/11/divulge-adventures-at-Amboseli-National-Park-Kimana-Gate.jpeg | masai-mara-and-amboseli-safari-itinerary
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/wildebeest-herd-kicking-up-dust-on-the-dry-savanna.jpg | masai-mara-and-amboseli-safari-itinerary
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_safari-167-scaled.jpg | kenya-and-tanzania-honeymoon
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2025/12/Divulge-Adventures-Copy2-118-scaled.jpg | kenya-and-tanzania-honeymoon
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/01/Mara-Wildebeest-Migration.jpg | kenya-and-tanzania-honeymoon
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2025/12/5563-x-3708divulge_adventures-2-scaled.jpg | kenya-and-tanzania-honeymoon
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/05/silhouette-of-a-sailing-boat-at-sunset-off-zanzibar.jpg | kenya-and-tanzania-honeymoon

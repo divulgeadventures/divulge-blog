@@ -51,3 +51,7 @@ Paste each into GTranslate's editor on the /it/ page, then change "to paste" to 
 ### /it/masai-mara-and-amboseli-safari-itinerary/ (2026-12-23) | status: to paste
 - Title (max 60 characters): Safari Masai Mara e Amboseli: itinerario di 6 giorni
 - Meta description (max 155 characters): Viaggio Kenya safari tra Masai Mara e Amboseli in 6 giorni: su strada o in aereo, giorno per giorno, prezzi in euro, mesi migliori e mare.
+
+### /it/kenya-and-tanzania-honeymoon/ (2026-12-23) | status: to paste
+- Title (max 60 characters): Viaggio di nozze Kenya e Tanzania: 3 itinerari in euro
+- Meta description (max 155 characters): Viaggio di nozze in Kenya e Tanzania in 12-14 giorni: 3 itinerari tra Masai Mara, Serengeti e Zanzibar, prezzi in euro e mesi migliori.

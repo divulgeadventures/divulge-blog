@@ -1,5 +1,6 @@
 # France, Italy & Spain market agent reports (newest first)
 
+2026-12-23: https://divulgeadventures.com/kenya-and-tanzania-honeymoon/ (kenya and tanzania honeymoon), score 8
 2026-12-23: https://divulgeadventures.com/masai-mara-and-amboseli-safari-itinerary/ (masai mara and amboseli safari itinerary), score 8
 2026-12-23: https://divulgeadventures.com/private-tanzania-safari-cost/ (private tanzania safari cost), score 8
 2026-12-23: https://divulgeadventures.com/tanzania-fly-in-safari/ (tanzania fly-in safari), score 8

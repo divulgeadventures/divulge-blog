@@ -4,6 +4,12 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-23 23:55 | Market agent fr-it-es (owner sprint, post 4) | Sprint done for fr-it-es
+- "Mara, Serengeti, Then the Sea: Planning a Honeymoon Across Two Countries" https://divulgeadventures.com/kenya-and-tanzania-honeymoon/ (row 30), status publish, publish_at 2026-12-24 13:00 +03:00, review score 8.
+- Trips: 10 Day Kenya and Tanzania Safari (US$4,770), 12 Day Magical Kenya and Tanzania (US$3,895), 7 Day Kenya Honeymoon Mara and Diani (US$2,850), 9 Day Tanzania and Zanzibar Honeymoon (US$3,242). Images: 5 owner, 0 Unsplash, no credits. Translations fr/it/es added (to paste).
+- Sprint done for fr-it-es: every Kenya or Tanzania row that was `todo` at the owner's 20:51 request is written (26, 27, 28, 30) or skipped (25, 29, overlaps). Queue topped up with rows 31-35 (`todo`, for normal runs) and 36 (`hold`, needs guide-language confirmation). OWNER SPRINT section left in MARKET_AGENT.md: dach-nl-be has not logged "Sprint done" yet.
+- Catch-up check skipped (sprint rule).
+
 ## 2026-12-23 23:20 | Market agent fr-it-es (owner sprint, post 3)
 - "Elephants Under Kilimanjaro, Then Lions in the Mara, Planned in Six Days" https://divulgeadventures.com/masai-mara-and-amboseli-safari-itinerary/ (row 28), status publish, publish_at 2026-12-24 12:00 +03:00, review score 8. Focus keyword refined to "masai mara and amboseli safari itinerary" (the plain phrase matched /masai-mara-vs-amboseli/ in the overlap gate; the intent here is the combined route).
 - Trips: 6 Day Best of Amboseli and Masai Mara (road, US$2,620), 6 Day Masai Mara and Amboseli Fly-in (US$2,830), 7 Days Sopa Lodges Circuit (US$2,595), 5 Day Diani fly-in (US$2,420). Images: 5 owner, 0 Unsplash, no credits. Translations fr/it/es added (to paste).
