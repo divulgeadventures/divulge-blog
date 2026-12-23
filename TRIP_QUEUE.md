@@ -73,8 +73,8 @@ Every trip below scored under 90 in Rank Math on 7 Dec 2026 (most 45-67). Work t
 | R49 | Kenya | 3-day-masai-mara-photography-safari | 11806 | done 2026-12-22 | masai mara photography safari | photo-kenya-3-day-masai-mara-photography-safari.json |
 | R50 | Kenya | 8-day-great-migration-northern-tanzania | 9539 | done 2026-12-22 | great migration northern tanzania | tanzania-9539-8-day-northern-tanzania-great-migration-safari.json |
 | R51 | Kenya | tanzania-luxury-safari | 9538 | done 2026-12-22 | luxury safari in tanzania | tanzania-9538-8-day-serengeti-ngorongoro-and-lake-eyasi-safari.json |
-| R69 | Kenya | 12-days-magical-kenya-tanzania-safari | 7380 | todo |  | kenya-7380-12-day-kenya-and-tanzania-safari.json |
-| R52 | Kenya | 8-day-midrange-tanzania-safari | 9532 | todo |  | tanzania-9532-8-day-midrange-tanzania-safari.json |
+| R69 | Kenya | 12-days-magical-kenya-tanzania-safari | 7380 | done 2026-12-23 | 12 day kenya tanzania safari | kenya-7380-12-day-kenya-and-tanzania-safari.json |
+| R52 | Kenya | 8-day-midrange-tanzania-safari | 9532 | done 2026-12-23 | 8 day midrange tanzania safari | tanzania-9532-8-day-midrange-tanzania-safari.json |
 | R74 | Kenya | 8-days-tanzania-zanzibar-classic-safari-beach | 6840 | todo |  | tanzania-6840-8-day-serengeti-and-zanzibar-safari.json |
 | R72 | Kenya | amboseli-nakuru-masai-mara-safari | 7356 | todo |  | kenya-7356-10-day-amboseli-nakuru-and-masai-mara-safari.json |
 | R63 | Kenya | 7-day-luxury-mara-river-crossing-safari | 8080 | todo |  | kenya-8080-7-day-masai-mara-river-crossing-safari.json |
