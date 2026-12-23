@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-23 22:20 | Market agent dach-nl-be (owner sprint, post 3)
+- "What an All Inclusive Kenya Safari Really Covers, and What You Still Pay For" https://divulgeadventures.com/all-inclusive-kenya-safari/ (SEO title "All Inclusive Kenya Safari: 2 Best Trips, Honest Prices"; queue row 24, focus keyword refined to 'all inclusive kenya safari'). Status publish, scheduled 2026-12-24 06:00 +03:00; review score 8; about 2,090 words.
+- Built on the 7 Day Tsavo and Watamu Bush and Beach Safari (US$1,610, all-inclusive Watamu nights) and the 7 Day Amboseli, Nakuru and Masai Mara Safari (US$2,711); deposit 30-40% and balance 2-4 weeks from our trip pages. Competitor check: 1 search (German travel shops sell beach hotels with 2-4 day safari add-ons).
+- Rows 21 (how to book, covered by the page /how-to-book-a-safari/ and /how-to-choose-a-safari-operator/) and 23 (summer holidays, overlaps the July and August posts) marked skip. Queue was then empty, so 6 new LEADS rows (25-30) were added for the next runs.
+- Owner sprint status for dach-nl-be: every Kenya or Tanzania row that was in the queue when the sprint started is now written (16, 20, 24) or skipped (14, 19, 21, 22, 23). The 6 new rows 25-30 are Kenya/Tanzania  and wait for the next run; the OWNER SPRINT section is left in MARKET_AGENT.md because other groups still have rows.
+- Images: featured + 5 body, all owner photos not used since 9 Dec, 0 Unsplash; no credits. DE and NL blocks added. Could not open: none.
+
 ## 2026-12-23 22:35 | Market agent asia-gulf (OWNER SPRINT, post 3)
 - "A Kenya Holiday in Diwali Week, With Real Dates, Weather and Two Safari Routes From India" https://divulgeadventures.com/kenya-holiday-in-diwali/ (SEO title "Kenya Holiday in Diwali: Best 7 Day Safari Plan"; queue row 17; no TOPIC_BANK match). Status publish, scheduled 2026-12-24 05:00 +03:00 (03:00 and 04:00 taken); review score 8; about 2,100 words; validate.py PASS. Added "diyas" and "mithai" to spelling-allowlist.txt.
 - Built on /trip/7-days-masai-mara-kenya-safari/ (USD 2,711) and /trip/4-day-naivasha-nakuru-masai-mara-safari/ (USD 1,627). Differs from /great-migration-tour-from-india/ (crossing months): Diwali 2027 leave maths, before/around/after plans, late-October weather and herd departure. Field note: holiday supplements.

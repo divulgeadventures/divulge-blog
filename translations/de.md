@@ -111,3 +111,7 @@ Paste each into GTranslate's editor on the /de/ page, then change "to paste" to 
 ### /de/14-day-tanzania-safari/ (2026-12-23) | status: to paste
 - Title (max 60 characters): Tansania Safari 14 Tage: 2 Routen mit Sansibar
 - Meta description (max 155 characters): Tansania Safari in 14 Tagen: 2 Routen mit Tarangire, 3 Nächten in der Serengeti und dem Krater, dann Sansibar. Tag für Tag, mit Preisen in Euro.
+
+### /de/all-inclusive-kenya-safari/ (2026-12-23) | status: to paste
+- Title (max 60 characters): Kenia Safari all inclusive: 2 Reisen, ehrliche Preise
+- Meta description (max 155 characters): Was eine Kenia Safari all inclusive abdeckt und was nicht: Parkgebühren, Mahlzeiten, Getränke, Flüge und Trinkgeld, mit 2 unserer Reisen in Euro.

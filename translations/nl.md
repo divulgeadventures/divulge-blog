@@ -42,3 +42,7 @@ Paste each into GTranslate's editor on the /nl/ page, then change "to paste" to 
 ### /nl/14-day-tanzania-safari/ (2026-12-23) | status: to paste
 - Title (max 60 characters): Tanzania rondreis 14 dagen: 2 routes met Zanzibar
 - Meta description (max 155 characters): Tanzania safari van 14 dagen in 2 routes: Tarangire, 3 nachten in de Serengeti en de krater, dan Zanzibar. Dag voor dag, met prijzen in euro.
+
+### /nl/all-inclusive-kenya-safari/ (2026-12-23) | status: to paste
+- Title (max 60 characters): Kenia safari all inclusive: 2 reizen, eerlijke prijzen
+- Meta description (max 155 characters): Wat een all inclusive Kenia safari wel en niet dekt: parkgelden, maaltijden, drankjes, vluchten en fooien, met 2 van onze reizen in euro.

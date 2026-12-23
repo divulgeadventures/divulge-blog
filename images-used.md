@@ -1728,3 +1728,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/lion-on-golden-grass-during-a-kenya-photography-safari.jpg | kenya-holiday-in-diwali
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/05/Mara-Naboisho-Conservancy.jpg | kenya-holiday-in-diwali
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/12/february-half-term-safari.jpg | kenya-holiday-in-diwali
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/12/voi-wildlife-lodge.jpg | all-inclusive-kenya-safari
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/12/kilaguni-serena.jpg | all-inclusive-kenya-safari
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/11/girls-trip-to-kenya-14.jpg | all-inclusive-kenya-safari
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/12/special-diets-on-safari-1.jpg | all-inclusive-kenya-safari
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/07/Luxury-Safari.jpg | all-inclusive-kenya-safari

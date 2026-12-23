@@ -1,5 +1,6 @@
 # Germany, Austria, Switzerland, Netherlands & Belgium market agent reports (newest first)
 
+2026-12-23: https://divulgeadventures.com/all-inclusive-kenya-safari/ (all inclusive kenya safari; queue row 24; owner sprint), score 8
 2026-12-23: https://divulgeadventures.com/14-day-tanzania-safari/ (14 day tanzania safari; queue row 20, TOPIC_BANK TZ-016; owner sprint), score 8
 2026-12-23: https://divulgeadventures.com/german-speaking-safari-kenya/ (german speaking safari; queue row 16; owner sprint), score 8
 2026-12-23: https://divulgeadventures.com/14-day-kenya-safari/ (14 day kenya safari; queue row 18, TOPIC_BANK KE-045), score 9
