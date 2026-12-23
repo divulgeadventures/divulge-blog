@@ -77,8 +77,8 @@ Every trip below scored under 90 in Rank Math on 7 Dec 2026 (most 45-67). Work t
 | R52 | Kenya | 8-day-midrange-tanzania-safari | 9532 | done 2026-12-23 | 8 day midrange tanzania safari | tanzania-9532-8-day-midrange-tanzania-safari.json |
 | R74 | Kenya | 8-days-tanzania-zanzibar-classic-safari-beach | 6840 | done 2026-12-23 | 8 day tanzania zanzibar safari | tanzania-6840-8-day-serengeti-and-zanzibar-safari.json |
 | R72 | Kenya | amboseli-nakuru-masai-mara-safari | 7356 | done 2026-12-23 | amboseli nakuru masai mara safari | kenya-7356-10-day-amboseli-nakuru-and-masai-mara-safari.json |
-| R63 | Kenya | 7-day-luxury-mara-river-crossing-safari | 8080 | todo |  | kenya-8080-7-day-masai-mara-river-crossing-safari.json |
-| R53 | Kenya | tanzania-safari-zanzibar-beach-safari | 9527 | todo |  | tanzania-9527-10-day-tanzania-safari-and-zanzibar-beach.json |
+| R63 | Kenya | 7-day-luxury-mara-river-crossing-safari | 8080 | done 2026-12-23 | luxury mara river crossing safari | kenya-8080-7-day-masai-mara-river-crossing-safari.json |
+| R53 | Kenya | tanzania-safari-zanzibar-beach-safari | 9527 | done 2026-12-23 | tanzania safari zanzibar beach | tanzania-9527-10-day-tanzania-safari-and-zanzibar-beach.json |
 | R56 | Kenya | tanzania-safari-zanzibar-beach-holiday | 9504 | todo |  | tanzania-9504-11-day-tanzania-safari-and-zanzibar-beach-holiday.json |
 | R57 | Kenya | tanzania-honeymoon-itinerary | 9499 | todo |  | tanzania-9499-9-day-tanzania-safari-and-zanzibar-honeymoon.json |
 | R76 | Kenya | 7-days-masai-mara-kenya-safari | 2762 | todo |  | kenya-2762-7-day-amboseli-nakuru-and-masai-mara-safari.json |
