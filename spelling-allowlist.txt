@@ -228,3 +228,5 @@ tloma
 rhotia
 endoro
 hirola
+diyas
+mithai

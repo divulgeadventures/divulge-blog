@@ -1723,3 +1723,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/11/tanzania-ground-handler.jpg | 14-day-tanzania-safari
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/tanzania-spectacular-impala-2-scaled.jpg | 14-day-tanzania-safari
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/11/zanzibar-yoga-retreat-safari.jpg | 14-day-tanzania-safari
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/11/kenya-safari-for-seniors.jpg | kenya-holiday-in-diwali
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/12/masai-mara-with-kids.jpg | kenya-holiday-in-diwali
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/lion-on-golden-grass-during-a-kenya-photography-safari.jpg | kenya-holiday-in-diwali
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/05/Mara-Naboisho-Conservancy.jpg | kenya-holiday-in-diwali
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/12/february-half-term-safari.jpg | kenya-holiday-in-diwali

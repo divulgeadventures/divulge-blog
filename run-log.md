@@ -4,6 +4,12 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-23 22:35 | Market agent asia-gulf (OWNER SPRINT, post 3)
+- "A Kenya Holiday in Diwali Week, With Real Dates, Weather and Two Safari Routes From India" https://divulgeadventures.com/kenya-holiday-in-diwali/ (SEO title "Kenya Holiday in Diwali: Best 7 Day Safari Plan"; queue row 17; no TOPIC_BANK match). Status publish, scheduled 2026-12-24 04:00 +03:00 (03:00 taken); review score 8; about 2,100 words; validate.py PASS. Added "diyas" and "mithai" to spelling-allowlist.txt.
+- Built on /trip/7-days-masai-mara-kenya-safari/ (USD 2,711) and /trip/4-day-naivasha-nakuru-masai-mara-safari/ (USD 1,627). Differs from /great-migration-tour-from-india/ (crossing months): Diwali 2027 leave maths, before/around/after plans, late-October weather and herd departure. Field note: holiday supplements.
+- Images: 5 owner (featured + 4 body), 0 Unsplash, no credits. Sources: Government of India 2027 holiday circular (Diwali Fri 29 Oct 2027), Kenya Met Department OND 2026 outlook, Mara Triangle November 2025 report, Narok County (US$200 Jul-Dec), Kenya Airways, Kenya eTA, High Commission of India Nairobi, Business Today.
+- Competitor check: top results are fixed Diwali group packages with veg/Jain meals but no weather, migration or leave detail.
+
 ## 2026-12-23 21:06 | Market agent us-canada (owner sprint)
 - What Climbing Kilimanjaro Really Costs From the US, Route by Route: https://divulgeadventures.com/kilimanjaro-climb-cost/ (kilimanjaro climb cost)
 - Status publish, publish_at 2026-12-24 03:00 +03:00 (earlier hours taken by other market agents); review score 8; about 1,930 words.
@@ -21,7 +27,7 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 ## 2026-12-23 22:05 | Market agent asia-gulf (OWNER SPRINT, post 2)
 - "How to Combine a Kenya Safari and Dubai on One Emirates Ticket From India or Sri Lanka" https://divulgeadventures.com/kenya-safari-and-dubai/ (SEO title "Kenya Safari and Dubai: Easy 10 Day Stopover Plan"; queue row 16; keyword refined from "kenya safari and dubai stopover" to the searched phrase "kenya safari and dubai"; TOPIC_BANK KE-080 done). Status publish, scheduled 2026-12-24 02:00 +03:00 (00:00 and 01:00 taken); review score 9; about 2,350 words; validate.py PASS.
 - Built on /trip/sopa-lodges-circuit-amboseli-to-mara/ (USD 2,595) and /trip/4-day-naivasha-nakuru-masai-mara-safari/ (USD 1,627), plus the 6 day Amboseli and Mara (USD 2,620). Field note: holiday supplements.
-- Images: 6 owner (featured + 5 body), 0 Unsplash, no credits. New sources: Emirates UAE visa page (48-hour transit US$10, 96-hour US$49, Indian 14-day permit USD 63) and the UAE government portal (transit visas), both checked December 2026; plus Emirates EK717, Kenya eTA FAQs, High Commission of India Nairobi, Business Today.
+- Images: 5 owner (featured + 4 body), 0 Unsplash, no credits. New sources: Emirates UAE visa page (48-hour transit US$10, 96-hour US$49, Indian 14-day permit USD 63) and the UAE government portal (transit visas), both checked December 2026; plus Emirates EK717, Kenya eTA FAQs, High Commission of India Nairobi, Business Today.
 - Competitor check: top results are fixed US/UK group tours with flights bundled; none explain the transit visa or build the trip around Asian travellers' leave.
 
 ## 2026-12-23 21:35 | Market agent asia-gulf (OWNER SPRINT, post 1)
