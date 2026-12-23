@@ -1686,3 +1686,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/12/wheelchair-accessible-safari-kenya.jpg | amboseli-national-park
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2025/11/divulge_adventures_safari-407-scaled.jpg | amboseli-national-park
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2025/11/IMG_5895-scaled.jpg | amboseli-national-park
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2025/12/IMG_7362-scaled.jpg | 10-day-kenya-safari-itinerary
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2025/12/6-day-amboseli-and-masai-mara-safari-wildebeest-migration-herds-in-kenya.jpg | 10-day-kenya-safari-itinerary
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/masai-mara-and-amboseli-fly-in-safari-4.jpg | 10-day-kenya-safari-itinerary
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/lake-naivasha-lodges.jpg | 10-day-kenya-safari-itinerary
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/11/lake-nakuru-safari-guide.jpg | 10-day-kenya-safari-itinerary

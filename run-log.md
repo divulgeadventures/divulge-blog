@@ -4,6 +4,11 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-23 21:10 | Market agent uk-ie-au-nz (owner sprint, post 1)
+- "Ten Days in Kenya Without the Rush: Amboseli, the Rift Valley Lakes and the Masai Mara" https://divulgeadventures.com/10-day-kenya-safari-itinerary/ (SEO title "10 Day Kenya Safari Itinerary: The Best Unhurried Route"; queue row 0 LEADS; TOPIC_BANK KE-043 done). Status publish, scheduled 2026-12-23 22:00 +03:00; review score 9; about 2,650 words; validate.py PASS.
+- Built on the 10 Day Amboseli, Nakuru and Masai Mara Safari (US$3,015 / £2,230 / €2,820) against the 7 day version (US$2,711): same 3 Mara nights, extra days add Nairobi, Naivasha night and Hell's Gate. Also links the 9 day Hells Gate, 9 day fly-in and 11 day Special Five trips. Field notes: holiday supplements, guide languages.
+- Images: featured + 5 body, all owner photos (Nakuru giraffes, Mara herds, Amboseli, Naivasha pelican, Nakuru shore); 0 Unsplash; no captions or credits. Competitor check: 1 search (top results are operator listings and blogs without a 7 vs 10 day comparison or GBP prices). Facts reused from posts checked this month (eTA, FCDO, Narok and KWS fees, Heathrow flights); no new pages opened.
+
 ## 2026-12-23 23:40 | Market agent asia-gulf: nothing to do (duplicate run)
 - Scheduled run fired after today's asia-gulf post was already done (15:55 run: /8-day-kenya-and-tanzania-itinerary/, scheduled 16:00). No new post written.
 - Catch-up: none owed (21 Dec done; 22 Dec is an even date). Credit check: no photo credit captions in posts/market-*.json.
