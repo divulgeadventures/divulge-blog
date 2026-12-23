@@ -4,7 +4,7 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
-## 2026-12-23 09:25 | New post 2
+## 2026-12-23 08:59 | New post 2
 - "A Kenya and Rwanda Safari Puts the Mara and the Mountain Gorillas a 90-Minute Flight Apart" https://divulgeadventures.com/kenya-and-rwanda-safari/ (SEO title "Kenya and Rwanda Safari: 3 Best Routes With Gorillas"). Kenya (with Rwanda add-on), Safari Planning Tips; LEADS FIRST group 1 combo row KE-248. Status publish, review score 9, scheduled 2026-12-23 10:00 +03:00; about 2,780 words; validate.py PASS. Numbered 2 because the owner's guest post (2026-12-23-3, private-vs-group-safari) counts as one of today's files; no catch-up owed (21 and 22 Dec both had 2+ posts).
 - Trips linked with From prices: 7 day Amboseli, Naivasha, Nakuru and Masai Mara safari (US$2,711, in the second paragraph), 4 day Rwanda double gorilla trek (US$4,300), 6 day Rwanda gorilla and wildlife safari; quote form before halfway. Facts (checked December 2026): permit US$1,500, minimum age 15, 8 per group, 7:00 Kinigi briefing (RDB); 30% Nov-May discount with 2 nights Akagera/Nyungwe (RDB); yellow fever certificate required arriving from Kenya (Rwanda Biomedical Centre); malaria (TravelHealthPro); 35 NBO-KGL flights a week, about 1h30 (flightconnections); Mara 2026 fees (The Kenya Times, Narok County). Field notes used: holiday supplements, guide languages.
 - Skipped bank rows: TZ-084 tanzania and zanzibar holiday (covered by /tanzania-safari-and-zanzibar/, a refresh row), KE-042 kenya safari guide (covered by /kenya-safari-holidays/ and /first-kenya-safari/), KE-080 kenya safari and dubai stopover (taken by markets/queue-asia-gulf.md).
