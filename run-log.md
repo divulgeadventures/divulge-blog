@@ -16,6 +16,10 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 - Scheduled run fired at 20:55 after today's fr-it-es post was already done (13:50 run: /kenya-safari-and-beach-itinerary/, publish 14:00). No new post written.
 - Catch-up: none owed (21 Dec has its fr-it-es entries; 22 Dec is an even date, not scheduled). Next row: 25, "7 day tanzania safari itinerary".
 
+## 2026-12-23 20:55 | Market agent dach-nl-be: nothing to do (duplicate run)
+- Today's dach-nl-be post was already pushed by the 11:45 run (https://divulgeadventures.com/14-day-kenya-safari/, 12:00 +03:00), so no second post was written.
+- Catch-up: none owed (21 Dec has dach-nl-be entries; 22 Dec is even, not scheduled). Credit check: no photo credits in posts/market-*.json. Next row: 14, kilimanjaro climb from germany.
+
 ## 2026-12-23 21:20 Trip Optimiser (owner follow-up: language spelling)
 - Owner: "Fix the two errors" ("Engligh" and "Germany" in the Trip Info Language line of 8080).
 - New change type trip_fact in wpcode/divulge-site-fixes.php (find and replace inside Trip Info facts only, with an expected count and a backup); snippet version bumped to 3 so files with an unknown type are retried. NOT LIVE until the owner pastes the updated snippet in WPCode.
