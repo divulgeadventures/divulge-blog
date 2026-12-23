@@ -1,5 +1,6 @@
 # Germany, Austria, Switzerland, Netherlands & Belgium market agent reports (newest first)
 
+2026-12-23: https://divulgeadventures.com/14-day-kenya-safari/ (14 day kenya safari; queue row 18, TOPIC_BANK KE-045), score 9
 2026-12-21 (catch-up for 19 Dec): https://divulgeadventures.com/mount-kenya-climb/ (mount kenya climb; queue row 17), score 9
 
 ## 2026-12-21 (Monday report)

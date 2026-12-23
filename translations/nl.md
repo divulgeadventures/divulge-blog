@@ -30,3 +30,7 @@ Paste each into GTranslate's editor on the /nl/ page, then change "to paste" to 
 ### /nl/mount-kenya-climb/ (2026-12-21) | status: to paste
 - Title (max 60 characters): Mount Kenya beklimmen: 4 routes naar Point Lenana, prijzen
 - Meta description (max 155 characters): Mount Kenya beklimmen vanuit Europa: 4 routes naar Point Lenana, vluchten naar Nairobi, beste maanden en prijzen in euro. Ideaal met een Kenia rondreis.
+
+### /nl/14-day-kenya-safari/ (2026-12-23) | status: to paste
+- Title (max 60 characters): Kenia rondreis 14 dagen: 3 routes met safari en strand
+- Meta description (max 155 characters): Kenia rondreis van 14 dagen: 3 routes langs Amboseli, de Masai Mara en de kust, dag voor dag, met prijzen in euro en een Nederlandstalige gids.

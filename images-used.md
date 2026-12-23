@@ -1660,3 +1660,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/leopard-standing-on-a-tree-branch-in-the-masai-mara.jpg | two-week-kenya-and-tanzania-itinerary
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/07/serengeti-migration.jpg | two-week-kenya-and-tanzania-itinerary
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2025/11/5501-x-3667divulge_adventures-scaled.jpg | two-week-kenya-and-tanzania-itinerary
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/black-rhino-mother-and-calf-in-lewa-conservancy-kenya.jpg | 14-day-kenya-safari
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/12/kenya-christmas-safari.jpg | 14-day-kenya-safari
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2025/12/divulge-adventures-safari-meru-national-park.jpg | 14-day-kenya-safari
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/12/kenya-safari-vacation.jpg | 14-day-kenya-safari
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/11/girls-trip-to-kenya-1.jpg | 14-day-kenya-safari

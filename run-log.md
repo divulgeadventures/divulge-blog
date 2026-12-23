@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-23 11:45 | Market agent dach-nl-be
+- "How to Plan a 14 Day Kenya Safari From the Masai Mara to the Indian Ocean" https://divulgeadventures.com/14-day-kenya-safari/ (SEO title "14 Day Kenya Safari: 3 Easy Routes, Honest Euro Prices"; queue row 18, focus keyword refined from '14 day kenya safari itinerary' to '14 day kenya safari'; TOPIC_BANK KE-045 done). Status publish, scheduled 2026-12-23 12:00 +03:00; review score 9; about 2,880 words; validate.py PASS.
+- Three routes built from our trips: 7 Day Amboseli-Nakuru-Mara (US$2,711) + 7 Day Tsavo and Watamu (US$1,610); 7 Day Ol Pejeta-Meru-Samburu (US$2,915) + the Mara week; 11 Day Special Five (US$4,435) + coast nights in the quote. EUR/CHF at Banca d'Italia/ECB reference rates of 18 Dec (US$1.0704, CHF 0.9293 per euro). Field notes: guide languages, holiday supplements, coast hotels open at Easter. DE and NL title and meta added to translations (to paste).
+- Queue: row 0 (12 day kenya and tanzania safari) set to skip, as it overlaps /two-week-kenya-and-tanzania-itinerary/ published this morning by the uk-ie-au-nz agent on the same 12 day trip. 3 todo rows were left, so 6 new rows added (19-24). Next row: 14, kilimanjaro climb from germany.
+- Images: featured + 4 body, all owner photos (Lewa rhinos, Kilimanjaro elephants, Meru game drive, elephant in tall grass, south coast water); 0 Unsplash; no captions or credits. Credit check: none in posts/market-*.json or rule files. No indexing pause (latest GSC report 7 Dec). Catch-up: none owed (21 Dec has entries, 22 Dec even).
+- Could not open: auswaertiges-amt.de Kenya page (fetch failed); entry facts taken from the official eTA FAQs.
+
 ## 2026-12-23 10:05 | Market agent uk-ie-au-nz
 - "Fourteen Days in Kenya and Tanzania: Two Routes That Fit the Mara, the Serengeti and the Crater" https://divulgeadventures.com/two-week-kenya-and-tanzania-itinerary/ (SEO title "Two Week Kenya and Tanzania Itinerary: 14 Perfect Days"; queue row 0 LEADS; no TOPIC_BANK match, KE-045/TZ-016 are single-country). Status publish, scheduled 2026-12-23 11:00 +03:00 (09:00 and 10:00 taken); review score 9; about 2,530 words; validate.py PASS.
 - Routes built on the 12 Day Magical Kenya and Tanzania Safari (US$3,895) plus 2 nights, and the 10 Day Kenya and Tanzania Safari (US$4,770) plus 4 Zanzibar nights (Zanzibar priced in the quote, not invented). GBP at about £0.74 per US$; no AUD/NZD (owner rule 21 Dec). Field notes: holiday supplements, coast hotels open, guide languages.

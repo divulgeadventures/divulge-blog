@@ -27,6 +27,10 @@ Paste each into GTranslate's editor on the /de/ page, then change "to paste" to 
 - Title (max 60 characters): Kenia Safari selbst fahren oder mit Guide? 7 ehrliche Punkte
 - Meta description (max 155 characters): Kenia Safari als Selbstfahrer: Führerschein, Linksverkehr, Parkgebühren und Straßen im Vergleich zur privaten Kenia Rundreise mit deutschsprachigem Guide.
 
+### /de/14-day-kenya-safari/ (2026-12-23) | status: to paste
+- Title (max 60 characters): Kenia Safari 14 Tage: 3 Routen mit Strand und Euro-Preisen
+- Meta description (max 155 characters): Kenia Safari 14 Tage: 3 Routen über Amboseli, Masai Mara, Tsavo und Watamu, Tag für Tag, mit Preisen in Euro und Franken und Flügen ab Europa.
+
 ### /de/mount-kenya-climb/ (2026-12-21) | status: pasted 2026-12-21
 - Title (max 60 characters): Mount Kenya Besteigung: 4 Routen zum Point Lenana, Preise
 - Meta description (max 155 characters): Mount Kenya Besteigung ab Europa: 4 Routen zum Point Lenana, Flüge nach Nairobi, beste Monate, Preise in Euro und Franken. Ideal mit einer Kenia Safari.

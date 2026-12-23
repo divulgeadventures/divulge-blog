@@ -304,3 +304,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-12-23 | MARKET us-canada | Safari Planning Tips | kenya and tanzania safari cost | kenya-and-tanzania-safari-cost
 2026-12-23 | Kenya KE-248 | Safari Planning Tips | kenya and rwanda safari | kenya-and-rwanda-safari
 2026-12-23 | MARKET uk-ie-au-nz | Safari Planning Tips | two week kenya and tanzania itinerary | two-week-kenya-and-tanzania-itinerary
+2026-12-23 | MARKET dach-nl-be | Safari Planning Tips | 14 day kenya safari | 14-day-kenya-safari
