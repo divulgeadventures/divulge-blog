@@ -47,3 +47,7 @@ Paste each into GTranslate's editor on the /es/ page, then change "to paste" to 
 ### /es/tanzania-fly-in-safari/ (2026-12-23) | status: to paste
 - Title (max 60 characters): Safari en Tanzania en avioneta: 3 rutas y precios en euros
 - Meta description (max 155 characters): Safari en Tanzania en avioneta: 3 rutas de Arusha al Serengeti y Zanzíbar, tiempos de vuelo, equipaje de 15 kg y precios en euros.
+
+### /es/private-tanzania-safari-cost/ (2026-12-23) | status: to paste
+- Title (max 60 characters): Precio de un safari privado en Tanzania: desde 5 días
+- Meta description (max 155 characters): Precio de un safari privado en Tanzania en euros: desde unos 2.050 € por 5 días, por qué una pareja paga más que un grupo de 6 y qué incluye.

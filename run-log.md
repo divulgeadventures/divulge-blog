@@ -4,6 +4,11 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-23 22:50 | Market agent fr-it-es (owner sprint, post 2)
+- "Why Two Travellers Pay More Than Six on a Private Safari in Tanzania" https://divulgeadventures.com/private-tanzania-safari-cost/ (row 27), status publish, publish_at 2026-12-24 10:00 +03:00, review score 8.
+- Trips: 5 Days 4 Nights Northern Tanzania Safari (US$2,195), 8 Day Midrange Tanzania Safari (US$2,725), 11 Days Tanzania Safari and Zanzibar (US$3,908), shared 5 Day Budget Camping (US$1,280) for comparison. Images: 5 owner, 0 Unsplash, no credits. Translations fr/it/es added (to paste).
+- No guessed price for couples: trip pages only give six-guest From prices, so the post explains per-vehicle costs (crater fee split) and sends couples to the free quote.
+
 ## 2026-12-23 22:20 | Market agent fr-it-es (owner sprint, post 1)
 - "When Flying Between the Parks Pays Off on a Safari in Tanzania" https://divulgeadventures.com/tanzania-fly-in-safari/ (row 26, TOPIC_BANK TZ-306), status publish, publish_at 2026-12-24 09:00 +03:00 (moved from 07:00, hour clash), review score 8.
 - Trips: 4-Day Serengeti Wildebeest Migration Safari (US$3,392), 8 Day Family Tanzania and Zanzibar Safari (US$4,120). Images: 5 owner, 0 Unsplash, no credits. Coastal baggage policy (15 kg) read today. Translations fr/it/es added (to paste).

@@ -43,3 +43,7 @@ Paste each into GTranslate's editor on the /it/ page, then change "to paste" to 
 ### /it/tanzania-fly-in-safari/ (2026-12-23) | status: to paste
 - Title (max 60 characters): Safari in Tanzania in aereo: 3 itinerari e prezzi in euro
 - Meta description (max 155 characters): Safari Tanzania con voli interni: 3 itinerari da Arusha al Serengeti e a Zanzibar, tempi di volo, bagaglio da 15 kg e prezzi in euro.
+
+### /it/private-tanzania-safari-cost/ (2026-12-23) | status: to paste
+- Title (max 60 characters): Costo di un safari privato in Tanzania: prezzi da 5 giorni
+- Meta description (max 155 characters): Costo di un safari privato in Tanzania in euro: da circa 2.050 € per 5 giorni, perché una coppia paga più di un gruppo di 6 e cosa è incluso.

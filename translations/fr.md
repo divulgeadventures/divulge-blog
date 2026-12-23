@@ -113,3 +113,7 @@ Paste each into GTranslate's editor on the /fr/ page, then change "to paste" to 
 ### /fr/tanzania-fly-in-safari/ (2026-12-23) | status: to paste
 - Title (max 60 characters): Safari en avion en Tanzanie : 3 itinéraires et prix en euros
 - Meta description (max 155 characters): Safari tanzanie en avion léger : 3 circuits d'Arusha au Serengeti et à Zanzibar, durée des vols, bagages de 15 kg et prix en euros.
+
+### /fr/private-tanzania-safari-cost/ (2026-12-23) | status: to paste
+- Title (max 60 characters): Prix d'un safari privé en Tanzanie : tarifs dès 5 jours
+- Meta description (max 155 characters): Prix d'un safari privé en Tanzanie en euros : dès environ 2 050 € pour 5 jours, pourquoi un couple paie plus qu'un groupe de 6, et ce qui est inclus.
