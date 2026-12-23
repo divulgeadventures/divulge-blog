@@ -1,5 +1,7 @@
 # US & Canada market agent reports (newest first)
 
+2026-12-23: https://divulgeadventures.com/kenya-and-tanzania-safari-cost/ (kenya and tanzania safari cost), score 9
+
 ## 2026-12-21 (Monday report)
 2026-12-21: https://divulgeadventures.com/safari-travel-insurance/ (safari travel insurance), score 9
 2026-12-21 (catch-up for 19 Dec): https://divulgeadventures.com/tanzania-safari-from-the-us/ (tanzania safari from the us), score 9

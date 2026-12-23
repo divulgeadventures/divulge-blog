@@ -4,6 +4,12 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-23 07:55 | Market agent us-canada
+- "How Much Does a Kenya and Tanzania Safari Cost Once Both Borders Are Priced In?" https://divulgeadventures.com/kenya-and-tanzania-safari-cost/ (queue row 0 LEADS, focus keyword "kenya and tanzania safari cost"; no TOPIC_BANK match). Status publish, scheduled 2026-12-23 09:00 +03:00; review score 9; validate.py PASS.
+- Prices from our 7, 10, 12 and 15 day Kenya and Tanzania trip pages (per-day rates worked out), both countries' park fees per route and season, US/Canada extras; links the 10 day (US$4,770) and 7 day (US$2,540) trips in the second paragraph and the quote form before halfway. Field note used: 2026-12-21 holiday supplements.
+- Images: featured + 4 body, all owner photos (none used in the last 14 days), 0 Unsplash; no captions or credits. Credit check: no rule file or validate.py requires a credit; no posts/market-*.json has one. No indexing pause (latest GSC report 7 Dec). No catch-up owed (21 Dec done, 22 Dec is even).
+- Could not open: KWS conservation fee PDF (served an HTML page; fees reused from the 8 Dec kenya-safari-cost refresh, checked December 2026). Next queue row: 0, 8 day tanzania safari itinerary.
+
 ## 2026-12-22 23:35 | Owner session: refresh queue reordered from Search Console
 - REFRESH_QUEUE.md now starts with six Kenya and Tanzania posts that are close to ranking for booking searches: tanzania-safari-and-zanzibar, amboseli-national-park, safari-from-mombasa, masai-mara-safari-cost, zanzibar-holidays, kenya-safari-in-december.
 - Correction: the 7 day river crossing and 10 day Zanzibar trip pages are not close to page 1; their impressions were brand searches.

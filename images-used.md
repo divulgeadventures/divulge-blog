@@ -1644,3 +1644,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-22 | https://divulgeadventures.com/wp-content/uploads/2026/05/chimpanzee-resting-in-a-tree-in-kibale-national-park-uganda.jpg | best-time-to-visit-uganda
 2026-12-22 | https://divulgeadventures.com/wp-content/uploads/2026/05/rainbow-over-murchison-falls-on-the-nile-in-uganda.jpg | best-time-to-visit-uganda
 2026-12-22 | https://divulgeadventures.com/wp-content/uploads/2026/10/shoebill-stork-in-uganda.jpg | best-time-to-visit-uganda
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/12/kenya-vs-tanzania-safari.jpg | kenya-and-tanzania-safari-cost
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/elephant-herd-walking-in-front-of-kilimanjaro.jpg | kenya-and-tanzania-safari-cost
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/02/6000-x-4000divulge_adventures-147-scaled.jpg | kenya-and-tanzania-safari-cost
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/best-serengeti-camps-15.jpg | kenya-and-tanzania-safari-cost
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/12/safari-from-arusha.jpg | kenya-and-tanzania-safari-cost

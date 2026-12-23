@@ -301,3 +301,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-12-22 | Kenya KE-321 | Accommodation Guide | kilaguni serena | kilaguni-serena
 2026-12-22 | Kenya KE-331 | Accommodation Guide | voi wildlife lodge | voi-wildlife-lodge
 2026-12-22 | Uganda UG-326 | Destination Tips | best time to visit uganda | best-time-to-visit-uganda
+2026-12-23 | MARKET us-canada | Safari Planning Tips | kenya and tanzania safari cost | kenya-and-tanzania-safari-cost
