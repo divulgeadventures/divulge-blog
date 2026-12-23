@@ -4,6 +4,10 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-23 20:58 | Market agent us-canada: nothing to do (duplicate run)
+- Scheduled run fired at 20:55 after today's us-canada post was already done (07:55 run: /kenya-and-tanzania-safari-cost/, scheduled 09:00). No new post written.
+- Catch-up: none owed (21 Dec done; 22 Dec is an even date). Credit check: no photo credit captions in posts/market-*.json.
+
 ## 2026-12-23 21:20 Trip Optimiser (owner follow-up: language spelling)
 - Owner: "Fix the two errors" ("Engligh" and "Germany" in the Trip Info Language line of 8080).
 - New change type trip_fact in wpcode/divulge-site-fixes.php (find and replace inside Trip Info facts only, with an expected count and a backup); snippet version bumped to 3 so files with an unknown type are retried. NOT LIVE until the owner pastes the updated snippet in WPCode.
