@@ -1655,3 +1655,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/golden-monkey-in-the-bamboo-forest-of-volcanoes-national-park.jpg | kenya-and-rwanda-safari
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/kigali-city-skyline-at-sunset-rwanda.jpg | kenya-and-rwanda-safari
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/zebras-grazing-in-akagera-national-park-on-a-rwanda-safari.jpg | kenya-and-rwanda-safari
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/11/divulge-adventures-masai-mara-national-reserve-narok-county-kenya-africa-39_2_11zon.jpg | two-week-kenya-and-tanzania-itinerary
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2025/11/wgf_0489.jpg | two-week-kenya-and-tanzania-itinerary
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/leopard-standing-on-a-tree-branch-in-the-masai-mara.jpg | two-week-kenya-and-tanzania-itinerary
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/07/serengeti-migration.jpg | two-week-kenya-and-tanzania-itinerary
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2025/11/5501-x-3667divulge_adventures-scaled.jpg | two-week-kenya-and-tanzania-itinerary

@@ -201,6 +201,7 @@ The original 8 clusters were moved into TOPIC_BANK.csv on 2026-10-08 (their unwr
 - https://divulgeadventures.com/ol-pejeta-conservancy/
 
 ### Published by the daily task
+- https://divulgeadventures.com/two-week-kenya-and-tanzania-itinerary/ (two week kenya and tanzania itinerary)
 - https://divulgeadventures.com/tanzania-safari-vaccinations/ (tanzania safari vaccinations)
 - https://divulgeadventures.com/winter-sun-safari/ (winter sun safari)
 (append new posts here: - URL (focus keyword))

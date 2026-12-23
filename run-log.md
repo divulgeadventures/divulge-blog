@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-23 10:05 | Market agent uk-ie-au-nz
+- "Fourteen Days in Kenya and Tanzania: Two Routes That Fit the Mara, the Serengeti and the Crater" https://divulgeadventures.com/two-week-kenya-and-tanzania-itinerary/ (SEO title "Two Week Kenya and Tanzania Itinerary: 14 Perfect Days"; queue row 0 LEADS; no TOPIC_BANK match, KE-045/TZ-016 are single-country). Status publish, scheduled 2026-12-23 11:00 +03:00 (09:00 and 10:00 taken); review score 9; about 2,530 words; validate.py PASS.
+- Routes built on the 12 Day Magical Kenya and Tanzania Safari (US$3,895) plus 2 nights, and the 10 Day Kenya and Tanzania Safari (US$4,770) plus 4 Zanzibar nights (Zanzibar priced in the quote, not invented). GBP at about £0.74 per US$; no AUD/NZD (owner rule 21 Dec). Field notes: holiday supplements, coast hotels open, guide languages.
+- Images: featured + 4 body, all owner photos (Mara, Ngorongoro, Serengeti, Amboseli), none used in the last 14 days; 0 Unsplash; no captions or credits. Credit check: none in posts/market-*.json or rule files.
+- No indexing pause (latest GSC report 7 Dec). Catch-up: none owed (22 Dec even; 21 Dec has entries). Queue row 18 set to skip (overlaps /mount-kenya-climb/). 5 todo rows left.
+- Could not open: gov.uk Kenya entry requirements (fetch permission not answered); entry facts taken from etakenya.go.ke and the FCDO Tanzania page instead.
+
 ## 2026-12-23 09:40 Trip Optimiser
 - Done (Rank Math 90+ pass, long-safari checks, existing files updated): 12 Day Magical Kenya & Tanzania Safari (7380, "12 day kenya tanzania safari", kenya-7380-12-day-kenya-and-tanzania-safari.json), 8 Day Midrange Tanzania Safari (9532, "8 day midrange tanzania safari", tanzania-9532-8-day-midrange-tanzania-safari.json). Both pass validate_trip.py and trip_rankmath_check.py (about 5,020 and 3,930 words; density 0.66% and 0.71%). 7380's old keyword had "and", which is not in the slug. Slugs unchanged, no force_slug.
 - Catch-up: none owed (22 Dec has 3 Trip Optimiser runs).
