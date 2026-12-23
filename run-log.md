@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-23 13:00 | Refresh (temporary rewrites task)
+- "Bush First, Beach After: How to Plan a Tanzania Safari and Zanzibar in 8 to 11 Days" https://divulgeadventures.com/tanzania-safari-and-zanzibar/ (SEO title "Tanzania Safari and Zanzibar: Perfect Trips of 8-11 Days"; focus keyword "tanzania safari and zanzibar"). First of the six booking-intent rewrites; review score 9; about 2,530 words; validate.py PASS. 5 of the six left.
+- Four routes from our own trips: 8 day family fly-in (US$4,120), 9 day honeymoon (US$3,242), 10 day (US$6,130), 11 day (US$3,908), each at three levels. Flight times and fares from the Flightlink (to May 2027) and Coastal timetables; visa and insurance from Tanzania Immigration, GOV.UK and the embassy in Rome; temperatures from WMO data (all checked December 2026). Field notes: holiday supplements, guide languages.
+- Images: 5 body, all owner photos and all viewed; 0 Unsplash; no credits. The dhow photo was last used 8 days ago (mafia-island), chosen because it is the sharpest Zanzibar photo.
+- OWNER: the task asks for 0.8-1% keyword density but validate.py only passes 1.05-1.3%, so the post is at about 1.07%. The 11 day trip page does not include the Arusha to Zanzibar flight while the 8, 9 and 10 day trips do; the post says so.
+- Could not open: flightsfrom.com/SEU-ZNZ (client error); GOV.UK safety and security page and UNESCO Stone Town page (permission not answered), so rainy seasons are described without figures.
+
 ## 2026-12-23 11:45 | Market agent dach-nl-be
 - "How to Plan a 14 Day Kenya Safari From the Masai Mara to the Indian Ocean" https://divulgeadventures.com/14-day-kenya-safari/ (SEO title "14 Day Kenya Safari: 3 Easy Routes, Honest Euro Prices"; queue row 18, focus keyword refined from '14 day kenya safari itinerary' to '14 day kenya safari'; TOPIC_BANK KE-045 done). Status publish, scheduled 2026-12-23 12:00 +03:00; review score 9; about 2,880 words; validate.py PASS.
 - Three routes built from our trips: 7 Day Amboseli-Nakuru-Mara (US$2,711) + 7 Day Tsavo and Watamu (US$1,610); 7 Day Ol Pejeta-Meru-Samburu (US$2,915) + the Mara week; 11 Day Special Five (US$4,435) + coast nights in the quote. EUR/CHF at Banca d'Italia/ECB reference rates of 18 Dec (US$1.0704, CHF 0.9293 per euro). Field notes: guide languages, holiday supplements, coast hotels open at Easter. DE and NL title and meta added to translations (to paste).

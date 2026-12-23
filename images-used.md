@@ -1665,3 +1665,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2025/12/divulge-adventures-safari-meru-national-park.jpg | 14-day-kenya-safari
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/12/kenya-safari-vacation.jpg | 14-day-kenya-safari
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/11/girls-trip-to-kenya-1.jpg | 14-day-kenya-safari
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/05/zanzibar_island_boat.jpg | tanzania-safari-and-zanzibar
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/09/Tarangire-National-park-best-national-parks-in-Tanzania-Divulge-Adventures.jpeg | tanzania-safari-and-zanzibar
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2025/11/6000-x-4000divulge_adventures-2-1-scaled.jpg | tanzania-safari-and-zanzibar
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2027/01/tanzania-safari-from-june-to-october.jpg | tanzania-safari-and-zanzibar
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/05/white-sand-beach-with-palm-trees-and-a-wooden-pier-in-zanzibar.jpg | tanzania-safari-and-zanzibar
