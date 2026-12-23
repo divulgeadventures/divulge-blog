@@ -1649,3 +1649,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/02/6000-x-4000divulge_adventures-147-scaled.jpg | kenya-and-tanzania-safari-cost
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/best-serengeti-camps-15.jpg | kenya-and-tanzania-safari-cost
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/12/safari-from-arusha.jpg | kenya-and-tanzania-safari-cost
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/mountain-gorilla-on-a-1-day-gorilla-trekking-rwanda-tour-in-volcanoes-national-p.jpg | kenya-and-rwanda-safari
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/11/divulge-adventures-masai-mara-national-reserve-narok-county-kenya-africa-43_3_11zon.jpg | kenya-and-rwanda-safari
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/gorilla-eating-leaves-in-volcanoes-national-park-rwanda.jpg | kenya-and-rwanda-safari
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/golden-monkey-in-the-bamboo-forest-of-volcanoes-national-park.jpg | kenya-and-rwanda-safari
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/kigali-city-skyline-at-sunset-rwanda.jpg | kenya-and-rwanda-safari
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/zebras-grazing-in-akagera-national-park-on-a-rwanda-safari.jpg | kenya-and-rwanda-safari
