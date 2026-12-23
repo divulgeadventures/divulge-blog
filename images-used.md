@@ -1691,3 +1691,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/masai-mara-and-amboseli-fly-in-safari-4.jpg | 10-day-kenya-safari-itinerary
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/lake-naivasha-lodges.jpg | 10-day-kenya-safari-itinerary
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/11/lake-nakuru-safari-guide.jpg | 10-day-kenya-safari-itinerary
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2027/01/tanzania-safari-in-april-and-may.jpg | tanzania-safari-from-india
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/07/wildebeest-serengeti_11zon-scaled.jpg | tanzania-safari-from-india
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/05/elephants-at-a-waterhole-with-baobab-trees-in-tanzania.jpg | tanzania-safari-from-india
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/12/tanzania-safari-in-february-and-march.jpg | tanzania-safari-from-india
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/best-serengeti-camps-14.jpg | tanzania-safari-from-india

@@ -4,6 +4,12 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-23 21:35 | Market agent asia-gulf (OWNER SPRINT, post 1)
+- "Planning a Tanzania Safari From India? Routes, Rupee Prices and the Nonstop Mumbai Flight" https://divulgeadventures.com/tanzania-safari-from-india/ (SEO title "Tanzania Safari From India: 8 Best Days, Rupee Prices"; queue row 15, TOPIC_BANK TZ-141 done). Status publish, scheduled 2026-12-23 23:00 +03:00 (22:00 taken by uk-ie-au-nz); review score 9; about 2,450 words; validate.py PASS.
+- Built on /trip/8-day-great-migration-northern-tanzania/ (from USD 2,526) and /trip/northern-tanzania-safari/ (USD 2,649), plus /trip/8-day-midrange-tanzania-safari/ (USD 2,725). INR at 92, AED at 3.6725. Field note: 2026-12-21 holiday supplements.
+- Images: 5 owner (featured + 4 body), 0 Unsplash, no credits. Sources: ATTA (daily Mumbai-Dar), Qatar Airways, TANAPA, NCAA, Tanzania Immigration e-visa, Tanzania High Commission London (insurance), India MoHFW yellow fever list, TravelHealthPro, Business Today (2% TCS); figures reused from this week's verified asia-gulf posts (checked December 2026).
+- Sprint mode: catch-up check skipped per MARKET_AGENT.md. Competitor check: top results are Indian package aggregators with bundled flights and no breakdown.
+
 ## 2026-12-23 21:10 | Market agent uk-ie-au-nz (owner sprint, post 1)
 - "Ten Days in Kenya Without the Rush: Amboseli, the Rift Valley Lakes and the Masai Mara" https://divulgeadventures.com/10-day-kenya-safari-itinerary/ (SEO title "10 Day Kenya Safari Itinerary: The Best Unhurried Route"; queue row 0 LEADS; TOPIC_BANK KE-043 done). Status publish, scheduled 2026-12-23 22:00 +03:00; review score 9; about 2,650 words; validate.py PASS.
 - Built on the 10 Day Amboseli, Nakuru and Masai Mara Safari (US$3,015 / £2,230 / €2,820) against the 7 day version (US$2,711): same 3 Mara nights, extra days add Nairobi, Naivasha night and Hell's Gate. Also links the 9 day Hells Gate, 9 day fly-in and 11 day Special Five trips. Field notes: holiday supplements, guide languages.
