@@ -1738,3 +1738,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/giraffe-feeding-on-tree-tops-in-samburu-scaled.jpg | kenya-safari-from-qatar
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/12/voi-wildlife-lodge.jpg | kenya-safari-from-qatar
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/06/lion-standing-in-open-grassland-at-sunset.jpg | kenya-safari-from-qatar
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/lemosho-vs-machame.jpg | climb-kilimanjaro-from-the-uk
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/11/4-8-day-kilimanjaro-marangu-route.jpg | climb-kilimanjaro-from-the-uk
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/11/machame-route-7-day-climb-mt-kilimanjaro.jpeg | climb-kilimanjaro-from-the-uk
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/11/mt-kilimanjaro-Lemosho-Route-8-Day-Climb.jpeg | climb-kilimanjaro-from-the-uk
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/07/mount-kilimanjaro.jpg | climb-kilimanjaro-from-the-uk

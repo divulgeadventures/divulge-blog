@@ -1,5 +1,6 @@
 # UK, Ireland, Australia & NZ market agent reports (newest first)
 
+2026-12-23: https://divulgeadventures.com/climb-kilimanjaro-from-the-uk/ (climb kilimanjaro from the uk), score 9 (owner sprint)
 2026-12-23: https://divulgeadventures.com/10-day-kenya-safari-itinerary/ (10 day kenya safari itinerary), score 9 (owner sprint)
 2026-12-23: https://divulgeadventures.com/two-week-kenya-and-tanzania-itinerary/ (two week kenya and tanzania itinerary), score 9
 ## 2026-12-21 (Monday report)
