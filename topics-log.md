@@ -314,3 +314,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-12-23 | MARKET us-canada | Safari Planning Tips | 8 day tanzania safari itinerary | 8-day-tanzania-safari-itinerary
 2026-12-23 | MARKET dach-nl-be | Safari Planning Tips | german speaking safari | german-speaking-safari-kenya
 2026-12-23 | MARKET asia-gulf | Safari Planning Tips | kenya safari and dubai | kenya-safari-and-dubai
+2026-12-23 | MARKET us-canada | Safari Planning Tips | kilimanjaro climb cost | kilimanjaro-climb-cost

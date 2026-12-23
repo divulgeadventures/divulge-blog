@@ -1712,3 +1712,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2025/11/divulge-adventures.jpg | kenya-safari-and-dubai
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/flamingos-wading-in-a-rift-valley-lake.jpg | kenya-safari-and-dubai
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/best-masai-mara-camps-by-budget.jpg | kenya-safari-and-dubai
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/11/mt-kilimanjaro-Lemosho-Route-8-Day-Climb.jpeg | kilimanjaro-climb-cost
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/11/machame-route-7-day-climb-mt-kilimanjaro.jpeg | kilimanjaro-climb-cost
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/11/3-8-day-kilimanjaro-marangu-route.jpg | kilimanjaro-climb-cost
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/11/mt-kilimanjaro-machame-route-7-day-climb.jpeg | kilimanjaro-climb-cost
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/11/4-8-day-kilimanjaro-marangu-route.jpg | kilimanjaro-climb-cost
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/mt-kilimanjaro-hiking-and-safari-combo.jpeg | kilimanjaro-climb-cost

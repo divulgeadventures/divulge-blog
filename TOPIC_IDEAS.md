@@ -69,7 +69,7 @@ Add one idea per line as `- [ ] your idea`. The daily task writes the oldest unc
 - [x] Kenya vs Tanzania safari (which to choose: wildlife, cost, crowds, migration timing; honest comparison) — covered 2026-12-22 by https://divulgeadventures.com/kenya-vs-tanzania-safari/
 - [ ] Uganda gorilla permit cost (UWA price, how to book, habituation vs trekking permit)
 - [ ] Botswana safari cost (budget tiers, fly-in costs, Okavango vs Chobe price)
-- [ ] Kilimanjaro climb cost (park fees, route cost differences, tips, what's included)
+- [x] Kilimanjaro climb cost (done 2026-12-23 by market agent us-canada: https://divulgeadventures.com/kilimanjaro-climb-cost/) (park fees, route cost differences, tips, what's included)
 - [x] Private vs group safari (cost, flexibility, who each suits) — covered 2026-12-22 by https://divulgeadventures.com/private-vs-group-safari/
 - [x] How many days do you need for a Kenya safari (3/5/7/10-day plans) — covered 2026-12-22 by https://divulgeadventures.com/how-many-days-for-a-safari/
 - [x] Best time to visit Uganda (month by month: gorillas, chimps, rains) — written 2026-12-22: https://divulgeadventures.com/best-time-to-visit-uganda/

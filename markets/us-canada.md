@@ -1,5 +1,6 @@
 # US & Canada market agent reports (newest first)
 
+2026-12-23: https://divulgeadventures.com/kilimanjaro-climb-cost/ (kilimanjaro climb cost), score 8
 2026-12-23: https://divulgeadventures.com/8-day-tanzania-safari-itinerary/ (8 day tanzania safari itinerary), score 9
 2026-12-23: https://divulgeadventures.com/kenya-and-tanzania-safari-cost/ (kenya and tanzania safari cost), score 9
 

@@ -205,6 +205,7 @@ The original 8 clusters were moved into TOPIC_BANK.csv on 2026-10-08 (their unwr
 - https://divulgeadventures.com/10-day-kenya-safari-itinerary/ (10 day kenya safari itinerary)
 - https://divulgeadventures.com/tanzania-safari-from-india/ (tanzania safari from india)
 - https://divulgeadventures.com/8-day-tanzania-safari-itinerary/ (8 day tanzania safari itinerary)
+- https://divulgeadventures.com/kilimanjaro-climb-cost/ (kilimanjaro climb cost)
 - https://divulgeadventures.com/8-day-kenya-and-tanzania-itinerary/ (8 day kenya and tanzania itinerary)
 - https://divulgeadventures.com/kenya-safari-and-beach-itinerary/ (kenya safari and beach itinerary)
 - https://divulgeadventures.com/14-day-kenya-safari/ (14 day kenya safari)

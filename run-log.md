@@ -4,6 +4,14 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-23 21:06 | Market agent us-canada (owner sprint)
+- What Climbing Kilimanjaro Really Costs From the US, Route by Route: https://divulgeadventures.com/kilimanjaro-climb-cost/ (kilimanjaro climb cost)
+- Status publish, publish_at 2026-12-24 03:00 +03:00 (earlier hours taken by other market agents); review score 8; about 1,930 words.
+- Images: 6 owner (featured + 5 body), 0 Unsplash; no credits. Links all 6 Kilimanjaro climbs (8 to 10 days) with From prices; TOPIC_IDEAS line 'Kilimanjaro climb cost' ticked.
+- Tips: the Kilimanjaro Porters Assistance Project page gives no tip amounts, so the post gives none and says written guidance comes with the quote. Could not open: none.
+- Queue: row 14 (kenya election 2027 travel) skip (fails LEADS FIRST), row 17 (private kenya safari) skip (overlaps /private-kenya-safari-cost/). 6 new rows added (19-24).
+- Sprint done for us-canada: every Kenya or Tanzania row that was `todo` at the owner's 20:51 request is now written or skipped. The 6 new rows (19-24) were added afterwards by the queue top-up rule; if the OWNER SPRINT section is still there at the next run, that run writes them. Catch-up check skipped per the sprint rule. OWNER SPRINT section left in MARKET_AGENT.md (no other group has logged "Sprint done" yet).
+
 ## 2026-12-23 22:05 | Market agent asia-gulf (OWNER SPRINT, post 2)
 - "How to Combine a Kenya Safari and Dubai on One Emirates Ticket From India or Sri Lanka" https://divulgeadventures.com/kenya-safari-and-dubai/ (SEO title "Kenya Safari and Dubai: Easy 10 Day Stopover Plan"; queue row 16; keyword refined from "kenya safari and dubai stopover" to the searched phrase "kenya safari and dubai"; TOPIC_BANK KE-080 done). Status publish, scheduled 2026-12-24 02:00 +03:00 (00:00 and 01:00 taken); review score 9; about 2,350 words; validate.py PASS.
 - Built on /trip/sopa-lodges-circuit-amboseli-to-mara/ (USD 2,595) and /trip/4-day-naivasha-nakuru-masai-mara-safari/ (USD 1,627), plus the 6 day Amboseli and Mara (USD 2,620). Field note: holiday supplements.
