@@ -322,3 +322,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-12-23 | MARKET uk-ie-au-nz | Safari Planning Tips | climb kilimanjaro from the uk | climb-kilimanjaro-from-the-uk
 2026-12-23 | MARKET fr-it-es | Safari Planning Tips | tanzania fly-in safari | tanzania-fly-in-safari
 2026-12-23 | MARKET fr-it-es | Safari Planning Tips | private tanzania safari cost | private-tanzania-safari-cost
+2026-12-23 | MARKET uk-ie-au-nz | Safari Themes | october half term safari | october-half-term-safari

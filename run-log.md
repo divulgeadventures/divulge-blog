@@ -8,6 +8,12 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 - "Why Two Travellers Pay More Than Six on a Private Safari in Tanzania" https://divulgeadventures.com/private-tanzania-safari-cost/ (row 27), status publish, publish_at 2026-12-24 10:00 +03:00, review score 8.
 - Trips: 5 Days 4 Nights Northern Tanzania Safari (US$2,195), 8 Day Midrange Tanzania Safari (US$2,725), 11 Days Tanzania Safari and Zanzibar (US$3,908), shared 5 Day Budget Camping (US$1,280) for comparison. Images: 5 owner, 0 Unsplash, no credits. Translations fr/it/es added (to paste).
 - No guessed price for couples: trip pages only give six-guest From prices, so the post explains per-vehicle costs (crater fee split) and sends couples to the free quote.
+## 2026-12-23 22:10 | Market agent uk-ie-au-nz (owner sprint, post 3): Sprint done for uk-ie-au-nz
+- "A Week in Kenya Over the October Break: Planning a Family Safari Around the School Calendar" https://divulgeadventures.com/october-half-term-safari/ (SEO title "October Half Term Safari: 7 Perfect Days in Kenya"; queue row 17). Status publish, scheduled 2026-12-24 11:00 +03:00 (00:00 to 10:00 taken by other sprint posts); review score 9; about 2,150 words; validate.py PASS.
+- 2027 half term from City of York and North Tyneside councils (England 23-31 Oct), North Ayrshire's two-week October break; Irish mid-term not stated (gov.ie circular could not be opened, linked instead). Routes: 6 Day Kenya Family Safari (US$2,380) and 7 day Amboseli, Nakuru and Masai Mara (US$2,711). Field note: holiday supplements.
+- Images: featured + 5 body, all owner photos (Mara with kids, Giraffe Centre, savanna, Naivasha valley, Nakuru cliffs); 0 Unsplash; no captions or credits.
+- Sprint done for uk-ie-au-nz: rows 0, 16 and 17 written tonight; row 15 skipped (Smartraveller Tanzania level unconfirmed, see the 21:45 entry); row 18 was already skipped. No Kenya or Tanzania `todo` row is left (the queue has no todo rows at all now; 6 new rows are needed next run).
+- Could not open: gov.ie school year circular (fetch permission not answered).
 
 ## 2026-12-23 22:20 | Market agent fr-it-es (owner sprint, post 1)
 - "When Flying Between the Parks Pays Off on a Safari in Tanzania" https://divulgeadventures.com/tanzania-fly-in-safari/ (row 26, TOPIC_BANK TZ-306), status publish, publish_at 2026-12-24 09:00 +03:00 (moved from 07:00, hour clash), review score 8.

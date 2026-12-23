@@ -1752,3 +1752,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_safari-7.jpg | private-tanzania-safari-cost
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/11/tanzania-safari-for-seniors.jpg | private-tanzania-safari-cost
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2025/12/4665-x-3063divulge_adventures-scaled.jpg | private-tanzania-safari-cost
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/12/masai-mara-with-kids.jpg | october-half-term-safari
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/11/elephant-orphanage-and-giraffe-centre.jpg | october-half-term-safari
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/best-masai-mara-camps-by-budget.jpg | october-half-term-safari
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/11/naivasha-corporate-retreat.jpg | october-half-term-safari
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/08/the-cliff-nakuru-divulge-adventures.jpeg | october-half-term-safari
