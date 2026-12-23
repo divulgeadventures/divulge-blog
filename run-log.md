@@ -17,7 +17,7 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ## 2026-12-23 21:03 | Market agent us-canada (owner sprint)
 - Eight Days, Four Parks: How We Build a Tanzania Safari Itinerary for American Travelers: https://divulgeadventures.com/8-day-tanzania-safari-itinerary/ (8 day tanzania safari itinerary)
-- Status publish, publish_at 2026-12-23 23:00 +03:00 (22:00 taken by uk-ie-au-nz); review score 9; about 2,500 words.
+- Status publish, publish_at 2026-12-24 00:00 +03:00 (22:00 and 23:00 taken by other market agents); review score 9; about 2,500 words.
 - Images: 4 owner (featured + 3 body), 2 Unsplash (Tarangire elephants, Ngorongoro rhinos); no credits. Links 5 matching 8-day trips with From prices.
 - Field note used: 2026-12-21 holiday supplements. Could not open: none.
 
