@@ -318,3 +318,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-12-23 | MARKET dach-nl-be | Safari Planning Tips | 14 day tanzania safari | 14-day-tanzania-safari
 2026-12-23 | MARKET asia-gulf | Safari Planning Tips | kenya holiday in diwali | kenya-holiday-in-diwali
 2026-12-23 | MARKET dach-nl-be | Safari Planning Tips | all inclusive kenya safari | all-inclusive-kenya-safari
+2026-12-23 | MARKET asia-gulf | Safari Planning Tips | kenya safari from qatar | kenya-safari-from-qatar

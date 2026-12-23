@@ -230,3 +230,4 @@ endoro
 hirola
 diyas
 mithai
+qar

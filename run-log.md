@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-23 23:05 | Market agent asia-gulf (OWNER SPRINT, post 4): Sprint done for asia-gulf
+- "Short Break From Doha? How to Plan a Kenya Safari From Qatar by Air" https://divulgeadventures.com/kenya-safari-from-qatar/ (SEO title "Kenya Safari From Qatar: 4 Easy Days by Air From Doha"; queue row 18; no TOPIC_BANK match). Status publish, scheduled 2026-12-24 06:00 +03:00; review score 8; about 2,250 words; validate.py PASS. Added "qar" to spelling-allowlist.txt.
+- Built on /trip/4-day-masai-mara-flight-safari/ (USD 1,930) and /trip/7-day-luxury-kenya-fly-in-safari/ (USD 3,320), plus the 6 day Mara and Amboseli fly-in (USD 2,830). QAR at the fixed 3.64. Field note: holiday supplements.
+- Images: 5 owner (featured + 4 body), 0 Unsplash, no credits. Sources: Doha-Nairobi route listing (Qatar Airways only nonstop, 21 a week, about 5h20, departures 02:10-19:00; checked December 2026), Qatar Airways (Doha-Kilimanjaro), Narok County, Kenya eTA FAQs, High Commission of India Nairobi.
+- Could not confirm on qatarairways.com: its Doha-Nairobi page gives no schedule, so frequency and flight time come from the route listing.
+- Sprint done for asia-gulf: rows 15-18 (every Kenya or Tanzania `todo` row at the owner's 20:51 request) are written. Queue then had 0 `todo` rows, so 6 new LEADS rows (19-24) were added by the top-up rule for the next runs. Catch-up check skipped per the sprint rule. OWNER SPRINT section left in MARKET_AGENT.md (only us-canada and asia-gulf have logged "Sprint done").
+
 ## 2026-12-23 22:20 | Market agent dach-nl-be (owner sprint, post 3)
 - "What an All Inclusive Kenya Safari Really Covers, and What You Still Pay For" https://divulgeadventures.com/all-inclusive-kenya-safari/ (SEO title "All Inclusive Kenya Safari: 2 Best Trips, Honest Prices"; queue row 24, focus keyword refined to 'all inclusive kenya safari'). Status publish, scheduled 2026-12-24 06:00 +03:00; review score 8; about 2,090 words.
 - Built on the 7 Day Tsavo and Watamu Bush and Beach Safari (US$1,610, all-inclusive Watamu nights) and the 7 Day Amboseli, Nakuru and Masai Mara Safari (US$2,711); deposit 30-40% and balance 2-4 weeks from our trip pages. Competitor check: 1 search (German travel shops sell beach hotels with 2-4 day safari add-ons).

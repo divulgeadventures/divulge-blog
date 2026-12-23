@@ -1733,3 +1733,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/11/girls-trip-to-kenya-14.jpg | all-inclusive-kenya-safari
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/12/special-diets-on-safari-1.jpg | all-inclusive-kenya-safari
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/07/Luxury-Safari.jpg | all-inclusive-kenya-safari
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/01/6000-x-4000divulge_adventures-39-scaled.jpg | kenya-safari-from-qatar
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/lion-resting-in-the-grass-at-sunset-on-a-photography-safari.jpg | kenya-safari-from-qatar
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/giraffe-feeding-on-tree-tops-in-samburu-scaled.jpg | kenya-safari-from-qatar
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/12/voi-wildlife-lodge.jpg | kenya-safari-from-qatar
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/06/lion-standing-in-open-grassland-at-sunset.jpg | kenya-safari-from-qatar
