@@ -201,6 +201,7 @@ The original 8 clusters were moved into TOPIC_BANK.csv on 2026-10-08 (their unwr
 - https://divulgeadventures.com/ol-pejeta-conservancy/
 
 ### Published by the daily task
+- https://divulgeadventures.com/tanzania-fly-in-safari/ (tanzania fly-in safari)
 - https://divulgeadventures.com/kenya-safari-from-qatar/ (kenya safari from qatar)
 - https://divulgeadventures.com/kenya-holiday-in-diwali/ (kenya holiday in diwali)
 - https://divulgeadventures.com/kenya-safari-and-dubai/ (kenya safari and dubai)

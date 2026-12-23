@@ -1743,3 +1743,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/11/machame-route-7-day-climb-mt-kilimanjaro.jpeg | climb-kilimanjaro-from-the-uk
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/11/mt-kilimanjaro-Lemosho-Route-8-Day-Climb.jpeg | climb-kilimanjaro-from-the-uk
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/07/mount-kilimanjaro.jpg | climb-kilimanjaro-from-the-uk
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2025/12/5340-x-3463divulge_adventures-scaled.jpg | tanzania-fly-in-safari
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/07/wildebeest-serengeti_11zon-scaled.jpg | tanzania-fly-in-safari
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/11/serengeti-photography-tour.jpg | tanzania-fly-in-safari
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/11/tanzania-ground-handler.jpg | tanzania-fly-in-safari
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/11/zanzibar-yoga-retreat-safari.jpg | tanzania-fly-in-safari

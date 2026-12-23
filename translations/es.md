@@ -43,3 +43,7 @@ Paste each into GTranslate's editor on the /es/ page, then change "to paste" to 
 ### /es/kenya-safari-and-beach-itinerary/ (2026-12-23) | status: to paste
 - Title (max 60 characters): Safari en Kenia y playa: itinerario de 10 días en euros
 - Meta description (max 155 characters): Viaje a Kenia con safari y playa en 10 días: Masai Mara y Diani o Tsavo y Watamu, día a día, precios en euros y vuelos desde Madrid. Rutas de 9 a 12 días.
+
+### /es/tanzania-fly-in-safari/ (2026-12-23) | status: to paste
+- Title (max 60 characters): Safari en Tanzania en avioneta: 3 rutas y precios en euros
+- Meta description (max 155 characters): Safari en Tanzania en avioneta: 3 rutas de Arusha al Serengeti y Zanzíbar, tiempos de vuelo, equipaje de 15 kg y precios en euros.

@@ -109,3 +109,7 @@ Paste each into GTranslate's editor on the /fr/ page, then change "to paste" to 
 ### /fr/kenya-safari-and-beach-itinerary/ (2026-12-23) | status: to paste
 - Title (max 60 characters): Safari Kenya et plage : itinéraire de 10 jours en euros
 - Meta description (max 155 characters): Safari kenya et plage en 10 jours : Masai Mara et Diani ou Tsavo et Watamu, jour par jour, prix en euros, vols depuis Paris. Circuit kenya de 9 à 12 jours.
+
+### /fr/tanzania-fly-in-safari/ (2026-12-23) | status: to paste
+- Title (max 60 characters): Safari en avion en Tanzanie : 3 itinéraires et prix en euros
+- Meta description (max 155 characters): Safari tanzanie en avion léger : 3 circuits d'Arusha au Serengeti et à Zanzibar, durée des vols, bagages de 15 kg et prix en euros.
