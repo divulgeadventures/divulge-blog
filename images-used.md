@@ -1718,3 +1718,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/11/mt-kilimanjaro-machame-route-7-day-climb.jpeg | kilimanjaro-climb-cost
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/11/4-8-day-kilimanjaro-marangu-route.jpg | kilimanjaro-climb-cost
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/mt-kilimanjaro-hiking-and-safari-combo.jpeg | kilimanjaro-climb-cost
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/11/tanzania-safari-for-seniors.jpg | 14-day-tanzania-safari
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2025/12/4772-x-3324divulge_adventures-scaled.jpg | 14-day-tanzania-safari
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/11/tanzania-ground-handler.jpg | 14-day-tanzania-safari
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/tanzania-spectacular-impala-2-scaled.jpg | 14-day-tanzania-safari
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/11/zanzibar-yoga-retreat-safari.jpg | 14-day-tanzania-safari

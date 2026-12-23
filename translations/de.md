@@ -107,3 +107,7 @@ Paste each into GTranslate's editor on the /de/ page, then change "to paste" to 
 ### /de/german-speaking-safari-kenya/ (2026-12-23) | status: to paste
 - Title (max 60 characters): Kenia Safari mit deutschsprachigem Guide: 6 Reisen
 - Meta description (max 155 characters): Kenia Safari mit deutschsprachigem Guide: 6 private Reisen, Preise in Euro und Franken, und so fragen Sie bei der Buchung nach dem richtigen Guide.
+
+### /de/14-day-tanzania-safari/ (2026-12-23) | status: to paste
+- Title (max 60 characters): Tansania Safari 14 Tage: 2 Routen mit Sansibar
+- Meta description (max 155 characters): Tansania Safari in 14 Tagen: 2 Routen mit Tarangire, 3 Nächten in der Serengeti und dem Krater, dann Sansibar. Tag für Tag, mit Preisen in Euro.
