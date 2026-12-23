@@ -103,3 +103,7 @@ Paste each into GTranslate's editor on the /de/ page, then change "to paste" to 
 ### /de/trip/8-day-great-migration-northern-tanzania/ (2026-12-21) | status: pasted 2026-12-21
 - Title (max 60 characters): 8 Tage Tansania Safari: Große Tierwanderung und Krater
 - Meta description (max 155 characters): 8 Tage Safari in Nordtansania zur Großen Tierwanderung: 3 Nächte in der Serengeti, Ngorongoro-Krater, Tarangire und Lake Eyasi. Ab USD 2,526 pro Person.
+
+### /de/german-speaking-safari-kenya/ (2026-12-23) | status: to paste
+- Title (max 60 characters): Kenia Safari mit deutschsprachigem Guide: 6 Reisen
+- Meta description (max 155 characters): Kenia Safari mit deutschsprachigem Guide: 6 private Reisen, Preise in Euro und Franken, und so fragen Sie bei der Buchung nach dem richtigen Guide.

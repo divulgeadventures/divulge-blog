@@ -1702,3 +1702,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/best-serengeti-camps-9.jpg | 8-day-tanzania-safari-itinerary
 2026-12-23 | https://images.unsplash.com/photo-1726075016723-6ea81c84925c?ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | 8-day-tanzania-safari-itinerary
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/tanzania-visa.jpg | 8-day-tanzania-safari-itinerary
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/11/kenya-safari-for-seniors.jpg | german-speaking-safari-kenya
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/01/6000-x-4000divulge_adventures-39-scaled.jpg | german-speaking-safari-kenya
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/lion-on-golden-grass-during-a-kenya-photography-safari.jpg | german-speaking-safari-kenya
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/black-rhino-with-oxpecker-birds-in-lewa-wildlife-conservancy-kenya.jpg | german-speaking-safari-kenya
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/flamingos-wading-in-a-rift-valley-lake.jpg | german-speaking-safari-kenya

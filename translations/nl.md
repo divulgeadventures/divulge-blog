@@ -34,3 +34,7 @@ Paste each into GTranslate's editor on the /nl/ page, then change "to paste" to 
 ### /nl/14-day-kenya-safari/ (2026-12-23) | status: to paste
 - Title (max 60 characters): Kenia rondreis 14 dagen: 3 routes met safari en strand
 - Meta description (max 155 characters): Kenia rondreis van 14 dagen: 3 routes langs Amboseli, de Masai Mara en de kust, dag voor dag, met prijzen in euro en een Nederlandstalige gids.
+
+### /nl/german-speaking-safari-kenya/ (2026-12-23) | status: to paste
+- Title (max 60 characters): Kenia safari met Nederlandstalige gids: 6 reizen
+- Meta description (max 155 characters): Kenia safari met een Nederlands- of Duitstalige gids: 6 privéreizen, prijzen in euro en zo vraagt u bij het boeken naar de juiste gids.

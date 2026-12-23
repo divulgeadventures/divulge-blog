@@ -20,6 +20,11 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 - Status publish, publish_at 2026-12-24 00:00 +03:00 (22:00 and 23:00 taken by other market agents); review score 9; about 2,500 words.
 - Images: 4 owner (featured + 3 body), 2 Unsplash (Tarangire elephants, Ngorongoro rhinos); no credits. Links 5 matching 8-day trips with From prices.
 - Field note used: 2026-12-21 holiday supplements. Could not open: none.
+## 2026-12-23 21:20 | Market agent dach-nl-be (owner sprint, post 1)
+- "How to Book a Kenya Safari With a German- or Dutch-Speaking Guide" https://divulgeadventures.com/german-speaking-safari-kenya/ (SEO title "German Speaking Safari in Kenya: 6 Best Trips to Book"; queue row 16, focus keyword refined to 'german speaking safari'). Status publish, scheduled 2026-12-23 23:00 +03:00 (22:00 taken by uk-ie-au-nz); review score 8; about 2,370 words.
+- Owner sprint (23 Dec 20:51): row 14 'kilimanjaro climb from germany' marked skip (LEADS: a climb, not a 4+ day safari).
+- Images: featured + 4 body, all owner photos not used since 9 Dec, 0 Unsplash; no captions or credits. Field notes: guide languages, holiday supplements. Facts reused from December 2026 checks: eTA US$30, KWS Amboseli/Nakuru US$90, Mara US$200 Jul-Dec (Narok County), euro reference rates 18 Dec. DE and NL title/meta blocks added. OWNER CHECK: the post says a German speaking safari costs the same as our English-guided trips (no language supplement); please confirm.
+- Could not open: none.
 
 ## 2026-12-23 23:40 | Market agent asia-gulf: nothing to do (duplicate run)
 - Scheduled run fired after today's asia-gulf post was already done (15:55 run: /8-day-kenya-and-tanzania-itinerary/, scheduled 16:00). No new post written.
