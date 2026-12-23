@@ -4,6 +4,14 @@ Each agent's prompt gives its MARKET BRIEF (markets, currency, baseline, local a
 GROUP id (us-canada, uk-ie-au-nz, dach-nl-be, fr-it-es or asia-gulf). Everything else is here.
 Divulge Adventures content only: never mention any other business.
 
+## OWNER SPRINT (23 Dec 2026, overrides every one-post-per-run, one-post-per-day and "duplicate run" rule)
+The owner asked on 23 Dec 2026 at 20:51 for ALL remaining Kenya and Tanzania topics to be written now.
+- Every run, scheduled or fired by hand, writes EVERY `todo` row in markets/queue-<GROUP>.md whose topic is Kenya or Tanzania (incl. Zanzibar, Kilimanjaro, Mount Kenya, the Kenyan and Tanzanian coast), in queue order, one after another, EVEN IF today's post for your group is already done. Never stop with "duplicate run" while such a row is `todo`.
+- LEADS FIRST (section 2) and every quality rule still apply: a row that fails them is marked `skip (<reason>)`, not written.
+- Commit and push after EACH post (git fetch origin main and rebase first). publish_at: the next free full hour from now, one hour apart.
+- Skip the catch-up check during the sprint.
+- When no Kenya or Tanzania `todo` row is left in your queue, write "Sprint done for <GROUP>" in the run log. The last agent to finish deletes this whole OWNER SPRINT section in its commit.
+
 ## 1. Set up
 - Clone/pull github.com/divulgeadventures/divulge-blog.
 - Read in full: TEMPLATE.md, CONTENT_MAP.md, POST_FORMAT.md, REVIEW.md, FIELD_NOTES.md,
