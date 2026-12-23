@@ -1,0 +1,102 @@
+{
+ "changes": [
+  {
+   "type": "trip_fact",
+   "id": 8080,
+   "find": "Engligh",
+   "replace": "English",
+   "count": 1
+  },
+  {
+   "type": "trip_fact",
+   "id": 8130,
+   "find": "Germany",
+   "replace": "German",
+   "count": 1
+  },
+  {
+   "type": "trip_fact",
+   "id": 7883,
+   "find": "Germany",
+   "replace": "German",
+   "count": 1
+  },
+  {
+   "type": "trip_fact",
+   "id": 8112,
+   "find": "Germany",
+   "replace": "German",
+   "count": 1
+  },
+  {
+   "type": "trip_fact",
+   "id": 8080,
+   "find": "Germany",
+   "replace": "German",
+   "count": 1
+  },
+  {
+   "type": "trip_fact",
+   "id": 7473,
+   "find": "Germany",
+   "replace": "German",
+   "count": 1
+  },
+  {
+   "type": "trip_fact",
+   "id": 9539,
+   "find": "Germany",
+   "replace": "German",
+   "count": 1
+  },
+  {
+   "type": "trip_fact",
+   "id": 8068,
+   "find": "Germany",
+   "replace": "German",
+   "count": 1
+  },
+  {
+   "type": "trip_fact",
+   "id": 7371,
+   "find": "Germany",
+   "replace": "German",
+   "count": 1
+  },
+  {
+   "type": "trip_fact",
+   "id": 12555,
+   "find": "Germany",
+   "replace": "German",
+   "count": 1
+  },
+  {
+   "type": "trip_fact",
+   "id": 7356,
+   "find": "Germany",
+   "replace": "German",
+   "count": 1
+  },
+  {
+   "type": "trip_fact",
+   "id": 7364,
+   "find": "Germany",
+   "replace": "German",
+   "count": 1
+  },
+  {
+   "type": "trip_fact",
+   "id": 7460,
+   "find": "Germany",
+   "replace": "German",
+   "count": 1
+  },
+  {
+   "type": "trip_fact",
+   "id": 8112,
+   "find": "Spanis,",
+   "replace": "Spanish,",
+   "count": 1
+  }
+ ]
+}

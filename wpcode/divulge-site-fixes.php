@@ -23,6 +23,8 @@
  *                     Gives a trip a "From" price (copies the package set-up of a priced trip). dry_run only reports.
  *  - tier_lead:       { "type":"tier_lead", "id":123, "lead":"luxury", "expect_price":2850 }
  *                     Shows that level's price as the trip's "From" price and puts it first. The other levels stay available.
+ *  - trip_fact:       { "type":"trip_fact", "id":123, "find":"Engligh", "replace":"English", "count":1 }
+ *                     Find and replace inside the trip's Trip Info facts only (e.g. the Language line). count = expected matches.
  * Every "expect..." value is checked first; if the site does not match, that change is skipped and logged.
  */
 
@@ -37,7 +39,7 @@ add_action( 'init', function () {
 	if ( ! wp_next_scheduled( 'dvg_site_fixes' ) ) {
 		wp_schedule_event( time() + 120, 'hourly', 'dvg_site_fixes' );
 	}
-	if ( '2' !== get_option( 'dvg_fixes_version' ) && ! get_transient( 'dvg_fixes_soon' ) ) {
+	if ( '3' !== get_option( 'dvg_fixes_version' ) && ! get_transient( 'dvg_fixes_soon' ) ) {
 		set_transient( 'dvg_fixes_soon', 1, HOUR_IN_SECONDS );
 		wp_schedule_single_event( time() + 5, 'dvg_site_fixes', array( 'update' ) ); // run right after this snippet is updated
 	}
@@ -232,6 +234,10 @@ if ( ! function_exists( 'dvg_fix_apply' ) ) {
 
 		if ( 'tier_lead' === $type ) {
 			return dvg_fix_tier_lead( $c );
+		}
+
+		if ( 'trip_fact' === $type ) {
+			return dvg_fix_trip_fact( $c );
 		}
 
 		return 'unknown change type "' . $type . '", skipped.';
@@ -495,6 +501,43 @@ if ( ! function_exists( 'dvg_fix_tier_lead' ) ) {
 	}
 }
 
+if ( ! function_exists( 'dvg_fix_trip_fact' ) ) {
+	// Find and replace inside the Trip Info facts (wp_travel_engine_setting['trip_facts']) only.
+	function dvg_fix_trip_fact( $c ) {
+		$id   = isset( $c['id'] ) ? (int) $c['id'] : 0;
+		$find = isset( $c['find'] ) ? (string) $c['find'] : '';
+		$rep  = isset( $c['replace'] ) ? (string) $c['replace'] : '';
+		$want = isset( $c['count'] ) ? (int) $c['count'] : 1;
+		$set  = get_post_meta( $id, 'wp_travel_engine_setting', true );
+		if ( 'trip' !== get_post_type( $id ) || '' === $find || ! is_array( $set ) || empty( $set['trip_facts'] ) || ! is_array( $set['trip_facts'] ) ) {
+			return 'trip_fact ' . $id . ': trip or Trip Info facts not found.';
+		}
+		$n    = 0;
+		$walk = function ( $v ) use ( &$walk, &$n, $find, $rep ) {
+			if ( is_array( $v ) ) {
+				foreach ( $v as $k => $x ) {
+					$v[ $k ] = $walk( $x );
+				}
+				return $v;
+			}
+			if ( is_string( $v ) && false !== strpos( $v, $find ) ) {
+				$n += substr_count( $v, $find );
+				return str_replace( $find, $rep, $v );
+			}
+			return $v;
+		};
+		$facts = $walk( $set['trip_facts'] );
+		if ( $n !== $want ) {
+			return 'trip_fact ' . $id . ': skipped, found "' . $find . '" ' . $n . ' time(s) in Trip Info, expected ' . $want . '.';
+		}
+		update_post_meta( $id, '_dvg_fix_backup_facts_' . gmdate( 'YmdHis' ), wp_slash( $set['trip_facts'] ) );
+		$set['trip_facts'] = $facts;
+		update_post_meta( $id, 'wp_travel_engine_setting', wp_slash( $set ) );
+		dvg_fix_purge_caches( $id );
+		return 'trip_fact "' . get_the_title( $id ) . '" (' . $id . '): "' . $find . '" -> "' . $rep . '" (backup kept).';
+	}
+}
+
 if ( ! function_exists( 'dvg_tiers_table' ) ) {
 	function dvg_tiers_table( $tiers, $caption = '' ) {
 		$g = '#043D0E';
@@ -550,14 +593,14 @@ if ( ! function_exists( 'dvg_fixes_run' ) ) {
 		$done = is_array( $done ) ? $done : array();
 		$hist = get_option( 'dvg_fixes_log', array() );
 		$hist = is_array( $hist ) ? $hist : array();
-		if ( '2' !== get_option( 'dvg_fixes_version' ) ) {
+		if ( '3' !== get_option( 'dvg_fixes_version' ) ) {
 			// Files an older version of this snippet did not understand are tried again once.
 			foreach ( $hist as $h ) {
 				if ( isset( $h['file'], $h['results'] ) && false !== strpos( implode( ' ', (array) $h['results'] ), 'unknown change type' ) ) {
 					$done = array_values( array_diff( $done, array( $h['file'] ) ) );
 				}
 			}
-			update_option( 'dvg_fixes_version', '2', false );
+			update_option( 'dvg_fixes_version', '3', false );
 		}
 		$log  = array();
 

@@ -4,6 +4,11 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-23 21:20 Trip Optimiser (owner follow-up: language spelling)
+- Owner: "Fix the two errors" ("Engligh" and "Germany" in the Trip Info Language line of 8080).
+- New change type trip_fact in wpcode/divulge-site-fixes.php (find and replace inside Trip Info facts only, with an expected count and a backup); snippet version bumped to 3 so files with an unknown type are retried. NOT LIVE until the owner pastes the updated snippet in WPCode.
+- fixes/2026-12-23-02-trip-info-language-spelling.json: 8080 "Engligh" -> "English"; "Germany" -> "German" on the 12 trips whose Language line has it (8130, 7883, 8112, 8080, 7473, 9539, 8068, 7371, 12555, 7356, 7364, 7460); 8112 "Spanis," -> "Spanish,". Each change is skipped if the text is not found exactly once.
+
 ## 2026-12-23 21:00 Trip Optimiser (owner follow-up)
 - Owner's reply to the 20:15 run: "8080 mark as midrange, 9527 mark as Luxury", and correct "Engligh" to English.
 - fixes/2026-12-23-01-tier-leads-8080-9527.json: tier_lead 8080 -> mid (from USD 1,620), 9527 -> luxury (from USD 7,980). Other levels stay available. This replaces the 22 Dec Luxury lead on 8080 (fixes/2026-12-22-04).
