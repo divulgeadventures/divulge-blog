@@ -1,5 +1,6 @@
 # India, Malaysia, Sri Lanka & Gulf market agent reports (newest first)
 
+2026-12-23: https://divulgeadventures.com/kenya-safari-and-dubai/ (kenya safari and dubai), score 9
 2026-12-23: https://divulgeadventures.com/tanzania-safari-from-india/ (tanzania safari from india), score 9
 2026-12-23: https://divulgeadventures.com/8-day-kenya-and-tanzania-itinerary/ (8 day kenya and tanzania itinerary), score 9
 

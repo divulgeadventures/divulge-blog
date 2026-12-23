@@ -4,6 +4,12 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-23 22:05 | Market agent asia-gulf (OWNER SPRINT, post 2)
+- "How to Combine a Kenya Safari and Dubai on One Emirates Ticket From India or Sri Lanka" https://divulgeadventures.com/kenya-safari-and-dubai/ (SEO title "Kenya Safari and Dubai: Easy 10 Day Stopover Plan"; queue row 16; keyword refined from "kenya safari and dubai stopover" to the searched phrase "kenya safari and dubai"; TOPIC_BANK KE-080 done). Status publish, scheduled 2026-12-24 02:00 +03:00 (00:00 and 01:00 taken); review score 9; about 2,350 words; validate.py PASS.
+- Built on /trip/sopa-lodges-circuit-amboseli-to-mara/ (USD 2,595) and /trip/4-day-naivasha-nakuru-masai-mara-safari/ (USD 1,627), plus the 6 day Amboseli and Mara (USD 2,620). Field note: holiday supplements.
+- Images: 6 owner (featured + 5 body), 0 Unsplash, no credits. New sources: Emirates UAE visa page (48-hour transit US$10, 96-hour US$49, Indian 14-day permit USD 63) and the UAE government portal (transit visas), both checked December 2026; plus Emirates EK717, Kenya eTA FAQs, High Commission of India Nairobi, Business Today.
+- Competitor check: top results are fixed US/UK group tours with flights bundled; none explain the transit visa or build the trip around Asian travellers' leave.
+
 ## 2026-12-23 21:35 | Market agent asia-gulf (OWNER SPRINT, post 1)
 - "Planning a Tanzania Safari From India? Routes, Rupee Prices and the Nonstop Mumbai Flight" https://divulgeadventures.com/tanzania-safari-from-india/ (SEO title "Tanzania Safari From India: 8 Best Days, Rupee Prices"; queue row 15, TOPIC_BANK TZ-141 done). Status publish, scheduled 2026-12-23 23:00 +03:00 (22:00 and 23:00 taken by other market agents); review score 9; about 2,450 words; validate.py PASS.
 - Built on /trip/8-day-great-migration-northern-tanzania/ (from USD 2,526) and /trip/northern-tanzania-safari/ (USD 2,649), plus /trip/8-day-midrange-tanzania-safari/ (USD 2,725). INR at 92, AED at 3.6725. Field note: 2026-12-21 holiday supplements.

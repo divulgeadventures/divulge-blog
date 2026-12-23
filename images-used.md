@@ -1707,3 +1707,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/lion-on-golden-grass-during-a-kenya-photography-safari.jpg | german-speaking-safari-kenya
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/black-rhino-with-oxpecker-birds-in-lewa-wildlife-conservancy-kenya.jpg | german-speaking-safari-kenya
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/flamingos-wading-in-a-rift-valley-lake.jpg | german-speaking-safari-kenya
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/01/Mara-Wildebeest-Migration.jpg | kenya-safari-and-dubai
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/divulge-adventures-kenya-safari-4-scaled.jpg | kenya-safari-and-dubai
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2025/11/divulge-adventures.jpg | kenya-safari-and-dubai
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/flamingos-wading-in-a-rift-valley-lake.jpg | kenya-safari-and-dubai
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/best-masai-mara-camps-by-budget.jpg | kenya-safari-and-dubai
