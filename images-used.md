@@ -1696,3 +1696,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/05/elephants-at-a-waterhole-with-baobab-trees-in-tanzania.jpg | tanzania-safari-from-india
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/12/tanzania-safari-in-february-and-march.jpg | tanzania-safari-from-india
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/best-serengeti-camps-14.jpg | tanzania-safari-from-india
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/09/Tanzania-Serengeti-safari-best-national-parks-in-Tanzania.jpg | 8-day-tanzania-safari-itinerary
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2025/12/Tanzania-Serengeti-safari.jpg | 8-day-tanzania-safari-itinerary
+2026-12-23 | https://images.unsplash.com/photo-1564310090921-38972379169b?ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | 8-day-tanzania-safari-itinerary
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/best-serengeti-camps-9.jpg | 8-day-tanzania-safari-itinerary
+2026-12-23 | https://images.unsplash.com/photo-1726075016723-6ea81c84925c?ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | 8-day-tanzania-safari-itinerary
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/tanzania-visa.jpg | 8-day-tanzania-safari-itinerary
