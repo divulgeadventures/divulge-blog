@@ -5,7 +5,7 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 ---
 
 ## 2026-12-23 22:20 | Market agent fr-it-es (owner sprint, post 1)
-- "When Flying Between the Parks Pays Off on a Safari in Tanzania" https://divulgeadventures.com/tanzania-fly-in-safari/ (row 26, TOPIC_BANK TZ-306), status publish, publish_at 2026-12-24 07:00 +03:00 (earlier hours taken by other market agents), review score 8.
+- "When Flying Between the Parks Pays Off on a Safari in Tanzania" https://divulgeadventures.com/tanzania-fly-in-safari/ (row 26, TOPIC_BANK TZ-306), status publish, publish_at 2026-12-24 09:00 +03:00 (moved from 07:00, hour clash), review score 8.
 - Trips: 4-Day Serengeti Wildebeest Migration Safari (US$3,392), 8 Day Family Tanzania and Zanzibar Safari (US$4,120). Images: 5 owner, 0 Unsplash, no credits. Coastal baggage policy (15 kg) read today. Translations fr/it/es added (to paste).
 - Row 25 (7 day tanzania safari itinerary) skipped: written and validated, but /8-day-tanzania-safari-itinerary/ (us-canada) landed first and the overlap gate now fails it. Row 29 (serengeti and ngorongoro safari) skipped as overlap.
 - Could not open: Coastal and Flightlink timetable PDFs (permission request not answered); their fares and times reused from the 23 Dec refresh.
