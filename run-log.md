@@ -4,6 +4,10 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-23 23:40 | Market agent asia-gulf: nothing to do (duplicate run)
+- Scheduled run fired after today's asia-gulf post was already done (15:55 run: /8-day-kenya-and-tanzania-itinerary/, scheduled 16:00). No new post written.
+- Catch-up: none owed (21 Dec done; 22 Dec is an even date). Credit check: no photo credit captions in posts/market-*.json.
+
 ## 2026-12-23 20:58 | Market agent us-canada: nothing to do (duplicate run)
 - Scheduled run fired at 20:55 after today's us-canada post was already done (07:55 run: /kenya-and-tanzania-safari-cost/, scheduled 09:00). No new post written.
 - Catch-up: none owed (21 Dec done; 22 Dec is an even date). Credit check: no photo credit captions in posts/market-*.json.
