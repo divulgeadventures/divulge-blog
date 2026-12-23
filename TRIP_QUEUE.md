@@ -18,7 +18,7 @@ Every trip below scored under 90 in Rank Math on 7 Dec 2026 (most 45-67). Work t
 - Put the WhatsApp and free quote links in the first third of the overview as well as in the price box.
 - R69 known errors: it gives January to June as the best season while the river crossings are July to October; the overview says the price is on request although the page shows from USD 3,895; day 11 names Jacaranda Hotel but the page may link to another hotel (check, and ask the owner if unclear).
 - Search Console check, 22 Dec 2026: the impressions of R63 and R53 (about 80 each) came almost only from the search "divulge adventures" in Kenya, not from safari searches. Neither ranks for its own search yet, so choose the keyword from what travellers search, not from those impressions.
-- R63 (owner, 22 Dec 2026): this trip leads with its Luxury price, from USD 2,850; the meta description is right. Name the level next to each price, and mention Mid-range (from USD 1,620) only as the lower option.
+- R63 (owner, 22 Dec 2026, changed 23 Dec 2026): the owner now marks 8080 as Mid-range: it leads with Mid-range from USD 1,620 and its named lodges are the Mid-range lodges (fixes/2026-12-23-01). 9527 now leads with Luxury from USD 7,980, and its Serena and Melia properties are the Luxury lodges.
 
 | # | Destination | Trip slug | ID | Status | Focus keyword | File |
 |---|---|---|---|---|---|---|
@@ -77,7 +77,7 @@ Every trip below scored under 90 in Rank Math on 7 Dec 2026 (most 45-67). Work t
 | R52 | Kenya | 8-day-midrange-tanzania-safari | 9532 | done 2026-12-23 | 8 day midrange tanzania safari | tanzania-9532-8-day-midrange-tanzania-safari.json |
 | R74 | Kenya | 8-days-tanzania-zanzibar-classic-safari-beach | 6840 | done 2026-12-23 | 8 day tanzania zanzibar safari | tanzania-6840-8-day-serengeti-and-zanzibar-safari.json |
 | R72 | Kenya | amboseli-nakuru-masai-mara-safari | 7356 | done 2026-12-23 | amboseli nakuru masai mara safari | kenya-7356-10-day-amboseli-nakuru-and-masai-mara-safari.json |
-| R63 | Kenya | 7-day-luxury-mara-river-crossing-safari | 8080 | done 2026-12-23 | luxury mara river crossing safari | kenya-8080-7-day-masai-mara-river-crossing-safari.json |
+| R63 | Kenya | 7-day-luxury-mara-river-crossing-safari | 8080 | done 2026-12-23 | mara river crossing safari | kenya-8080-7-day-masai-mara-river-crossing-safari.json |
 | R53 | Kenya | tanzania-safari-zanzibar-beach-safari | 9527 | done 2026-12-23 | tanzania safari zanzibar beach | tanzania-9527-10-day-tanzania-safari-and-zanzibar-beach.json |
 | R56 | Kenya | tanzania-safari-zanzibar-beach-holiday | 9504 | todo |  | tanzania-9504-11-day-tanzania-safari-and-zanzibar-beach-holiday.json |
 | R57 | Kenya | tanzania-honeymoon-itinerary | 9499 | todo |  | tanzania-9499-9-day-tanzania-safari-and-zanzibar-honeymoon.json |

@@ -4,6 +4,14 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-23 21:00 Trip Optimiser (owner follow-up)
+- Owner's reply to the 20:15 run: "8080 mark as midrange, 9527 mark as Luxury", and correct "Engligh" to English.
+- fixes/2026-12-23-01-tier-leads-8080-9527.json: tier_lead 8080 -> mid (from USD 1,620), 9527 -> luxury (from USD 7,980). Other levels stay available. This replaces the 22 Dec Luxury lead on 8080 (fixes/2026-12-22-04).
+- 8080 file: focus keyword changed from "luxury mara river crossing safari" to "mara river crossing safari" (all words in the slug), because the lodges are now Mid-range; SEO title "Mara River Crossing Safari: 7 Best Days in Kenya"; meta, first paragraph and price box lead with Mid-range from USD 1,620 (budget friendly, low season, mid-range lodges), with Luxury USD 2,850 and Premium Luxury USD 4,800; overview and FAQ say Praro Amboseli Safari Camp, Lake Nakuru Sopa Lodge and Zebra River Luxury Camp are the Mid-range lodges. Both checks PASS (density 0.68%).
+- 9527 file: meta, first paragraph and price box lead with Luxury from USD 7,980; Mid-range USD 6,130 (USD 4,590 per child) and Premium Luxury USD 10,900 named; overview and FAQ say Serengeti Serena, Melia Ngorongoro Crater and Melia Zanzibar are the Luxury-level properties. Both checks PASS (density 0.64%).
+- OWNER (cannot be done from the repo): the trip facts "Language" field is not something the importer or fixes snippet can change. On 8080 please change "Engligh" to "English" in wp-admin (Trip Info). "Germany" instead of "German" also appears on 8080 and about 6 other trips.
+- OWNER: 8080's WordPress title still says "7 Day Luxury Mara River Crossing Safari" while it now leads with Mid-range; the slug stays, but the title could drop "Luxury" through a fixes/ post change if you want.
+
 ## 2026-12-23 20:15 Trip Optimiser
 - Done (Rank Math 90+ pass, long-safari checks, existing files updated): 7 Day Luxury Mara River Crossing Safari (8080, "luxury mara river crossing safari", kenya-8080-7-day-masai-mara-river-crossing-safari.json), 10-Day Tanzania Safari & Zanzibar Beach (9527, "tanzania safari zanzibar beach", tanzania-9527-10-day-tanzania-safari-and-zanzibar-beach.json). Both pass validate_trip.py and trip_rankmath_check.py (about 4,170 and 4,360 words; density 0.67% and 0.64%). Old keywords had "masai", "10", "day" or "and", which are not in the slugs. Keywords chosen from what travellers search, not from the "divulge adventures" impressions. Slugs unchanged, no force_slug.
 - Catch-up: none owed (22 Dec has 3 Trip Optimiser runs).

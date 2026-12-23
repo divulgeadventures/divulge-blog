@@ -1,0 +1,16 @@
+{
+ "changes": [
+  {
+   "type": "tier_lead",
+   "id": 8080,
+   "lead": "mid",
+   "expect_price": 1620
+  },
+  {
+   "type": "tier_lead",
+   "id": 9527,
+   "lead": "luxury",
+   "expect_price": 7980
+  }
+ ]
+}
