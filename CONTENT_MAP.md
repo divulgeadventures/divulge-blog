@@ -201,6 +201,7 @@ The original 8 clusters were moved into TOPIC_BANK.csv on 2026-10-08 (their unwr
 - https://divulgeadventures.com/ol-pejeta-conservancy/
 
 ### Published by the daily task
+- https://divulgeadventures.com/masai-mara-and-amboseli-safari-itinerary/ (masai mara and amboseli safari itinerary)
 - https://divulgeadventures.com/private-tanzania-safari-cost/ (private tanzania safari cost)
 - https://divulgeadventures.com/october-half-term-safari/ (october half term safari)
 - https://divulgeadventures.com/tanzania-fly-in-safari/ (tanzania fly-in safari)

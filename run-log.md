@@ -4,6 +4,10 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-23 23:20 | Market agent fr-it-es (owner sprint, post 3)
+- "Elephants Under Kilimanjaro, Then Lions in the Mara, Planned in Six Days" https://divulgeadventures.com/masai-mara-and-amboseli-safari-itinerary/ (row 28), status publish, publish_at 2026-12-24 12:00 +03:00, review score 8. Focus keyword refined to "masai mara and amboseli safari itinerary" (the plain phrase matched /masai-mara-vs-amboseli/ in the overlap gate; the intent here is the combined route).
+- Trips: 6 Day Best of Amboseli and Masai Mara (road, US$2,620), 6 Day Masai Mara and Amboseli Fly-in (US$2,830), 7 Days Sopa Lodges Circuit (US$2,595), 5 Day Diani fly-in (US$2,420). Images: 5 owner, 0 Unsplash, no credits. Translations fr/it/es added (to paste).
+
 ## 2026-12-23 22:50 | Market agent fr-it-es (owner sprint, post 2)
 - "Why Two Travellers Pay More Than Six on a Private Safari in Tanzania" https://divulgeadventures.com/private-tanzania-safari-cost/ (row 27), status publish, publish_at 2026-12-24 10:00 +03:00, review score 8.
 - Trips: 5 Days 4 Nights Northern Tanzania Safari (US$2,195), 8 Day Midrange Tanzania Safari (US$2,725), 11 Days Tanzania Safari and Zanzibar (US$3,908), shared 5 Day Budget Camping (US$1,280) for comparison. Images: 5 owner, 0 Unsplash, no credits. Translations fr/it/es added (to paste).

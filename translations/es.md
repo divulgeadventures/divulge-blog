@@ -51,3 +51,7 @@ Paste each into GTranslate's editor on the /es/ page, then change "to paste" to 
 ### /es/private-tanzania-safari-cost/ (2026-12-23) | status: to paste
 - Title (max 60 characters): Precio de un safari privado en Tanzania: desde 5 días
 - Meta description (max 155 characters): Precio de un safari privado en Tanzania en euros: desde unos 2.050 € por 5 días, por qué una pareja paga más que un grupo de 6 y qué incluye.
+
+### /es/masai-mara-and-amboseli-safari-itinerary/ (2026-12-23) | status: to paste
+- Title (max 60 characters): Safari en Masai Mara y Amboseli: itinerario de 6 días
+- Meta description (max 155 characters): Safari en Kenia por Masai Mara y Amboseli en 6 días: por carretera o en avioneta, día a día, precios en euros, mejores meses y playa.

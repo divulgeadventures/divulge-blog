@@ -117,3 +117,7 @@ Paste each into GTranslate's editor on the /fr/ page, then change "to paste" to 
 ### /fr/private-tanzania-safari-cost/ (2026-12-23) | status: to paste
 - Title (max 60 characters): Prix d'un safari privé en Tanzanie : tarifs dès 5 jours
 - Meta description (max 155 characters): Prix d'un safari privé en Tanzanie en euros : dès environ 2 050 € pour 5 jours, pourquoi un couple paie plus qu'un groupe de 6, et ce qui est inclus.
+
+### /fr/masai-mara-and-amboseli-safari-itinerary/ (2026-12-23) | status: to paste
+- Title (max 60 characters): Safari Masai Mara et Amboseli : itinéraire de 6 jours
+- Meta description (max 155 characters): Safari kenya Masai Mara et Amboseli en 6 jours : circuit par la route ou en avion, jour par jour, prix en euros, meilleurs mois et extension plage.

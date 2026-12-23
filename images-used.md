@@ -1757,3 +1757,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/best-masai-mara-camps-by-budget.jpg | october-half-term-safari
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/11/naivasha-corporate-retreat.jpg | october-half-term-safari
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/08/the-cliff-nakuru-divulge-adventures.jpeg | october-half-term-safari
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2025/11/divulge-adventures-9.jpg | masai-mara-and-amboseli-safari-itinerary
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/masai-mara-and-amboseli-fly-in-safari-1.jpg | masai-mara-and-amboseli-safari-itinerary
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/05/Nashulai-Masai-Conservancy-2.jpg | masai-mara-and-amboseli-safari-itinerary
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2025/11/divulge-adventures-at-Amboseli-National-Park-Kimana-Gate.jpeg | masai-mara-and-amboseli-safari-itinerary
+2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/10/wildebeest-herd-kicking-up-dust-on-the-dry-savanna.jpg | masai-mara-and-amboseli-safari-itinerary
