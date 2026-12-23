@@ -5,7 +5,7 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 ---
 
 ## 2026-12-23 21:35 | Market agent asia-gulf (OWNER SPRINT, post 1)
-- "Planning a Tanzania Safari From India? Routes, Rupee Prices and the Nonstop Mumbai Flight" https://divulgeadventures.com/tanzania-safari-from-india/ (SEO title "Tanzania Safari From India: 8 Best Days, Rupee Prices"; queue row 15, TOPIC_BANK TZ-141 done). Status publish, scheduled 2026-12-23 23:00 +03:00 (22:00 taken by uk-ie-au-nz); review score 9; about 2,450 words; validate.py PASS.
+- "Planning a Tanzania Safari From India? Routes, Rupee Prices and the Nonstop Mumbai Flight" https://divulgeadventures.com/tanzania-safari-from-india/ (SEO title "Tanzania Safari From India: 8 Best Days, Rupee Prices"; queue row 15, TOPIC_BANK TZ-141 done). Status publish, scheduled 2026-12-23 23:00 +03:00 (22:00 and 23:00 taken by other market agents); review score 9; about 2,450 words; validate.py PASS.
 - Built on /trip/8-day-great-migration-northern-tanzania/ (from USD 2,526) and /trip/northern-tanzania-safari/ (USD 2,649), plus /trip/8-day-midrange-tanzania-safari/ (USD 2,725). INR at 92, AED at 3.6725. Field note: 2026-12-21 holiday supplements.
 - Images: 5 owner (featured + 4 body), 0 Unsplash, no credits. Sources: ATTA (daily Mumbai-Dar), Qatar Airways, TANAPA, NCAA, Tanzania Immigration e-visa, Tanzania High Commission London (insurance), India MoHFW yellow fever list, TravelHealthPro, Business Today (2% TCS); figures reused from this week's verified asia-gulf posts (checked December 2026).
 - Sprint mode: catch-up check skipped per MARKET_AGENT.md. Competitor check: top results are Indian package aggregators with bundled flights and no breakdown.
@@ -21,7 +21,7 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 - Images: 4 owner (featured + 3 body), 2 Unsplash (Tarangire elephants, Ngorongoro rhinos); no credits. Links 5 matching 8-day trips with From prices.
 - Field note used: 2026-12-21 holiday supplements. Could not open: none.
 ## 2026-12-23 21:20 | Market agent dach-nl-be (owner sprint, post 1)
-- "How to Book a Kenya Safari With a German- or Dutch-Speaking Guide" https://divulgeadventures.com/german-speaking-safari-kenya/ (SEO title "German Speaking Safari in Kenya: 6 Best Trips to Book"; queue row 16, focus keyword refined to 'german speaking safari'). Status publish, scheduled 2026-12-23 23:00 +03:00 (22:00 taken by uk-ie-au-nz); review score 8; about 2,370 words.
+- "How to Book a Kenya Safari With a German- or Dutch-Speaking Guide" https://divulgeadventures.com/german-speaking-safari-kenya/ (SEO title "German Speaking Safari in Kenya: 6 Best Trips to Book"; queue row 16, focus keyword refined to 'german speaking safari'). Status publish, scheduled 2026-12-24 00:00 +03:00 (22:00 and 23:00 taken by other market agents); review score 8; about 2,370 words.
 - Owner sprint (23 Dec 20:51): row 14 'kilimanjaro climb from germany' marked skip (LEADS: a climb, not a 4+ day safari).
 - Images: featured + 4 body, all owner photos not used since 9 Dec, 0 Unsplash; no captions or credits. Field notes: guide languages, holiday supplements. Facts reused from December 2026 checks: eTA US$30, KWS Amboseli/Nakuru US$90, Mara US$200 Jul-Dec (Narok County), euro reference rates 18 Dec. DE and NL title/meta blocks added. OWNER CHECK: the post says a German speaking safari costs the same as our English-guided trips (no language supplement); please confirm.
 - Could not open: none.
