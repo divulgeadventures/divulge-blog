@@ -1767,3 +1767,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/01/Mara-Wildebeest-Migration.jpg | kenya-and-tanzania-honeymoon
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2025/12/5563-x-3708divulge_adventures-2-scaled.jpg | kenya-and-tanzania-honeymoon
 2026-12-23 | https://divulgeadventures.com/wp-content/uploads/2026/05/silhouette-of-a-sailing-boat-at-sunset-off-zanzibar.jpg | kenya-and-tanzania-honeymoon
+2026-12-24 | https://divulgeadventures.com/wp-content/uploads/2026/10/elephants-grazing-below-mount-kilimanjaro-in-amboseli.jpg | amboseli-vs-tsavo-west
+2026-12-24 | https://divulgeadventures.com/wp-content/uploads/2025/11/divulge_adventures_safari-409-scaled.jpg | amboseli-vs-tsavo-west
+2026-12-24 | https://divulgeadventures.com/wp-content/uploads/2026/10/kenya-safari-in-december.jpg | amboseli-vs-tsavo-west
+2026-12-24 | https://divulgeadventures.com/wp-content/uploads/2026/01/Tsavo-West-National-Park.jpg | amboseli-vs-tsavo-west
+2026-12-24 | https://divulgeadventures.com/wp-content/uploads/2026/01/Tsavo-West-National-Park-Leopard.jpg | amboseli-vs-tsavo-west
