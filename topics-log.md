@@ -327,3 +327,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-12-23 | MARKET fr-it-es | Safari Themes | kenya and tanzania honeymoon | kenya-and-tanzania-honeymoon
 2026-12-24 | Kenya KE-109 | Destination Tips | amboseli vs tsavo west | amboseli-vs-tsavo-west
 2026-12-24 | REFRESH | Safari Planning Tips | safari from mombasa | safari-from-mombasa
+2026-12-24 | REFRESH | Safari Planning Tips | masai mara safari cost | masai-mara-safari-cost

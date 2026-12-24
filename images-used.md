@@ -1776,3 +1776,7 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-24 | https://divulgeadventures.com/wp-content/uploads/2026/01/tsavo-west-national-park-kenya.jpg | safari-from-mombasa
 2026-12-24 | https://divulgeadventures.com/wp-content/uploads/2026/10/elephant-family-with-young-below-kilimanjaro.jpg | safari-from-mombasa
 2026-12-24 | https://divulgeadventures.com/wp-content/uploads/2026/10/leopard-on-a-tree-branch-in-the-masai-mara.jpg | safari-from-mombasa
+2026-12-24 | https://divulgeadventures.com/wp-content/uploads/2025/11/divulge_adventures_safari-169-scaled.jpg | masai-mara-safari-cost
+2026-12-24 | https://divulgeadventures.com/wp-content/uploads/2025/12/5057-x-3023divulge_adventures-scaled.jpg | masai-mara-safari-cost
+2026-12-24 | https://divulgeadventures.com/wp-content/uploads/2026/01/mara-wildebeest-migration-1.jpg | masai-mara-safari-cost
+2026-12-24 | https://divulgeadventures.com/wp-content/uploads/2026/11/masai-mara-elephant.jpeg | masai-mara-safari-cost
