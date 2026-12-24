@@ -1,0 +1,11 @@
+{
+ "changes": [
+  {
+   "type": "trip_cost",
+   "id": 9504,
+   "find": "Accommodation in Arusha (BB) before and after the safari",
+   "replace": "Accommodation in Arusha (BB) on the first night",
+   "count": 1
+  }
+ ]
+}
