@@ -1,0 +1,32 @@
+{
+ "changes": [
+  {
+   "type": "trip_cost",
+   "id": 9518,
+   "find": "Park fees and crater service fees",
+   "replace": "Park fees",
+   "count": 1
+  },
+  {
+   "type": "trip_cost",
+   "id": 9511,
+   "find": "All Park and crater entry fees",
+   "replace": "All park entry fees",
+   "count": 1
+  },
+  {
+   "type": "trip_cost",
+   "id": 9511,
+   "find": "Zanzibar Heath insurance",
+   "replace": "Zanzibar health insurance",
+   "count": 1
+  },
+  {
+   "type": "trip_cost",
+   "id": 9511,
+   "find": "All accommodation as per mentioned in the itinerary",
+   "replace": "All accommodation as mentioned in the itinerary",
+   "count": 1
+  }
+ ]
+}
