@@ -1772,3 +1772,7 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-24 | https://divulgeadventures.com/wp-content/uploads/2026/10/kenya-safari-in-december.jpg | amboseli-vs-tsavo-west
 2026-12-24 | https://divulgeadventures.com/wp-content/uploads/2026/01/Tsavo-West-National-Park.jpg | amboseli-vs-tsavo-west
 2026-12-24 | https://divulgeadventures.com/wp-content/uploads/2026/01/Tsavo-West-National-Park-Leopard.jpg | amboseli-vs-tsavo-west
+2026-12-24 | https://divulgeadventures.com/wp-content/uploads/2026/02/Tsavo-West-National-Park-8.jpg | safari-from-mombasa
+2026-12-24 | https://divulgeadventures.com/wp-content/uploads/2026/01/tsavo-west-national-park-kenya.jpg | safari-from-mombasa
+2026-12-24 | https://divulgeadventures.com/wp-content/uploads/2026/10/elephant-family-with-young-below-kilimanjaro.jpg | safari-from-mombasa
+2026-12-24 | https://divulgeadventures.com/wp-content/uploads/2026/10/leopard-on-a-tree-branch-in-the-masai-mara.jpg | safari-from-mombasa
