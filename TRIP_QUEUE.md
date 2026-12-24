@@ -81,8 +81,8 @@ Every trip below scored under 90 in Rank Math on 7 Dec 2026 (most 45-67). Work t
 | R53 | Kenya | tanzania-safari-zanzibar-beach-safari | 9527 | done 2026-12-23 | tanzania safari zanzibar beach | tanzania-9527-10-day-tanzania-safari-and-zanzibar-beach.json |
 | R56 | Kenya | tanzania-safari-zanzibar-beach-holiday | 9504 | done 2026-12-24 | tanzania safari zanzibar beach holiday | tanzania-9504-11-day-tanzania-safari-and-zanzibar-beach-holiday.json |
 | R57 | Kenya | tanzania-honeymoon-itinerary | 9499 | done 2026-12-24 | a tanzania honeymoon itinerary | tanzania-9499-9-day-tanzania-safari-and-zanzibar-honeymoon.json |
-| R76 | Kenya | 7-days-masai-mara-kenya-safari | 2762 | todo |  | kenya-2762-7-day-amboseli-nakuru-and-masai-mara-safari.json |
-| R70 | Kenya | 9-day-hells-gate-to-masai-mara-safari | 7371 | todo |  | kenya-7371-9-day-hells-gate-to-masai-mara-safari.json |
+| R76 | Kenya | 7-days-masai-mara-kenya-safari | 2762 | done 2026-12-24 | 7 days masai mara kenya safari | kenya-2762-7-day-amboseli-nakuru-and-masai-mara-safari.json |
+| R70 | Kenya | 9-day-hells-gate-to-masai-mara-safari | 7371 | done 2026-12-24 | hells gate to masai mara safari | kenya-7371-9-day-hells-gate-to-masai-mara-safari.json |
 | R54 | Kenya | 4-day-wildebeest-migration-safari | 9518 | todo |  | tanzania-9518-4-day-serengeti-wildebeest-migration-safari.json |
 | R55 | Kenya | tanzania-and-zanzibar-safari | 9511 | todo |  | tanzania-9511-8-day-family-tanzania-and-zanzibar-safari.json |
 | R58 | Kenya | 5-days-northern-tanzania-safari | 9493 | todo |  | tanzania-9493-5-day-lake-manyara-ngorongoro-and-serengeti-safari.json |
