@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-25 14:05 | Chat: 7 day Amboseli-Nakuru-Mara trips now USD 1,860
+- Owner approved: 8080 and 2762 both Mid-range 1,860, Luxury 3,100, Premium Luxury 5,040 (fixes/2026-12-25-04; both trip files updated). July-October estimates: 2 pax 3,620, 4 pax 3,150, 6 pax 2,990. Price guide in 6 languages (version 5) and /great-migration-holidays/ updated.
+- From now on use USD 1,860 for these two trips in new posts. OLD prices (2,711 and 1,620) are still in about 33 published posts: waiting for the owner's OK to change them.
+- Asked the owner: 7364 (6 day, 2,620) and 7460 (7 day Sopa circuit, 2,595) use the same route and now look dear beside 1,860; the formula gives about 1,540 and 1,860.
+
+---
+
 ## 2026-12-25 14:00 | Chat: 2026 forecast post moved to 2027; 7-day price recalculated
 - Post 8902 /great-wildebeest-migration/ (owner asked): 2026 -> 2027 in the title, headings and text; SEO title "Great Wildebeest Migration Forecast: Best Months to Visit" (no year); slug unchanged. Edited on the site.
 - Price check, 2762 and 8080 (same route) with the owner's rates (vehicle 250/day, lodge 160 low / 300 peak, Amboseli 2 x 90, Nakuru 90, Mara 2 x 100 or 200, 8%): USD 1,860 low season and 2,990 peak for 6; Naivasha boat and Maasai village not included in that. No price changed yet: waiting for the owner's OK.
