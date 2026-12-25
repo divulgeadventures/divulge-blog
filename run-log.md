@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-25 13:45 | Chat: Great Migration page live and linked
+- Site Fixes snippet version 5 is live; all waiting fixes applied. New price guide live in 6 languages.
+- Page 15766 /great-migration-holidays/ PUBLISHED (owner asked). Do not write a post on the keyword "great migration holidays"; link to this page instead from July-October migration posts.
+- One link to it added, before the second H2, in posts 15361, 15324, 15213, 15094, 14485, 11279, 10077, 8902 (edited on the site, not in the repo post files: keep this link if any of these is refreshed).
+
+---
+
 ## 2026-12-25 13:35 | Chat: new price guide live in 6 languages
 - Owner approved the sample. All six PDFs replaced (en, es, de, fr, it, nl) and guide-version.txt set to 4. Rebuild with assets/price-guide-src/build.py; texts in i18n.py, prices in prices.py.
 
