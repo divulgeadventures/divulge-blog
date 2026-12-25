@@ -4,6 +4,11 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-25 13:35 | Chat: new price guide live in 6 languages
+- Owner approved the sample. All six PDFs replaced (en, es, de, fr, it, nl) and guide-version.txt set to 4. Rebuild with assets/price-guide-src/build.py; texts in i18n.py, prices in prices.py.
+
+---
+
 ## 2026-12-25 13:20 | Chat: price guide sample, Great Migration page draft, river crossing title
 - Price guide rebuilt as a SAMPLE for the owner (18 safaris of 4+ days; April-May and July-October prices for 2, 4 and 6 pax). Source in assets/price-guide-src/. The LIVE guide PDFs and guide-version.txt are unchanged: do not swap them until the owner approves. The es/de/fr/it/nl versions must follow.
 - fixes/2026-12-25-02: trip 8080 title loses "Luxury" (now sold as Mid-range by the owner's choice); web address unchanged.

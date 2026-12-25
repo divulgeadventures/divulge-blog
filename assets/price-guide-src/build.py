@@ -1,4 +1,4 @@
-"""python3 build.py out.pdf  (needs weasyprint)"""
+"""python3 build.py out.pdf [es|de|fr|it|nl]  (needs weasyprint)"""
 import sys,os
 from weasyprint import HTML
 from prices import T,row
@@ -42,4 +42,19 @@ html=f'''<html lang=en><title>Kenya & Tanzania Safari Price Guide 2027</title><s
 <div class=box><p><b>Paying for your safari</b></p>A deposit of 30% to 40% confirms your booking, and the balance is due 2 to 4 weeks before you travel. A quote is free.</div>
 <div class=cta><h2>Get your exact price</h2>Tell us your dates, group size and lodge level. We send a free day-by-day itinerary with a clear price within 24 hours.<br><a class=bt href="{A}">Get My Free Quote</a><a class=bt href="{W}" style="background:#25D366">WhatsApp +254 706 223888</a></div>
 <p class=unit style="margin-top:4mm">Prices are estimates in US dollars and can change with lodge rates, park fees and availability. Your written quote is final.</p></div></html>'''
+lang=sys.argv[2] if len(sys.argv)>2 else 'en'
+if lang!='en':
+    import re
+    from i18n import TR,WA
+    t=TR[lang]; names={x[0] for x in T.values()}; miss=[]
+    def tr(m):
+        k=m[1].strip()
+        if not k or k in names or re.fullmatch(r'[\d,]+|\d pax|WhatsApp [+\d ]+',k): return m[0]
+        if k not in t: miss.append(k); return m[0]
+        return '>'+t[k]+'<'
+    head,body=html.split('</style>',1); body=re.sub('>([^<]+)<',tr,body); assert not miss,miss
+    ti='Kenya & Tanzania Safari Price Guide 2027'; html=head.replace(ti,t[ti]).replace('lang=en','lang='+lang)+'</style>'+body
+    html=html.replace('https://divulgeadventures.com/trip/',f'https://divulgeadventures.com/{lang}/trip/').replace('.com/safari-proposal-request/',f'.com/{lang}/safari-proposal-request/')
+    html=re.sub(r'text=Hi%20[^"]+','text='+WA[lang],html)
+    html=html.replace('.ct h1{font-size:28pt','.ct h1{font-size:25pt').replace('.wide{width:100%;height:46mm','.wide{width:100%;height:42mm').replace('.last .two img{height:40mm}','.last .two img{height:36mm}').replace('height:36mm"','height:32mm"')
 HTML(string=html,base_url=H+'/').write_pdf(sys.argv[1],optimize_images=True,jpeg_quality=85,dpi=170)
