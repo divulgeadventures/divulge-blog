@@ -1,0 +1,11 @@
+{
+  "changes": [
+    {
+      "type": "elementor_text",
+      "page": 2873,
+      "find": "Thika Rd., Mountain Mall.",
+      "replace": "Thika Rd., Mountain Mall.<br><a href=\"https://maps.google.com/?cid=8321896125225540690\" target=\"_blank\" rel=\"noopener\">Find us on Google Maps</a>",
+      "count": 1
+    }
+  ]
+}
