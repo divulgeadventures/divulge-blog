@@ -1786,3 +1786,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-25 | https://divulgeadventures.com/wp-content/uploads/2026/11/wildebeest-serengeti_11zon.jpg | 6-day-tanzania-safari
 2026-12-25 | https://divulgeadventures.com/wp-content/uploads/2026/10/ngorongoro-crater-lodges.jpg | 6-day-tanzania-safari
 2026-12-25 | https://divulgeadventures.com/wp-content/uploads/2026/10/large-flock-of-flamingos-in-the-serengeti-tanzania.jpg | 6-day-tanzania-safari
+2026-12-25 | https://divulgeadventures.com/wp-content/uploads/2025/12/Divulge-Adventures-Copy2-116-scaled.jpg | kenya-safari-with-teenagers
+2026-12-25 | https://divulgeadventures.com/wp-content/uploads/2025/11/divulge-adventures-58.jpg | kenya-safari-with-teenagers
+2026-12-25 | https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_8_days_safari_edited-19-scaled.jpg | kenya-safari-with-teenagers
+2026-12-25 | https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_safari-340-scaled.jpg | kenya-safari-with-teenagers
+2026-12-25 | https://divulgeadventures.com/wp-content/uploads/2026/10/masai-mara-and-amboseli-fly-in-safari-5.jpg | kenya-safari-with-teenagers

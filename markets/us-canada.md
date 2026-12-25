@@ -1,5 +1,6 @@
 # US & Canada market agent reports (newest first)
 
+2026-12-25: https://divulgeadventures.com/kenya-safari-with-teenagers/ (kenya safari with teenagers), score 8
 2026-12-25: https://divulgeadventures.com/6-day-tanzania-safari/ (6 day tanzania safari), score 9
 2026-12-23: https://divulgeadventures.com/kilimanjaro-climb-cost/ (kilimanjaro climb cost), score 8
 2026-12-23: https://divulgeadventures.com/8-day-tanzania-safari-itinerary/ (8 day tanzania safari itinerary), score 9

@@ -329,3 +329,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-12-24 | REFRESH | Safari Planning Tips | safari from mombasa | safari-from-mombasa
 2026-12-24 | REFRESH | Safari Planning Tips | masai mara safari cost | masai-mara-safari-cost
 2026-12-25 | MARKET us-canada | Safari Planning Tips | 6 day tanzania safari | 6-day-tanzania-safari
+2026-12-25 | MARKET us-canada | Safari Themes | kenya safari with teenagers | kenya-safari-with-teenagers
