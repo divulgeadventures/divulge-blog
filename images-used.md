@@ -1815,3 +1815,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-25 | https://divulgeadventures.com/wp-content/uploads/2026/01/6000-x-4000divulge_adventures-40-1-scaled.jpg | ol-pejeta-and-samburu-safari
 2026-12-25 | https://divulgeadventures.com/wp-content/uploads/2026/01/6000-x-4000divulge_adventures-70-scaled.jpg | ol-pejeta-and-samburu-safari
 2026-12-25 | https://divulgeadventures.com/wp-content/uploads/2025/11/mount-kenya-seen-across-the-plains-from-nanyuki.jpg | ol-pejeta-and-samburu-safari
+2026-12-25 | https://divulgeadventures.com/wp-content/uploads/2025/12/6000-x-4000divulge_adventures-25-scaled.jpg | kenya-honeymoon-package-from-india
+2026-12-25 | https://divulgeadventures.com/wp-content/uploads/2025/11/Divulge-Adventures-Masai-Mara-Safari-14-scaled.jpg | kenya-honeymoon-package-from-india
+2026-12-25 | https://divulgeadventures.com/wp-content/uploads/2026/05/masai-mara-accommodations-angama-mara-premium-lodge.jpg | kenya-honeymoon-package-from-india
+2026-12-25 | https://divulgeadventures.com/wp-content/uploads/2026/10/wildebeest-crossing-the-mara-river-during-the-great-migration.jpg | kenya-honeymoon-package-from-india
+2026-12-25 | https://divulgeadventures.com/wp-content/uploads/2026/11/girls-trip-to-kenya-5.jpg | kenya-honeymoon-package-from-india
+2026-12-25 | https://divulgeadventures.com/wp-content/uploads/2025/12/divulge-adventures-leopard_11zon-scaled.jpg | kenya-honeymoon-package-from-india

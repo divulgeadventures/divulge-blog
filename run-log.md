@@ -4,6 +4,12 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-25 15:45 | Market agent asia-gulf
+- "Mumbai Flight, Mara Tent, Diani Sand: Building a Kenya Honeymoon Package From India" https://divulgeadventures.com/kenya-honeymoon-package-from-india/ (SEO title "Kenya Honeymoon Package From India: Best 7 Day Plan"; queue row 19, focus keyword "kenya honeymoon package"; no TOPIC_BANK match). Status publish, scheduled 2026-12-25 16:00 +03:00; review score 9; about 2,980 words; validate.py PASS.
+- Trips: 7 Day Kenya Honeymoon Safari Mara and Diani (US$2,850 / 4,090 / 6,030), 7 Day Luxury Kenya Fly-in (US$3,320), 7 Day Tsavo and Watamu Bush and Beach (US$1,610); private-for-two caveat stated. Checked today: Safarilink Wilson-Diani twice daily, about 1h10-1h15. Reused from posts checked Nov-Dec 2026: Mumbai nonstops (Kenya Airways, IndiGo), eTA and insurance, India yellow fever rule, Narok Mara fees, India 2% TCS. US$ only. Field notes: coast hotels open April 2027, holiday supplements.
+- Images: featured + 5 body, all owner photos chosen from titles (not viewed), 0 Unsplash (connector failed to connect, not needed), no captions or credits. Credit check: no credit captions in posts/market-*.json and no credit requirement in the rule files or validate.py.
+- Catch-up: none owed (23 Dec has asia-gulf entries; 24 Dec is even). Indexing brake: latest research/gsc-weekly.md report is 7 Dec, older than 8 days. Next row: 20, tanzania safari from dubai. Could not open: kenya-airways.com Mumbai page (fetch permission not answered; November 2026 check reused).
+
 ## 2026-12-25 14:40 Trip Optimiser
 - Done (Rank Math 90+ pass, existing files updated): 5 Day Black Leopard and Rhino Photography Safari (8112, "black leopard rhino photo safari", kenya-8112-5-day-black-leopard-and-rhino-photography-safari.json), 8 Day Tanzania Safari: Tarangire, Manyara, Serengeti and Ngorongoro Crater (8068, "tanzania safari premium parks", tanzania-8068-8-day-tarangire-manyara-serengeti-and-ngorongoro-safari.json). Both pass validate_trip.py and trip_rankmath_check.py (about 3,870 and 4,090 words; density 0.70% and 0.64%). Old keywords had words not in the slugs ("and", "photography"; "tarangire manyara serengeti ngorongoro"), so the keywords now use only slug words. FAQ answers wrapped in <p>. Slugs unchanged, no force_slug. US$ only.
 - Catch-up: none owed (24 Dec has 3 Trip Optimiser runs).

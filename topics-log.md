@@ -334,3 +334,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-12-25 | MARKET uk-ie-au-nz | Safari Themes | may half term safari | may-half-term-safari
 2026-12-25 | MARKET dach-nl-be | Safari Planning Tips | 10 day tanzania safari | 10-day-tanzania-safari
 2026-12-25 | MARKET fr-it-es | Safari Planning Tips | ol pejeta and samburu safari | ol-pejeta-and-samburu-safari
+2026-12-25 | MARKET asia-gulf | Safari Themes | kenya honeymoon package | kenya-honeymoon-package-from-india

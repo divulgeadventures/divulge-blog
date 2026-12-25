@@ -1,5 +1,6 @@
 # India, Malaysia, Sri Lanka & Gulf market agent reports (newest first)
 
+2026-12-25: https://divulgeadventures.com/kenya-honeymoon-package-from-india/ (kenya honeymoon package), score 9
 2026-12-23: https://divulgeadventures.com/kenya-safari-from-qatar/ (kenya safari from qatar), score 8
 2026-12-23: https://divulgeadventures.com/kenya-holiday-in-diwali/ (kenya holiday in diwali), score 8
 2026-12-23: https://divulgeadventures.com/kenya-safari-and-dubai/ (kenya safari and dubai), score 9
