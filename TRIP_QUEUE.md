@@ -95,8 +95,8 @@ Every trip below scored under 90 in Rank Math on 7 Dec 2026 (most 45-67). Work t
 | R66 | Kenya | 7-day-ol-pejeta-meru-and-samburu-safari | 7473 | done 2026-12-25 | ol pejeta meru and samburu safari | kenya-7473-7-day-ol-pejeta-meru-and-samburu-safari.json |
 | R67 | Kenya | 7-day-best-of-solio-game-reserve-naivasha-and-masai-mara-triangle | 7467 | done 2026-12-25 | solio naivasha and masai mara | kenya-7467-7-day-solio-naivasha-and-masai-mara-safari.json |
 | R68 | Kenya | sopa-lodges-circuit-amboseli-to-mara | 7460 | done 2026-12-25 | amboseli to mara sopa lodges | kenya-7460-7-day-kenya-sopa-lodges-safari.json |
-| R71 | Kenya | best-of-amboseli-masai-mara-safari | 7364 | todo |  | kenya-7364-6-day-amboseli-and-masai-mara-safari.json |
-| R73 | Kenya | full-day-corporate-team-building-at-burudani-adventure-park | 6861 | todo |  | kenya-6861-full-day-corporate-team-building-at-burudani-adventure-park.json |
+| R71 | Kenya | best-of-amboseli-masai-mara-safari | 7364 | done 2026-12-25 | amboseli masai mara safari | kenya-7364-6-day-amboseli-and-masai-mara-safari.json |
+| R73 | Kenya | full-day-corporate-team-building-at-burudani-adventure-park | 6861 | done 2026-12-25 | burudani corporate team building | kenya-6861-full-day-corporate-team-building-at-burudani-adventure-park.json |
 | R75 | Kenya | 4-day-naivasha-nakuru-masai-mara-safari | 6824 | todo |  | kenya-6824-4-day-naivasha-nakuru-and-masai-mara-safari.json |
 | R77 | Kenya | 8-day-kilimanjaro-marangu-route | 12545 | todo |  |  |
 | R78 | Kenya | mount-kenya-north-face-climb-via-kamweti | 12529 | todo |  |  |

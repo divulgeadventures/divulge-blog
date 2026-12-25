@@ -1,0 +1,46 @@
+{
+ "note": "Trip Optimiser, 25 Dec 2026: Includes/Excludes spelling ('Complementary' -> 'Complimentary' on 7364, 7467, 7460, 7883; 'Sly Cycling' -> 'Sky Cycling' on 6861) and the 6861 title ('A Day' -> 'Full Day', to match its URL and programme).",
+ "changes": [
+  {
+   "type": "trip_cost",
+   "id": 7364,
+   "find": "Complementary",
+   "replace": "Complimentary",
+   "count": 1
+  },
+  {
+   "type": "trip_cost",
+   "id": 7467,
+   "find": "Complementary",
+   "replace": "Complimentary",
+   "count": 1
+  },
+  {
+   "type": "trip_cost",
+   "id": 7460,
+   "find": "Complementary",
+   "replace": "Complimentary",
+   "count": 1
+  },
+  {
+   "type": "trip_cost",
+   "id": 7883,
+   "find": "Complementary",
+   "replace": "Complimentary",
+   "count": 1
+  },
+  {
+   "type": "trip_cost",
+   "id": 6861,
+   "find": "Sly Cycling",
+   "replace": "Sky Cycling",
+   "count": 1
+  },
+  {
+   "type": "post",
+   "id": 6861,
+   "expect_title": "A Day Corporate Team Building at Burudani Adventure Park",
+   "title": "Full Day Corporate Team Building at Burudani Adventure Park"
+  }
+ ]
+}
