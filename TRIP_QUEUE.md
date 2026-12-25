@@ -87,8 +87,8 @@ Every trip below scored under 90 in Rank Math on 7 Dec 2026 (most 45-67). Work t
 | R55 | Kenya | tanzania-and-zanzibar-safari | 9511 | done 2026-12-24 | tanzania and zanzibar safari | tanzania-9511-8-day-family-tanzania-and-zanzibar-safari.json |
 | R58 | Kenya | 5-days-northern-tanzania-safari | 9493 | done 2026-12-25 | 5 days northern tanzania safari | tanzania-9493-5-day-lake-manyara-ngorongoro-and-serengeti-safari.json |
 | R59 | Kenya | northern-tanzania-safari | 9482 | done 2026-12-25 | a northern tanzania safari | tanzania-9482-6-day-tarangire-serengeti-and-ngorongoro-safari.json |
-| R60 | Kenya | tarangire-ngorongoro-serengeti-safari | 9481 | todo |  | tanzania-9481-8-day-tarangire-ngorongoro-and-serengeti-safari.json |
-| R61 | Kenya | 11-day-kenya-special-five-and-big-five | 8130 | todo |  | kenya-8130-11-day-kenya-special-five-and-big-five-safari.json |
+| R60 | Kenya | tarangire-ngorongoro-serengeti-safari | 9481 | done 2026-12-25 | tarangire ngorongoro serengeti safari | tanzania-9481-8-day-tarangire-ngorongoro-and-serengeti-safari.json |
+| R61 | Kenya | 11-day-kenya-special-five-and-big-five | 8130 | done 2026-12-25 | kenya special five and big five | kenya-8130-11-day-kenya-special-five-and-big-five-safari.json |
 | R62 | Kenya | 5-day-black-leopard-rhino-photo-safari | 8112 | todo |  | kenya-8112-5-day-black-leopard-and-rhino-photography-safari.json |
 | R64 | Kenya | 8-day-tanzania-safari-premium-parks | 8068 | todo |  | tanzania-8068-8-day-tarangire-manyara-serengeti-and-ngorongoro-safari.json |
 | R65 | Kenya | 5-day-best-of-kenya-birding-safari | 7883 | todo |  | kenya-7883-5-day-kenya-birding-safari.json |
