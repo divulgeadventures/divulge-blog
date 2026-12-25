@@ -324,7 +324,7 @@
  {
   "id": 15372,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/12/lake-manyara-safari.jpg",
-  "alt": "",
+  "alt": "Giraffe in dry savanna at Lake Manyara National Park",
   "title": "Lake Manyara safari – a giraffe in dry savanna",
   "date": "2026-12-21"
  },
@@ -2613,7 +2613,7 @@
  {
   "id": 11853,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/wildebeest-herd-kicking-up-dust-on-the-dry-savanna.jpg",
-  "alt": "Wildebeest herd kicking up dust on the savanna",
+  "alt": "Wildebeest herd kicking up dust on the dry savanna",
   "title": "Wildebeest herd kicking up dust on the dry savanna",
   "date": "2026-10-19"
  },
@@ -2711,7 +2711,7 @@
  {
   "id": 11830,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/reticulated-giraffe-in-the-shade-of-an-acacia-tree-in-northern-kenya.jpg",
-  "alt": "Reticulated giraffe in the shade of an acacia tree in northern Kenya",
+  "alt": "Reticulated giraffe, one of the Special Five, in the shade of an acacia in northern Kenya",
   "title": "Reticulated giraffe in the shade of an acacia tree in northern Kenya",
   "date": "2026-10-19"
  },
@@ -3605,6 +3605,27 @@
   "date": "2026-09-22"
  },
  {
+  "id": 11146,
+  "url": "https://divulgeadventures.com/wp-content/uploads/2026/09/divulge.jpg",
+  "alt": "",
+  "title": "divulge",
+  "date": "2026-09-21"
+ },
+ {
+  "id": 11143,
+  "url": "https://divulgeadventures.com/wp-content/uploads/2026/09/image-33.png",
+  "alt": "",
+  "title": "image",
+  "date": "2026-09-21"
+ },
+ {
+  "id": 11141,
+  "url": "https://divulgeadventures.com/wp-content/uploads/2026/09/image-31.png",
+  "alt": "",
+  "title": "image",
+  "date": "2026-09-21"
+ },
+ {
   "id": 11132,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/09/image-30.png",
   "alt": "",
@@ -3710,8 +3731,64 @@
   "date": "2026-09-14"
  },
  {
+  "id": 11108,
+  "url": "https://divulgeadventures.com/wp-content/uploads/2026/09/image-15.png",
+  "alt": "",
+  "title": "image",
+  "date": "2026-09-14"
+ },
+ {
+  "id": 11107,
+  "url": "https://divulgeadventures.com/wp-content/uploads/2026/09/image-14.png",
+  "alt": "",
+  "title": "image",
+  "date": "2026-09-14"
+ },
+ {
+  "id": 11106,
+  "url": "https://divulgeadventures.com/wp-content/uploads/2026/09/image-13.png",
+  "alt": "",
+  "title": "image",
+  "date": "2026-09-14"
+ },
+ {
+  "id": 11105,
+  "url": "https://divulgeadventures.com/wp-content/uploads/2026/09/image-12.png",
+  "alt": "",
+  "title": "image",
+  "date": "2026-09-14"
+ },
+ {
+  "id": 11096,
+  "url": "https://divulgeadventures.com/wp-content/uploads/2026/09/image-11.png",
+  "alt": "",
+  "title": "image",
+  "date": "2026-09-11"
+ },
+ {
+  "id": 11095,
+  "url": "https://divulgeadventures.com/wp-content/uploads/2026/09/image-10.png",
+  "alt": "",
+  "title": "image",
+  "date": "2026-09-11"
+ },
+ {
+  "id": 11092,
+  "url": "https://divulgeadventures.com/wp-content/uploads/2026/09/image-9.png",
+  "alt": "lions in uganda national park",
+  "title": "image",
+  "date": "2026-09-11"
+ },
+ {
   "id": 11091,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/09/image-8.png",
+  "alt": "",
+  "title": "image",
+  "date": "2026-09-11"
+ },
+ {
+  "id": 11090,
+  "url": "https://divulgeadventures.com/wp-content/uploads/2026/09/image-7.png",
   "alt": "",
   "title": "image",
   "date": "2026-09-11"
@@ -3721,6 +3798,34 @@
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/09/image-6.png",
   "alt": "Kenya safari by train: Madaraka Express passing through Tsavo",
   "title": "Kenya safari by train: Madaraka Express passing through Tsavo",
+  "date": "2026-09-11"
+ },
+ {
+  "id": 11088,
+  "url": "https://divulgeadventures.com/wp-content/uploads/2026/09/image-5.png",
+  "alt": "",
+  "title": "image",
+  "date": "2026-09-11"
+ },
+ {
+  "id": 11087,
+  "url": "https://divulgeadventures.com/wp-content/uploads/2026/09/image-4.png",
+  "alt": "",
+  "title": "image",
+  "date": "2026-09-11"
+ },
+ {
+  "id": 11086,
+  "url": "https://divulgeadventures.com/wp-content/uploads/2026/09/pexels-pixabay-67552-scaled.jpg",
+  "alt": "",
+  "title": "pexels-pixabay-67552",
+  "date": "2026-09-11"
+ },
+ {
+  "id": 11085,
+  "url": "https://divulgeadventures.com/wp-content/uploads/2026/09/image-3.png",
+  "alt": "",
+  "title": "image",
   "date": "2026-09-11"
  },
  {
@@ -4466,6 +4571,13 @@
   "date": "2026-05-13"
  },
  {
+  "id": 9119,
+  "url": "https://divulgeadventures.com/wp-content/uploads/2026/05/hot-air-baloon-safari.jpg",
+  "alt": "Hot air balloon safari",
+  "title": "Hot air baloon safari",
+  "date": "2026-05-13"
+ },
+ {
   "id": 9110,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/05/masai-1.avif",
   "alt": "",
@@ -4499,6 +4611,20 @@
   "alt": "Lugard Falls on the Galana River in Tsavo East National Park",
   "title": "lugard Falls",
   "date": "2026-05-12"
+ },
+ {
+  "id": 8806,
+  "url": "https://divulgeadventures.com/wp-content/uploads/2026/05/luxury-safari-lake-nakuru-national-park-atractions-flamingo-sighting.jpg",
+  "alt": "Flamingos at Lake Nakuru National Park, Kenya",
+  "title": "Lake Nakuru National Park",
+  "date": "2026-05-08"
+ },
+ {
+  "id": 8805,
+  "url": "https://divulgeadventures.com/wp-content/uploads/2026/05/Lake_Nakuru_National_Park_005.jpg",
+  "alt": "lake nakuru-national-park",
+  "title": "lake nakuru-national-park",
+  "date": "2026-05-08"
  },
  {
   "id": 8769,
@@ -4576,6 +4702,62 @@
   "alt": "Contact",
   "title": "divulge adventures – Contact",
   "date": "2026-04-18"
+ },
+ {
+  "id": 8504,
+  "url": "https://divulgeadventures.com/wp-content/uploads/2026/04/5177-x-3082divulge_adventures-scaled.jpg",
+  "alt": "amboseli national park attractions birdlife",
+  "title": "amboseli national park attractions birdlife",
+  "date": "2026-04-09"
+ },
+ {
+  "id": 8503,
+  "url": "https://divulgeadventures.com/wp-content/uploads/2026/04/Divulge-Adventures-78-scaled.jpg",
+  "alt": "divulge_adventures_safari_amboseli national park attractions dry lake bed",
+  "title": "divulge_adventures_safari_amboseli national park attractions dry lake bed",
+  "date": "2026-04-09"
+ },
+ {
+  "id": 8502,
+  "url": "https://divulgeadventures.com/wp-content/uploads/2026/04/Divulge-Adventures-31-scaled.jpg",
+  "alt": "Ol Kinyei Conservancy Kenya",
+  "title": "Ol Kinyei Conservancy Kenya",
+  "date": "2026-04-09"
+ },
+ {
+  "id": 8501,
+  "url": "https://divulgeadventures.com/wp-content/uploads/2026/04/Divulge-Adventures-56-scaled.jpg",
+  "alt": "Acacia trees in Amboseli National Park, Kenya",
+  "title": "divulge_adventures_safari_amboseli national park attractions accacia trees",
+  "date": "2026-04-09"
+ },
+ {
+  "id": 8500,
+  "url": "https://divulgeadventures.com/wp-content/uploads/2026/04/5688-x-3270divulge_adventures-scaled.jpg",
+  "alt": "",
+  "title": "5688 x 3270divulge_adventures",
+  "date": "2026-04-09"
+ },
+ {
+  "id": 8499,
+  "url": "https://divulgeadventures.com/wp-content/uploads/2026/04/6000-x-4000divulge_adventures-3-scaled.jpg",
+  "alt": "Mara Naboisho conservancy",
+  "title": "Mara Naboisho conservancy",
+  "date": "2026-04-09"
+ },
+ {
+  "id": 8498,
+  "url": "https://divulgeadventures.com/wp-content/uploads/2026/04/5688-x-3792divulge_adventures-4-scaled.jpg",
+  "alt": "divulge_adventures_safari_amboseli national park attractions",
+  "title": "5688 x 3792divulge_adventures-4",
+  "date": "2026-04-09"
+ },
+ {
+  "id": 8496,
+  "url": "https://divulgeadventures.com/wp-content/uploads/2026/04/divulge_adventures_safari-scaled.jpg",
+  "alt": "Lemek Conervancy Safari",
+  "title": "Lemek Conervancy Safari",
+  "date": "2026-04-09"
  },
  {
   "id": 8475,
@@ -4699,7 +4881,7 @@
  {
   "id": 8137,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/02/solio.jpg",
-  "alt": "Solio game reserve day trip: rhinos in Solio Game Reserve, central Kenya",
+  "alt": "Rhinos in Solio Game Reserve, central Kenya",
   "title": "solio game reserve, special five and big five",
   "date": "2026-02-04"
  },
@@ -4713,14 +4895,14 @@
  {
   "id": 8135,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/02/leopard-night-game-drive-solio-game-reserve.jpg",
-  "alt": "Leopard spotted on a game drive at Solio Game Reserve",
+  "alt": "Leopard spotted on a night game drive at Solio Game Reserve, Kenya",
   "title": "leopard night game drive special five and big five",
   "date": "2026-02-04"
  },
  {
   "id": 8134,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/02/Tsavo-West-National-Park-8.jpg",
-  "alt": "Tsavo east day trip from Mombasa: red-dust elephants in Tsavo",
+  "alt": "Red-dust elephants in Tsavo East National Park, Kenya",
   "title": "Red Elephants of Tsavo East National Park",
   "date": "2026-02-04"
  },
@@ -4734,14 +4916,14 @@
  {
   "id": 8124,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/02/wild-dog-2.jpg",
-  "alt": "African wild dog in Laikipia Wilderness, Kenya",
+  "alt": "Kenya Special Five and Big Five safari: African wild dog in Laikipia Wilderness, Kenya",
   "title": "Lakipia Wilderness wild dog",
   "date": "2026-02-02"
  },
  {
   "id": 8123,
   "url": "https://divulgeadventures.com/wp-content/uploads/2026/02/laikipia-black-leopard.jpg",
-  "alt": "Black leopard in Laikipia, northern Kenya",
+  "alt": "Black leopard in Laikipia Wilderness, Kenya",
   "title": "laikipia black leopard",
   "date": "2026-02-02"
  },
@@ -4751,6 +4933,83 @@
   "alt": "5 day black leopard and rhino photography safari: the black leopard of Laikipia Wilderness, Kenya",
   "title": "black leopard of Laikipia Wilderness",
   "date": "2026-02-02"
+ },
+ {
+  "id": 8110,
+  "url": "https://divulgeadventures.com/wp-content/uploads/2026/01/DSC_0128-scaled.jpg",
+  "alt": "",
+  "title": "DSC_0128",
+  "date": "2026-01-29"
+ },
+ {
+  "id": 8109,
+  "url": "https://divulgeadventures.com/wp-content/uploads/2026/01/DSC_0345-scaled.jpg",
+  "alt": "ELSA the Lioness, Meru National Park",
+  "title": "ELSA the Lioness, Meru National Park",
+  "date": "2026-01-29"
+ },
+ {
+  "id": 8106,
+  "url": "https://divulgeadventures.com/wp-content/uploads/2026/01/Gravy-Zebra-samburu.jpg",
+  "alt": "Hravy Zebra Samburu",
+  "title": "Gravy Zebra samburu",
+  "date": "2026-01-29"
+ },
+ {
+  "id": 8105,
+  "url": "https://divulgeadventures.com/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-29-at-17.45.06.jpeg",
+  "alt": "Samburu National Game Reserve",
+  "title": "Samburu National Game Reserve",
+  "date": "2026-01-29"
+ },
+ {
+  "id": 8103,
+  "url": "https://divulgeadventures.com/wp-content/uploads/2026/01/samburu-game-reserve-gerenuk.jpeg",
+  "alt": "samburu game reserve gerenuk",
+  "title": "samburu game reserve gerenuk",
+  "date": "2026-01-29"
+ },
+ {
+  "id": 8101,
+  "url": "https://divulgeadventures.com/wp-content/uploads/2026/01/6000-x-4000divulge_adventures-70-scaled.jpg",
+  "alt": "Beisa Oryx, Samburu Game Reserve",
+  "title": "Beisa Oryx, Samburu Game Reserve",
+  "date": "2026-01-29"
+ },
+ {
+  "id": 8100,
+  "url": "https://divulgeadventures.com/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-29-at-17.45.15.jpeg",
+  "alt": "Samburu Game Reserve Somali Ostritch",
+  "title": "Samburu Game Reserve Somali Ostritch",
+  "date": "2026-01-29"
+ },
+ {
+  "id": 8099,
+  "url": "https://divulgeadventures.com/wp-content/uploads/2026/01/DSC_0966-scaled.jpg",
+  "alt": "Gerenuk Antelope amboseli national aprk",
+  "title": "Gerenuk Antelope amboseli national aprk",
+  "date": "2026-01-29"
+ },
+ {
+  "id": 8098,
+  "url": "https://divulgeadventures.com/wp-content/uploads/2026/01/6000-x-4000divulge_adventures-174-scaled.jpg",
+  "alt": "Reticulated giraffe, one of the Special Five, in Samburu Game Reserve",
+  "title": "Reticulated Giraffe, iconic to Samburu Game Reserve",
+  "date": "2026-01-29"
+ },
+ {
+  "id": 8097,
+  "url": "https://divulgeadventures.com/wp-content/uploads/2026/01/6000-x-4000divulge_adventures-40-1-scaled.jpg",
+  "alt": "Gravy Zebra Samburu Game Reserve",
+  "title": "Gravy Zebra Samburu Game Reserve",
+  "date": "2026-01-29"
+ },
+ {
+  "id": 8096,
+  "url": "https://divulgeadventures.com/wp-content/uploads/2026/01/6000-x-4000divulge_adventures-40-scaled.jpg",
+  "alt": "",
+  "title": "6000 x 4000divulge_adventures-40",
+  "date": "2026-01-29"
  },
  {
   "id": 8086,
@@ -5224,7 +5483,7 @@
  {
   "id": 7385,
   "url": "https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_safari-27.jpg",
-  "alt": "Wildebeest migration herds on the plains of northern Tanzania",
+  "alt": "Tarangire Ngorongoro Serengeti safari: wildebeest migration herds on the plains of northern Tanzania",
   "title": "Tanzania Wildebeest Migration Safari",
   "date": "2025-12-03"
  },
@@ -5448,7 +5707,7 @@
  {
   "id": 7336,
   "url": "https://divulgeadventures.com/wp-content/uploads/2025/12/Tanzania-Serengeti-safari.jpg",
-  "alt": "Serengeti National Park in northern Tanzania",
+  "alt": "A northern Tanzania safari in Serengeti National Park",
   "title": "Northern Tanzania safari",
   "date": "2025-12-03"
  },
@@ -5735,14 +5994,14 @@
  {
   "id": 6854,
   "url": "https://divulgeadventures.com/wp-content/uploads/2025/11/6000-x-4000divulge_adventures-2-1-scaled.jpg",
-  "alt": "Tanzania safari Zanzibar beach holiday: view over the Ngorongoro Crater in northern Tanzania",
+  "alt": "View over the Ngorongoro Crater in northern Tanzania",
   "title": "Ngorongoro National Park",
   "date": "2025-11-24"
  },
  {
   "id": 6853,
   "url": "https://divulgeadventures.com/wp-content/uploads/2025/11/5563-x-3708divulge_adventures-scaled.jpg",
-  "alt": "Northern Tanzania safari scenery on the drive to the Ngorongoro Crater",
+  "alt": "5 days northern Tanzania safari: scenery on the drive to the Ngorongoro Crater",
   "title": "Northern Tanzania Safari",
   "date": "2025-11-24"
  },
