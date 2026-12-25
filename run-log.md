@@ -4,6 +4,12 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-25 14:00 | Chat: 2026 forecast post moved to 2027; 7-day price recalculated
+- Post 8902 /great-wildebeest-migration/ (owner asked): 2026 -> 2027 in the title, headings and text; SEO title "Great Wildebeest Migration Forecast: Best Months to Visit" (no year); slug unchanged. Edited on the site.
+- Price check, 2762 and 8080 (same route) with the owner's rates (vehicle 250/day, lodge 160 low / 300 peak, Amboseli 2 x 90, Nakuru 90, Mara 2 x 100 or 200, 8%): USD 1,860 low season and 2,990 peak for 6; Naivasha boat and Maasai village not included in that. No price changed yet: waiting for the owner's OK.
+
+---
+
 ## 2026-12-25 13:45 | Chat: Great Migration page live and linked
 - Site Fixes snippet version 5 is live; all waiting fixes applied. New price guide live in 6 languages.
 - Page 15766 /great-migration-holidays/ PUBLISHED (owner asked). Do not write a post on the keyword "great migration holidays"; link to this page instead from July-October migration posts.
