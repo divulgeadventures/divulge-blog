@@ -1809,3 +1809,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-25 | https://divulgeadventures.com/wp-content/uploads/2026/07/ngorongoro-crater.jpg | 10-day-tanzania-safari
 2026-12-25 | https://divulgeadventures.com/wp-content/uploads/2026/10/serengeti-in-january.jpg | 10-day-tanzania-safari
 2026-12-25 | https://divulgeadventures.com/wp-content/uploads/2026/12/lake-manyara-safari.jpg | 10-day-tanzania-safari
+2026-12-25 | https://divulgeadventures.com/wp-content/uploads/2026/01/6000-x-4000divulge_adventures-174-scaled.jpg | ol-pejeta-and-samburu-safari
+2026-12-25 | https://divulgeadventures.com/wp-content/uploads/2025/12/4527-x-2741divulge_adventures_1-46-scaled.jpg | ol-pejeta-and-samburu-safari
+2026-12-25 | https://divulgeadventures.com/wp-content/uploads/2025/11/6000-x-4000divulge_adventures-64-scaled.jpg | ol-pejeta-and-samburu-safari
+2026-12-25 | https://divulgeadventures.com/wp-content/uploads/2026/01/6000-x-4000divulge_adventures-40-1-scaled.jpg | ol-pejeta-and-samburu-safari
+2026-12-25 | https://divulgeadventures.com/wp-content/uploads/2026/01/6000-x-4000divulge_adventures-70-scaled.jpg | ol-pejeta-and-samburu-safari
+2026-12-25 | https://divulgeadventures.com/wp-content/uploads/2025/11/mount-kenya-seen-across-the-plains-from-nanyuki.jpg | ol-pejeta-and-samburu-safari

@@ -11,6 +11,12 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-25 13:30 | Market agent fr-it-es
+- "Rhinos Under Mount Kenya, Then the Special Five: Planning Ol Pejeta and Samburu Together" https://divulgeadventures.com/ol-pejeta-and-samburu-safari/ (SEO title "Ol Pejeta and Samburu Safari: 7 Best Days in the North"; queue row 31; no TOPIC_BANK match). Status publish, scheduled 2026-12-25 14:00 +03:00; review score 8; about 2,950 words; validate.py PASS.
+- Trips: 7 Day Special Five Ol Pejeta, Meru and Samburu (US$2,915), 9 Day Kenya Fly-in Safari (US$4,260), plus 7 Day Camera Club (US$2,890), 6 Day Samburu and Mara Fly-in (US$2,820) and 11 Day Special Five (US$4,435) in tables. Fees read today: Ol Pejeta 2026 tariff (US$110 adult, US$55 child, northern white rhino visit US$70) and KWS list (Meru US$70). No Samburu fee figure given: only an unofficial site was found (US$85-90), so the post says it is set locally and included. Prices in US$ only. Field note: holiday supplements. FR/IT/ES title and meta added to translations (to paste).
+- Images: featured + 5 body, all owner photos chosen from titles (not viewed), 0 Unsplash (connector failed to connect, not needed), no captions or credits. Credit check: no credit captions in posts/market-*.json and no credit requirement in the rule files or validate.py.
+- Catch-up: none owed (23 Dec has fr-it-es entries; 24 Dec is even, not scheduled). Indexing brake: latest research/gsc-weekly.md report is 7 Dec, older than 8 days. Next row: 32, tanzania safari for couples. Could not open: none (the old KWS fee URL now serves an HTML page; the 2026 copy of the PDF was used).
+
 ## 2026-12-25 13:35 | Chat: new price guide live in 6 languages
 - Owner approved the sample. All six PDFs replaced (en, es, de, fr, it, nl) and guide-version.txt set to 4. Rebuild with assets/price-guide-src/build.py; texts in i18n.py, prices in prices.py.
 

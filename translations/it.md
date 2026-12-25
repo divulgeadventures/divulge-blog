@@ -55,3 +55,7 @@ Paste each into GTranslate's editor on the /it/ page, then change "to paste" to 
 ### /it/kenya-and-tanzania-honeymoon/ (2026-12-23) | status: to paste
 - Title (max 60 characters): Viaggio di nozze Kenya e Tanzania: 3 itinerari in euro
 - Meta description (max 155 characters): Viaggio di nozze in Kenya e Tanzania in 12-14 giorni: 3 itinerari tra Masai Mara, Serengeti e Zanzibar, prezzi in euro e mesi migliori.
+
+### /it/ol-pejeta-and-samburu-safari/ (2026-12-25) | status: to paste
+- Title (max 60 characters): Safari Kenya Ol Pejeta e Samburu: viaggio di 7 giorni
+- Meta description (max 155 characters): Viaggio kenya safari al nord: Ol Pejeta e Samburu in 7 giorni su strada o 9 giorni in volo, prezzi, tariffe dei parchi e mesi migliori.

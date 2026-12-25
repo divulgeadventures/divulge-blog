@@ -59,3 +59,7 @@ Paste each into GTranslate's editor on the /es/ page, then change "to paste" to 
 ### /es/kenya-and-tanzania-honeymoon/ (2026-12-23) | status: to paste
 - Title (max 60 characters): Luna de miel en Kenia y Tanzania: 3 rutas en euros
 - Meta description (max 155 characters): Luna de miel en Kenia y Tanzania en 12 a 14 días: 3 rutas por Masai Mara, Serengeti y Zanzíbar, precios en euros y los mejores meses.
+
+### /es/ol-pejeta-and-samburu-safari/ (2026-12-25) | status: to paste
+- Title (max 60 characters): Safari Kenia Ol Pejeta y Samburu: ruta de 7 días
+- Meta description (max 155 characters): Safari kenia por el norte: Ol Pejeta y Samburu en 7 días por carretera o 9 días en avioneta, precios, tasas de los parques y mejores meses.
