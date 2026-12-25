@@ -4,6 +4,12 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-25 11:55 | Market agent dach-nl-be
+- "Ten Days in Tanzania: How to Split Them Between the Serengeti, the Crater and the Coast" https://divulgeadventures.com/10-day-tanzania-safari/ (SEO title "10 Day Tanzania Safari: Best Routes and Honest Prices"; queue row 25, TOPIC_BANK TZ-014). Status publish, scheduled 2026-12-25 12:00 +03:00 (08:00-11:00 taken); review score 9; about 2,900 words; validate.py PASS.
+- Route 1 all safari on 8 Days Great Migration Northern Tanzania (US$2,526) plus 2 nights; Route 2 the 10-Day Tanzania Safari and Zanzibar Beach (US$6,130 Mid-range, US$7,980 Luxury); 11 day safari and beach (US$3,908) as the longer-beach option. All prices in US$ only (owner currency rule of 25 Dec, pulled in during rebase; euro and franc figures removed). NCAA, TANAPA, eVisa, inbound insurance and Kilimanjaro/Zanzibar flight facts reused from posts checked this month. Field notes: guide languages, holiday supplements. DE/NL title and meta added to translations (to paste).
+- Images: featured + 5 body, all owner photos chosen from titles (not viewed), 0 Unsplash (connector failed to connect, not needed), no captions or credits. Credit check: no credit captions in posts/market-*.json and no credit requirement in the rule files or validate.py.
+- Catch-up: none owed (23 Dec has dach-nl-be entries; 24 Dec is even, not scheduled). Indexing brake: latest research/gsc-weekly.md report is 7 Dec, older than 8 days. Next row: 26, 3 week kenya and tanzania safari. Could not open: none.
+
 ## 2026-12-25 11:30 Trip Optimiser
 - Done (Rank Math 90+ pass, existing files updated): 8-Day Tarangire, Ngorongoro & Serengeti Safari (9481, "tarangire ngorongoro serengeti safari", tanzania-9481-8-day-tarangire-ngorongoro-and-serengeti-safari.json), 11 Day Kenya Special Five and Big Five (8130, "kenya special five and big five", kenya-8130-11-day-kenya-special-five-and-big-five-safari.json). Both pass validate_trip.py and trip_rankmath_check.py (about 4,220 and 5,150 words; density 0.62% and 0.62%). Old keywords had "8", "day", "and" (9481) and "safari" (8130), which are not in the slugs, so the keywords now use only slug words. FAQ answers wrapped in <p>. Slugs unchanged, no force_slug.
 - Catch-up: none owed (24 Dec has 3+ Trip Optimiser runs).

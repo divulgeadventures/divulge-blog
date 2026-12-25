@@ -115,3 +115,7 @@ Paste each into GTranslate's editor on the /de/ page, then change "to paste" to 
 ### /de/all-inclusive-kenya-safari/ (2026-12-23) | status: to paste
 - Title (max 60 characters): Kenia Safari all inclusive: 2 Reisen, ehrliche Preise
 - Meta description (max 155 characters): Was eine Kenia Safari all inclusive abdeckt und was nicht: Parkgebühren, Mahlzeiten, Getränke, Flüge und Trinkgeld, mit 2 unserer Reisen in Euro.
+
+### /de/10-day-tanzania-safari/ (2026-12-25) | status: to paste
+- Title (max 60 characters): Tansania Safari 10 Tage: Routen, Preise und Sansibar
+- Meta description (max 155 characters): Tansania Safari in 10 Tagen: nur Safari mit 4 Nächten in der Serengeti oder Safari und Sansibar. Tag für Tag, mit echten Preisen und Flügen ab Europa.
