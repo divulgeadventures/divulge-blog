@@ -4,6 +4,14 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-25 19:15 | Refresh (temporary rewrites task)
+- "Green Plains, Migrant Birds and a Warm Coast: Choosing Your Week for a December Safari in Kenya" https://divulgeadventures.com/kenya-safari-in-december/ (SEO title "Kenya Safari in December: Best Week, Parks and 6 Prices"). Review score 9; about 2,500 words; validate.py PASS. Keyword density 1.1%: the task asks for 0.8-1%, but validate.py needs at least 1.05%.
+- Prices: six of our own trips at three levels, US$ only, stated as low season From prices for 6 guests and not December quotes. The 7 day Amboseli, Nakuru and Mara trip uses the owner's new US$1,860 / 3,100 / 5,040 (fixes/2026-12-25-04); the 24 Dec site copy still shows US$2,711.
+- Read today: Kenya Meteorological Department outlooks (October to December 2026, December 2025, December 2024). Reused from posts checked 23-25 December, not reopened today: KWS and Narok fees, eTA, GOV.UK entry rules, TravelHealthPro, Safarilink Diani times. Field notes: holiday supplements, guide languages.
+- Images: 5 body, all owner photos and all viewed, no credits. Unsplash connector failed to connect (not needed). Featured image unchanged.
+- OWNER: (1) zanzibar-holidays is still on `hold` and is now the only one of the six left; see the 12:59 entry. This task has no `todo` row left, so it cannot do anything more until that is decided, and the normal schedule has not been put back. (2) The Christmas safari post still shows US$2,711 for the 7 day trip (part of the open question about old prices).
+- Could not open: KWS fee PDF, Mara Triangle fees page, eTA FAQs, GOV.UK Kenya advice, UNESCO and Magical Kenya pages (permission requests not answered); a Nation article on a court case about KWS fees (blocked to automated reading, so not checked).
+
 ## 2026-12-25 17:15 Trip Optimiser
 - Done (Rank Math 90+ pass, existing files updated): 5 Day Best of Kenya Birding Safari (7883, "5 day kenya birding safari", kenya-7883-5-day-kenya-birding-safari.json), 7 Day Special Five Ol Pejeta, Meru and Samburu Safari (7473, "ol pejeta meru and samburu safari", kenya-7473-7-day-ol-pejeta-meru-and-samburu-safari.json). Both pass validate_trip.py and trip_rankmath_check.py (about 4,000 and 4,190 words; density 0.65% each). 7473 keyword shortened from "7 day ol pejeta meru and samburu safari" so it reads naturally at 1% density (all words in the slug). SEO titles now have "Best" (power + sentiment). FAQ answers wrapped in <p>. Slugs unchanged, no force_slug. US$ only.
 - Catch-up: none owed (24 Dec has 3 Trip Optimiser runs).

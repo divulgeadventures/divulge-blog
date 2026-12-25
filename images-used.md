@@ -1821,3 +1821,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-25 | https://divulgeadventures.com/wp-content/uploads/2026/10/wildebeest-crossing-the-mara-river-during-the-great-migration.jpg | kenya-honeymoon-package-from-india
 2026-12-25 | https://divulgeadventures.com/wp-content/uploads/2026/11/girls-trip-to-kenya-5.jpg | kenya-honeymoon-package-from-india
 2026-12-25 | https://divulgeadventures.com/wp-content/uploads/2025/12/divulge-adventures-leopard_11zon-scaled.jpg | kenya-honeymoon-package-from-india
+2026-12-25 | https://divulgeadventures.com/wp-content/uploads/2026/04/6000-x-4000divulge_adventures-3-scaled.jpg | kenya-safari-in-december
+2026-12-25 | https://divulgeadventures.com/wp-content/uploads/2026/04/Divulge-Adventures-56-scaled.jpg | kenya-safari-in-december
+2026-12-25 | https://divulgeadventures.com/wp-content/uploads/2026/04/Divulge-Adventures-31-scaled.jpg | kenya-safari-in-december
+2026-12-25 | https://divulgeadventures.com/wp-content/uploads/2025/12/4527-x-2741divulge_adventures_1-44-scaled.jpg | kenya-safari-in-december
+2026-12-25 | https://divulgeadventures.com/wp-content/uploads/2026/11/girls-trip-to-kenya-3.jpg | kenya-safari-in-december
