@@ -2,6 +2,11 @@
 
 Goal: make every trip page on divulgeadventures.com rank on Google for its own specific search and get cited by AI answers. One JSON file per trip goes in `trips/`; the Trip Optimiser snippet on the site imports new or changed files within about 5 minutes. Blog posts (`posts/`) are a separate job, so never touch them here.
 
+## CURRENCY RULE (owner, 25 Dec 2026): US DOLLARS ONLY, overrides any currency in a MARKET BRIEF or prompt
+- Write every price, fee and cost in US dollars only, as "US$1,310" (or "USD 1,310" in tables). The site's top-bar switcher converts US$ prices into EUR and GBP for each visitor at today's rate.
+- Never add euros, pounds, Swiss francs, rupees, dirhams, riyals, Australian, Canadian, New Zealand or Singapore dollars, Kenyan or Tanzanian shillings or any other currency, not even in brackets ("about €865"), extra table columns or exchange-rate notes. Convert a local fee (for example a KES resident fee) to US$ and write "about US$..." with the month checked.
+- Market angles still apply (flights, holidays, visas, language), only the money is in US$.
+
 ## Each run (2 trips, about 30 minutes in total)
 
 1. `git pull`. Open TRIP_QUEUE.md and take the first 2 rows with status `todo`. If none are left, write "Trip queue finished" in run-log.md, then skip to "Price tiers for every trip" below and still give tiers to 2 trips this run (do not stop before that).

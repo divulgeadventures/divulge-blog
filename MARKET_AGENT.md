@@ -4,6 +4,11 @@ Each agent's prompt gives its MARKET BRIEF (markets, currency, baseline, local a
 GROUP id (us-canada, uk-ie-au-nz, dach-nl-be, fr-it-es or asia-gulf). Everything else is here.
 Divulge Adventures content only: never mention any other business.
 
+## CURRENCY RULE (owner, 25 Dec 2026): US DOLLARS ONLY, overrides any currency in a MARKET BRIEF or prompt
+- Write every price, fee and cost in US dollars only, as "US$1,310" (or "USD 1,310" in tables). The site's top-bar switcher converts US$ prices into EUR and GBP for each visitor at today's rate.
+- Never add euros, pounds, Swiss francs, rupees, dirhams, riyals, Australian, Canadian, New Zealand or Singapore dollars, Kenyan or Tanzanian shillings or any other currency, not even in brackets ("about €865"), extra table columns or exchange-rate notes. Convert a local fee (for example a KES resident fee) to US$ and write "about US$..." with the month checked.
+- Market angles still apply (flights, holidays, visas, language), only the money is in US$.
+
 ## 1. Set up
 - Clone/pull github.com/divulgeadventures/divulge-blog.
 - Read in full: TEMPLATE.md, CONTENT_MAP.md, POST_FORMAT.md, REVIEW.md, FIELD_NOTES.md,

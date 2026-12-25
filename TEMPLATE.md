@@ -15,6 +15,11 @@
 
 Divulge Adventures Ltd is a Nairobi-based safari tour agency running tailor-made safaris in Kenya, Tanzania, Uganda, Rwanda, Namibia and Botswana, plus mountain climbs (Kilimanjaro, Mount Kenya), short excursions from Nairobi and corporate team building. Readers are mostly international travellers (UK, US, Europe, Asia) planning a first or repeat safari, plus Nairobi residents and companies for day trips and team building. The goal of every post: rank on Google and be quoted by AI answer engines, then turn readers into WhatsApp or proposal-form enquiries.
 
+## CURRENCY RULE (owner, 25 Dec 2026): US DOLLARS ONLY, overrides any currency in a MARKET BRIEF or prompt
+- Write every price, fee and cost in US dollars only, as "US$1,310" (or "USD 1,310" in tables). The site's top-bar switcher converts US$ prices into EUR and GBP for each visitor at today's rate.
+- Never add euros, pounds, Swiss francs, rupees, dirhams, riyals, Australian, Canadian, New Zealand or Singapore dollars, Kenyan or Tanzanian shillings or any other currency, not even in brackets ("about €865"), extra table columns or exchange-rate notes. Convert a local fee (for example a KES resident fee) to US$ and write "about US$..." with the month checked.
+- Market angles still apply (flights, holidays, visas, language), only the money is in US$.
+
 ## SEO FIELDS (go into the JSON fields, never into the body)
 
 Focus Keyword: [the main search phrase, e.g. "kenya safari cost"]
