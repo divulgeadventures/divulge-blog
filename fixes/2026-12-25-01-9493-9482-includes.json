@@ -1,0 +1,18 @@
+{
+ "changes": [
+  {
+   "type": "trip_cost",
+   "id": 9493,
+   "find": "All airport picks up and drop off",
+   "replace": "All airport pick-ups and drop-offs",
+   "count": 1
+  },
+  {
+   "type": "trip_cost",
+   "id": 9482,
+   "find": "All airport picks up and drop off",
+   "replace": "All airport pick-ups and drop-offs",
+   "count": 1
+  }
+ ]
+}
