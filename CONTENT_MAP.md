@@ -496,3 +496,4 @@ EXISTING CONTENT SCORES (owner, 7 Dec 2026): published posts and pages that scor
 - https://divulgeadventures.com/kilaguni-serena/ (kilaguni serena)
 - https://divulgeadventures.com/voi-wildlife-lodge/ (voi wildlife lodge)
 - https://divulgeadventures.com/amboseli-vs-tsavo-west/ (amboseli vs tsavo west)
+- https://divulgeadventures.com/tanzania-and-uganda-safari/ (tanzania and uganda safari)
