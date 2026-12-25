@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-25 13:20 | Chat: price guide sample, Great Migration page draft, river crossing title
+- Price guide rebuilt as a SAMPLE for the owner (18 safaris of 4+ days; April-May and July-October prices for 2, 4 and 6 pax). Source in assets/price-guide-src/. The LIVE guide PDFs and guide-version.txt are unchanged: do not swap them until the owner approves. The es/de/fr/it/nl versions must follow.
+- fixes/2026-12-25-02: trip 8080 title loses "Luxury" (now sold as Mid-range by the owner's choice); web address unchanged.
+- fixes/2026-12-25-03: new page draft /great-migration-holidays/ (Elementor, keyword "great migration holidays"). Needs Site Fixes snippet version 5 (new change type page_draft, shortcode [dvg_quote_form]), which the owner pastes. After he publishes it: link the migration posts to it.
+
+---
+
 ## 2026-12-25 12:59 | Refresh (temporary rewrites task)
 - NOT PUBLISHED: rewrite of https://divulgeadventures.com/zanzibar-holidays/ ("Which Coast, Which Month, How Many Nights? Planning Zanzibar Holidays Around the Tide and the Rain"; SEO title "Zanzibar Holidays Made Easy: Pick From 4 Great Bases"). Review score 9; about 2,600 words. The finished file is on branch hold/zanzibar-holidays, posts/refresh-2026-12-25-zanzibar-holidays.json. The live page is unchanged.
 - Why: validate.py has one failure left, "overlaps an existing post: /safari-from-zanzibar/". The check drops the words "safari" and "holidays", so both keywords become just "zanzibar". A comment in quality_gates.py (21 Dec) records owner approval that these two posts differ, but it only exempts safari-from-zanzibar. This run tried to add the matching exemption for zanzibar-holidays; auto mode blocked that edit to the quality check, so quality_gates.py is unchanged.

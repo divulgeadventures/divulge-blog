@@ -27,6 +27,8 @@
  *                     Find and replace inside the trip's Trip Info facts only (e.g. the Language line). count = expected matches.
  *  - trip_cost:       { "type":"trip_cost", "id":123, "find":"before and after", "replace":"on the first night", "count":1 }
  *                     Find and replace inside the trip's Includes/Excludes lists only. count = expected matches.
+ *  - page_draft:      { "type":"page_draft", "slug":"my-page", "title":"My Page", "elementor":[...], "seo_title":"", "seo_desc":"", "focus_keyword":"", "featured_image":123 }
+ *                     Creates a new page as a DRAFT that opens in Elementor. Never publishes and never changes a page that already exists.
  * Every "expect..." value is checked first; if the site does not match, that change is skipped and logged.
  */
 
@@ -41,7 +43,7 @@ add_action( 'init', function () {
 	if ( ! wp_next_scheduled( 'dvg_site_fixes' ) ) {
 		wp_schedule_event( time() + 120, 'hourly', 'dvg_site_fixes' );
 	}
-	if ( '4' !== get_option( 'dvg_fixes_version' ) && ! get_transient( 'dvg_fixes_soon' ) ) {
+	if ( '5' !== get_option( 'dvg_fixes_version' ) && ! get_transient( 'dvg_fixes_soon' ) ) {
 		set_transient( 'dvg_fixes_soon', 1, HOUR_IN_SECONDS );
 		wp_schedule_single_event( time() + 5, 'dvg_site_fixes', array( 'update' ) ); // run right after this snippet is updated
 	}
@@ -244,6 +246,10 @@ if ( ! function_exists( 'dvg_fix_apply' ) ) {
 
 		if ( 'trip_cost' === $type ) {
 			return dvg_fix_trip_cost( $c );
+		}
+
+		if ( 'page_draft' === $type ) {
+			return dvg_fix_page_draft( $c );
 		}
 
 		return 'unknown change type "' . $type . '", skipped.';
@@ -475,6 +481,49 @@ if ( ! function_exists( 'dvg_fix_trip_tiers' ) ) {
 	}
 }
 
+if ( ! function_exists( 'dvg_fix_page_draft' ) ) {
+	function dvg_fix_page_draft( $c ) {
+		$slug = isset( $c['slug'] ) ? sanitize_title( $c['slug'] ) : '';
+		if ( ! $slug || empty( $c['title'] ) || empty( $c['elementor'] ) || ! is_array( $c['elementor'] ) ) {
+			return 'page_draft: needs a slug, a title and the Elementor content.';
+		}
+		$old = get_posts( array( 'post_type' => array( 'page', 'post' ), 'name' => $slug, 'post_status' => array( 'publish', 'draft', 'pending', 'private', 'future', 'trash' ), 'numberposts' => 1 ) );
+		if ( $old ) {
+			return 'page_draft ' . $slug . ': skipped, it already exists (' . $old[0]->ID . ', ' . $old[0]->post_status . ').';
+		}
+		$admin = get_users( array( 'role' => 'administrator', 'number' => 1, 'orderby' => 'ID', 'fields' => 'ID' ) );
+		$id    = wp_insert_post( array( 'post_type' => 'page', 'post_status' => 'draft', 'post_title' => sanitize_text_field( $c['title'] ), 'post_name' => $slug, 'post_author' => $admin ? (int) $admin[0] : 1, 'comment_status' => 'closed' ), true );
+		if ( is_wp_error( $id ) ) {
+			return 'page_draft ' . $slug . ': error ' . $id->get_error_message();
+		}
+		update_post_meta( $id, '_elementor_edit_mode', 'builder' );
+		update_post_meta( $id, '_elementor_template_type', 'wp-page' );
+		update_post_meta( $id, '_elementor_version', defined( 'ELEMENTOR_VERSION' ) ? ELEMENTOR_VERSION : '3.20.0' );
+		update_post_meta( $id, '_elementor_data', wp_slash( wp_json_encode( $c['elementor'] ) ) );
+		if ( ! empty( $c['template'] ) && in_array( $c['template'], array( 'elementor_header_footer', 'elementor_canvas', 'default' ), true ) ) {
+			update_post_meta( $id, '_wp_page_template', $c['template'] );
+		}
+		if ( ! empty( $c['featured_image'] ) && 'attachment' === get_post_type( (int) $c['featured_image'] ) ) {
+			set_post_thumbnail( $id, (int) $c['featured_image'] );
+		}
+		foreach ( array( 'seo_title' => 'rank_math_title', 'seo_desc' => 'rank_math_description', 'focus_keyword' => 'rank_math_focus_keyword' ) as $k => $m ) {
+			if ( ! empty( $c[ $k ] ) ) {
+				update_post_meta( $id, $m, sanitize_text_field( $c[ $k ] ) );
+			}
+		}
+		return 'page_draft "' . $c['title'] . '" (' . $id . '): draft created, open it in Pages > Edit with Elementor.';
+	}
+}
+
+// Short quote form for Elementor pages: [dvg_quote_form]
+add_action( 'init', function () {
+	if ( ! shortcode_exists( 'dvg_quote_form' ) ) {
+		add_shortcode( 'dvg_quote_form', function () {
+			return function_exists( 'dvg_lb_quick_box' ) ? dvg_lb_quick_box() : '<p><a href="https://divulgeadventures.com/safari-proposal-request/">Get a free quote</a></p>';
+		} );
+	}
+} );
+
 if ( ! function_exists( 'dvg_fix_tier_lead' ) ) {
 	function dvg_fix_tier_lead( $c ) {
 		$id    = isset( $c['id'] ) ? (int) $c['id'] : 0;
@@ -636,14 +685,14 @@ if ( ! function_exists( 'dvg_fixes_run' ) ) {
 		$done = is_array( $done ) ? $done : array();
 		$hist = get_option( 'dvg_fixes_log', array() );
 		$hist = is_array( $hist ) ? $hist : array();
-		if ( '4' !== get_option( 'dvg_fixes_version' ) ) {
+		if ( '5' !== get_option( 'dvg_fixes_version' ) ) {
 			// Files an older version of this snippet did not understand are tried again once.
 			foreach ( $hist as $h ) {
 				if ( isset( $h['file'], $h['results'] ) && false !== strpos( implode( ' ', (array) $h['results'] ), 'unknown change type' ) ) {
 					$done = array_values( array_diff( $done, array( $h['file'] ) ) );
 				}
 			}
-			update_option( 'dvg_fixes_version', '4', false );
+			update_option( 'dvg_fixes_version', '5', false );
 		}
 		$log  = array();
 

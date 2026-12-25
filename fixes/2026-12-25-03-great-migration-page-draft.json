@@ -1,0 +1,1388 @@
+{
+ "changes": [
+  {
+   "type": "page_draft",
+   "slug": "great-migration-holidays",
+   "title": "Great Migration Holidays",
+   "template": "elementor_header_footer",
+   "featured_image": 11838,
+   "focus_keyword": "great migration holidays",
+   "seo_title": "Great Migration Holidays: 4 Best Mara and Serengeti Safaris",
+   "seo_desc": "Great Migration holidays for July to October 2027: private Masai Mara and Serengeti safaris with real prices for 2, 4 or 6 people. Get a free quote in 24 hours.",
+   "elementor": [
+    {
+     "id": "bfcc64a",
+     "elType": "section",
+     "settings": {
+      "content_width": {
+       "unit": "px",
+       "size": 1140
+      },
+      "gap": "extended",
+      "padding": {
+       "unit": "px",
+       "top": "110",
+       "right": "15",
+       "bottom": "90",
+       "left": "15",
+       "isLinked": false
+      },
+      "padding_mobile": {
+       "unit": "px",
+       "top": "28",
+       "right": "8",
+       "bottom": "28",
+       "left": "8",
+       "isLinked": false
+      },
+      "background_background": "classic",
+      "background_image": {
+       "id": 11838,
+       "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/large-herd-of-wildebeest-crossing-a-river-during-the-migration.jpg"
+      },
+      "background_position": "center center",
+      "background_size": "cover",
+      "background_overlay_background": "classic",
+      "background_overlay_color": "#02240A",
+      "background_overlay_opacity": {
+       "unit": "px",
+       "size": 0.58
+      }
+     },
+     "elements": [
+      {
+       "id": "f7c29eb",
+       "elType": "column",
+       "settings": {
+        "_column_size": 100,
+        "_inline_size": null
+       },
+       "elements": [
+        {
+         "id": "4a1b257",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Great Migration Holidays in the Masai Mara and Serengeti",
+          "header_size": "h1",
+          "title_color": "#ffffff",
+          "align": "left",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 44
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 34
+          },
+          "typography_font_weight": "700"
+         },
+         "elements": []
+        },
+        {
+         "id": "defe036",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p style=\"color:#fff;font-size:18px\">Private safaris planned around the herds, with your own Land Cruiser and guide. Choose from four routes for July to October 2027, or tell us your dates and we will build one for you.</p>"
+         },
+         "elements": []
+        },
+        {
+         "id": "a14b493",
+         "elType": "widget",
+         "widgetType": "button",
+         "settings": {
+          "text": "Get My Free Quote",
+          "link": {
+           "url": "#quote",
+           "is_external": "",
+           "nofollow": ""
+          },
+          "align": "left",
+          "align_mobile": "justify",
+          "background_color": "#C97A3D",
+          "button_text_color": "#ffffff",
+          "border_radius": {
+           "unit": "px",
+           "top": "30",
+           "right": "30",
+           "bottom": "30",
+           "left": "30",
+           "isLinked": false
+          },
+          "text_padding": {
+           "unit": "px",
+           "top": "14",
+           "right": "28",
+           "bottom": "14",
+           "left": "28",
+           "isLinked": false
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "063bf2f",
+         "elType": "widget",
+         "widgetType": "button",
+         "settings": {
+          "text": "WhatsApp Us",
+          "link": {
+           "url": "https://wa.me/254706223888?text=Hello%20Divulge%20Adventures%2C%20I%27d%20like%20a%20quote%20for%20a%20Great%20Migration%20safari%20in%202027.",
+           "is_external": "",
+           "nofollow": ""
+          },
+          "align": "left",
+          "align_mobile": "justify",
+          "background_color": "#25D366",
+          "button_text_color": "#ffffff",
+          "border_radius": {
+           "unit": "px",
+           "top": "30",
+           "right": "30",
+           "bottom": "30",
+           "left": "30",
+           "isLinked": false
+          },
+          "text_padding": {
+           "unit": "px",
+           "top": "14",
+           "right": "28",
+           "bottom": "14",
+           "left": "28",
+           "isLinked": false
+          },
+          "selected_icon": {
+           "value": "fab fa-whatsapp",
+           "library": "fa-brands"
+          },
+          "icon_align": "left"
+         },
+         "elements": []
+        }
+       ]
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "fa3538c",
+     "elType": "section",
+     "settings": {
+      "content_width": {
+       "unit": "px",
+       "size": 1140
+      },
+      "gap": "extended",
+      "padding": {
+       "unit": "px",
+       "top": "20",
+       "right": "15",
+       "bottom": "0",
+       "left": "15",
+       "isLinked": false
+      },
+      "padding_mobile": {
+       "unit": "px",
+       "top": "28",
+       "right": "8",
+       "bottom": "28",
+       "left": "8",
+       "isLinked": false
+      }
+     },
+     "elements": [
+      {
+       "id": "5776d90",
+       "elType": "column",
+       "settings": {
+        "_column_size": 100,
+        "_inline_size": null
+       },
+       "elements": [
+        {
+         "id": "deb144c",
+         "elType": "widget",
+         "widgetType": "shortcode",
+         "settings": {
+          "shortcode": "[divulge_reviews]"
+         },
+         "elements": []
+        }
+       ]
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "b92fd57",
+     "elType": "section",
+     "settings": {
+      "content_width": {
+       "unit": "px",
+       "size": 1140
+      },
+      "gap": "extended",
+      "padding": {
+       "unit": "px",
+       "top": "35",
+       "right": "15",
+       "bottom": "5",
+       "left": "15",
+       "isLinked": false
+      },
+      "padding_mobile": {
+       "unit": "px",
+       "top": "28",
+       "right": "8",
+       "bottom": "28",
+       "left": "8",
+       "isLinked": false
+      }
+     },
+     "elements": [
+      {
+       "id": "f142d27",
+       "elType": "column",
+       "settings": {
+        "_column_size": 100,
+        "_inline_size": null
+       },
+       "elements": [
+        {
+         "id": "16d2b61",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Four Great Migration Safaris to Choose From",
+          "header_size": "h2",
+          "title_color": "#043D0E",
+          "align": "left",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 32
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 24
+          },
+          "typography_font_weight": "700"
+         },
+         "elements": []
+        },
+        {
+         "id": "175a847",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Great Migration holidays work best when you have time at the river and a camp close to it. These four private safaris start in Kenya, Tanzania or both. Each one can be changed to suit your dates, your group and the lodges you like, at Mid-range, Luxury or Premium Luxury level.</p>"
+         },
+         "elements": []
+        }
+       ]
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "a705664",
+     "elType": "section",
+     "settings": {
+      "content_width": {
+       "unit": "px",
+       "size": 1140
+      },
+      "gap": "extended",
+      "padding": {
+       "unit": "px",
+       "top": "25",
+       "right": "15",
+       "bottom": "0",
+       "left": "15",
+       "isLinked": false
+      },
+      "padding_mobile": {
+       "unit": "px",
+       "top": "28",
+       "right": "8",
+       "bottom": "28",
+       "left": "8",
+       "isLinked": false
+      },
+      "background_background": "classic",
+      "background_color": "#f6efe7"
+     },
+     "elements": [
+      {
+       "id": "0a0a433",
+       "elType": "column",
+       "settings": {
+        "_column_size": 50,
+        "_inline_size": null,
+        "background_background": "classic",
+        "background_color": "#ffffff",
+        "border_radius": {
+         "unit": "px",
+         "top": "10",
+         "right": "10",
+         "bottom": "10",
+         "left": "10",
+         "isLinked": false
+        },
+        "margin": {
+         "unit": "px",
+         "top": "0",
+         "right": "8",
+         "bottom": "16",
+         "left": "8",
+         "isLinked": false
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "18",
+         "left": "0",
+         "isLinked": false
+        }
+       },
+       "elements": [
+        {
+         "id": "64a3f8e",
+         "elType": "widget",
+         "widgetType": "image",
+         "settings": {
+          "image": {
+           "id": 8248,
+           "url": "https://divulgeadventures.com/wp-content/uploads/2026/02/serengeti-wildebeest-migration-river-crossing-scaled.jpg",
+           "alt": "Great Migration holidays: wildebeest crossing the Mara River"
+          },
+          "image_size": "large",
+          "image_border_radius": {
+           "unit": "px",
+           "top": "10",
+           "right": "10",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": false
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "e1d3a4e",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p style=\"margin:0;color:#C97A3D;font-weight:700\">Best for a first migration trip</p>"
+         },
+         "elements": []
+        },
+        {
+         "id": "15a77a3",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "7 Day Mara River Crossing Safari",
+          "header_size": "h3",
+          "title_color": "#043D0E",
+          "align": "left",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 22
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 17
+          },
+          "typography_font_weight": "700"
+         },
+         "elements": []
+        },
+        {
+         "id": "fdb68e8",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Three nights in the Masai Mara for the river, after Amboseli’s elephants below Kilimanjaro and the rhinos of Lake Nakuru. By private 4×4 from Nairobi.</p><p><strong>July to October, per adult:</strong></p><ul><li>2 people: from US$3,380</li><li>4 people: from US$2,910</li><li>6 people: from US$2,750</li></ul>"
+         },
+         "elements": []
+        },
+        {
+         "id": "ac647bb",
+         "elType": "widget",
+         "widgetType": "button",
+         "settings": {
+          "text": "See the Day by Day",
+          "link": {
+           "url": "https://divulgeadventures.com/trip/7-day-luxury-mara-river-crossing-safari/",
+           "is_external": "",
+           "nofollow": ""
+          },
+          "align": "left",
+          "align_mobile": "justify",
+          "background_color": "#C97A3D",
+          "button_text_color": "#ffffff",
+          "border_radius": {
+           "unit": "px",
+           "top": "30",
+           "right": "30",
+           "bottom": "30",
+           "left": "30",
+           "isLinked": false
+          },
+          "text_padding": {
+           "unit": "px",
+           "top": "14",
+           "right": "28",
+           "bottom": "14",
+           "left": "28",
+           "isLinked": false
+          }
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "50bca73",
+       "elType": "column",
+       "settings": {
+        "_column_size": 50,
+        "_inline_size": null,
+        "background_background": "classic",
+        "background_color": "#ffffff",
+        "border_radius": {
+         "unit": "px",
+         "top": "10",
+         "right": "10",
+         "bottom": "10",
+         "left": "10",
+         "isLinked": false
+        },
+        "margin": {
+         "unit": "px",
+         "top": "0",
+         "right": "8",
+         "bottom": "16",
+         "left": "8",
+         "isLinked": false
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "18",
+         "left": "0",
+         "isLinked": false
+        }
+       },
+       "elements": [
+        {
+         "id": "a6c12bc",
+         "elType": "widget",
+         "widgetType": "image",
+         "settings": {
+          "image": {
+           "id": 11839,
+           "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/crocodiles-on-the-riverbank-as-wildebeest-cross-behind-them.jpg",
+           "alt": "Crocodiles on the riverbank as wildebeest cross behind them"
+          },
+          "image_size": "large",
+          "image_border_radius": {
+           "unit": "px",
+           "top": "10",
+           "right": "10",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": false
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "1a5c15f",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p style=\"margin:0;color:#C97A3D;font-weight:700\">Best for photographers</p>"
+         },
+         "elements": []
+        },
+        {
+         "id": "1b1ecbc",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "5 Day Great Migration Photography Safari",
+          "header_size": "h3",
+          "title_color": "#043D0E",
+          "align": "left",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 22
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 17
+          },
+          "typography_font_weight": "700"
+         },
+         "elements": []
+        },
+        {
+         "id": "68b0cfd",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Four nights in the Masai Mara with full days at the river and on the plains, leaving early with a packed breakfast and waiting when the herds gather.</p><p><strong>July to October, per adult:</strong></p><ul><li>2 people: from US$3,300</li><li>4 people: from US$2,960</li><li>6 people: from US$2,850</li></ul>"
+         },
+         "elements": []
+        },
+        {
+         "id": "0dd5c5f",
+         "elType": "widget",
+         "widgetType": "button",
+         "settings": {
+          "text": "See the Day by Day",
+          "link": {
+           "url": "https://divulgeadventures.com/trip/great-migration-photography-safari/",
+           "is_external": "",
+           "nofollow": ""
+          },
+          "align": "left",
+          "align_mobile": "justify",
+          "background_color": "#C97A3D",
+          "button_text_color": "#ffffff",
+          "border_radius": {
+           "unit": "px",
+           "top": "30",
+           "right": "30",
+           "bottom": "30",
+           "left": "30",
+           "isLinked": false
+          },
+          "text_padding": {
+           "unit": "px",
+           "top": "14",
+           "right": "28",
+           "bottom": "14",
+           "left": "28",
+           "isLinked": false
+          }
+         },
+         "elements": []
+        }
+       ]
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "815c1c8",
+     "elType": "section",
+     "settings": {
+      "content_width": {
+       "unit": "px",
+       "size": 1140
+      },
+      "gap": "extended",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "15",
+       "bottom": "20",
+       "left": "15",
+       "isLinked": false
+      },
+      "padding_mobile": {
+       "unit": "px",
+       "top": "28",
+       "right": "8",
+       "bottom": "28",
+       "left": "8",
+       "isLinked": false
+      },
+      "background_background": "classic",
+      "background_color": "#f6efe7"
+     },
+     "elements": [
+      {
+       "id": "ea21923",
+       "elType": "column",
+       "settings": {
+        "_column_size": 50,
+        "_inline_size": null,
+        "background_background": "classic",
+        "background_color": "#ffffff",
+        "border_radius": {
+         "unit": "px",
+         "top": "10",
+         "right": "10",
+         "bottom": "10",
+         "left": "10",
+         "isLinked": false
+        },
+        "margin": {
+         "unit": "px",
+         "top": "0",
+         "right": "8",
+         "bottom": "16",
+         "left": "8",
+         "isLinked": false
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "18",
+         "left": "0",
+         "isLinked": false
+        }
+       },
+       "elements": [
+        {
+         "id": "10c08a1",
+         "elType": "widget",
+         "widgetType": "image",
+         "settings": {
+          "image": {
+           "id": 15395,
+           "url": "https://divulgeadventures.com/wp-content/uploads/2026/12/kenya-vs-tanzania-safari.jpg",
+           "alt": "Wildebeest herd crossing the Mara River in the northern Serengeti"
+          },
+          "image_size": "large",
+          "image_border_radius": {
+           "unit": "px",
+           "top": "10",
+           "right": "10",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": false
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "dd87707",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p style=\"margin:0;color:#C97A3D;font-weight:700\">Best when time is short</p>"
+         },
+         "elements": []
+        },
+        {
+         "id": "4cfba68",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "4 Day Serengeti Migration Safari",
+          "header_size": "h3",
+          "title_color": "#043D0E",
+          "align": "left",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 22
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 17
+          },
+          "typography_font_weight": "700"
+         },
+         "elements": []
+        },
+        {
+         "id": "7be15ed",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Fly straight to Kogatende in the northern Serengeti and stay three nights near the Mara River, on the quieter Tanzanian side of the crossings.</p><p><strong>July to October, per adult:</strong></p><ul><li>2 people: from US$4,300</li><li>4 people: from US$4,030</li><li>6 people: from US$3,940</li></ul>"
+         },
+         "elements": []
+        },
+        {
+         "id": "da21a17",
+         "elType": "widget",
+         "widgetType": "button",
+         "settings": {
+          "text": "See the Day by Day",
+          "link": {
+           "url": "https://divulgeadventures.com/trip/4-day-wildebeest-migration-safari/",
+           "is_external": "",
+           "nofollow": ""
+          },
+          "align": "left",
+          "align_mobile": "justify",
+          "background_color": "#C97A3D",
+          "button_text_color": "#ffffff",
+          "border_radius": {
+           "unit": "px",
+           "top": "30",
+           "right": "30",
+           "bottom": "30",
+           "left": "30",
+           "isLinked": false
+          },
+          "text_padding": {
+           "unit": "px",
+           "top": "14",
+           "right": "28",
+           "bottom": "14",
+           "left": "28",
+           "isLinked": false
+          }
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "aa245b2",
+       "elType": "column",
+       "settings": {
+        "_column_size": 50,
+        "_inline_size": null,
+        "background_background": "classic",
+        "background_color": "#ffffff",
+        "border_radius": {
+         "unit": "px",
+         "top": "10",
+         "right": "10",
+         "bottom": "10",
+         "left": "10",
+         "isLinked": false
+        },
+        "margin": {
+         "unit": "px",
+         "top": "0",
+         "right": "8",
+         "bottom": "16",
+         "left": "8",
+         "isLinked": false
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "18",
+         "left": "0",
+         "isLinked": false
+        }
+       },
+       "elements": [
+        {
+         "id": "c0ef961",
+         "elType": "widget",
+         "widgetType": "image",
+         "settings": {
+          "image": {
+           "id": 7361,
+           "url": "https://divulgeadventures.com/wp-content/uploads/2025/12/Divulge-Adventures-Copy2-116-scaled.jpg",
+           "alt": "Wildebeest migration herds in the Masai Mara, Kenya"
+          },
+          "image_size": "large",
+          "image_border_radius": {
+           "unit": "px",
+           "top": "10",
+           "right": "10",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": false
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "9a4d1ff",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p style=\"margin:0;color:#C97A3D;font-weight:700\">Best for both countries</p>"
+         },
+         "elements": []
+        },
+        {
+         "id": "d50ab7a",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "10 Day Masai Mara, Serengeti and Ngorongoro Safari",
+          "header_size": "h3",
+          "title_color": "#043D0E",
+          "align": "left",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 22
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 17
+          },
+          "typography_font_weight": "700"
+         },
+         "elements": []
+        },
+        {
+         "id": "b73c717",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Three nights in the Masai Mara, three in the Serengeti, then the Ngorongoro Crater and Tarangire. Ask us to move the Serengeti nights north between July and October.</p><p><strong>July to October, per adult:</strong></p><ul><li>2 people: from US$7,460</li><li>4 people: from US$6,790</li><li>6 people: from US$6,560</li></ul>"
+         },
+         "elements": []
+        },
+        {
+         "id": "5995e91",
+         "elType": "widget",
+         "widgetType": "button",
+         "settings": {
+          "text": "See the Day by Day",
+          "link": {
+           "url": "https://divulgeadventures.com/trip/10-day-kenya-tanzania-safari-masai-mara-serengeti/",
+           "is_external": "",
+           "nofollow": ""
+          },
+          "align": "left",
+          "align_mobile": "justify",
+          "background_color": "#C97A3D",
+          "button_text_color": "#ffffff",
+          "border_radius": {
+           "unit": "px",
+           "top": "30",
+           "right": "30",
+           "bottom": "30",
+           "left": "30",
+           "isLinked": false
+          },
+          "text_padding": {
+           "unit": "px",
+           "top": "14",
+           "right": "28",
+           "bottom": "14",
+           "left": "28",
+           "isLinked": false
+          }
+         },
+         "elements": []
+        }
+       ]
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "8429ee4",
+     "elType": "section",
+     "settings": {
+      "content_width": {
+       "unit": "px",
+       "size": 1140
+      },
+      "gap": "extended",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "15",
+       "bottom": "25",
+       "left": "15",
+       "isLinked": false
+      },
+      "padding_mobile": {
+       "unit": "px",
+       "top": "28",
+       "right": "8",
+       "bottom": "28",
+       "left": "8",
+       "isLinked": false
+      },
+      "background_background": "classic",
+      "background_color": "#f6efe7"
+     },
+     "elements": [
+      {
+       "id": "7391f5e",
+       "elType": "column",
+       "settings": {
+        "_column_size": 100,
+        "_inline_size": null
+       },
+       "elements": [
+        {
+         "id": "0932ea5",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p style=\"font-size:14px\">Prices are estimates in US dollars per adult sharing a double room, with Mid-range lodges, park fees and full board. Lodges cost more in peak season, and the <a href=\"https://divulgeadventures.com/masai-mara-entrance-fee/\">Masai Mara gate ticket</a> doubles from US$100 to US$200 a day on 1 July. Your written quote is final.</p>"
+         },
+         "elements": []
+        }
+       ]
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "8e93cb7",
+     "elType": "section",
+     "settings": {
+      "content_width": {
+       "unit": "px",
+       "size": 1140
+      },
+      "gap": "extended",
+      "padding": {
+       "unit": "px",
+       "top": "45",
+       "right": "15",
+       "bottom": "45",
+       "left": "15",
+       "isLinked": false
+      },
+      "padding_mobile": {
+       "unit": "px",
+       "top": "28",
+       "right": "8",
+       "bottom": "28",
+       "left": "8",
+       "isLinked": false
+      }
+     },
+     "elements": [
+      {
+       "id": "d8c6ada",
+       "elType": "column",
+       "settings": {
+        "_column_size": 100,
+        "_inline_size": null
+       },
+       "elements": [
+        {
+         "id": "d0cca5f",
+         "elType": "widget",
+         "widgetType": "menu-anchor",
+         "settings": {
+          "anchor": "quote"
+         },
+         "elements": []
+        },
+        {
+         "id": "9284083",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Tell Us Your Dates",
+          "header_size": "h2",
+          "title_color": "#043D0E",
+          "align": "left",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 32
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 24
+          },
+          "typography_font_weight": "700"
+         },
+         "elements": []
+        },
+        {
+         "id": "0cf266f",
+         "elType": "widget",
+         "widgetType": "shortcode",
+         "settings": {
+          "shortcode": "[dvg_quote_form]"
+         },
+         "elements": []
+        }
+       ]
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "d250b06",
+     "elType": "section",
+     "settings": {
+      "content_width": {
+       "unit": "px",
+       "size": 1140
+      },
+      "gap": "extended",
+      "padding": {
+       "unit": "px",
+       "top": "45",
+       "right": "15",
+       "bottom": "45",
+       "left": "15",
+       "isLinked": false
+      },
+      "padding_mobile": {
+       "unit": "px",
+       "top": "28",
+       "right": "8",
+       "bottom": "28",
+       "left": "8",
+       "isLinked": false
+      },
+      "background_background": "classic",
+      "background_color": "#f6efe7"
+     },
+     "elements": [
+      {
+       "id": "b37369c",
+       "elType": "column",
+       "settings": {
+        "_column_size": 100,
+        "_inline_size": null
+       },
+       "elements": [
+        {
+         "id": "07a5a50",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Where the Herds Are, Month by Month",
+          "header_size": "h2",
+          "title_color": "#043D0E",
+          "align": "left",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 32
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 24
+          },
+          "typography_font_weight": "700"
+         },
+         "elements": []
+        },
+        {
+         "id": "b0b069f",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>More than a million wildebeest, with zebra and gazelle, follow the rain in a loop around the <a href=\"https://whc.unesco.org/en/list/156/\" target=\"_blank\" rel=\"noopener\">Serengeti</a> and the Masai Mara. There is always somewhere to see them. Use this table to match your dates, and read our <a href=\"https://divulgeadventures.com/great-migration-month-by-month/\">Great Migration month by month guide</a> for the detail.</p><table class=\"dvg-table\" style=\"width:100%;border-collapse:collapse;background:#fff\"><thead><tr><th style=\"padding:10px 12px;border-bottom:1px solid #e3d6c6;background:#f6efe7;color:#043D0E;text-align:left;border-bottom:3px solid #C97A3D\">Months</th><th style=\"padding:10px 12px;border-bottom:1px solid #e3d6c6;background:#f6efe7;color:#043D0E;text-align:left;border-bottom:3px solid #C97A3D\">Where the herds usually are</th><th style=\"padding:10px 12px;border-bottom:1px solid #e3d6c6;background:#f6efe7;color:#043D0E;text-align:left;border-bottom:3px solid #C97A3D\">What you see</th></tr></thead><tbody><tr><td data-label=\"Months\" style=\"padding:10px 12px;border-bottom:1px solid #e3d6c6;\">January to March</td><td data-label=\"Where\" style=\"padding:10px 12px;border-bottom:1px solid #e3d6c6;\">Southern Serengeti and Ndutu</td><td data-label=\"What you see\" style=\"padding:10px 12px;border-bottom:1px solid #e3d6c6;\">Calving season, peaking in February</td></tr><tr><td data-label=\"Months\" style=\"padding:10px 12px;border-bottom:1px solid #e3d6c6;\">April and May</td><td data-label=\"Where\" style=\"padding:10px 12px;border-bottom:1px solid #e3d6c6;\">Central Serengeti, moving west</td><td data-label=\"What you see\" style=\"padding:10px 12px;border-bottom:1px solid #e3d6c6;\">Long columns on green plains, lowest prices</td></tr><tr><td data-label=\"Months\" style=\"padding:10px 12px;border-bottom:1px solid #e3d6c6;\">June</td><td data-label=\"Where\" style=\"padding:10px 12px;border-bottom:1px solid #e3d6c6;\">Western Serengeti, Grumeti River</td><td data-label=\"What you see\" style=\"padding:10px 12px;border-bottom:1px solid #e3d6c6;\">First river crossings</td></tr><tr><td data-label=\"Months\" style=\"padding:10px 12px;border-bottom:1px solid #e3d6c6;\">July</td><td data-label=\"Where\" style=\"padding:10px 12px;border-bottom:1px solid #e3d6c6;\">Northern Serengeti, first herds in the Mara</td><td data-label=\"What you see\" style=\"padding:10px 12px;border-bottom:1px solid #e3d6c6;\">Mara River crossings begin</td></tr><tr><td data-label=\"Months\" style=\"padding:10px 12px;border-bottom:1px solid #e3d6c6;\">August and September</td><td data-label=\"Where\" style=\"padding:10px 12px;border-bottom:1px solid #e3d6c6;\">Masai Mara and northern Serengeti</td><td data-label=\"What you see\" style=\"padding:10px 12px;border-bottom:1px solid #e3d6c6;\">Most reliable weeks for crossings</td></tr><tr><td data-label=\"Months\" style=\"padding:10px 12px;border-bottom:1px solid #e3d6c6;\">October</td><td data-label=\"Where\" style=\"padding:10px 12px;border-bottom:1px solid #e3d6c6;\">Masai Mara, starting to move south</td><td data-label=\"What you see\" style=\"padding:10px 12px;border-bottom:1px solid #e3d6c6;\">Late crossings, fewer vehicles</td></tr><tr><td data-label=\"Months\" style=\"padding:10px 12px;border-bottom:1px solid #e3d6c6;\">November and December</td><td data-label=\"Where\" style=\"padding:10px 12px;border-bottom:1px solid #e3d6c6;\">Eastern and southern Serengeti</td><td data-label=\"What you see\" style=\"padding:10px 12px;border-bottom:1px solid #e3d6c6;\">Short rains, herds heading south</td></tr></tbody></table>"
+         },
+         "elements": []
+        }
+       ]
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "d09a3a4",
+     "elType": "section",
+     "settings": {
+      "content_width": {
+       "unit": "px",
+       "size": 1140
+      },
+      "gap": "extended",
+      "padding": {
+       "unit": "px",
+       "top": "45",
+       "right": "15",
+       "bottom": "45",
+       "left": "15",
+       "isLinked": false
+      },
+      "padding_mobile": {
+       "unit": "px",
+       "top": "28",
+       "right": "8",
+       "bottom": "28",
+       "left": "8",
+       "isLinked": false
+      }
+     },
+     "elements": [
+      {
+       "id": "9ee7e36",
+       "elType": "column",
+       "settings": {
+        "_column_size": 50,
+        "_inline_size": null
+       },
+       "elements": [
+        {
+         "id": "ae6cef2",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Masai Mara or Northern Serengeti?",
+          "header_size": "h2",
+          "title_color": "#043D0E",
+          "align": "left",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 28
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 21
+          },
+          "typography_font_weight": "700"
+         },
+         "elements": []
+        },
+        {
+         "id": "c2af370",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>The Mara River runs through both, and the herds cross it in both directions from July to October.</p><ul><li><strong>Masai Mara, Kenya:</strong> easiest to reach, about 5 to 6 hours by road or a short flight from Nairobi, with the widest choice of camps. Combine it with Amboseli or Lake Nakuru.</li><li><strong>Northern Serengeti, Tanzania:</strong> fewer vehicles at the river and wide open country. Most guests fly to Kogatende.</li><li><strong>Both:</strong> with 10 days you can follow the herds across the border and add the Ngorongoro Crater.</li></ul>"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "79ec4d9",
+       "elType": "column",
+       "settings": {
+        "_column_size": 50,
+        "_inline_size": null
+       },
+       "elements": [
+        {
+         "id": "6d5b0f8",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "How to Give Yourself the Best Chance",
+          "header_size": "h2",
+          "title_color": "#043D0E",
+          "align": "left",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 28
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 21
+          },
+          "typography_font_weight": "700"
+         },
+         "elements": []
+        },
+        {
+         "id": "46cc2e6",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<ul><li><strong>Stay at least three nights near the river.</strong> Two full days is the minimum we suggest; three is better.</li><li><strong>Leave early and take lunch with you.</strong> Herds can gather for hours before the first animal jumps.</li><li><strong>Travel in your own vehicle.</strong> You decide how long to wait.</li><li><strong>Book the camp before the flights.</strong> River camps have few rooms and August fills first.</li></ul><p>Going from home? See our planning guides for travellers from the <a href=\"https://divulgeadventures.com/migration-safari-from-the-uk/\">UK</a>, the <a href=\"https://divulgeadventures.com/great-migration-safari-from-usa/\">USA</a> and <a href=\"https://divulgeadventures.com/great-migration-tour-from-india/\">India</a>.</p>"
+         },
+         "elements": []
+        }
+       ]
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "0b90434",
+     "elType": "section",
+     "settings": {
+      "content_width": {
+       "unit": "px",
+       "size": 1140
+      },
+      "gap": "extended",
+      "padding": {
+       "unit": "px",
+       "top": "45",
+       "right": "15",
+       "bottom": "45",
+       "left": "15",
+       "isLinked": false
+      },
+      "padding_mobile": {
+       "unit": "px",
+       "top": "28",
+       "right": "8",
+       "bottom": "28",
+       "left": "8",
+       "isLinked": false
+      },
+      "background_background": "classic",
+      "background_color": "#f6efe7"
+     },
+     "elements": [
+      {
+       "id": "118c907",
+       "elType": "column",
+       "settings": {
+        "_column_size": 100,
+        "_inline_size": null
+       },
+       "elements": [
+        {
+         "id": "5600ee6",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Great Migration Holidays: Your Questions",
+          "header_size": "h2",
+          "title_color": "#043D0E",
+          "align": "left",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 32
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 24
+          },
+          "typography_font_weight": "700"
+         },
+         "elements": []
+        },
+        {
+         "id": "bc7147a",
+         "elType": "widget",
+         "widgetType": "accordion",
+         "settings": {
+          "tabs": [
+           {
+            "_id": "9aadd2c",
+            "tab_title": "When is the best time for Great Migration holidays?",
+            "tab_content": "<p>Plan for July to October if you want river crossings, with August and September the most reliable months. For newborn calves and predators, choose late January to early March in the southern Serengeti. Rain moves the herds, so dates shift a little every year.</p>"
+           },
+           {
+            "_id": "3bf31ca",
+            "tab_title": "Can you guarantee a river crossing?",
+            "tab_content": "<p>No. The herds decide when to cross, and nobody honest can promise it. What helps is time: we plan at least three nights near the river, so you have full days to wait and follow the herds.</p>"
+           },
+           {
+            "_id": "1a5569a",
+            "tab_title": "How much do Great Migration holidays cost?",
+            "tab_content": "<p>Our migration safaris start from about US$2,750 per adult between July and October, with 6 people sharing a private vehicle and Mid-range lodges. It is about US$2,910 each for 4 people and US$3,380 each for 2. These are estimates; your written quote gives the exact price.</p>"
+           },
+           {
+            "_id": "1a56f62",
+            "tab_title": "Should we choose the Masai Mara or the Serengeti?",
+            "tab_content": "<p>Both sides of the Mara River see crossings from July to October. The Masai Mara is easy to reach by road or a short flight from Nairobi. The northern Serengeti is quieter but takes longer to reach, so most guests fly.</p>"
+           },
+           {
+            "_id": "ede5012",
+            "tab_title": "How early should we book for July to October?",
+            "tab_content": "<p>As early as you can. Camps near the river are small and fill first for August and September. A deposit of 30% to 40% confirms your booking, and the balance is due 2 to 4 weeks before you travel.</p>"
+           },
+           {
+            "_id": "aa9930e",
+            "tab_title": "Can we travel as a family or a group?",
+            "tab_content": "<p>Yes. Every safari is private, so the pace is yours. For every 6 paying travellers, the 7th place is free, and friends can pay separately and arrive on different flights.</p>"
+           }
+          ],
+          "faq_schema": "yes",
+          "title_color": "#043D0E",
+          "tab_active_color": "#C97A3D"
+         },
+         "elements": []
+        }
+       ]
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "64ed8a5",
+     "elType": "section",
+     "settings": {
+      "content_width": {
+       "unit": "px",
+       "size": 1140
+      },
+      "gap": "extended",
+      "padding": {
+       "unit": "px",
+       "top": "45",
+       "right": "15",
+       "bottom": "45",
+       "left": "15",
+       "isLinked": false
+      },
+      "padding_mobile": {
+       "unit": "px",
+       "top": "28",
+       "right": "8",
+       "bottom": "28",
+       "left": "8",
+       "isLinked": false
+      }
+     },
+     "elements": [
+      {
+       "id": "a95d301",
+       "elType": "column",
+       "settings": {
+        "_column_size": 100,
+        "_inline_size": null
+       },
+       "elements": [
+        {
+         "id": "84dbde4",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Not Ready to Ask for a Quote?",
+          "header_size": "h2",
+          "title_color": "#043D0E",
+          "align": "left",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 28
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 21
+          },
+          "typography_font_weight": "700"
+         },
+         "elements": []
+        },
+        {
+         "id": "607e4ab",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Take our free price guide with you. It compares 18 safaris in low season and in migration season, for 2, 4 and 6 people. You can also look through our <a href=\"https://divulgeadventures.com/destinations/kenya-safari/\">Kenya safaris</a> and <a href=\"https://divulgeadventures.com/destinations/tanzania-safari/\">Tanzania safaris</a>.</p>"
+         },
+         "elements": []
+        },
+        {
+         "id": "d565283",
+         "elType": "widget",
+         "widgetType": "shortcode",
+         "settings": {
+          "shortcode": "[divulge_guide]"
+         },
+         "elements": []
+        }
+       ]
+      }
+     ],
+     "isInner": false
+    }
+   ]
+  }
+ ]
+}
