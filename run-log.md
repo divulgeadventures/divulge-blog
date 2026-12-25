@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-25 09:55 | Market agent uk-ie-au-nz
+- "The Late-May Break Is a Green, Quiet Week for a Family Safari in Kenya or Tanzania" https://divulgeadventures.com/may-half-term-safari/ (SEO title "May Half Term Safari: The Best Green Season Week"; queue row 19). Status publish, scheduled 2026-12-25 11:00 +03:00 (08:00-10:00 taken); review score 9; about 2,260 words; validate.py PASS.
+- 2027 half term from City of York, Coventry and Stockport councils (31 May-4 June; Stockport primaries to 11 June). Trips: 6 Day Kenya Family Safari (US$2,380), 6 Day Best of Amboseli and Masai Mara (US$2,620), 7 day Amboseli, Nakuru and Masai Mara (US$2,711), 6 Days Northern Tanzania (US$2,649), 8 Day Midrange Tanzania (US$2,725). Narok US$100 Mara fee to 30 June, KWS, eTA, FCDO, NHS, Tanzania e-visa and flights reused from posts checked this month. Field note: holiday supplements.
+- Images: featured + 5 body, all owner photos chosen from titles (not viewed), 0 Unsplash (connector failed to connect, not needed), no captions or credits. Credit check: no credit captions in posts/market-*.json and no credit requirement in the rule files or validate.py.
+- Queue: no todo rows were left, so 6 new LEADS rows added (19-24); row 19 written now. OWNER SPRINT is still in MARKET_AGENT.md (dach-nl-be has not logged "Sprint done"); rows 20-24 are Kenya or Tanzania and are left for the next runs, as us-canada did with its new rows this morning. Catch-up check skipped per the sprint rule (and 24 Dec is an even date).
+- Could not open: maratriangle.org May 2025 report (fetch permission not answered; not used).
+
 ## 2026-12-25 09:30 Trip Optimiser
 - Done (Rank Math 90+ pass, existing files updated): 5 Days 4 Nights Northern Tanzania Safari (9493, "5 days northern tanzania safari", tanzania-9493-5-day-lake-manyara-ngorongoro-and-serengeti-safari.json), 6 Days 5 Nights Northern Tanzania Safari (9482, "a northern tanzania safari", tanzania-9482-6-day-tarangire-serengeti-and-ngorongoro-safari.json). Both pass validate_trip.py and trip_rankmath_check.py (about 3,825 and 3,890 words; density 0.63% and 0.62%). Old keywords had "5 day", "lake manyara", "6 day", "tarangire", "and" etc., which are not in the slugs. Slug northern-tanzania-safari has only 3 words, so 9482's keyword is "a northern tanzania safari" (same method as 9499) and its SEO title starts "A Northern Tanzania Safari". Slugs unchanged, no force_slug.
 - Catch-up: none owed (24 Dec has 3 Trip Optimiser runs).

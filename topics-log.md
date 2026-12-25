@@ -331,3 +331,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-12-25 | MARKET us-canada | Safari Planning Tips | 6 day tanzania safari | 6-day-tanzania-safari
 2026-12-25 | MARKET us-canada | Safari Themes | kenya safari with teenagers | kenya-safari-with-teenagers
 2026-12-25 | Tanzania TZ-220 | Safari Planning Tips | tanzania and uganda safari | tanzania-and-uganda-safari
+2026-12-25 | MARKET uk-ie-au-nz | Safari Themes | may half term safari | may-half-term-safari

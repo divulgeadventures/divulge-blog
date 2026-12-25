@@ -1797,3 +1797,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-25 | https://divulgeadventures.com/wp-content/uploads/2026/05/chimpanzee-holding-a-branch-in-the-forest-of-kibale-national-park-uganda.jpg | tanzania-and-uganda-safari
 2026-12-25 | https://divulgeadventures.com/wp-content/uploads/2026/04/lion-in-queen-elizabeth-national-park.jpg | tanzania-and-uganda-safari
 2026-12-25 | https://divulgeadventures.com/wp-content/uploads/2026/05/waters-of-the-nile-at-murchison-falls-in-northern-uganda.jpg | tanzania-and-uganda-safari
+2026-12-25 | https://divulgeadventures.com/wp-content/uploads/2025/11/masai-mara-entrance-fee-divulge-adventures.jpeg | may-half-term-safari
+2026-12-25 | https://divulgeadventures.com/wp-content/uploads/2026/11/divulge_adventures_masai_mara_safari-126.jpg | may-half-term-safari
+2026-12-25 | https://divulgeadventures.com/wp-content/uploads/2026/10/leopard-in-the-long-grass-of-the-masai-mara-national-reserve.jpg | may-half-term-safari
+2026-12-25 | https://divulgeadventures.com/wp-content/uploads/2025/12/6000-x-4000divulge_adventures-4-scaled.jpg | may-half-term-safari
+2026-12-25 | https://divulgeadventures.com/wp-content/uploads/2026/10/tanzania-northern-circuit-itinerary.jpg | may-half-term-safari
+2026-12-25 | https://divulgeadventures.com/wp-content/uploads/2026/10/best-serengeti-camps-1.jpg | may-half-term-safari
