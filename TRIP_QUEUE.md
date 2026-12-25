@@ -91,8 +91,8 @@ Every trip below scored under 90 in Rank Math on 7 Dec 2026 (most 45-67). Work t
 | R61 | Kenya | 11-day-kenya-special-five-and-big-five | 8130 | done 2026-12-25 | kenya special five and big five | kenya-8130-11-day-kenya-special-five-and-big-five-safari.json |
 | R62 | Kenya | 5-day-black-leopard-rhino-photo-safari | 8112 | done 2026-12-25 | black leopard rhino photo safari | kenya-8112-5-day-black-leopard-and-rhino-photography-safari.json |
 | R64 | Kenya | 8-day-tanzania-safari-premium-parks | 8068 | done 2026-12-25 | tanzania safari premium parks | tanzania-8068-8-day-tarangire-manyara-serengeti-and-ngorongoro-safari.json |
-| R65 | Kenya | 5-day-best-of-kenya-birding-safari | 7883 | todo |  | kenya-7883-5-day-kenya-birding-safari.json |
-| R66 | Kenya | 7-day-ol-pejeta-meru-and-samburu-safari | 7473 | todo |  | kenya-7473-7-day-ol-pejeta-meru-and-samburu-safari.json |
+| R65 | Kenya | 5-day-best-of-kenya-birding-safari | 7883 | done 2026-12-25 | 5 day kenya birding safari | kenya-7883-5-day-kenya-birding-safari.json |
+| R66 | Kenya | 7-day-ol-pejeta-meru-and-samburu-safari | 7473 | done 2026-12-25 | ol pejeta meru and samburu safari | kenya-7473-7-day-ol-pejeta-meru-and-samburu-safari.json |
 | R67 | Kenya | 7-day-best-of-solio-game-reserve-naivasha-and-masai-mara-triangle | 7467 | todo |  | kenya-7467-7-day-solio-naivasha-and-masai-mara-safari.json |
 | R68 | Kenya | sopa-lodges-circuit-amboseli-to-mara | 7460 | todo |  | kenya-7460-7-day-kenya-sopa-lodges-safari.json |
 | R71 | Kenya | best-of-amboseli-masai-mara-safari | 7364 | todo |  | kenya-7364-6-day-amboseli-and-masai-mara-safari.json |
