@@ -1,0 +1,19 @@
+{
+ "note": "Trip Optimiser, 25 Dec 2026: Trip Info of 7467 says 'Gremany' (Language) and 'Breakfas' (Meals).",
+ "changes": [
+  {
+   "type": "trip_fact",
+   "id": 7467,
+   "find": "Gremany",
+   "replace": "German",
+   "count": 1
+  },
+  {
+   "type": "trip_fact",
+   "id": 7467,
+   "find": "(Breakfas,",
+   "replace": "(Breakfast,",
+   "count": 1
+  }
+ ]
+}
