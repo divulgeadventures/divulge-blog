@@ -11,14 +11,14 @@ City hotel nights (Nairobi, Arusha) get no peak increase. Rounded up to USD 10. 
 import math
 # slug: (title, days, low6, lodge nights, mara gate days, tanzania fee increase, vehicle days)
 T = {
- '7-day-luxury-mara-river-crossing-safari': ('7 Day Mara River Crossing Safari',7,1620,6,2,0,7),
+ '7-day-luxury-mara-river-crossing-safari': ('7 Day Mara River Crossing Safari',7,1860,6,2,0,7),
  'great-migration-photography-safari': ('5 Day Great Migration Photography Safari',5,1700,4,5,0,5),
  '4-day-wildebeest-migration-safari': ('4 Day Serengeti Migration Safari (Kogatende, fly-in)',4,3392,3,0,82.6,4),
  '10-day-kenya-tanzania-safari-masai-mara-serengeti': ('10 Day Masai Mara, Serengeti and Ngorongoro Safari',10,4770,9,3,94.4,10),
  '4-day-naivasha-nakuru-masai-mara-safari': ("4 Day Hell’s Gate, Nakuru and Masai Mara Safari",4,1627,3,1,0,4),
  '7-day-tsavo-watamu-bush-and-beach-safari': ('7 Day Tsavo and Watamu Bush and Beach Safari',7,1610,6,0,0,4),
+ '7-days-masai-mara-kenya-safari': ('7 Day Amboseli, Nakuru and Masai Mara Safari',7,1860,6,2,0,7),
  'best-of-amboseli-masai-mara-safari': ('6 Day Best of Amboseli and Masai Mara Safari',6,2620,5,1,0,6),
- '7-days-masai-mara-kenya-safari': ('7 Day Amboseli, Nakuru and Masai Mara Safari',7,2711,6,2,0,7),
  '6-day-mara-amboseli-fly-in-safari': ('6 Day Masai Mara and Amboseli Fly-in Safari',6,2830,5,3,0,6),
  '7-day-ol-pejeta-meru-and-samburu-safari': ('7 Day Ol Pejeta, Meru and Samburu Safari',7,2915,6,0,0,7),
  'amboseli-nakuru-masai-mara-safari': ('10 Day Amboseli, Nakuru and Masai Mara Safari',10,3015,7,2,0,10),

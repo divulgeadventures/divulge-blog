@@ -1,0 +1,57 @@
+{
+ "note": "Owner approved 25 Dec 2026: both 7 day Amboseli-Naivasha-Nakuru-Mara trips to USD 1,860 / 3,100 / 5,040, recalculated from his rates (vehicle 250 a day, lodge 160/350/650, park fees 470, 8%).",
+ "changes": [
+  {
+   "type": "trip_tiers",
+   "id": 8080,
+   "source_trip": 7364,
+   "mid": 1860,
+   "luxury": 3100,
+   "premium": 5040
+  },
+  {
+   "type": "tier_lead",
+   "id": 8080,
+   "lead": "mid",
+   "expect_price": 1860
+  },
+  {
+   "type": "trip_tiers",
+   "id": 2762,
+   "source_trip": 7364,
+   "mid": 1860,
+   "luxury": 3100,
+   "premium": 5040
+  },
+  {
+   "type": "elementor_text",
+   "page": 15766,
+   "find": "2 people: from US$3,380",
+   "replace": "2 people: from US$3,620"
+  },
+  {
+   "type": "elementor_text",
+   "page": 15766,
+   "find": "4 people: from US$2,910",
+   "replace": "4 people: from US$3,150"
+  },
+  {
+   "type": "elementor_text",
+   "page": 15766,
+   "find": "6 people: from US$2,750",
+   "replace": "6 people: from US$2,990"
+  },
+  {
+   "type": "elementor_text",
+   "page": 15766,
+   "find": "start from about US$2,750 per adult",
+   "replace": "start from about US$2,850 per adult"
+  },
+  {
+   "type": "elementor_text",
+   "page": 15766,
+   "find": "about US$2,910 each for 4 people and US$3,380 each for 2",
+   "replace": "about US$2,960 each for 4 people and US$3,300 each for 2"
+  }
+ ]
+}
