@@ -1,0 +1,12 @@
+{
+ "note": "Trip Optimiser, 25 Dec 2026: Trip Info Transportation line of 8112 says 'Pghotography'.",
+ "changes": [
+  {
+   "type": "trip_fact",
+   "id": 8112,
+   "find": "Pghotography",
+   "replace": "Photography",
+   "count": 1
+  }
+ ]
+}

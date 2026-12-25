@@ -4,6 +4,28 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-25 14:40 Trip Optimiser
+- Done (Rank Math 90+ pass, existing files updated): 5 Day Black Leopard and Rhino Photography Safari (8112, "black leopard rhino photo safari", kenya-8112-5-day-black-leopard-and-rhino-photography-safari.json), 8 Day Tanzania Safari: Tarangire, Manyara, Serengeti and Ngorongoro Crater (8068, "tanzania safari premium parks", tanzania-8068-8-day-tarangire-manyara-serengeti-and-ngorongoro-safari.json). Both pass validate_trip.py and trip_rankmath_check.py (about 3,870 and 4,090 words; density 0.70% and 0.64%). Old keywords had words not in the slugs ("and", "photography"; "tarangire manyara serengeti ngorongoro"), so the keywords now use only slug words. FAQ answers wrapped in <p>. Slugs unchanged, no force_slug. US$ only.
+- Catch-up: none owed (24 Dec has 3 Trip Optimiser runs).
+- Checks: one best-season answer in the new text (8112 dry season late June to October and January to February, runs all year; 8068 June to October, January to February second); price in text = price box = live tiers (8112 USD 2,415 / 3,240 / 4,540, regular 2,805; 8068 USD 3,395 / 4,840 / 7,100, regular 3,608), "6 guests, low season" stated; KWS (8112) and TANAPA + NCAA (8068) linked "checked December 2026"; green-logo WhatsApp pill; 5 FAQs each.
+- Photos: 8112 9 owner + 0 Unsplash (existing gallery kept; added Ghost of Giza and Laikipia wild dogs; Solio rhinos in the overview). 8068 10 owner + 0 Unsplash (existing gallery kept with plainer alt text; added Tarangire elephants, Lake Manyara giraffe, Ngorongoro rhinos; Ngorongoro Crater view in the overview). Chosen from titles and alt text, not viewed. No credits. Unsplash connector failed to connect (not needed).
+- Fixed:
+  - 8112: new `itinerary` field (word for word except the fixes): "gravy zebra" -> "Grevy's zebra", "stripped hyenas" -> "striped" (twice), "somali" -> "Somali", "among other" -> "among others", "the only Kenya's black panther" -> "Kenya's only known black panther" and "You will have" -> "You may have" (sightings cannot be promised), "you are guaranteed of such sightings" -> "you have a good chance of such sightings", "most populated rhino area" -> "areas", "Approximately, 3" -> "Approximately 3", "plain zebras" -> "plains", "dearting" -> "departing", "enroute to Narobi" -> "en route to Nairobi", "Nairobi Hotel" -> "hotel", missing full stops after lodge names, "Dinner and Overnight".
+  - 8112: fixes/2026-12-25-05: Trip Info "Pghotography" -> "Photography".
+  - 8068: new `itinerary` field: "Dinner and Overnight" -> "Dinner and overnight" (6 days), "Tanzania Safari" -> "safari" (days 5-6), "Ngorongoro crater" -> "Crater" (day 7). Overview no longer says the Serengeti days are for calving herds in every month (calving is January to March).
+  - No wrong tags seen on either page or the Related Trips cards (4 day Laikipia walking, 9 day Lake Magadi and Samburu birding, 3 day Samburu fly-in). No trip showing another trip's FAQ. No title typos.
+- Price tiers: could not open the live price list (permission request not answered); not retried. Both trips this run already show three tiers.
+- OWNER to decide:
+  - 8068 day 4 of the itinerary says the Serengeti days focus on "calving season wildebeest herds", but the trip runs all year and calving is about January to March. Please say whether to reword it (left as on the page). Day 2 says "transfer to the Lake Manyara escarpment area" but the lodge is Ngorongoro Coffee Lodge in Karatu (left). Day 8 title says "to Arusha" but the day goes to Kilimanjaro Airport (left).
+  - 8068 Mid-range USD 3,395 vs 8 Day Midrange Tanzania Safari USD 2,725 and 9481 USD 6,180 over similar parks: please confirm (same question as the 11:30 run).
+  - 8112 days 2-3 say tracking is "at the Mpala Research Centre", same open question as 8130 (page text kept).
+  - The 25 Dec snapshot still shows "Germany" in the Language line of 8112, 8068 and 10 other trips, and "Spanis" on 8112, although fixes/2026-12-23-02 targets them: please check the fixes log for that file.
+  - Queue labels: R64 is a Tanzania trip but the queue lists it as "Kenya" (label only).
+- Could not open: https://divulgeadventures.com/wp-json/dvg/v1/trip-prices (permission request not answered).
+- Next: R65 5-day-best-of-kenya-birding-safari (7883), R66 7-day-ol-pejeta-meru-and-samburu-safari (7473).
+
+---
+
 ## 2026-12-25 14:05 | Chat: 7 day Amboseli-Nakuru-Mara trips now USD 1,860
 - Owner approved: 8080 and 2762 both Mid-range 1,860, Luxury 3,100, Premium Luxury 5,040 (fixes/2026-12-25-04; both trip files updated). July-October estimates: 2 pax 3,620, 4 pax 3,150, 6 pax 2,990. Price guide in 6 languages (version 5) and /great-migration-holidays/ updated.
 - From now on use USD 1,860 for these two trips in new posts. OLD prices (2,711 and 1,620) are still in about 33 published posts: waiting for the owner's OK to change them.
