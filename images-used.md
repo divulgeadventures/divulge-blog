@@ -1780,3 +1780,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-24 | https://divulgeadventures.com/wp-content/uploads/2025/12/5057-x-3023divulge_adventures-scaled.jpg | masai-mara-safari-cost
 2026-12-24 | https://divulgeadventures.com/wp-content/uploads/2026/01/mara-wildebeest-migration-1.jpg | masai-mara-safari-cost
 2026-12-24 | https://divulgeadventures.com/wp-content/uploads/2026/11/masai-mara-elephant.jpeg | masai-mara-safari-cost
+2026-12-25 | https://divulgeadventures.com/wp-content/uploads/2026/10/serengeti-vs-ngorongoro.jpg | 6-day-tanzania-safari
+2026-12-25 | https://divulgeadventures.com/wp-content/uploads/2026/05/elephant-family-on-green-grass-in-serengeti-national-park.jpg | 6-day-tanzania-safari
+2026-12-25 | https://divulgeadventures.com/wp-content/uploads/2026/05/Tanzania-Luxury-Safari.avif | 6-day-tanzania-safari
+2026-12-25 | https://divulgeadventures.com/wp-content/uploads/2026/11/wildebeest-serengeti_11zon.jpg | 6-day-tanzania-safari
+2026-12-25 | https://divulgeadventures.com/wp-content/uploads/2026/10/ngorongoro-crater-lodges.jpg | 6-day-tanzania-safari
+2026-12-25 | https://divulgeadventures.com/wp-content/uploads/2026/10/large-flock-of-flamingos-in-the-serengeti-tanzania.jpg | 6-day-tanzania-safari

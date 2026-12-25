@@ -4,6 +4,12 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-25 07:55 | Market agent us-canada (owner sprint, post 1)
+- "Only a Week Off? How a Six Day Tanzania Safari Itinerary Fits Tarangire, the Serengeti and the Crater" https://divulgeadventures.com/6-day-tanzania-safari/ (SEO title "6 Day Tanzania Safari Itinerary: The Best Short Route"; queue row 20; keyword refined to "6 day tanzania safari"; TOPIC_BANK TZ-020 done). Status publish, scheduled 2026-12-25 08:00 +03:00; review score 9; about 2,650 words; validate.py PASS.
+- Built on the 6 Days 5 Nights Northern Tanzania Safari (US$2,649 / 3,680 / 5,300, child US$1,250) and the 8 Day Midrange Tanzania Safari (US$2,725), compared with the 5 day lodge (US$2,195) and camping (US$1,280) trips and the 4-day Serengeti fly-in (US$3,392). Facts reused from posts checked this month (TANAPA and NCAA fees, US$100 US visa, US$44 inbound insurance, State Department Level 2, KLM via Amsterdam); no new pages opened. Field note: holiday supplements.
+- Images: featured + 5 body, all owner photos chosen from titles (not viewed), 0 Unsplash, no credits; all last used 7-16 Dec. Competitor check: 1 search (top results are operator listings with one fixed route and no comparison).
+- Row 19 (12 day tanzania safari itinerary) skip: overlaps /14-day-tanzania-safari/ and we sell no 12 day Tanzania trip. Catch-up check skipped per the sprint rule. Could not open: none.
+
 ## 2026-12-24 20:10 Trip Optimiser
 - Done (Rank Math 90+ pass, existing files updated): 4-Day Serengeti Wildebeest Migration Safari (9518, "4 day wildebeest migration safari", tanzania-9518-4-day-serengeti-wildebeest-migration-safari.json), 8 Day Family Tanzania and Zanzibar Safari (9511, "tanzania and zanzibar safari", tanzania-9511-8-day-family-tanzania-and-zanzibar-safari.json). Both pass validate_trip.py and trip_rankmath_check.py (about 3,640 and 3,510 words; density 0.69% and 0.77%). Old keywords had "serengeti", "8", "day" and "family", which are not in the slugs, so the keywords now use only slug words. Slugs unchanged, no force_slug.
 - Catch-up: none owed (23 Dec has 3 Trip Optimiser runs).
