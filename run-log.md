@@ -4,6 +4,24 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-26 11:40 Trip Optimiser
+- Done (Rank Math 90+ pass, existing creation files updated in place): 10 Days Mt Kenya North Face Rock Climb via Kamweti Route (12529, "mount kenya north face climb", climb-kenya-10-days-mt-kenya-north-face-climb-kamweti-route.json), 10 Days Mount Kenya Trek with Samburu, Ol Pejeta and Masai Mara (12527, "mount kenya trek and safari", climb-kenya-10-days-mount-kenya-trek-samburu-ol-pejeta-masai-mara.json). Both pass validate_trip.py and trip_rankmath_check.py (about 3,680 and 3,410 words; density 0.76% and 0.79%). As with 12545, the draft files got "id", status "publish", force_slug false, revision 5 and the LIVE slug (the files still held the old draft slugs). Old keywords were too long (12529) or had "day", which is not in the slug (12527). SEO titles now have "Best" and the day count. FAQ answers wrapped in <p>. No force_slug. US$ only.
+- Catch-up: none owed (25 Dec has 3+ Trip Optimiser runs).
+- Checks: one best-season answer everywhere (12529: late June to early October, Jan-Feb favours Nelion, avoid April, May and November; 12527: Jan-Feb and late June to early October, migration July to October). Price in text = price box (12529 From USD 2,890, a climb, so no tiers; 12527 USD 2,750 / 3,990 / 5,930 as in fixes/2026-12-14-02, which matches the quick method for 6 lodge nights; "6 guests, low season" stated). KWS (both) and Narok County (12527) linked "checked December 2026". Deposit/payment FAQ (30% to 40%, balance 2 to 4 weeks, terms link) and 5 FAQs each; eTA covered in includes/excludes. Green-logo WhatsApp pill, WhatsApp and quote links in the first third.
+- Photos (all viewed this run): 12529 4 owner + 0 Unsplash (snow-capped Batian and Nelion featured; Mount Kenya from Nanyuki, the Mweiga road and Lamuria). 12527 9 owner + 0 Unsplash (Mount Kenya from Nanyuki featured; Mweiga road, Samburu gerenuk and Beisa oryx, Ol Pejeta white rhino, Naivasha pelican, Mara elephant; Samburu giraffe and Hell's Gate gorge in the overview). Dropped both trips' current galleries (1-5-mount-kenya-north-face-climb-via-kamweti, 1-5-10-day-mt-kenya-trek-and-safari): 259 to 738 px wide. Not used: "mount-kenya-range-rising-above-the-clouds" (Mount Kenya not visible, only plains and clouds), DSC_0031 and DSC_1572 (a hiker is the main subject). No credits. Unsplash connector failed to connect, so 12529 has 3 gallery photos plus the featured image.
+- Fixed:
+  - Both: the old overviews said "we quote every climb personally" with no price, although the pages show From $2,890 and From $2,750; the new overviews and price boxes use those prices.
+  - Itineraries left word for word: no typos found.
+  - No wrong tags seen on either page or the Related Trips cards; no trip showing another trip's FAQ; no title typos.
+- Price tiers: the live price list could not be opened (permission request not answered, 4th run in a row). Not retried, so no new trips tiered.
+- OWNER to decide:
+  - Price tiers stalled 4 runs: please allow https://divulgeadventures.com/wp-json/dvg/v1/trip-prices for this task.
+  - 12527: lodge names you could not settle from the page. No safari lodge is named on any day (the page says "we confirm the exact properties in your quote"). Please give the mid-range lodges for Samburu (2 nights), Ol Pejeta, Lake Naivasha and the Masai Mara (2 nights) so the itinerary can name one per night.
+  - 12529: please check the camp names on the Kamweti route. Day 3 camps at "Thegu River", which I know from the north-west side of the mountain (Burguret area), not the southern Kamweti approach. I left the page text unchanged.
+  - Both: please upload 3 or 4 full-size (1,600 px+) Mount Kenya trail photos (Kamweti forest, Mackinder's or Shipton's Camp, Point Lenana, the North Face) with no person as the main subject. The current uploads are too small.
+- Could not open: https://divulgeadventures.com/wp-json/dvg/v1/trip-prices (permission request not answered).
+- Next: R80 7-days-mt-kenya-north-face-climb-batian (12535), R81 8-days-nelion-and-batian-climb-mount-kenya (12539).
+
 ## 2026-12-26 09:25 Trip Optimiser
 - Done (Rank Math 90+ pass, existing files updated): 4-Day Hell's Gate, Naivasha, Nakuru & Masai Mara Safari (6824, "naivasha nakuru masai mara safari", kenya-6824-4-day-naivasha-nakuru-and-masai-mara-safari.json), 8 Days Kilimanjaro Marangu Route (12545, "8 day kilimanjaro marangu route", climb-tanzania-kilimanjaro-marangu-route-acclimatisation-day.json). Both pass validate_trip.py and trip_rankmath_check.py (about 4,060 and 3,130 words; density 0.74% and 0.86%). 6824's old keyword had "and", which is not in the slug, so the keyword now uses only slug words. SEO titles now have "Best" and the day count. FAQ answers wrapped in <p>. Slugs unchanged, no force_slug. US$ only.
 - Catch-up: none owed (25 Dec has 3+ Trip Optimiser runs).

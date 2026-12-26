@@ -99,8 +99,8 @@ Every trip below scored under 90 in Rank Math on 7 Dec 2026 (most 45-67). Work t
 | R73 | Kenya | full-day-corporate-team-building-at-burudani-adventure-park | 6861 | done 2026-12-25 | burudani corporate team building | kenya-6861-full-day-corporate-team-building-at-burudani-adventure-park.json |
 | R75 | Kenya | 4-day-naivasha-nakuru-masai-mara-safari | 6824 | done 2026-12-26 | naivasha nakuru masai mara safari | kenya-6824-4-day-naivasha-nakuru-and-masai-mara-safari.json |
 | R77 | Tanzania | 8-day-kilimanjaro-marangu-route | 12545 | done 2026-12-26 | 8 day kilimanjaro marangu route | climb-tanzania-kilimanjaro-marangu-route-acclimatisation-day.json |
-| R78 | Kenya | mount-kenya-north-face-climb-via-kamweti | 12529 | todo |  |  |
-| R79 | Kenya | 10-days-mount-kenya-trek-and-safari | 12527 | todo |  |  |
+| R78 | Kenya | mount-kenya-north-face-climb-via-kamweti | 12529 | done 2026-12-26 | mount kenya north face climb | climb-kenya-10-days-mt-kenya-north-face-climb-kamweti-route.json |
+| R79 | Kenya | 10-days-mount-kenya-trek-and-safari | 12527 | done 2026-12-26 | mount kenya trek and safari | climb-kenya-10-days-mount-kenya-trek-samburu-ol-pejeta-masai-mara.json |
 | R80 | Kenya | 7-days-mt-kenya-north-face-climb-batian | 12535 | todo |  |  |
 | R81 | Kenya | 8-days-nelion-and-batian-climb-mount-kenya | 12539 | todo |  |  |
 | R82 | Kenya | 8-days-mount-kenya-climb-and-safari | 12537 | todo |  |  |
