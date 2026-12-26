@@ -1,0 +1,19 @@
+{
+ "note": "Trip Optimiser, 26 Dec 2026: 6824 Includes 'Complementary' -> 'Complimentary'; 6824 Trip Info Transportation '4X4 Safari Landcruise Jeep' -> 'Land Cruiser Jeep'.",
+ "changes": [
+  {
+   "type": "trip_cost",
+   "id": 6824,
+   "find": "Complementary",
+   "replace": "Complimentary",
+   "count": 1
+  },
+  {
+   "type": "trip_fact",
+   "id": 6824,
+   "find": "Landcruise Jeep",
+   "replace": "Land Cruiser Jeep",
+   "count": 1
+  }
+ ]
+}

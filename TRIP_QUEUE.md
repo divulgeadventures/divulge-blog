@@ -97,8 +97,8 @@ Every trip below scored under 90 in Rank Math on 7 Dec 2026 (most 45-67). Work t
 | R68 | Kenya | sopa-lodges-circuit-amboseli-to-mara | 7460 | done 2026-12-25 | amboseli to mara sopa lodges | kenya-7460-7-day-kenya-sopa-lodges-safari.json |
 | R71 | Kenya | best-of-amboseli-masai-mara-safari | 7364 | done 2026-12-25 | amboseli masai mara safari | kenya-7364-6-day-amboseli-and-masai-mara-safari.json |
 | R73 | Kenya | full-day-corporate-team-building-at-burudani-adventure-park | 6861 | done 2026-12-25 | burudani corporate team building | kenya-6861-full-day-corporate-team-building-at-burudani-adventure-park.json |
-| R75 | Kenya | 4-day-naivasha-nakuru-masai-mara-safari | 6824 | todo |  | kenya-6824-4-day-naivasha-nakuru-and-masai-mara-safari.json |
-| R77 | Kenya | 8-day-kilimanjaro-marangu-route | 12545 | todo |  |  |
+| R75 | Kenya | 4-day-naivasha-nakuru-masai-mara-safari | 6824 | done 2026-12-26 | naivasha nakuru masai mara safari | kenya-6824-4-day-naivasha-nakuru-and-masai-mara-safari.json |
+| R77 | Tanzania | 8-day-kilimanjaro-marangu-route | 12545 | done 2026-12-26 | 8 day kilimanjaro marangu route | climb-tanzania-kilimanjaro-marangu-route-acclimatisation-day.json |
 | R78 | Kenya | mount-kenya-north-face-climb-via-kamweti | 12529 | todo |  |  |
 | R79 | Kenya | 10-days-mount-kenya-trek-and-safari | 12527 | todo |  |  |
 | R80 | Kenya | 7-days-mt-kenya-north-face-climb-batian | 12535 | todo |  |  |
