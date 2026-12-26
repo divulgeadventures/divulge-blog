@@ -1,0 +1,25 @@
+{
+ "changes": [
+  {
+   "type": "trip_cost",
+   "id": 9493,
+   "find": "\r\nFlight to Zanzibar",
+   "replace": "",
+   "count": 1
+  },
+  {
+   "type": "trip_cost",
+   "id": 9493,
+   "find": "\nFlight to Zanzibar",
+   "replace": "",
+   "count": 1
+  },
+  {
+   "type": "trip_cost",
+   "id": 9493,
+   "find": "International and domestic flights",
+   "replace": "International and domestic flights (the Zanzibar flight is extra)",
+   "count": 1
+  }
+ ]
+}

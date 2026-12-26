@@ -4,6 +4,10 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-26 12:55 | Owner fix: Zanzibar flight on the 5 day northern Tanzania trip (9493)
+- Owner confirmed on 26 Dec: the Seronera to Zanzibar flight is NOT included. Corrected in the trip's Includes and Excludes lists (fixes/2026-12-26-02), overview, highlights and FAQ, and stated in the zanzibar-holidays post. Prices unchanged.
+- Still to correct, waiting for the owner's OK: tanzania-safari-from-france says the flight is included; the price tables in tanzania-safari-from-spain and serengeti-safari-cost list the trip with a Zanzibar flight and do not say it is extra.
+
 ## 2026-12-26 12:50 | Refresh (temporary rewrites task)
 - "Which Coast, Which Month, How Many Nights? Planning Zanzibar Holidays Around the Tide and the Rain" https://divulgeadventures.com/zanzibar-holidays/ (SEO title "Zanzibar Holidays Made Easy: Pick From 4 Great Bases"). The rewrite held on 25 Dec, unchanged. Review score 9; about 2,600 words; validate.py PASS.
 - Owner approved in chat on 26 Dec: quality_gates.py now exempts zanzibar-holidays from the overlap check against safari-from-zanzibar only. All other checks still apply to it.
