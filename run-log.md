@@ -13,13 +13,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
   - Both: the old overviews said "we quote every climb personally" with no price, although the pages show From $2,890 and From $2,750; the new overviews and price boxes use those prices.
   - Itineraries left word for word: no typos found.
   - No wrong tags seen on either page or the Related Trips cards; no trip showing another trip's FAQ; no title typos.
-- Price tiers: the live price list could not be opened (permission request not answered, 4th run in a row). Not retried, so no new trips tiered.
+- Price tiers: the first request was not answered, but the owner asked for it again at 11:55 and the live price list then opened (187 trips, 150 with tiers). No untiered trips left: all 37 trips without tiers are excluded by the rules. They are 11 day trips or excursions (14742, 14847-14877, 10970), 6 budget-tier trips (13674, 13676, 13678, 13680, 13063, 11562), 15 pure climbs or treks (Kilimanjaro, Mount Kenya, Rwenzori), 3 Rwanda day trips (11529, 11533, 11535), the Burudani team building day (6861) and 12529 (a climb, from USD 2,890). Each keeps its single price. No fixes file needed.
 - OWNER to decide:
-  - Price tiers stalled 4 runs: please allow https://divulgeadventures.com/wp-json/dvg/v1/trip-prices for this task.
+  - The price list opens only when someone answers the permission request. Scheduled runs will keep missing it unless https://divulgeadventures.com/wp-json/dvg/v1/trip-prices is allowed permanently. With no untiered trips left, this only matters for new trips.
   - 12527: lodge names you could not settle from the page. No safari lodge is named on any day (the page says "we confirm the exact properties in your quote"). Please give the mid-range lodges for Samburu (2 nights), Ol Pejeta, Lake Naivasha and the Masai Mara (2 nights) so the itinerary can name one per night.
   - 12529: please check the camp names on the Kamweti route. Day 3 camps at "Thegu River", which I know from the north-west side of the mountain (Burguret area), not the southern Kamweti approach. I left the page text unchanged.
   - Both: please upload 3 or 4 full-size (1,600 px+) Mount Kenya trail photos (Kamweti forest, Mackinder's or Shipton's Camp, Point Lenana, the North Face) with no person as the main subject. The current uploads are too small.
-- Could not open: https://divulgeadventures.com/wp-json/dvg/v1/trip-prices (permission request not answered).
+- Could not open: none (the price list opened on the second request).
 - Next: R80 7-days-mt-kenya-north-face-climb-batian (12535), R81 8-days-nelion-and-batian-climb-mount-kenya (12539).
 
 ## 2026-12-26 09:25 Trip Optimiser
