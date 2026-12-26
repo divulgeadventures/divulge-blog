@@ -4,6 +4,24 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-26 17:20 Trip Optimiser
+- Done (Rank Math 90+ pass, existing creation files updated in place): 8 Days Mount Kenya Climb and Kenya Safari (12537, "mount kenya climb and safari", climb-kenya-8-days-mount-kenya-climb-and-safari.json), 7 Days Mt Kenya Lakes Trek from Naro Moru to Rutundu (12533, "naro moru to rutundu trek", climb-kenya-7-days-mt-kenya-lakes-trek-naro-moru-rutundu.json). Both pass validate_trip.py and trip_rankmath_check.py (about 3,350 and 3,070 words; density 0.87% and 0.91%). As with 12535 and 12539, the draft files got "id", status "publish", force_slug false and revision 5; their slugs already matched the live URLs. Keywords use only slug words ("to" is ignored by the check). SEO titles now have "Best" and the day count. FAQ answers wrapped in <p>. No force_slug. US$ only.
+- Catch-up: none owed (25 Dec has 3+ Trip Optimiser runs).
+- Checks: one best-season answer everywhere (both: January to February and late June to early October; 12537 adds the migration July to October; avoid April, May and November). Price in text = price box (12537 USD 1,950 / 2,780 / 4,070 as on the page, which matches the quick method for 4 lodge nights, "6 guests, low season" stated; 12533 From USD 1,290, a trek, so single price, no tiers). KWS linked "checked December 2026" on both, plus Ol Pejeta and Narok County on 12537. Kenya eTA post linked, deposit/payment FAQ (30% to 40%, balance 2 to 4 weeks, terms link), 5 FAQs each, green-logo WhatsApp pill, WhatsApp and quote links in the first third. 12537 links to the 10-day trek and safari; 12533 links to the 5 day lakes trek.
+- Photos: 12537 7 owner + 0 Unsplash (snow-capped peaks featured; Mount Kenya from Nanyuki and the Mweiga road, Ol Pejeta white rhino, Naivasha pelican, Hell's Gate gorge, Mara elephant). 12533 4 owner + 0 Unsplash (snow-capped peaks featured; Nanyuki, Mweiga road, Lamuria). Dropped both trips' current galleries (MOUNTKK, (b)-(e) Mt kenya climb, and the five *naro-moru-to-rutundu* uploads): 638 to 738 px wide, checked this run. No credits. Unsplash connector failed to connect, so 12533 has 3 gallery photos plus the featured image.
+- Fixed:
+  - Both: the old overviews said "we quote every climb personally" with no price, although the pages show From $1,950 (with tiers) and From $1,290; the new overviews and price boxes use those prices.
+  - 12533: new `itinerary` field, word for word except day 4, "Lake Ellis at about 3,300 m" changed to "about 3,470 m", which matches the 12537 page and our Mount Kenya climb posts.
+  - 12537 itinerary left word for word: no typos found.
+  - No wrong tags seen on either page or the Related Trips cards; no trip showing another trip's FAQ; no title typos.
+- Price tiers: paused, no new trips (highest trip ID in site-data/trips.json is 14877).
+- OWNER to decide:
+  - 12537: lodge names you could not settle from the page. No safari lodge is named on any day ("we confirm the exact lodges in your quote"). Please give the mid-range lodges for Ol Pejeta, Lake Naivasha and the Masai Mara (2 nights) so the itinerary can name one per night.
+  - 12533: please check day 1, which walks "about 4 km (3 to 4 hours)" from the Met Station (3,050 m) to Lake Hohnel (3,950 m); 900 m of climb in 4 km looks short. Left unchanged.
+  - Both: as for the other Mount Kenya trips, please upload 3 or 4 full-size (1,600 px+) photos from the trails (Lake Ellis, Lake Michaelson, Lake Alice, giant lobelias, Point Lenana) with no person as the main subject. The trip uploads are under 740 px.
+- Could not open: none.
+- Next: R84 5-days-mt-kenya-burguret-chogoria-traverse (12531), R85 8-day-kilimanjaro-machame-route (12543).
+
 ## 2026-12-26 14:25 Trip Optimiser
 - Done (Rank Math 90+ pass, existing creation files updated in place): 7 Days Mt Kenya North Face Rock Climb to Batian (12535, "mt kenya batian climb", climb-kenya-7-days-mt-kenya-north-face-climb-batian.json), 8 Days Nelion and Batian Technical Climb on Mount Kenya (12539, "nelion and batian climb", climb-kenya-8-days-nelion-and-batian-climb-mount-kenya.json). Both pass validate_trip.py and trip_rankmath_check.py (about 3,260 and 3,200 words; density 0.83% and 0.84%). As with 12529 and 12527, the draft files got "id", status "publish", force_slug false and revision 5; their slugs already matched the live URLs. 12535's old keyword had "day" and "north face" words that the check wanted from the slug, so it now uses only slug words. SEO titles now have "Best" and the day count. FAQ answers wrapped in <p>. No force_slug. US$ only.
 - Catch-up: none owed (25 Dec has 3+ Trip Optimiser runs).
