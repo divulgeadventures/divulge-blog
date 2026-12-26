@@ -4,6 +4,23 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-26 23:15 Trip Optimiser
+- Done (Rank Math 90+ pass, existing creation files updated in place): 9 Days Kilimanjaro Lemosho Route (12549, "9 day kilimanjaro lemosho route", climb-tanzania-kilimanjaro-lemosho-route-7-day-climb.json), 9 Days Kilimanjaro Machame Route (12553, "9 day kilimanjaro machame route", climb-tanzania-kilimanjaro-machame-route-7-day-climb.json). Both pass validate_trip.py and trip_rankmath_check.py (about 3,050 and 3,115 words; density 0.85% and 0.87%). As with 12543, the draft files got "id", status "publish", force_slug false and revision 5; their slugs already matched the live URLs and the keywords use only slug words. SEO titles now have "Best" and the day count. FAQ answers wrapped in <p>, 5 each. No force_slug. US$ only.
+- Catch-up: none owed (25 Dec has 3+ Trip Optimiser runs).
+- Checks: one best-season answer everywhere (both: January to mid-March and June to October, rain in April, May and November; 12549 adds that the western forest is very wet in April and May, as on the page). Price in text = price box (12549 From USD 2,690, 12553 From USD 2,490; climbs, so single price, no tiers). TANAPA linked "checked December 2026". Tanzania visa post linked in the excludes, deposit/payment FAQ (30% to 40%, balance 2 to 4 weeks, terms link), green-logo WhatsApp pill, WhatsApp and quote links in the first third. 12549 links to the 10 day Lemosho route; 12553 links to the 8 day Machame route; both link best-time, routes, Lemosho vs Machame, group climb and climb cost guides.
+- Photos (viewed this run): 5 owner + 0 Unsplash per trip. 12549 featured: Uhuru Peak summit sign (1,600 px); 12553 featured: Kibo above the clouds with elephants (2,000 px). Galleries: Uhuru sign or Kibo, giraffes below Kilimanjaro, elephants below Kilimanjaro in Amboseli, zebras below Kilimanjaro. Dropped the trips' own uploads (mt-kilimanjaro-Lemosho-Route-8-Day-Climb, Lemosho-Route-8-Day-Climb, mt-kilimanjaro-machame-route-7-day-climb, machame-route-*, mt-kilimanjaro-hike/climb): trekkers are the main subject or under 1,100 px. Not used: lemosho-vs-machame glacier photo (1,080 px), herd-of-elephants-crossing (a smaller copy of kenya-christmas-safari). Fixed the wrong alts the pages showed ("mt kilimanjaro Lemosho Route 7 Day Climb" on the 9 day trip, "8 day Kilimanjaro Marangu route" on the Uhuru sign). No credits. Unsplash connector failed to connect.
+- Fixed:
+  - Both: the old overviews said "we quote every climb personally" with no price, although the pages show From $2,690 and From $2,490; the new overviews and price boxes use those prices.
+  - 12553: new `itinerary` field, word for word except day 7, which offered two camps ("continue to Millennium or Mweka Camp"); kept the first, "Millennium Camp", and used it in the overview and FAQ (the old FAQ said "Millennium or Mweka camps").
+  - 12549 itinerary left word for word: no typos or conflicting camp names found.
+  - No wrong tags seen on either page or the Related Trips cards; no trip showing another trip's FAQ; no title typos.
+- Price tiers: paused, no new trips (highest trip ID in site-data/trips.json is 14877).
+- OWNER to decide:
+  - Both: lodge names you could not settle from the page. The two Moshi hotel nights name no hotel (same as 12543). Please give the hotel so the itineraries and FAQs can name it.
+  - Both: please upload 3 or 4 full-size (1,600 px+) trail photos with no person as the main subject (Lemosho forest or colobus, Shira Plateau, Lava Tower, Barranco Wall, Karanga, Barafu). Both galleries show Kilimanjaro from the plains only, apart from the Uhuru sign.
+- Could not open: none.
+- Next: R88 10-day-kilimanjaro-lemosho-route (12551), R89 9-day-kilimanjaro-rongai-route (12555).
+
 ## 2026-12-26 20:18 Trip Optimiser
 - Done (Rank Math 90+ pass, existing creation files updated in place): 5 Days Mt Kenya Burguret to Chogoria Traverse (12531, "mt kenya burguret chogoria traverse", climb-kenya-5-days-mt-kenya-burguret-chogoria-traverse.json), 8 Days Kilimanjaro Machame Route (12543, "8 day kilimanjaro machame route", climb-tanzania-kilimanjaro-machame-route-6-day-climb.json). Both pass validate_trip.py and trip_rankmath_check.py (about 3,040 and 2,970 words; density 0.85% and 0.88%). As with 12533 and 12537, the draft files got "id", status "publish", force_slug false and revision 5; their slugs already matched the live URLs. 12531's old keyword "burguret chogoria traverse" was too short for the validator, so it now has "mt kenya" in front (all slug words). SEO titles now have "Best" and the day count. FAQ answers wrapped in <p>, 5 each. No force_slug. US$ only.
 - Catch-up: none owed (25 Dec has 3+ Trip Optimiser runs).
