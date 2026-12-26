@@ -4,6 +4,10 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-26 18:48 | Nothing to do
+- Today's work is complete: 2 new posts dated 26 Dec (ol-pejeta-vs-lewa, how-to-choose-a-safari-operator) and the daily refresh done (REFRESH_QUEUE.md zanzibar-holidays marked done 2026-12-26). No catch-up owed (24 and 25 Dec both have 2 new posts). No post changes this run.
+- Could not open: none.
+
 ## 2026-12-26 17:20 Trip Optimiser
 - Done (Rank Math 90+ pass, existing creation files updated in place): 8 Days Mount Kenya Climb and Kenya Safari (12537, "mount kenya climb and safari", climb-kenya-8-days-mount-kenya-climb-and-safari.json), 7 Days Mt Kenya Lakes Trek from Naro Moru to Rutundu (12533, "naro moru to rutundu trek", climb-kenya-7-days-mt-kenya-lakes-trek-naro-moru-rutundu.json). Both pass validate_trip.py and trip_rankmath_check.py (about 3,350 and 3,070 words; density 0.87% and 0.91%). As with 12535 and 12539, the draft files got "id", status "publish", force_slug false and revision 5; their slugs already matched the live URLs. Keywords use only slug words ("to" is ignored by the check). SEO titles now have "Best" and the day count. FAQ answers wrapped in <p>. No force_slug. US$ only.
 - Catch-up: none owed (25 Dec has 3+ Trip Optimiser runs).
