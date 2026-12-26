@@ -105,8 +105,8 @@ Every trip below scored under 90 in Rank Math on 7 Dec 2026 (most 45-67). Work t
 | R81 | Kenya | 8-days-nelion-and-batian-climb-mount-kenya | 12539 | done 2026-12-26 | nelion and batian climb | climb-kenya-8-days-nelion-and-batian-climb-mount-kenya.json |
 | R82 | Kenya | 8-days-mount-kenya-climb-and-safari | 12537 | done 2026-12-26 | mount kenya climb and safari | climb-kenya-8-days-mount-kenya-climb-and-safari.json |
 | R83 | Kenya | 7-days-mt-kenya-lakes-trek-naro-moru-rutundu | 12533 | done 2026-12-26 | naro moru to rutundu trek | climb-kenya-7-days-mt-kenya-lakes-trek-naro-moru-rutundu.json |
-| R84 | Kenya | 5-days-mt-kenya-burguret-chogoria-traverse | 12531 | todo |  |  |
-| R85 | Kenya | 8-day-kilimanjaro-machame-route | 12543 | todo |  |  |
+| R84 | Kenya | 5-days-mt-kenya-burguret-chogoria-traverse | 12531 | done 2026-12-26 | mt kenya burguret chogoria traverse | climb-kenya-5-days-mt-kenya-burguret-chogoria-traverse.json |
+| R85 | Kenya | 8-day-kilimanjaro-machame-route | 12543 | done 2026-12-26 | 8 day kilimanjaro machame route | climb-tanzania-kilimanjaro-machame-route-6-day-climb.json |
 | R86 | Kenya | 9-day-kilimanjaro-lemosho-route | 12549 | todo |  |  |
 | R87 | Kenya | 9-day-kilimanjaro-machame-route | 12553 | todo |  |  |
 | R88 | Kenya | 10-day-kilimanjaro-lemosho-route | 12551 | todo |  |  |

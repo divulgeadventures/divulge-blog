@@ -4,6 +4,23 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-26 20:18 Trip Optimiser
+- Done (Rank Math 90+ pass, existing creation files updated in place): 5 Days Mt Kenya Burguret to Chogoria Traverse (12531, "mt kenya burguret chogoria traverse", climb-kenya-5-days-mt-kenya-burguret-chogoria-traverse.json), 8 Days Kilimanjaro Machame Route (12543, "8 day kilimanjaro machame route", climb-tanzania-kilimanjaro-machame-route-6-day-climb.json). Both pass validate_trip.py and trip_rankmath_check.py (about 3,040 and 2,970 words; density 0.85% and 0.88%). As with 12533 and 12537, the draft files got "id", status "publish", force_slug false and revision 5; their slugs already matched the live URLs. 12531's old keyword "burguret chogoria traverse" was too short for the validator, so it now has "mt kenya" in front (all slug words). SEO titles now have "Best" and the day count. FAQ answers wrapped in <p>, 5 each. No force_slug. US$ only.
+- Catch-up: none owed (25 Dec has 3+ Trip Optimiser runs).
+- Checks: one best-season answer everywhere (12531: January to February and late June to early October, avoid April, May and November; 12543: January to mid-March and June to October, rain in April, May and November). Price in text = price box (12531 From USD 1,225, 12543 From USD 2,290; both climbs, so single price, no tiers). KWS (12531) and TANAPA (12543) linked "checked December 2026". Kenya eTA / Tanzania visa posts linked (12543 has a visa FAQ), deposit/payment FAQ (30% to 40%, balance 2 to 4 weeks, terms link), green-logo WhatsApp pill, WhatsApp and quote links in the first third. 12531 links to the 5 day Sirimon to Chogoria traverse; 12543 links to the 9 day Machame route, plus best-time, routes, Lemosho vs Machame, group climb and climb cost guides.
+- Photos (viewed this run): 12531 6 owner + 0 Unsplash (featured: the trip's own 3,000 px moorland photo with small trekkers; gallery: Mount Kenya from a distance, Nanyuki, the Mweiga road, Lamuria, Beisa oryx at Lewa). Dropped the trip's other four uploads (mt-, MOUNT-...-1, kenya-, Mkenya-burguret-chogoria-traverse): 447 to 638 px. 12543 5 owner + 0 Unsplash (featured: Uhuru Peak summit sign, 1,600 px; gallery: Kilimanjaro above the plains with giraffes, Kibo above the clouds with elephants, elephants below Kilimanjaro in Amboseli, Kilimanjaro with zebras). The page had no featured image or gallery before. Not used: the machame-route and mt-kilimanjaro-climb/hike uploads, because a trekker or group is the main subject or they are under 1,100 px. No credits. Unsplash connector failed to connect.
+- Fixed:
+  - Both: the old overviews said "we quote every climb personally" with no price, although the pages show From $1,225 and From $2,290; the new overviews and price boxes use those prices.
+  - Both itineraries left word for word: no typos or conflicting camp names found.
+  - No wrong tags seen on either page or the Related Trips cards; no trip showing another trip's FAQ; no title typos.
+- Price tiers: paused, no new trips (highest trip ID in site-data/trips.json is 14877).
+- OWNER to decide:
+  - 12531: lodge names you could not settle from the page. Day 4 ends at "camp on the lower Chogoria route" with no camp named (the overview now just says "a camp on the lower Chogoria route"). Please name it (for example Lake Ellis, Mintos or the Chogoria roadhead bandas) so the itinerary can say where you sleep.
+  - 12543: lodge names you could not settle from the page. The two Moshi hotel nights name no hotel. Please give the hotel so the itinerary and FAQ can name it.
+  - Both: please upload 3 or 4 full-size (1,600 px+) trail photos with no person as the main subject (12531: Highland Castle, Hausberg Col, Hall Tarns, the Gorges Valley; 12543: Shira Plateau, Lava Tower, Barranco Wall, Barafu). 12543's gallery currently shows Kilimanjaro from the Amboseli side only.
+- Could not open: none.
+- Next: R86 9-day-kilimanjaro-lemosho-route (12549), R87 9-day-kilimanjaro-machame-route (12553).
+
 ## 2026-12-26 18:48 | Nothing to do
 - Today's work is complete: 2 new posts dated 26 Dec (ol-pejeta-vs-lewa, how-to-choose-a-safari-operator) and the daily refresh done (REFRESH_QUEUE.md zanzibar-holidays marked done 2026-12-26). No catch-up owed (24 and 25 Dec both have 2 new posts). No post changes this run.
 - Could not open: none.
