@@ -6,7 +6,9 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ## 2026-12-26 12:55 | Owner fix: Zanzibar flight on the 5 day northern Tanzania trip (9493)
 - Owner confirmed on 26 Dec: the Seronera to Zanzibar flight is NOT included. Corrected in the trip's Includes and Excludes lists (fixes/2026-12-26-02), overview, highlights and FAQ, and stated in the zanzibar-holidays post. Prices unchanged.
-- Still to correct, waiting for the owner's OK: tanzania-safari-from-france says the flight is included; the price tables in tanzania-safari-from-spain and serengeti-safari-cost list the trip with a Zanzibar flight and do not say it is extra.
+- Owner then confirmed the flight cost is not included, so three older posts were corrected too, flight wording only: tanzania-safari-from-france, tanzania-safari-from-spain, serengeti-safari-cost (posts/refresh-2026-12-26-flight-*.json). The Spain FAQ data also had US$1,260 and US$2,160 where the post says US$1,280 and US$2,195; it now matches the post and trip pages.
+- These three are partial updates, like the 25 Dec currency files: category, tags and SEO fields are left out so the live values stay. validate.py therefore reports missing fields; it also flags two older 1,080 px images in serengeti-safari-cost, not changed.
+- Timing: the sync handles 3 files an hour and is still working through the 114 currency files of 25 Dec, so these and the zanzibar-holidays rewrite wait behind them.
 
 ## 2026-12-26 12:50 | Refresh (temporary rewrites task)
 - "Which Coast, Which Month, How Many Nights? Planning Zanzibar Holidays Around the Tide and the Rain" https://divulgeadventures.com/zanzibar-holidays/ (SEO title "Zanzibar Holidays Made Easy: Pick From 4 Great Bases"). The rewrite held on 25 Dec, unchanged. Review score 9; about 2,600 words; validate.py PASS.
