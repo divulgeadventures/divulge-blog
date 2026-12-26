@@ -1826,3 +1826,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-25 | https://divulgeadventures.com/wp-content/uploads/2026/04/Divulge-Adventures-31-scaled.jpg | kenya-safari-in-december
 2026-12-25 | https://divulgeadventures.com/wp-content/uploads/2025/12/4527-x-2741divulge_adventures_1-44-scaled.jpg | kenya-safari-in-december
 2026-12-25 | https://divulgeadventures.com/wp-content/uploads/2026/11/girls-trip-to-kenya-3.jpg | kenya-safari-in-december
+2026-12-26 | https://divulgeadventures.com/wp-content/uploads/2025/11/Divulge-Adventures-Olpejeta-Conservancy.jpeg | ol-pejeta-vs-lewa
+2026-12-26 | https://divulgeadventures.com/wp-content/uploads/2025/11/beisa-oryx-at-lewa-conservancy-with-mount-kenya-in-the-background.jpg | ol-pejeta-vs-lewa
+2026-12-26 | https://divulgeadventures.com/wp-content/uploads/2025/12/4527-x-2741divulge_adventures_1-49-scaled.jpg | ol-pejeta-vs-lewa
+2026-12-26 | https://divulgeadventures.com/wp-content/uploads/2026/10/black-rhino-mother-and-calf-in-lewa-conservancy-kenya.jpg | ol-pejeta-vs-lewa
+2026-12-26 | https://divulgeadventures.com/wp-content/uploads/2025/11/5724-x-4000divulge_adventures-scaled.jpg | ol-pejeta-vs-lewa
+2026-12-26 | https://divulgeadventures.com/wp-content/uploads/2025/11/snow-capped-peaks-of-mount-kenya-seen-from-a-distance.jpg | ol-pejeta-vs-lewa
