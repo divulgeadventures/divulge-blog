@@ -4,6 +4,22 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-26 14:25 Trip Optimiser
+- Done (Rank Math 90+ pass, existing creation files updated in place): 7 Days Mt Kenya North Face Rock Climb to Batian (12535, "mt kenya batian climb", climb-kenya-7-days-mt-kenya-north-face-climb-batian.json), 8 Days Nelion and Batian Technical Climb on Mount Kenya (12539, "nelion and batian climb", climb-kenya-8-days-nelion-and-batian-climb-mount-kenya.json). Both pass validate_trip.py and trip_rankmath_check.py (about 3,260 and 3,200 words; density 0.83% and 0.84%). As with 12529 and 12527, the draft files got "id", status "publish", force_slug false and revision 5; their slugs already matched the live URLs. 12535's old keyword had "day" and "north face" words that the check wanted from the slug, so it now uses only slug words. SEO titles now have "Best" and the day count. FAQ answers wrapped in <p>. No force_slug. US$ only.
+- Catch-up: none owed (25 Dec has 3+ Trip Optimiser runs).
+- Checks: one best-season answer everywhere (12535: late June to early October, Jan-Feb favours Nelion, avoid April, May and November; 12539: December to March, North Face late June to early October). Price in text = price box (12535 From USD 2,190, 12539 From USD 2,390; both climbs, so single price, no tiers). KWS linked "checked December 2026", Kenya eTA post linked, deposit/payment FAQ (30% to 40%, balance 2 to 4 weeks, terms link), 5 FAQs each, green-logo WhatsApp pill, WhatsApp and quote links in the first third. Each trip links to the other and to the 10-day Kamweti climb where relevant.
+- Photos (viewed this run): 5 owner + 0 Unsplash per trip (snow-capped Batian and Nelion featured; Mount Kenya from Nanyuki, the Mweiga road and Lamuria, and Beisa oryx at Lewa with the peaks behind). Dropped both trips' current galleries (1-5-7-day-batian-mt-climb and the five *-nelion-and-batian-climb files): 365 to 738 px wide. The (b)-(e) Mt kenya climb and MOUNTKK uploads are also under 700 px, so not used. No credits. Unsplash connector failed to connect.
+- Fixed:
+  - Both: the old overviews said "we quote every climb personally" with no price, although the pages show From $2,190 and From $2,390; the new overviews and price boxes use those prices.
+  - 12539: new `itinerary` field, word for word except day 7, which offered two camps ("camping near Lake Ellis or the lower moorland"); kept the first, "camping near Lake Ellis", and used it in the overview and FAQ (the old FAQ said "near Lake Ellis or the Chogoria side").
+  - 12535 itinerary left word for word: no typos found.
+  - No wrong tags seen on either page or the Related Trips cards; no trip showing another trip's FAQ; no title typos.
+- Price tiers: paused, no new trips (highest trip ID in site-data/trips.json is 14877).
+- OWNER to decide:
+  - Both: please upload 3 or 4 full-size (1,600 px+) Mount Kenya climbing photos (Kami Hut, Austrian Hut, the North Face, Nelion's south-east face, the Gate of the Mists) with no person as the main subject. All current uploads for these trips are under 740 px, so both galleries use the same five lowland views of the mountain as 12529.
+- Could not open: none.
+- Next: R82 8-days-mount-kenya-climb-and-safari (12537), R83 7-days-mt-kenya-lakes-trek-naro-moru-rutundu (12533).
+
 ## 2026-12-26 12:55 | Owner fix: Zanzibar flight on the 5 day northern Tanzania trip (9493)
 - Owner confirmed on 26 Dec: the Seronera to Zanzibar flight is NOT included. Corrected in the trip's Includes and Excludes lists (fixes/2026-12-26-02), overview, highlights and FAQ, and stated in the zanzibar-holidays post. Prices unchanged.
 - Owner then confirmed the flight cost is not included, so three older posts were corrected too, flight wording only: tanzania-safari-from-france, tanzania-safari-from-spain, serengeti-safari-cost (posts/refresh-2026-12-26-flight-*.json). The Spain FAQ data also had US$1,260 and US$2,160 where the post says US$1,280 and US$2,195; it now matches the post and trip pages.

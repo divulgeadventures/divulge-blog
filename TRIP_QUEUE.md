@@ -101,8 +101,8 @@ Every trip below scored under 90 in Rank Math on 7 Dec 2026 (most 45-67). Work t
 | R77 | Tanzania | 8-day-kilimanjaro-marangu-route | 12545 | done 2026-12-26 | 8 day kilimanjaro marangu route | climb-tanzania-kilimanjaro-marangu-route-acclimatisation-day.json |
 | R78 | Kenya | mount-kenya-north-face-climb-via-kamweti | 12529 | done 2026-12-26 | mount kenya north face climb | climb-kenya-10-days-mt-kenya-north-face-climb-kamweti-route.json |
 | R79 | Kenya | 10-days-mount-kenya-trek-and-safari | 12527 | done 2026-12-26 | mount kenya trek and safari | climb-kenya-10-days-mount-kenya-trek-samburu-ol-pejeta-masai-mara.json |
-| R80 | Kenya | 7-days-mt-kenya-north-face-climb-batian | 12535 | todo |  |  |
-| R81 | Kenya | 8-days-nelion-and-batian-climb-mount-kenya | 12539 | todo |  |  |
+| R80 | Kenya | 7-days-mt-kenya-north-face-climb-batian | 12535 | done 2026-12-26 | mt kenya batian climb | climb-kenya-7-days-mt-kenya-north-face-climb-batian.json |
+| R81 | Kenya | 8-days-nelion-and-batian-climb-mount-kenya | 12539 | done 2026-12-26 | nelion and batian climb | climb-kenya-8-days-nelion-and-batian-climb-mount-kenya.json |
 | R82 | Kenya | 8-days-mount-kenya-climb-and-safari | 12537 | todo |  |  |
 | R83 | Kenya | 7-days-mt-kenya-lakes-trek-naro-moru-rutundu | 12533 | todo |  |  |
 | R84 | Kenya | 5-days-mt-kenya-burguret-chogoria-traverse | 12531 | todo |  |  |
