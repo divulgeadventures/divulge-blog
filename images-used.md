@@ -1832,3 +1832,7 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-26 | https://divulgeadventures.com/wp-content/uploads/2026/10/black-rhino-mother-and-calf-in-lewa-conservancy-kenya.jpg | ol-pejeta-vs-lewa
 2026-12-26 | https://divulgeadventures.com/wp-content/uploads/2025/11/5724-x-4000divulge_adventures-scaled.jpg | ol-pejeta-vs-lewa
 2026-12-26 | https://divulgeadventures.com/wp-content/uploads/2025/11/snow-capped-peaks-of-mount-kenya-seen-from-a-distance.jpg | ol-pejeta-vs-lewa
+2026-12-26 | https://divulgeadventures.com/wp-content/uploads/2026/07/zanzibar-beach-holidays.jpg | zanzibar-holidays
+2026-12-26 | https://divulgeadventures.com/wp-content/uploads/2026/05/white-sand-beach-with-palm-trees-and-a-wooden-pier-in-zanzibar.jpg | zanzibar-holidays
+2026-12-26 | https://divulgeadventures.com/wp-content/uploads/2026/05/old-building-with-a-palm-tree-in-stone-town-zanzibar.jpg | zanzibar-holidays
+2026-12-26 | https://divulgeadventures.com/wp-content/uploads/2026/05/silhouette-of-a-sailing-boat-at-sunset-off-zanzibar.jpg | zanzibar-holidays

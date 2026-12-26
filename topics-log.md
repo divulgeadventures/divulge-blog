@@ -337,3 +337,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-12-25 | MARKET asia-gulf | Safari Themes | kenya honeymoon package | kenya-honeymoon-package-from-india
 2026-12-25 | REFRESH | Destination Tips | kenya safari in december | kenya-safari-in-december
 2026-12-26 | Kenya KE-117 | Destination Tips | ol pejeta vs lewa | ol-pejeta-vs-lewa
+2026-12-26 | REFRESH | Destination Tips | zanzibar holidays | zanzibar-holidays

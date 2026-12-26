@@ -76,6 +76,8 @@ def _existing(own_slug, own_path):
 # Owner approval (21 Dec 2026): these differ in intent from the posts the check matches
 # (country comparison vs combined itinerary; safari from Zanzibar vs Zanzibar beach holidays).
 OVERLAP_OK = {"kenya-vs-tanzania-safari", "safari-from-zanzibar"}
+# Owner approval (26 Dec 2026): zanzibar-holidays (beach holiday) may sit next to safari-from-zanzibar only.
+OVERLAP_OK_PAIRS = {("zanzibar-holidays", "safari-from-zanzibar")}
 
 
 def overlap(p, path):
@@ -85,6 +87,8 @@ def overlap(p, path):
     kw, title = _toks(p.get("focus_keyword")), _toks(p.get("title"))
     errs = []
     for s, t, k in _existing(slug, path):
+        if (slug, s) in OVERLAP_OK_PAIRS:
+            continue
         kt, tt = _toks(k), _toks(t)
         if (kt and kw and kt == kw) or (len(kw) >= 2 and kw <= tt and _jacc(kw, tt) >= 0.6) or _jacc(title, tt) >= 0.75:
             errs.append(f'overlaps an existing post: /{s}/ ("{t}"). Pick a different angle or skip this topic')

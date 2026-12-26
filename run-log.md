@@ -4,6 +4,14 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-26 12:50 | Refresh (temporary rewrites task)
+- "Which Coast, Which Month, How Many Nights? Planning Zanzibar Holidays Around the Tide and the Rain" https://divulgeadventures.com/zanzibar-holidays/ (SEO title "Zanzibar Holidays Made Easy: Pick From 4 Great Bases"). The rewrite held on 25 Dec, unchanged. Review score 9; about 2,600 words; validate.py PASS.
+- Owner approved in chat on 26 Dec: quality_gates.py now exempts zanzibar-holidays from the overlap check against safari-from-zanzibar only. All other checks still apply to it.
+- Images: 4 body, all owner photos, no credits. Featured image unchanged.
+- All six temporary rewrites are done. Owner also approved putting "Divulge Daily Blog Posts" back to 08:48, 12:48 and 18:48 and turning off the temporary rewrites task.
+- OWNER: the 5 day northern Tanzania trip page lists the Zanzibar flight as included and domestic flights as excluded; please say which is right.
+- Could not open: nothing opened this run; facts were checked on 25 Dec (see the 12:59 entry).
+
 ## 2026-12-26 11:40 Trip Optimiser
 - Done (Rank Math 90+ pass, existing creation files updated in place): 10 Days Mt Kenya North Face Rock Climb via Kamweti Route (12529, "mount kenya north face climb", climb-kenya-10-days-mt-kenya-north-face-climb-kamweti-route.json), 10 Days Mount Kenya Trek with Samburu, Ol Pejeta and Masai Mara (12527, "mount kenya trek and safari", climb-kenya-10-days-mount-kenya-trek-samburu-ol-pejeta-masai-mara.json). Both pass validate_trip.py and trip_rankmath_check.py (about 3,680 and 3,410 words; density 0.76% and 0.79%). As with 12545, the draft files got "id", status "publish", force_slug false, revision 5 and the LIVE slug (the files still held the old draft slugs). Old keywords were too long (12529) or had "day", which is not in the slug (12527). SEO titles now have "Best" and the day count. FAQ answers wrapped in <p>. No force_slug. US$ only.
 - Catch-up: none owed (25 Dec has 3+ Trip Optimiser runs).
