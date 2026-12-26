@@ -278,7 +278,7 @@ function dvg_lb_quick_box( $dest = '', $trip = false ) {
 		. '<div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:10px; margin:0 0 12px;">'
 		. '<input type="text" name="qname" placeholder="Your name" aria-label="Your name" autocomplete="name" required style="' . $in . '" />'
 		. '<input type="email" name="email" placeholder="Email address" aria-label="Email address" autocomplete="email" required style="' . $in . '" />'
-		. '<input type="tel" name="wa" placeholder="WhatsApp (optional)" aria-label="WhatsApp number, optional" autocomplete="tel" style="' . $in . '" />'
+		. '<input type="tel" name="wa" placeholder="WhatsApp number" aria-label="WhatsApp number" autocomplete="tel" required minlength="7" style="' . $in . '" />'
 		. ( $trip ? '' : $sel( 'dest', 'Where to?', array( 'Kenya', 'Tanzania', 'Kenya & Tanzania', 'Uganda', 'Rwanda', 'Botswana', 'Namibia', 'Not sure yet' ) ) )
 		. $sel( 'when', 'When?', array( 'Jan - Mar 2027', 'Apr - Jun 2027', 'Jul - Oct 2027', 'Nov - Dec 2027', '2028 or later', 'Not sure yet' ) )
 		. $sel( 'pax', 'How many travellers?', array( '1', '2', '3-4', '5-6', '7-12', '13+' ) )
@@ -744,7 +744,7 @@ function dvg_lb_home_duo() {
 			. $grid
 			. '<input type="text" name="qname" placeholder="Full name" required style="' . $in . '" />'
 			. '<input type="email" name="email" placeholder="Email address" required style="' . $in . '" />'
-			. '<input type="tel" name="wa" placeholder="WhatsApp (optional)" style="' . $in . '" />'
+			. '<input type="tel" name="wa" placeholder="WhatsApp number" aria-label="WhatsApp number" autocomplete="tel" required minlength="7" style="' . $in . '" />'
 			. $sel( 'dest', 'Destination', array( 'Kenya', 'Tanzania', 'Kenya & Tanzania', 'Uganda', 'Rwanda', 'Botswana', 'Namibia', 'Not sure yet' ) )
 			. $sel( 'when', 'When?', array( 'Jan - Mar 2027', 'Apr - Jun 2027', 'Jul - Oct 2027', 'Nov - Dec 2027', '2028 or later', 'Not sure yet' ) )
 			. $sel( 'pax', 'Travellers', array( '1', '2', '3-4', '5-6', '7-12', '13+' ) )
@@ -776,7 +776,7 @@ function dvg_lb_quick_submit() {
 	$wa    = preg_replace( '/[^0-9+ ]/', '', $f( 'wa' ) );
 	$ip    = isset( $_SERVER['REMOTE_ADDR'] ) ? $_SERVER['REMOTE_ADDR'] : '';
 	$rk    = 'dvg_lb_qq_' . md5( $ip );
-	if ( ! empty( $_POST['website'] ) || ! is_email( $email ) || empty( $_POST['agree'] ) || (int) get_transient( $rk ) >= 5 ) {
+	if ( ! empty( $_POST['website'] ) || ! is_email( $email ) || empty( $_POST['agree'] ) || strlen( preg_replace( '/[^0-9]/', '', $wa ) ) < 7 || (int) get_transient( $rk ) >= 5 ) {
 		wp_safe_redirect( $back . '#dvg-quick' );
 		exit;
 	}
@@ -897,7 +897,7 @@ function dvg_lb_guide_html( $mode = '' ) {
 		. '<input type="text" name="website" value="" tabindex="-1" autocomplete="off" style="position:absolute; left:-9999px;" aria-hidden="true" />'
 		. $g1 . '<input type="text" name="fname" placeholder="First name" required style="' . $in . '" />'
 		. '<input type="email" name="email" placeholder="Email address" required style="' . $in . '" />'
-		. '<input type="tel" name="wa" placeholder="' . ( $duo ? 'WhatsApp (optional)' : 'WhatsApp number (optional, with country code)' ) . '" style="' . $in . '" />'
+		. '<input type="tel" name="wa" placeholder="' . ( $duo ? 'WhatsApp number' : 'WhatsApp number' ) . '" aria-label="WhatsApp number" autocomplete="tel" required minlength="7" style="' . $in . '" />'
 		. '<select name="when" style="' . $in . '"><option value="">' . ( $duo ? 'When?' : 'When are you thinking of travelling?' ) . '</option><option>Jan - Mar 2027</option><option>Apr - Jun 2027</option><option>Jul - Oct 2027</option><option>Nov - Dec 2027</option><option>2028 or later</option><option>Not sure yet</option></select>' . $g2
 		. '<label style="display:block; font-size:13px; line-height:1.5; margin:2px 0 12px; color:#ffffff;"><input type="checkbox" name="agree" value="1" required style="margin-right:6px;" />Email me the guide and occasional safari tips from Divulge Adventures. I can unsubscribe at any time.</label>'
 		. '<button type="submit" style="background-color:#C97A3D; color:#ffffff; padding:12px 28px; border:0; border-radius:30px; font-weight:bold; font-size:15px; cursor:pointer;">Send Me the Free Guide</button>'
@@ -946,7 +946,7 @@ function dvg_lb_guide_submit() {
 	$ip    = isset( $_SERVER['REMOTE_ADDR'] ) ? $_SERVER['REMOTE_ADDR'] : '';
 	$rk    = 'dvg_lb_rl_' . md5( $ip );
 	$tries = (int) get_transient( $rk );
-	if ( ! empty( $_POST['website'] ) || ! is_email( $email ) || empty( $_POST['agree'] ) || $tries >= 5 ) {
+	if ( ! empty( $_POST['website'] ) || ! is_email( $email ) || empty( $_POST['agree'] ) || strlen( preg_replace( '/[^0-9]/', '', $wa ) ) < 7 || $tries >= 5 ) {
 		wp_safe_redirect( $back . '#dvg-guide' );
 		exit;
 	}
