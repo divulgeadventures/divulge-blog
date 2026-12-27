@@ -1,0 +1,12 @@
+{
+ "note": "Trip Optimiser, 27 Dec 2026: Trip Info Maximum Altitude on 2957 (5 Day Mount Kenya Lakes Trek) says 4,895 masl, but Point Lenana (the summit on day 4) is 4,985 m, as in the itinerary text.",
+ "changes": [
+  {
+   "type": "trip_fact",
+   "id": 2957,
+   "find": "4,895",
+   "replace": "4,985",
+   "count": 1
+  }
+ ]
+}

@@ -113,7 +113,7 @@ Every trip below scored under 90 in Rank Math on 7 Dec 2026 (most 45-67). Work t
 | R89 | Kenya | 9-day-kilimanjaro-rongai-route | 12555 | done 2026-12-27 | 9 day kilimanjaro rongai route | climb-tanzania-kilimanjaro-rongai-route-7-day-climb.json |
 | R90 | Kenya | 5-days-mt-kenya-sirimon-to-chogoria-traverse | 6806 | done 2026-12-27 | sirimon to chogoria traverse | kenya-6806-5-day-mount-kenya-sirimon-chogoria-traverse.json |
 | R91 | Kenya | 4-days-mt-kenya-sirimon-chogoria-route | 6804 | done 2026-12-27 | mt kenya sirimon chogoria route | kenya-6804-4-day-mount-kenya-sirimon-chogoria-trek.json |
-| R92 | Kenya | 5-day-mount-kenya-lakes-trek | 2957 | todo |  | kenya-2957-5-day-mount-kenya-lakes-trek.json |
+| R92 | Kenya | 5-day-mount-kenya-lakes-trek | 2957 | done 2026-12-27 | 5 day mount kenya lakes trek | kenya-2957-5-day-mount-kenya-lakes-trek.json |
 
 ## Search Console fixes (GSC weekly review, 7 Dec 2026)
 

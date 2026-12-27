@@ -4,6 +4,24 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-27 14:20 Trip Optimiser
+- Done (Rank Math 90+ pass, existing October file updated in place): 5 Day Mount Kenya Lakes Trek: Chogoria to Sirimon (2957, "5 day mount kenya lakes trek", kenya-2957-5-day-mount-kenya-lakes-trek.json). Passes validate_trip.py and trip_rankmath_check.py (about 4,295 words, density 0.65%). Keyword kept (all words are in the slug). SEO title now "5 Day Mount Kenya Lakes Trek: Best Scenic Chogoria Climb" (day count, power word). 5 FAQs wrapped in <p>, incl. booking/deposit (30% to 40%, balance 2 to 4 weeks, terms link). KWS linked "checked December 2026"; Mount Kenya climb guide, Kilimanjaro routes, packing list, tipping, Kenya eTA, the 5 day Sirimon to Chogoria traverse and 7 day Naro Moru to Rutundu lakes trek linked. WhatsApp and quote links in the first third and in the price box; green-logo WhatsApp pill; US$ only; no force_slug.
+- Only 1 trip this run: R92 was the last `todo` row in TRIP_QUEUE.md. Catch-up: none owed (26 Dec has 4 Trip Optimiser runs).
+- Checks: one best-season answer everywhere (January to February and July to October; rain April to May and November, as on the page). Price in text = price box (From USD 1,310; climb, single price, no tiers).
+- Photos (size-checked this run): 6 owner + 0 Unsplash. Featured: mount-Kenya-burguret-chogoria-traverse.jpg (3,000 x 1,687, the only Mount Kenya owner photo meeting the 1,200 x 800 landscape rule); gallery: the five 1,080 px Mount Kenya views (snow-capped peaks, range above the clouds, Nanyuki plains, Lamuria plains, Mweiga road). Dropped: DSC_1572 and DSC_0031 (a person is the main subject) and two old Unsplash links at w=1080. Every other Mount Kenya file in the Media Library is under 750 px wide. No credits.
+- Fixed:
+  - File slug was "mout-kemya" (stale); set to the live slug "5-day-mount-kenya-lakes-trek" (no force_slug, URL unchanged).
+  - Live overview ended with a credit line naming photographers and Unsplash; the new overview replaces it. The old file overview said "Price on request" although the page shows From $1,310; fixed.
+  - Itinerary field (otherwise word for word): "Lake Elis Camp" -> "Lake Ellis Camp" (day 1 title), "Naiorobi" -> "Nairobi" (day 1), "Lake Machaelson" -> "Lake Michaelson" (day 2 title), "rock and ice.The" -> "rock and ice. The" and the em dash before "a fascinating world" -> comma (day 3), day 4 title "Point Lenana (4,895 masl)" -> "(4,985 masl)" (the day text says 4,985m), "its a small hike" -> "it's a small hike" (day 5).
+  - fixes/2026-12-27-03-2957-trip-info-altitude.json: Trip Info Maximum Altitude 4,895 -> 4,985 masl.
+  - No wrong tags on the page or its Related Trips cards; no trip showing another trip's FAQ; no title typos.
+- Price tiers: paused, no new trips (highest trip ID in site-data/trips.json is 14877).
+- OWNER to decide:
+  - 2957: day 5 says "At 3000m of elevations, it's a small hike" and the Trip Info label "Accomodation" needs a hand edit in wp-admin; left as on the page apart from the fixes above.
+  - Mount Kenya photos: this trip now shares its featured photo with 6806 and 6804. Please upload 3 or 4 full-size (1,600 px+) landscape Mount Kenya photos with no person as the main subject, ideally Lake Ellis, Lake Michaelson or Simba Tarn for this trip.
+- Could not open: none.
+- Next: none. Every row in TRIP_QUEUE.md is now done or skipped; the next run will log "Trip queue finished".
+
 ## 2026-12-27 13:31 | Market agent fr-it-es
 - "How Two People Can Plan a Tanzania Safari That Feels Like Their Own Trip" https://divulgeadventures.com/tanzania-safari-for-couples/ (SEO title "Tanzania Safari for Couples: Best Routes of 6 to 9 Days"; queue row 32). Status publish, scheduled 2026-12-27 15:00 +03:00 (13:00 and 14:00 taken); review score 8; about 2,640 words; validate.py PASS. Links trips northern-tanzania-safari (6 days, US$2,649), 9-day-tanzania-celebration-safari (US$3,540) and 8-day-midrange-tanzania-safari.
 - Images: 6 owner photos (featured male lion, Serengeti elephants, wildebeest and zebras, Serengeti sunset, giraffe, Stone Town aerial), none used earlier today; no Unsplash. Field note used: 2026-12-21 holiday supplements. All prices in US$ only.
