@@ -109,8 +109,8 @@ Every trip below scored under 90 in Rank Math on 7 Dec 2026 (most 45-67). Work t
 | R85 | Kenya | 8-day-kilimanjaro-machame-route | 12543 | done 2026-12-26 | 8 day kilimanjaro machame route | climb-tanzania-kilimanjaro-machame-route-6-day-climb.json |
 | R86 | Kenya | 9-day-kilimanjaro-lemosho-route | 12549 | done 2026-12-26 | 9 day kilimanjaro lemosho route | climb-tanzania-kilimanjaro-lemosho-route-7-day-climb.json |
 | R87 | Kenya | 9-day-kilimanjaro-machame-route | 12553 | done 2026-12-26 | 9 day kilimanjaro machame route | climb-tanzania-kilimanjaro-machame-route-7-day-climb.json |
-| R88 | Kenya | 10-day-kilimanjaro-lemosho-route | 12551 | todo |  |  |
-| R89 | Kenya | 9-day-kilimanjaro-rongai-route | 12555 | todo |  |  |
+| R88 | Kenya | 10-day-kilimanjaro-lemosho-route | 12551 | done 2026-12-27 | 10 day kilimanjaro lemosho route | climb-tanzania-kilimanjaro-lemosho-route-8-day-climb.json |
+| R89 | Kenya | 9-day-kilimanjaro-rongai-route | 12555 | done 2026-12-27 | 9 day kilimanjaro rongai route | climb-tanzania-kilimanjaro-rongai-route-7-day-climb.json |
 | R90 | Kenya | 5-days-mt-kenya-sirimon-to-chogoria-traverse | 6806 | todo |  | kenya-6806-5-day-mount-kenya-sirimon-chogoria-traverse.json |
 | R91 | Kenya | 4-days-mt-kenya-sirimon-chogoria-route | 6804 | todo |  | kenya-6804-4-day-mount-kenya-sirimon-chogoria-trek.json |
 | R92 | Kenya | 5-day-mount-kenya-lakes-trek | 2957 | todo |  | kenya-2957-5-day-mount-kenya-lakes-trek.json |

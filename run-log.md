@@ -4,6 +4,23 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-27 09:30 Trip Optimiser
+- Done (Rank Math 90+ pass, existing creation files updated in place): 10 Days Kilimanjaro Lemosho Route (12551, "10 day kilimanjaro lemosho route", climb-tanzania-kilimanjaro-lemosho-route-8-day-climb.json), 9 Days Kilimanjaro Rongai Route (12555, "9 day kilimanjaro rongai route", climb-tanzania-kilimanjaro-rongai-route-7-day-climb.json). Both pass validate_trip.py and trip_rankmath_check.py (about 3,260 and 3,170 words; density 0.80% and 0.82%). As with 12549 and 12553, the draft files got "id", status "publish", force_slug false and revision 5; slugs already matched the live URLs and keywords use only slug words. SEO titles now have "Best" and the day count. FAQ answers wrapped in <p>, 5 each. No force_slug. US$ only.
+- Catch-up: none owed (26 Dec has 4 Trip Optimiser runs).
+- Checks: one best-season answer everywhere (both: January to mid-March and June to October, rain in April, May and November; Rongai adds that the drier north suits the edge of those months, as on the page). Price in text = price box (12551 From USD 2,990, 12555 From USD 2,490; climbs, so single price, no tiers). TANAPA linked "checked December 2026". Tanzania visa post linked, deposit/payment FAQ (30% to 40%, balance 2 to 4 weeks, terms link), green-logo WhatsApp pill, WhatsApp and quote links in the first third. 12551 links to the 9 day Lemosho route; 12555 links to the 8 day Marangu route; both link best-time, routes, group climb and climb cost guides (12551 also Lemosho vs Machame).
+- Photos (viewed this run): 5 owner + 0 Unsplash per trip. 12551 featured: Uhuru Peak summit sign (its own gallery photo, wrong "8 day Kilimanjaro Marangu route" alt fixed); 12555 featured: Kibo and Mawenzi above the clouds with elephants (kenya-christmas-safari, 2,000 px; Mawenzi fits Rongai). New this run: wheelchair-accessible-safari-kenya (2,000 px, Kibo above cloud with elephants, not a copy of kenya-christmas-safari). Plus giraffes, Amboseli elephants and zebras below Kilimanjaro. Dropped: 12551's own Lemosho-Route-8-Day-Climb, mt-kilimanjaro-Lemosho-Route-8-Day-Climb, mt-kilimanjaro-climb/hike (trekkers as main subject or under 1,100 px, as on 26 Dec); 12555's best-time-to-climb-kilimanjaro (1,080 px). No credits. Unsplash connector failed to connect.
+- Fixed:
+  - Both: the old overviews said "we quote every climb personally" with no price, although the pages show From $2,990 and From $2,490; the new overviews and price boxes use those prices.
+  - 12555: itinerary day 6 offered two camps ("School Hut or Kibo"); kept the first, "School Hut", in the itinerary field (title and text, otherwise word for word) and in the overview and FAQ (the old FAQ said "School Hut or Kibo").
+  - 12551 itinerary left word for word: no typos or conflicting camp names found.
+  - No wrong tags seen on either page or the Related Trips cards; no trip showing another trip's FAQ; no title typos.
+- Price tiers: paused, no new trips (highest trip ID in site-data/trips.json is 14877).
+- OWNER to decide:
+  - Both: lodge names you could not settle from the page. The two Moshi hotel nights name no hotel (same as 12543, 12549, 12553). Please give the hotel so the itineraries and FAQs can name it.
+  - Both: please upload 3 or 4 full-size (1,600 px+) trail photos with no person as the main subject (12551: Lemosho forest, Shira Plateau, Lava Tower, Barranco Wall; 12555: Mawenzi Tarn, the saddle, Horombo). Both galleries show Kilimanjaro from the plains only, apart from the Uhuru sign.
+- Could not open: none.
+- Next: R90 5-days-mt-kenya-sirimon-to-chogoria-traverse (6806), R91 4-days-mt-kenya-sirimon-chogoria-route (6804).
+
 ## 2026-12-27 08:48 | Refresh
 - "A Practical Guide to Diani Beach, From Reef Tides to a Fly-In Safari" https://divulgeadventures.com/diani-beach/ (SEO title "Diani Beach Guide: 6 Great Day Trips and the Best Months"; focus keyword "diani beach"). Kenya, Destination Tips; review score 9; about 3,100 words; validate.py PASS. Today already had 7 new posts (beach sprint), so this run did the refresh; no catch-up owed for 25 or 26 Dec.
 - New: tide and trade-wind (Kaskazi/Kusi) month table, 6 priced day trips with KWS fees (Kisite and Diani-Chale US$25, Shimba Hills US$50, Tsavo US$80; checked December 2026 on the KWS fee PDF and Shimba page), fly-in and road safari routes using the 7 day Mara and Diani honeymoon trip (US$2,850) and the 5 day fly-in from Diani (US$2,420). Field notes: Diani hotels open over Easter/April 2027, holiday supplements. Kept distinct from today's best-beaches-in-kenya and diani-or-watamu posts (Diani-only guide).
