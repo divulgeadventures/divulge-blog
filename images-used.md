@@ -1842,3 +1842,7 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-27 | https://divulgeadventures.com/wp-content/uploads/2026/12/kenya-vs-tanzania-safari.jpg | 9-day-kenya-safari
 2026-12-27 | https://divulgeadventures.com/wp-content/uploads/2025/11/4527-x-2741divulge_adventures_1-19-scaled.jpg | 9-day-kenya-safari
 2026-12-27 | https://divulgeadventures.com/wp-content/uploads/2026/01/samburu-game-reserve-gerenuk.jpeg | 9-day-kenya-safari
+2026-12-27 | https://divulgeadventures.com/wp-content/uploads/2026/11/girls-trip-to-kenya-13.jpg | diani-beach
+2026-12-27 | https://divulgeadventures.com/wp-content/uploads/2026/12/mombasa-old-town-3.jpg | diani-beach
+2026-12-27 | https://divulgeadventures.com/wp-content/uploads/2026/04/Divulge-Adventures-78-scaled.jpg | diani-beach
+2026-12-27 | https://divulgeadventures.com/wp-content/uploads/2026/01/DSC_0966-scaled.jpg | diani-beach

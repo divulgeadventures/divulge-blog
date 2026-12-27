@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-27 08:48 | Refresh
+- "A Practical Guide to Diani Beach, From Reef Tides to a Fly-In Safari" https://divulgeadventures.com/diani-beach/ (SEO title "Diani Beach Guide: 6 Great Day Trips and the Best Months"; focus keyword "diani beach"). Kenya, Destination Tips; review score 9; about 3,100 words; validate.py PASS. Today already had 7 new posts (beach sprint), so this run did the refresh; no catch-up owed for 25 or 26 Dec.
+- New: tide and trade-wind (Kaskazi/Kusi) month table, 6 priced day trips with KWS fees (Kisite and Diani-Chale US$25, Shimba Hills US$50, Tsavo US$80; checked December 2026 on the KWS fee PDF and Shimba page), fly-in and road safari routes using the 7 day Mara and Diani honeymoon trip (US$2,850) and the 5 day fly-in from Diani (US$2,420). Field notes: Diani hotels open over Easter/April 2027, holiday supplements. Kept distinct from today's best-beaches-in-kenya and diani-or-watamu posts (Diani-only guide).
+- Images: 4 body, all owner photos and all viewed (south coast beach, Mombasa city, Amboseli dry lake, gerenuk); 0 Unsplash (connector failed to connect). No credits. Featured image unchanged. OWNER: there are no usable Diani reef, colobus, Kisite or Shimba photos in the Media Library: the "black-and-white colobus monkey in the forest" upload shows a different, all-black monkey, and girls-trip-to-kenya-1 to -14 are copies of one photo. Please upload real Diani, Kisite and Shimba Hills photos.
+- Added "colobridges" to spelling-allowlist.txt. Keyword density is 1.07% because validate.py needs 1.05-1.3%.
+- Could not open: flysafarilink.com (bot check page) and kws.go.ke/node/102 (wrong page), so the post gives no flight times beyond "a little over an hour" (from the 27 Dec beach sprint checks).
+
 ## 2026-12-27 07:55 | Market agent us-canada
 - Post: "Planning a 9 Day Kenya Safari? Road via Hell's Gate or Fly-In From Samburu to Amboseli" https://divulgeadventures.com/9-day-kenya-safari/ (queue row 25, keyword refined to "9 day kenya safari"), status publish, scheduled 08:00 Nairobi, review score 9, 2,852 words, passes validate.py.
 - Links both 9 day Kenya trips (road from US$3,215, fly-in from US$4,260); quote link in paragraph 2. Images: 6 owner photos (featured + 5 body), no Unsplash (connector failed to connect); no photo credits. Field note used: 2026-12-21 holiday supplements.
@@ -1110,43 +1117,3 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 - Images: 5 body images, all from the owner's Media Library (last used 24 November or earlier), 0 Unsplash; chosen from their descriptions, not viewed. Featured image kept. No credits. No field notes available.
 - Could not open: gov.uk Botswana entry requirements and dailynews.gov.bw/news-detail/90220 (permission not answered), CDC Botswana page (blocks automated reading). Next refresh: namibia-hiking-safari.
 
-## 2026-12-15 17:40 | Market agent asia-gulf (owner answers)
-- Owner confirmed: Air India flies nonstop Mumbai-Nairobi as well as IndiGo, and one Kenya eTA covers re-entry from Tanzania. /kenya-tanzania-package-from-india/ refreshed with both (refresh-2026-12-15-kenya-tanzania-package-from-india.json). Air India's site lists it as AI 8051, at the same 02:40 departure as Kenya Airways KQ203, so it looks like a codeshare; not stated in the post.
-- Trips 13698 (10 day) and 13700 (7 day): added "Can you finish in Dar es Salaam or Zanzibar?" to the overview, plus one highlight. No price change: the flight and extra nights are quoted separately. Itineraries, tiers and slugs unchanged.
-
-## 2026-12-15 15:40 | Market agent asia-gulf
-- "Land in Nairobi, Fly Home From Dar es Salaam: A Kenya and Tanzania Trip Built for Indian Leave" https://divulgeadventures.com/kenya-tanzania-package-from-india/ (SEO title "Kenya Tanzania Package From India: Best 7 to 12 Day Plans"; queue row 12, Safari Planning Tips). Status publish, scheduled 2026-12-15 16:00 +03:00; review score 9; about 3,200 words, validate.py PASS. Focus keyword shortened from "kenya and tanzania package from india" to "kenya tanzania package" for the density rule. Density is 1.07% because validate.py requires 1.05-1.3%.
-- Row 11 (kenya safari cost from india) skipped: the same cost guide in another currency, which the indexing brake rule excludes. Next row: 13, kilimanjaro trek from india. 6 `todo` rows left. No catch-up needed: 14 Dec is an even date and 13 Dec has its entry. gsc-weekly 7 Dec has no indexing warning.
-- Facts checked December 2026: BOM-NBO nonstop on Kenya Airways and IndiGo, DAR-BOM on Air Tanzania (daily since 1 June 2026) and IndiGo, JRO-DAR (FlightsFrom, ATTA); India yellow fever rule (High Commission Nairobi, MoHFW points of entry page); 2% TCS on tour packages (Business Today); USD 1 = about INR 92 (Trading Economics, 15 Dec). Visa, eTA, insurance and park fees reused from our October-December posts. Prices from 3 Divulge trips (USD 2,540, 3,895, 4,770).
-- Images: featured + 4 body, all Media Library, 0 Unsplash, none used today; all 5 were used in other posts 7-14 days ago. No captions or credits; no posts/market-*.json has one and no rule file requires one. No field notes available.
-- Could not open: Tanzania immigration and eVisa sites, etakenya.go.ke (permission prompt not answered). Air India nonstop Mumbai-Nairobi: confirmed by the owner the same day; /kenya-tour-package-from-india/ is correct as it is.
-
-## 2026-12-15 15:30 Trip Optimiser (owner answer: Lewa price)
-- 12055 3 Day Lewa Fly-in Safari: Mid-range is now USD 2,040 (was 1,660). Owner chose Lewa Safari Camp's published April-May rate of USD 335 per person sharing per night, full board, instead of USD 160: USD 175 more x 2 nights, + 8%, rounded up to USD 10. fixes/2026-12-15-03-lewa-fly-in-price.json; overview, price box and meta description updated in the trip file. No post or page quotes the old price.
-- Luxury (2,080) and Premium Luxury (2,720) unchanged, so Luxury is now only USD 40 above Mid-range. OWNER: choose whether to raise Luxury.
-
-## 2026-12-15 14:14 Trip Optimiser
-- Done (Rank Math 90+ pass): 3 Day Masai Mara Fly-in Safari (12057, "3 day masai mara fly-in safari", kenya-12057-3-day-masai-mara-fly-in-safari.json), 3 Day Lewa Fly-in Safari (12055, "3 day lewa fly-in safari", kenya-12055-3-day-lewa-fly-in-safari.json). Both pass validate_trip.py and trip_rankmath_check.py (about 2,870 and 2,750 words, density 0.84% and 0.87%). Slugs unchanged, no force_slug. No catch-up owed (14 Dec has 3 runs).
-- Prices as shown in the site copy: Mara from USD 1,510 (Luxury 1,930, Premium Luxury 2,570); Lewa from USD 1,660 (Luxury 2,080, Premium Luxury 2,720).
-- Photos: Mara 8 owner + 0 Unsplash, plus the Mara River crossing in the overview. Lewa 6 owner + 2 Unsplash in the gallery (black rhinos), plus 1 Unsplash white rhino in the overview, because the Media Library has only one Lewa photo and no Lewa rhino; all three are described as Lewa. Photos chosen from descriptions, not viewed. No credits; WhatsApp CTA uses the official logo.
-- Fixed:
-  - Both trips: the old overview's "Price on request" is replaced by the page's tier prices.
-  - Both trips: itinerary field carried over from this morning's itinerary-only files (page text, with the overnight lodge on every night).
-  - Lewa: dropped the Samburu giraffe and Masai Mara lion photos (wrong places). The FAQ now says the Day 2 bush walk is for ages 16 and over (Elewana's rates page, checked today).
-- Price tiers: no untiered trips left, going by this morning's 09:25 check of the live list. The list could not be opened this run.
-- OWNER to decide:
-  - Lewa (12055) price: Lewa Safari Camp is above mid-range. Elewana's page shows USD 335 per person sharing per night in April-May, full board, conservancy fees extra (USD 482 mid season, USD 789 high season), against the USD 160 our mid-range formula allows. Two nights at that public rate would make the trip about USD 2,040, not 1,660. Keep the price if your contract rate covers it; otherwise raise it or name a cheaper camp. Price not changed.
-- Owner to fix by hand (not possible from the repo):
-  - 10 Day Amboseli, Nakuru & Masai Mara (7356): its short description on Related Trips cards mentions "Serengeti landscapes", but the trip never enters the Serengeti. The importer cannot change short descriptions.
-  - Same trip, Day 2 title: "Elephan Orphanage" should be "Elephant Orphanage". Not changed here because the site copy has no links or formatting, so re-importing the itinerary would strip them.
-- Checks: the Mara Triangle fee and the UNESCO extension for Lewa are reused from our earlier post and trip checks, not re-read today. The imports had not been checked on the live site when this was written.
-- Could not open: https://divulgeadventures.com/wp-json/dvg/v1/trip-prices and 2 UNESCO pages (web fetch asked for permission and nobody was there to approve it; not retried).
-- Next: R30 3-day-amboseli-fly-in-safari (12053), R31 kenya-and-tanzania-birding-safari (11898).
-
-## 2026-12-15 13:37 | Market agent fr-it-es
-- "Whale Sharks or Baby Turtles? Pick Your Month for Mafia Island Before You Pick a Hotel" https://divulgeadventures.com/mafia-island/ (SEO title "Mafia Island: Best Whale Shark Months and a 4-Night Plan"; queue row 16, bank TZ-211; TZ-184 and TZ-233 marked covered). Destination Tips; status publish, scheduled 2026-12-15 15:00 +03:00 (14:00 taken); review score 9; about 3,250 words, validate.py PASS.
-- Facts checked December 2026: whale shark season (ISRA, Frontiers 2020, Marine Megafauna Foundation), official marine park fee notice of 2021 (US$20 a day; US$23.60 is charged on the island, which fits 18% tax added), FCDO Tanzania pages, route listings for Paris, Dar es Salaam and Zanzibar. Euro figures at US$1.0754 (ECB 14 Dec, from today's dach-nl-be run). Flight (US$150 one way) and whale shark trip (US$50-120) prices come from local operators and travel sites, and the post says they are a guide only.
-- OWNER: we have no Mafia trip page, so the post offers the island as a tailor-made extension. Please confirm you are happy to sell it; a fixed "safari plus Mafia" trip would give this page something to book.
-- Images: 2 owner photos (Zanzibar boat, last used 1 Dec; Julius Nyerere National Park), featured + 3 body from Unsplash (whale shark, turtle, dhow off Dar es Salaam, fruit bats). Chosen from descriptions, not viewed. No credits; credit check: nothing to strip. No field notes available. Four place names added to spelling-allowlist.txt.
-- No catch-up owed (14 Dec is an even date; 13 Dec is done). No indexing pause (7 Dec report has no warning). Translation blocks added to fr.md, it.md and es.md.
-- Could not open: marineparks.go.tz home page (permission not granted), so the 2021 fee notice could not be confirmed as the latest; flightsfrom.com; one Mafia lodge page (redirect loop); the Tanzania turtle report on cms.int. Next row: 17, pemba island (3 todo rows left, so add 6 new rows first).
