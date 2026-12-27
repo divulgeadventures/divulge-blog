@@ -20,6 +20,11 @@ Divulge Adventures Ltd is a Nairobi-based safari tour agency running tailor-made
 - Never add euros, pounds, Swiss francs, rupees, dirhams, riyals, Australian, Canadian, New Zealand or Singapore dollars, Kenyan or Tanzanian shillings or any other currency, not even in brackets ("about €865"), extra table columns or exchange-rate notes. Convert a local fee (for example a KES resident fee) to US$ and write "about US$..." with the month checked.
 - Market angles still apply (flights, holidays, visas, language), only the money is in US$.
 
+## IMAGE SIZE RULE (owner, 27 Dec 2026): applies to every image you add or choose
+- Main/featured images (trip pages, blog posts, banners) must be LANDSCAPE, 3:2 shape, at least 1200 x 800 px; 1920 x 1280 is ideal. Never use a portrait (tall) photo as a main or featured image: it gets stretched or cropped.
+- Before using any image, check its real pixel size (download it and read the size). Never use thumbnails or small copies (e.g. file names starting "330px-", or ending "-300x200", "-768x512"): use the full-size original.
+- In-body images: at least 1080 px wide, landscape preferred. Still the clearest, best-quality version available; no visible branding of other companies; no photo credits.
+
 ## SEO FIELDS (go into the JSON fields, never into the body)
 
 Focus Keyword: [the main search phrase, e.g. "kenya safari cost"]
