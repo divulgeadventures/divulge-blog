@@ -1836,3 +1836,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-26 | https://divulgeadventures.com/wp-content/uploads/2026/05/white-sand-beach-with-palm-trees-and-a-wooden-pier-in-zanzibar.jpg | zanzibar-holidays
 2026-12-26 | https://divulgeadventures.com/wp-content/uploads/2026/05/old-building-with-a-palm-tree-in-stone-town-zanzibar.jpg | zanzibar-holidays
 2026-12-26 | https://divulgeadventures.com/wp-content/uploads/2026/05/silhouette-of-a-sailing-boat-at-sunset-off-zanzibar.jpg | zanzibar-holidays
+2026-12-27 | https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_8_days_safari_edited-21-scaled.jpg | 9-day-kenya-safari
+2026-12-27 | https://divulgeadventures.com/wp-content/uploads/2025/12/6000-x-4000divulge_adventures-340-scaled.jpg | 9-day-kenya-safari
+2026-12-27 | https://divulgeadventures.com/wp-content/uploads/2026/05/luxury-safari-lake-nakuru-national-park-atractions-flamingo-sighting.jpg | 9-day-kenya-safari
+2026-12-27 | https://divulgeadventures.com/wp-content/uploads/2026/12/kenya-vs-tanzania-safari.jpg | 9-day-kenya-safari
+2026-12-27 | https://divulgeadventures.com/wp-content/uploads/2025/11/4527-x-2741divulge_adventures_1-19-scaled.jpg | 9-day-kenya-safari
+2026-12-27 | https://divulgeadventures.com/wp-content/uploads/2026/01/samburu-game-reserve-gerenuk.jpeg | 9-day-kenya-safari

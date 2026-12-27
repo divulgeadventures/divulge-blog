@@ -4,6 +4,12 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-27 07:55 | Market agent us-canada
+- Post: "Planning a 9 Day Kenya Safari? Road via Hell's Gate or Fly-In From Samburu to Amboseli" https://divulgeadventures.com/9-day-kenya-safari/ (queue row 25, keyword refined to "9 day kenya safari"), status publish, scheduled 08:00 Nairobi, review score 9, 2,852 words, passes validate.py.
+- Links both 9 day Kenya trips (road from US$3,215, fly-in from US$4,260); quote link in paragraph 2. Images: 6 owner photos (featured + 5 body), no Unsplash (connector failed to connect); no photo credits. Field note used: 2026-12-21 holiday supplements.
+- Catch-up check: 25 Dec has a us-canada entry and 26 Dec is even, so no catch-up owed. Indexing brake: latest gsc-weekly report is 7 Dec (older than 8 days), no pause.
+- Could not open: KWS fee schedule PDF and the Kenya Airways route page (fetch permission not answered), so no KWS park fee figures are quoted; the Rough Guides 9-day page redirected and was not read.
+
 ## 2026-12-27 04:17 | Beach posts sprint
 - One-off owner request: 6 safari + beach posts, all pass validate.py (Rank Math gate, quality gates, review 8-9), US$ only, no year in titles, no em dashes, no photo credits.
 - 10:00 best-beaches-in-kenya (posts/2026-12-27-4-best-beaches-in-kenya.json)
