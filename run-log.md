@@ -4,6 +4,24 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-27 11:19 Trip Optimiser
+- Done (Rank Math 90+ pass, existing October files updated in place): 5-Day Mt Kenya Sirimon to Chogoria Traverse (6806, "sirimon to chogoria traverse", kenya-6806-5-day-mount-kenya-sirimon-chogoria-traverse.json), 4 Days Mt Kenya Sirimon-Chogoria Route (6804, "mt kenya sirimon chogoria route", kenya-6804-4-day-mount-kenya-sirimon-chogoria-trek.json). Both pass validate_trip.py and trip_rankmath_check.py (about 4,240 and 4,110 words, density 0.71% each). The old keywords ("5 day mount kenya sirimon chogoria traverse", "4 day mount kenya sirimon chogoria trek") used words not in the slugs; the new ones use only slug words. SEO titles now have "Best" and the day count. 5 FAQs each, wrapped in <p>. KWS linked "checked December 2026", Mount Kenya climb guide, packing list, tipping, Kenya eTA, Kilimanjaro routes and terms linked; the two trips link to each other (6806 also to the Burguret traverse). Green-logo WhatsApp pill; US$ only; no force_slug.
+- Catch-up: none owed (26 Dec has 4 Trip Optimiser runs).
+- Checks: one best-season answer everywhere (January to February and July to October; rain April to May and November, as on the pages). Price in text = price box (6806 From USD 1,385, 6804 From USD 930; climbs, single price, no tiers).
+- Photos (viewed this run): 5 owner + 0 Unsplash per trip. Featured on both: mount-Kenya-burguret-chogoria-traverse.jpg (3,000 x 1,687, trekkers small in a wide Mount Kenya moorland scene), the only Mount Kenya owner photo that meets the new 1,200 x 800 landscape rule apart from the two below. Dropped: DSC_0031 and DSC_1572 (the old featured images of 6806 and 6804, 2,048 px, but a person is the main subject in both) and the old Unsplash gallery links at w=1080 (failed the quality check; the same views are already in the Media Library at 1,080 px, used instead: snow-capped peaks, Nanyuki plains, Lamuria plains, Mweiga road, range above the clouds). No credits. Unsplash connector failed to connect and images.unsplash.com is blocked from the workspace.
+- Fixed:
+  - Both: the live overview of 6806 ended with a credit line naming photographers and Unsplash; the new overview replaces it (6804 file also had one; gone).
+  - 6806 itinerary field (otherwise word for word): "Jumaier Camp" -> "Judmaier Camp" (day 1 and 2 titles, day 1 accommodation), "Shimpton Camp" -> "Shipton Camp" (days 2-4), "Mackinders" -> "Mackinder's", "Acclamatization" -> "Acclimatization", "Hauseberg" -> "Hausberg".
+  - 6804 itinerary field (otherwise word for word): "Jumaier Camp" -> "Judmaier Camp", "Shimpton's Camp (4200m)" -> "Shipton's Camp (4,200m)", "Mackinders Valley" -> "Mackinder's Valley", "Breakfast, & Lunch" -> "Breakfast & Lunch".
+  - fixes/2026-12-27-02-6806-6804-trip-info-altitude.json: Trip Info Maximum Altitude 4,895 -> 4,985 masl on both (Point Lenana is 4,985 m, as in both itineraries); 6804 "Profession Mountain Guide" -> "Professional".
+  - No wrong tags seen on either page or its Related Trips cards; no trip showing another trip's FAQ; no title typos.
+- Price tiers: paused, no new trips (highest trip ID in site-data/trips.json is 14877).
+- OWNER to decide:
+  - 6804: day 4 facts list "Ascent: 1,055m" and "Distance: 21 Kilometres" on an all-downhill day (15 km walk plus 21 km 4x4); left as on the page, please give the right figures. The Trip Info label "Accomodation" and the excludes line "Climbing gear source at Hiking Outdoor Gear Hub" also need a hand edit in wp-admin.
+  - Both: please upload 3 or 4 full-size (1,600 px+), landscape Mount Kenya trail photos with no person as the main subject (Mackinder's Valley, Shipton Camp below Batian and Nelion, Point Lenana sunrise, the Chogoria gorges). Both trips now share one featured photo because no other owner photo meets the size rule.
+- Could not open: none.
+- Next: R92 5-day-mount-kenya-lakes-trek (2957), then the Rank Math queue is empty (only R92 left as todo).
+
 ## 2026-12-27 09:50 | Market agent uk-ie-au-nz
 - "Easter Lands at the End of Calving: How to Plan a Safari in Tanzania Over the Break" https://divulgeadventures.com/tanzania-easter-safari/ (SEO title "Tanzania Easter Safari: Best Weeks for the Calving Herds"; queue row 20). Status publish, scheduled 2026-12-27 11:00 +03:00 (08:00 and 10:00 taken); review score 9; validate.py PASS.
 - Trips: 8 Day Tanzania Calving Season Photo Safari (US$2,770, intro and green CTA), 11 Days Tanzania Safari and Zanzibar (US$3,908), 5 Days Northern Tanzania (US$2,195); trip prices described as low-season rates plus Easter supplements (field note). 2027 school dates (Luton, gov.ie, NSW), TANAPA fees, Tanzania visa, FCDO entry and advice (updated 30 Oct 2026), Smartraveller ("reconsider your need to travel" overall, stored copy), NHS, TMA, NCAA linked. US$ only.

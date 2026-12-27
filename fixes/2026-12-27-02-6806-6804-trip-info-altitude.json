@@ -1,0 +1,26 @@
+{
+ "note": "Trip Optimiser, 27 Dec 2026: Trip Info Maximum Altitude on 6806 and 6804 says 4,895 masl, but Point Lenana (the summit on both itineraries) is 4,985 m; 6804 Guiding method says 'Profession Mountain Guide'.",
+ "changes": [
+  {
+   "type": "trip_fact",
+   "id": 6806,
+   "find": "4,895",
+   "replace": "4,985",
+   "count": 1
+  },
+  {
+   "type": "trip_fact",
+   "id": 6804,
+   "find": "4,895",
+   "replace": "4,985",
+   "count": 1
+  },
+  {
+   "type": "trip_fact",
+   "id": 6804,
+   "find": "Profession Mountain",
+   "replace": "Professional Mountain",
+   "count": 1
+  }
+ ]
+}
