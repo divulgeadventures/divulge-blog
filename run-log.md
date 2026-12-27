@@ -4,6 +4,10 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-27 12:48 | Nothing to do
+- Today's work is already complete: 7 new general posts dated 27 Dec (2026-12-27-3 to -9, beach sprint) against a target of 2, and the daily refresh is done (diani-beach, 08:48 run). No catch-up owed (25 and 26 Dec each have 2 new posts).
+- No post changes this run. Could not open: none.
+
 ## 2026-12-27 11:50 | Market agent dach-nl-be
 - "How to Plan a 3 Week Kenya and Tanzania Safari, With or Without the Beach" https://divulgeadventures.com/3-week-kenya-and-tanzania-safari/ (SEO title "3 Week Kenya and Tanzania Safari: Easy Routes You Can Copy"; queue row 26). Status publish, scheduled 2026-12-27 13:00 +03:00 (12:00 taken); review score 9; about 3,200 words; validate.py PASS.
 - Route 1: 10 Day Amboseli, Nakuru and Masai Mara (US$3,015) + 11 Days Tanzania Safari and Zanzibar (US$3,908), linked by a Nairobi night and the Nairobi-Kilimanjaro flight (added in quote). Route 2: 12 Day Magical Kenya and Tanzania (US$3,895) + 7 Day Tsavo and Watamu (US$1,610) with 3 extra Watamu nights. All-safari option via the 7 Day Special Five (US$2,915). US$ only. Fees (Narok, KWS, TANAPA, NCAA, Zanzibar Revenue Board), eTA, eVisa, inbound insurance and flights linked "checked December 2026"; eTA FAQ re-read this run (it does not cover re-entry after Tanzania, so the post says we confirm it in the quote). Field notes: holiday supplements, guide languages. DE/NL title and meta added to translations (to paste).
@@ -1111,57 +1115,3 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 - How: 11896 in its own file (both checks PASS). The other 5 in trips/lodges-<id>-<slug>.json, which change only the overview, FAQ and itinerary, because their full files still say "Price on request" and would undo the live prices. Prices, tiers, photos, SEO fields and slugs unchanged. TRIP_GUIDE.md has the swap as a rule for later runs.
 - OWNER to decide: Soi Lodge at Lake Baringo is on 4 trips (11883, 11885, 14 Day Kenya Birding Tour, 19 Day Kenya Highlands). An undated Nation report says floods left it with only a few rooms that can be reached. Keep it, or use Lake Bogoria Spa Resort there too? Not changed.
 - The imports had not been checked on the live site when this was written.
-
-## 2026-12-16 09:18 Trip Optimiser
-- Done (Rank Math 90+ pass, existing files updated): 9 Day Lake Magadi and Samburu Birding Safari (11896, "Lake Magadi birding safari", birding-kenya-9-day-lake-magadi-birding-safari.json), 5 Day Lakes and Masai Mara Birding Safari (11893, "Masai Mara birding safari", birding-kenya-5-day-masai-mara-birding-safari.json). Both pass validate_trip.py and trip_rankmath_check.py (about 2,790 and 2,730 words; density 0.61% and 0.62%, just over the 0.6% minimum). Slugs unchanged, no force_slug. No catch-up owed (15 Dec has 3 runs).
-- Prices as shown on the pages: Lake Magadi from USD 3,920 (Luxury 5,570, Premium Luxury 8,160); Masai Mara from USD 1,890 (Luxury 2,720, Premium Luxury 4,010).
-- Photos: 8 owner + 0 Unsplash per trip, plus 1 owner photo in each overview. Chosen from titles and alt text, not viewed. No credits; WhatsApp CTA uses the official logo. The Samburu giraffe photo moved from the Lake Magadi gallery to the overview, because its shared alt text carries another trip's keyword.
-- Fixed:
-  - Itineraries, word for word except: "Overnight in a Nairobi hotel" (Day 2) and "Overnight at Samburu Lodge" (Day 7) added to Lake Magadi; "Overnight at Mara Sopa Lodge" (Day 4) added to Masai Mara. Taken from each page's "Where you stay" and neighbouring days.
-  - Lake Magadi: "Most groups record 300 to 400 species" had no record behind it; now "can hope for around 300". The new overview and FAQ no longer promise Lake Baringo Club (see below).
-  - Masai Mara: "the short drives" in the families FAQ was wrong for Days 3 and 5, so the longer drives are now explained. Corncrake claim removed (could not confirm).
-- Price tiers: no untiered trips left. Live list opened this run: 37 trips have no tiers, all day trips, half-day tours, climbs or treks, team building or Budget Safaris.
-- OWNER to decide:
-  - Lake Baringo Club looks closed. People Daily (May 2021) says it closed in August 2013 because of flooding, and no source found says it reopened. Which lodge should replace it? It is in 4 trips: 9 Day Lake Magadi (11896), 17 Day Samburu Birding (11887), 19 Day Kenya Turaco (11891) and Kenya Birding and Wildlife (11861). Day 5 of the Lake Magadi itinerary still names it, as the rule is to keep page text until you choose; the overview and FAQ say the Baringo lodge is confirmed in the quote.
-  - Samburu Lodge: a tour operator's page says Samburu Game Lodge reopened in July 2025 as Soroi Samburu Lodge. If that is the lodge we mean, please confirm the name and whether its rate still fits Mid-range. It is in 3 trips: 11896, 17 Day Kenya Birding Expedition (11885) and 16 Day Kenya Migrant Birding (11883). Page name kept.
-- Checks: Mara fee (USD 100 January to June, USD 200 July to December) read today on masaimara.travel, not on a Narok County page. The Mara's "more than 450 species" is the old page's figure; another operator's site says over 470. The imports had not been checked on the live site when this was written.
-- Could not open: https://kws.go.ke/park/lake-nakuru-national-park/ (permission not answered); BirdLife factsheets for Lake Magadi and Masai Mara (loaded with no text).
-- Next: R34 19-day-kenya-turaco-birding-safari (11891), R35 19-day-kenya-highlands-birding-safari (11889).
-
-## 2026-12-16 08:48 | New post 1
-- "Mikumi National Park Suits Two Spare Days in Dar es Salaam Better Than One Rushed One" https://divulgeadventures.com/mikumi-national-park/ (SEO title "Mikumi National Park: Best 2-Day Safari From Dar es Salaam"). Tanzania, Destination Tips; oldest unchecked owner idea (bank row TZ-213 done; TZ-126, TZ-185, TZ-201, TZ-225 and TZ-234 marked covered). Status publish, review score 9, scheduled 2026-12-16 10:00 +03:00; about 3,050 words, validate.py PASS. No catch-up owed (14 and 15 Dec each have 2 posts). Next idea for post 2: a non-Tanzania one, since today already has Tanzania.
-- OWNER please confirm the park fee: the post gives US$35.40 per adult (US$30 + 18% VAT). It comes from TANAPA's older park leaflet plus two independent fee lists, because TANAPA's current tariff page could not be opened this run; the post says so and links that page.
-- Other facts to know: no set Divulge trip stops at Mikumi, so the post offers it as a tailor-made add-on. Morogoro train times and first flights to the new Kikoboga airstrip could not be confirmed, and the post says so. Keyword density is about 1.2% because validate.py requires 1.05-1.3%.
-- OWNER: please link the post from the Mikumi card on /tanzania-national-parks/ (the task cannot edit pages).
-- Images: featured (Mikumi zebra foal, Unsplash) + 5 body: 2 owner (impala in Tanzania, Tarangire elephants) and 3 Unsplash (elephants, hippo, dirt road), chosen from their descriptions, not viewed; only the zebra is confirmed as Mikumi. No credits. No field notes available. Two Media Library photos titled "Ruaha National Park" look mislabelled (IMG_5626_5_11zon shows elephants below a snow-capped mountain that looks like Kilimanjaro; divulge_adventures_safari-98 shows rhinos), so they were not used.
-- Could not open: TANAPA tariff page and 2023/24 tariff PDF (permission not answered); TANAPA's three Mikumi web pages (loaded with no park text); qncnews.com Mikumi airport story; tanzaniainsight.com train timetable (empty page). The Mikumi section of TANAPA's general brochure was read only as a summary.
-
-## 2026-12-15 20:29 Trip Optimiser (owner answer: Ol Tukai is a Luxury lodge)
-- 12053 3 Day Amboseli Fly-in Safari: owner says Ol Tukai Lodge is Luxury, at USD 325 per person sharing per night. Luxury is now USD 1,850 (was 1,910): 1,490 + (325 - 160) x 2 nights x 1.08, rounded up to USD 10. Mid-range 1,490 and Premium Luxury 2,550 unchanged. fixes/2026-12-15-04-amboseli-fly-in-price.json.
-- Same trip: overview, price box, meta description, highlights, FAQ and itinerary now give Ol Tukai as the Luxury lodge; Mid-range guests get "a mid-range lodge named in your quote". Both checks PASS.
-- OWNER to decide: which lodge to name for Mid-range (Amboseli Sopa Lodge is on 9 of our other trips).
-- OWNER to decide: 5 more trips name Ol Tukai at the Mid-range price: 5 Day Fly-in from Diani (12065), 6 Day Mara Amboseli Fly-in (12067), 9 Day Kenya Fly-in (12074), 14 Day Southern Kenya Birding, 19 Day Kenya Turaco Birding. Not changed.
-
-## 2026-12-15 20:16 Trip Optimiser
-- Done (Rank Math 90+ pass): 3 Day Amboseli Fly-in Safari (12053, "3 day amboseli fly-in safari", kenya-12053-3-day-amboseli-fly-in-safari.json), 15 Day Kenya and Tanzania Birding Safari (11898, "Kenya and Tanzania birding safari", birding-kenya-kenya-and-tanzania-birding-safari.json, existing file updated). Both pass validate_trip.py and trip_rankmath_check.py (about 2,640 and 3,030 words, density 0.87% and 0.63%). Slugs unchanged, no force_slug. No catch-up owed (14 Dec has 3 runs).
-- Prices as shown in the site copy: Amboseli from USD 1,490 (Luxury 1,910, Premium Luxury 2,550); birding from USD 4,850 (Luxury 7,730, Premium Luxury 12,260).
-- Photos: 8 owner + 0 Unsplash per trip, plus 1 owner photo in each overview. Chosen from titles and alt text, not viewed. No credits; WhatsApp CTA uses the official logo. The elephant herd (Amboseli) and Serengeti wildebeest photos moved from the gallery to the overview, because gallery alt text is shared site-wide and those two carry other trips' keywords.
-- Fixed:
-  - Amboseli: the old overview's "Price on request" is replaced by the page's tier prices. Itinerary carried over from this morning's itinerary-only file, unchanged.
-  - Birding itinerary: "Overnight at" added on Day 3 (Amboseli Sentrim Camp), Days 6 and 7 (Tarangire Sopa Lodge) and Day 14 (Lake Manyara Hotel), from the page's own lodge list and neighbouring days. Everything else word for word.
-  - Birding facts: removed "visits every park on the northern circuit", "Fischer's lovebird is not seen in Kenya" (introduced birds live around Naivasha), "most groups record 400 to 500 species" (no record to support it; now "can hope for 400 or more") and "full day" in the crater (the itinerary has one game drive). Yellow fever answer now says Kenya is on Tanzania's risk list, as our visa post does.
-- Price tiers: no untiered trips left, going by this morning's 09:25 check of the live list. The list could not be opened this run.
-- OWNER to decide:
-  - Amboseli (12053) price: Ol Tukai Lodge's 2026 rack rates look like about USD 290 to 325 per person sharing, full board, park fees extra, against the USD 160 our mid-range formula allows. The PDF text was jumbled, so please check it: https://oltukailodge.com/downloads/rates-catalogue.pdf. At those rates the trip would be about USD 1,780 to 1,850, not 1,490. Keep the price if your contract rate covers it; otherwise raise it or name a cheaper lodge. Price not changed.
-  - Birding (11898), Days 13 and 14: "Lake Manyara Hotel" may now trade as Lake Manyara Wildlife Lodge. Could not confirm; please check the name with your Arusha contacts. Page name kept.
-- Checks: KWS Amboseli page (fee USD 90 / 45, 400+ bird species) and the Beesley's lark estimate (fewer than 70 birds, Wikipedia citing October 2024 surveys) read today. The imports had not been checked on the live site when this was written.
-- Could not open: https://divulgeadventures.com/wp-json/dvg/v1/trip-prices (web fetch asked for permission and nobody was there to approve it; not retried); Safarilink's Amboseli page (blocked automated reading).
-- Next: R32 9-day-lake-magadi-birding-safari (11896), R33 5-day-masai-mara-birding-safari (11893).
-
-## 2026-12-15 18:48 | Refresh
-- "Go to Botswana in January for Zebra on the Pans, Newborn Antelope and Quiet Camps" https://divulgeadventures.com/botswana-in-january/ (SEO title "Botswana in January: 3 Best Areas for Zebra and Newborns"). Botswana, Destination Tips; review score 9; about 3,000 words, validate.py PASS. No catch-up owed and today's 2 new posts were done earlier.
-- New, to win the click: a direct "Is January a good time to visit Botswana?" answer, zebra arrival dates from a collar study (Oryx), a which-week-to-book table, starting prices by trip and tier, and a 10-day route. The meta description says "7-day trips from US$3,600"; the post explains that this is the April-May, 6-guest price and January is quoted separately. OWNER: please check you are happy to show that figure for January, or send us a January price.
-- Facts to know: the old "lowest lodge rates" claim is corrected, because published 2026-27 rates for one camp inside Nxai Pan are US$900 a night in January and in July, plus US$150 a night from 20 December to 4 January. These came from two travel sites, not the camp's own site, so the camp is not named. Botswana park fees are left out: sources disagree on whether the April 2026 increase was applied. The February and Chobe posts still quote P270, which needs confirming.
-- Images: 5 body images, all from the owner's Media Library (last used 24 November or earlier), 0 Unsplash; chosen from their descriptions, not viewed. Featured image kept. No credits. No field notes available.
-- Could not open: gov.uk Botswana entry requirements and dailynews.gov.bw/news-detail/90220 (permission not answered), CDC Botswana page (blocks automated reading). Next refresh: namibia-hiking-safari.
-
