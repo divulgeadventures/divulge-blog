@@ -538,9 +538,9 @@
   ],
   "modified": "2026-11-12T07:15:48",
   "featured_image": {
-   "id": 8768,
-   "url": "https://divulgeadventures.com/wp-content/uploads/2026/05/330px-015_Chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg",
-   "alt": "10 day uganda student study tour: gorilla and chimpanzee trekking in Uganda"
+   "id": 11877,
+   "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/chimpanzee-in-the-dense-forest-of-kibale.jpg",
+   "alt": "Chimpanzee in the dense forest of Kibale National Park, a highlight of the Uganda student study tour"
   }
  },
  {
@@ -836,7 +836,7 @@
   "featured_image": {
    "id": 12561,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/11/lemesho-route-uhuru-peak-mt-kilimanjaro.jpeg",
-   "alt": "8 day Kilimanjaro Marangu route: the Uhuru Peak summit sign on Mount Kilimanjaro"
+   "alt": "The Uhuru Peak summit sign at 5,895 m on Mount Kilimanjaro"
   }
  },
  {
@@ -851,7 +851,7 @@
   "featured_image": {
    "id": 12143,
    "url": "https://divulgeadventures.com/wp-content/uploads/2025/11/snow-capped-peaks-of-mount-kenya-seen-from-a-distance.jpg",
-   "alt": "Mount Kenya climb and safari: the snow-capped peaks of Mount Kenya, seen from a distance"
+   "alt": "The snow-capped peaks of Mount Kenya, seen from a distance"
   }
  },
  {
@@ -866,7 +866,7 @@
   "featured_image": {
    "id": 12148,
    "url": "https://divulgeadventures.com/wp-content/uploads/2025/11/mount-kenya-seen-across-the-plains-from-nanyuki.jpg",
-   "alt": "Mount Kenya rising above the plains near Nanyuki"
+   "alt": "Mount Kenya rising above the plains near Nanyuki, on the way to Sirimon Gate"
   }
  },
  {
@@ -881,7 +881,7 @@
   "featured_image": {
    "id": 12143,
    "url": "https://divulgeadventures.com/wp-content/uploads/2025/11/snow-capped-peaks-of-mount-kenya-seen-from-a-distance.jpg",
-   "alt": "Mount Kenya climb and safari: the snow-capped peaks of Mount Kenya, seen from a distance"
+   "alt": "The snow-capped peaks of Mount Kenya, seen from a distance"
   }
  },
  {
@@ -896,7 +896,7 @@
   "featured_image": {
    "id": 12143,
    "url": "https://divulgeadventures.com/wp-content/uploads/2025/11/snow-capped-peaks-of-mount-kenya-seen-from-a-distance.jpg",
-   "alt": "Mount Kenya climb and safari: the snow-capped peaks of Mount Kenya, seen from a distance"
+   "alt": "The snow-capped peaks of Mount Kenya, seen from a distance"
   }
  },
  {
@@ -911,7 +911,7 @@
   "featured_image": {
    "id": 12143,
    "url": "https://divulgeadventures.com/wp-content/uploads/2025/11/snow-capped-peaks-of-mount-kenya-seen-from-a-distance.jpg",
-   "alt": "Mount Kenya climb and safari: the snow-capped peaks of Mount Kenya, seen from a distance"
+   "alt": "The snow-capped peaks of Mount Kenya, seen from a distance"
   }
  },
  {
@@ -926,7 +926,7 @@
   "featured_image": {
    "id": 12143,
    "url": "https://divulgeadventures.com/wp-content/uploads/2025/11/snow-capped-peaks-of-mount-kenya-seen-from-a-distance.jpg",
-   "alt": "Mount Kenya climb and safari: the snow-capped peaks of Mount Kenya, seen from a distance"
+   "alt": "The snow-capped peaks of Mount Kenya, seen from a distance"
   }
  },
  {
@@ -937,11 +937,11 @@
   "destination": [
    19
   ],
-  "modified": "2026-11-25T13:23:19",
+  "modified": "2026-12-26T20:23:28",
   "featured_image": {
    "id": 12594,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/11/mount-Kenya-burguret-chogoria-traverse.jpg",
-   "alt": "mount-Kenya burguret chogoria traverse"
+   "alt": "Sirimon to Chogoria traverse: trekkers crossing tussock moorland below rocky ridges on Mount Kenya"
   }
  },
  {
@@ -952,8 +952,12 @@
   "destination": [
    31
   ],
-  "modified": "2026-11-25T13:23:27",
-  "featured_image": null
+  "modified": "2026-12-26T20:28:20",
+  "featured_image": {
+   "id": 12561,
+   "url": "https://divulgeadventures.com/wp-content/uploads/2026/11/lemesho-route-uhuru-peak-mt-kilimanjaro.jpeg",
+   "alt": "The Uhuru Peak summit sign at 5,895 m on Mount Kilimanjaro"
+  }
  },
  {
   "id": 12549,
@@ -963,11 +967,11 @@
   "destination": [
    31
   ],
-  "modified": "2026-11-25T13:23:25",
+  "modified": "2026-12-26T23:18:43",
   "featured_image": {
-   "id": 12560,
-   "url": "https://divulgeadventures.com/wp-content/uploads/2026/11/mt-kilimanjaro-Lemosho-Route-8-Day-Climb.jpeg",
-   "alt": "mt kilimanjaro Lemosho Route 7 Day Climb"
+   "id": 12561,
+   "url": "https://divulgeadventures.com/wp-content/uploads/2026/11/lemesho-route-uhuru-peak-mt-kilimanjaro.jpeg",
+   "alt": "The Uhuru Peak summit sign at 5,895 m on Mount Kilimanjaro"
   }
  },
  {
@@ -978,11 +982,11 @@
   "destination": [
    31
   ],
-  "modified": "2026-11-25T13:23:28",
+  "modified": "2026-12-26T23:23:52",
   "featured_image": {
-   "id": 12566,
-   "url": "https://divulgeadventures.com/wp-content/uploads/2026/11/mt-kilimanjaro-machame-route-7-day-climb.jpeg",
-   "alt": "mt kilimanjaro machame route 7 day climb"
+   "id": 15005,
+   "url": "https://divulgeadventures.com/wp-content/uploads/2026/12/kenya-christmas-safari.jpg",
+   "alt": "9 day Kilimanjaro Rongai route: Kibo and the peak of Mawenzi above the clouds, with elephants on the plains below"
   }
  },
  {
@@ -993,11 +997,11 @@
   "destination": [
    31
   ],
-  "modified": "2026-11-25T13:23:26",
+  "modified": "2026-12-27T09:23:23",
   "featured_image": {
-   "id": 12559,
-   "url": "https://divulgeadventures.com/wp-content/uploads/2026/11/Lemosho-Route-8-Day-Climb.jpeg",
-   "alt": "Lemosho Route 8 Day Climb"
+   "id": 12561,
+   "url": "https://divulgeadventures.com/wp-content/uploads/2026/11/lemesho-route-uhuru-peak-mt-kilimanjaro.jpeg",
+   "alt": "The Uhuru Peak summit sign at 5,895 m on Mount Kilimanjaro"
   }
  },
  {
@@ -1008,8 +1012,12 @@
   "destination": [
    31
   ],
-  "modified": "2026-11-25T13:28:15",
-  "featured_image": null
+  "modified": "2026-12-27T09:23:24",
+  "featured_image": {
+   "id": 15005,
+   "url": "https://divulgeadventures.com/wp-content/uploads/2026/12/kenya-christmas-safari.jpg",
+   "alt": "9 day Kilimanjaro Rongai route: Kibo and the peak of Mawenzi above the clouds, with elephants on the plains below"
+  }
  },
  {
   "id": 12074,
@@ -1339,7 +1347,7 @@
   "featured_image": {
    "id": 12147,
    "url": "https://divulgeadventures.com/wp-content/uploads/2025/11/mount-kenya-range-rising-above-the-clouds.jpg",
-   "alt": "Kenya highlands birding safari: the Mount Kenya range rising above the clouds"
+   "alt": "The Mount Kenya range rising above the clouds"
   }
  },
  {
@@ -2746,11 +2754,11 @@
   "destination": [
    19
   ],
-  "modified": "2026-10-28T09:21:40",
+  "modified": "2026-12-27T11:23:20",
   "featured_image": {
-   "id": 6580,
-   "url": "https://divulgeadventures.com/wp-content/uploads/2025/11/DSC_0031-scaled.jpg",
-   "alt": "5 day Mount Kenya Sirimon Chogoria traverse: on the trail during a Mount Kenya climb"
+   "id": 12594,
+   "url": "https://divulgeadventures.com/wp-content/uploads/2026/11/mount-Kenya-burguret-chogoria-traverse.jpg",
+   "alt": "Sirimon to Chogoria traverse: trekkers crossing tussock moorland below rocky ridges on Mount Kenya"
   }
  },
  {
@@ -2761,11 +2769,11 @@
   "destination": [
    19
   ],
-  "modified": "2026-10-28T09:28:54",
+  "modified": "2026-12-27T11:23:18",
   "featured_image": {
-   "id": 6579,
-   "url": "https://divulgeadventures.com/wp-content/uploads/2025/11/DSC_1572-scaled.jpg",
-   "alt": "On a Mount Kenya climb with Divulge Adventures"
+   "id": 12594,
+   "url": "https://divulgeadventures.com/wp-content/uploads/2026/11/mount-Kenya-burguret-chogoria-traverse.jpg",
+   "alt": "Sirimon to Chogoria traverse: trekkers crossing tussock moorland below rocky ridges on Mount Kenya"
   }
  },
  {
