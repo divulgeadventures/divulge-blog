@@ -1,0 +1,67 @@
+{
+ "changes": [
+  {
+   "type": "elementor_text",
+   "page": 14,
+   "find": "<p>By booking with Divulge Adventures Ltd",
+   "replace": "<style>@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Playfair+Display:wght@600;700&display=swap');.page-id-14 .elementor-heading-title{font-family:'Playfair Display',Georgia,serif !important;color:#043D0E !important;letter-spacing:.3px;}.dvg-tc{font-family:'Lora',Georgia,serif;color:#2b2b2b;font-size:17px;line-height:1.75;max-width:900px;margin:0 auto;}.dvg-tc p:empty{display:none;}.dvg-tc-intro{background:#043D0E;border-radius:14px;padding:26px 30px;margin:0 0 26px;font-size:18px;font-style:italic;}.dvg-tc-intro p{margin:0;color:#ffffff;}.dvg-tc-box{background:#ffffff;border:1px solid #e8dfd3;border-left:6px solid #C97A3D;border-radius:14px;padding:24px 28px;margin:0 0 22px;box-shadow:0 6px 18px rgba(4,61,14,.06);}.dvg-tc-box h2{font-family:'Playfair Display',Georgia,serif;font-size:24px;line-height:1.3;color:#043D0E;margin:0 0 12px;letter-spacing:.3px;}.dvg-tc-box h6{font-family:'Lora',Georgia,serif;font-size:17px;font-weight:400;line-height:1.75;color:#2b2b2b;text-transform:none;letter-spacing:0;background:#f6efe7;border-radius:10px;padding:12px 16px;margin:0 0 12px;}.dvg-tc-box p{margin:0 0 12px;}.dvg-tc-box p:last-child{margin-bottom:0;}.dvg-tc strong{color:#043D0E;}.dvg-tc a{color:#C97A3D;}@media(max-width:767px){.dvg-tc{font-size:16px;}.dvg-tc-intro{padding:20px;font-size:16px;}.dvg-tc-box{padding:18px;}.dvg-tc-box h2{font-size:20px;}}</style><div class=\"dvg-tc\"><div class=\"dvg-tc-intro\"><p>By booking with Divulge Adventures Ltd",
+   "count": 1
+  },
+  {
+   "type": "elementor_text",
+   "page": 14,
+   "find": "<h2>1.0 ",
+   "replace": "</div><div class=\"dvg-tc-box\"><h2>1.0 ",
+   "count": 1
+  },
+  {
+   "type": "elementor_text",
+   "page": 14,
+   "find": "<h2>2.0 ",
+   "replace": "</div><div class=\"dvg-tc-box\"><h2>2.0 ",
+   "count": 1
+  },
+  {
+   "type": "elementor_text",
+   "page": 14,
+   "find": "<h2>3.0 ",
+   "replace": "</div><div class=\"dvg-tc-box\"><h2>3.0 ",
+   "count": 1
+  },
+  {
+   "type": "elementor_text",
+   "page": 14,
+   "find": "<h2>4.0 ",
+   "replace": "</div><div class=\"dvg-tc-box\"><h2>4.0 ",
+   "count": 1
+  },
+  {
+   "type": "elementor_text",
+   "page": 14,
+   "find": "<h2>5.0 ",
+   "replace": "</div><div class=\"dvg-tc-box\"><h2>5.0 ",
+   "count": 1
+  },
+  {
+   "type": "elementor_text",
+   "page": 14,
+   "find": "<h2>6.0 ",
+   "replace": "</div><div class=\"dvg-tc-box\"><h2>6.0 ",
+   "count": 1
+  },
+  {
+   "type": "elementor_text",
+   "page": 14,
+   "find": "<h2>7.0 ",
+   "replace": "</div><div class=\"dvg-tc-box\"><h2>7.0 ",
+   "count": 1
+  },
+  {
+   "type": "elementor_text",
+   "page": 14,
+   "find": "or by our other contact channels.</p>",
+   "replace": "or by our other contact channels.</p></div></div>",
+   "count": 1
+  }
+ ]
+}
