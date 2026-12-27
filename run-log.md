@@ -4,6 +4,19 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-27 04:17 | Beach posts sprint
+- One-off owner request: 6 safari + beach posts, all pass validate.py (Rank Math gate, quality gates, review 8-9), US$ only, no year in titles, no em dashes, no photo credits.
+- 10:00 best-beaches-in-kenya (posts/2026-12-27-4-best-beaches-in-kenya.json)
+- 12:00 best-beaches-in-zanzibar (posts/2026-12-27-5-best-beaches-in-zanzibar.json)
+- 14:00 diani-or-watamu (posts/2026-12-27-6-diani-or-watamu.json)
+- 16:00 zanzibar-north-or-east-coast (posts/2026-12-27-7-zanzibar-north-or-east-coast.json)
+- 18:00 nungwi-beach (posts/2026-12-27-8-nungwi-beach.json)
+- 20:00 paje-beach-zanzibar (posts/2026-12-27-9-paje-beach-zanzibar.json)
+- Times are Nairobi (+03:00) on 27 Dec 2026. Slots 4-9 used because slot 3 was already taken today.
+- Photos: owner Media Library only (31 distinct, none repeated across the six posts); the Unsplash connector failed to connect. The owner has only about six usable Zanzibar beach photos, so the Nungwi and Paje posts use a Zanzibar photo as the featured image and Serengeti, Ngorongoro and Mara wildlife photos in the body. Please upload full-size Nungwi, Kendwa, Paje and Jambiani photos with no visible branding.
+- Facts checked December 2026: KWS fee schedule and Kisite page (marine parks US$25/US$15), Safarilink Wilson-Diani schedule, Coastal Aviation timetable to May 2027 (Serengeti airstrips to Zanzibar arriving 14:20, Arusha 12:45-14:20), Mnemba fee (US$25/US$10), Zanzibar infrastructure tax (US$1-5 pppd), Paje wind seasons, Jozani facts.
+- CONTENT_MAP.md, TOPIC_BANK.csv and images-used.md left unchanged as the request said not to change other files.
+
 ## 2026-12-26 23:15 Trip Optimiser
 - Done (Rank Math 90+ pass, existing creation files updated in place): 9 Days Kilimanjaro Lemosho Route (12549, "9 day kilimanjaro lemosho route", climb-tanzania-kilimanjaro-lemosho-route-7-day-climb.json), 9 Days Kilimanjaro Machame Route (12553, "9 day kilimanjaro machame route", climb-tanzania-kilimanjaro-machame-route-7-day-climb.json). Both pass validate_trip.py and trip_rankmath_check.py (about 3,050 and 3,115 words; density 0.85% and 0.87%). As with 12543, the draft files got "id", status "publish", force_slug false and revision 5; their slugs already matched the live URLs and the keywords use only slug words. SEO titles now have "Best" and the day count. FAQ answers wrapped in <p>, 5 each. No force_slug. US$ only.
 - Catch-up: none owed (25 Dec has 3+ Trip Optimiser runs).
