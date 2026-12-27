@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-27 17:15 Trip Optimiser
+- Trip queue finished: no rows with status `todo` left in TRIP_QUEUE.md (every row is done or skipped). No trip files written or changed.
+- Price tiers: paused, no new trips (highest trip ID in site-data/trips.json is 14877).
+- Catch-up: none owed (26 Dec has 4 Trip Optimiser runs).
+- OWNER to decide: the trip queue is empty; add new rows to TRIP_QUEUE.md (or pause this scheduled task) so future runs have work.
+- Could not open: none.
+
 ## 2026-12-27 15:50 | Market agent asia-gulf
 - "Living in the UAE? Your Tanzania Safari Is One Connection and Five Days Away" https://divulgeadventures.com/tanzania-safari-from-dubai/ (SEO title "Tanzania Safari From Dubai: 2 Easy Routes for UAE Residents"; queue row 20; TOPIC_BANK TZ-093 marked done). Status publish, scheduled 2026-12-27 19:00 +03:00; review score 9; about 2,600 words; validate.py PASS.
 - Trips: 5 Days Northern Tanzania Safari (US$2,195 / 3,020 / 4,320, child US$810), 8 Days Tanzania and Zanzibar Safari and Beach (US$4,275 / 5,720 / 7,980), 8 Day Great Migration Northern Tanzania (US$2,526) mentioned. Checked today: no nonstop Dubai-Kilimanjaro flight (FlightConnections; flydubai's 2017 JRO launch page is out of date), Emirates DXB-DAR about 5h25, flydubai DXB-ZNZ about 5h30; Tanzania e-visa guidelines (US$50 ordinary, US$100 multiple for US passports, 10-day processing, Pakistan and Bangladesh need special approval, apply 2 months ahead). Reused from December 2026 posts: Qatar Doha-JRO, TANAPA and NCAA fees, US$44 inbound insurance, TravelHealthPro yellow fever rule. US$ only. Field note: holiday supplements.
