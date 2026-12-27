@@ -1864,3 +1864,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-27 | https://divulgeadventures.com/wp-content/uploads/2026/11/tanzania-birthday-safari.jpg | tanzania-safari-for-couples
 2026-12-27 | https://divulgeadventures.com/wp-content/uploads/2026/10/serengeti-in-december.jpg | tanzania-safari-for-couples
 2026-12-27 | https://divulgeadventures.com/wp-content/uploads/2026/12/zanzibar-holidays.jpg | tanzania-safari-for-couples
+2026-12-27 | https://divulgeadventures.com/wp-content/uploads/2026/12/safari-lodges-that-accept-toddlers.jpg | tanzania-safari-from-dubai
+2026-12-27 | https://divulgeadventures.com/wp-content/uploads/2026/07/tanzania-safari.jpg | tanzania-safari-from-dubai
+2026-12-27 | https://divulgeadventures.com/wp-content/uploads/2026/12/arusha-national-park.jpg | tanzania-safari-from-dubai
+2026-12-27 | https://divulgeadventures.com/wp-content/uploads/2025/11/4558-x-3248divulge_adventures-scaled.jpg | tanzania-safari-from-dubai
+2026-12-27 | https://divulgeadventures.com/wp-content/uploads/2026/05/zanzibar_island_boat.jpg | tanzania-safari-from-dubai
