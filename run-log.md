@@ -4,6 +4,11 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-27 18:48 | Nothing to do
+- Today's work is complete: 7 new posts dated 27 Dec are in posts/ (target 2) and today's refresh (diani-beach) is already marked done in REFRESH_QUEUE.md.
+- Catch-up: none owed (25 and 26 Dec each have 2 new posts).
+- No post changes. Could not open: none.
+
 ## 2026-12-27 17:15 Trip Optimiser
 - Trip queue finished: no rows with status `todo` left in TRIP_QUEUE.md (every row is done or skipped). No trip files written or changed.
 - Price tiers: paused, no new trips (highest trip ID in site-data/trips.json is 14877).
