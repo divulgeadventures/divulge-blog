@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-27 09:50 | Market agent uk-ie-au-nz
+- "Easter Lands at the End of Calving: How to Plan a Safari in Tanzania Over the Break" https://divulgeadventures.com/tanzania-easter-safari/ (SEO title "Tanzania Easter Safari: Best Weeks for the Calving Herds"; queue row 20). Status publish, scheduled 2026-12-27 11:00 +03:00 (08:00 and 10:00 taken); review score 9; validate.py PASS.
+- Trips: 8 Day Tanzania Calving Season Photo Safari (US$2,770, intro and green CTA), 11 Days Tanzania Safari and Zanzibar (US$3,908), 5 Days Northern Tanzania (US$2,195); trip prices described as low-season rates plus Easter supplements (field note). 2027 school dates (Luton, gov.ie, NSW), TANAPA fees, Tanzania visa, FCDO entry and advice (updated 30 Oct 2026), Smartraveller ("reconsider your need to travel" overall, stored copy), NHS, TMA, NCAA linked. US$ only.
+- Images: featured + 4 body, all owner photos chosen from titles (not viewed); 0 Unsplash (connector failed to connect); no Zanzibar photo because every fresh one is in today's posts. No captions or credits. Credit check: no credit captions in posts/market-*.json and no credit requirement in the rule files or validate.py.
+- Catch-up: none owed (25 Dec has its entry; 26 Dec is an even date). Indexing brake: latest research/gsc-weekly.md report is 7 Dec (older than 8 days). Queue: 4 todo rows left (21-24); next row 21, how far in advance to book a safari.
+- Could not open: none (Smartraveller served from a stored copy).
+
 ## 2026-12-27 09:30 Trip Optimiser
 - Done (Rank Math 90+ pass, existing creation files updated in place): 10 Days Kilimanjaro Lemosho Route (12551, "10 day kilimanjaro lemosho route", climb-tanzania-kilimanjaro-lemosho-route-8-day-climb.json), 9 Days Kilimanjaro Rongai Route (12555, "9 day kilimanjaro rongai route", climb-tanzania-kilimanjaro-rongai-route-7-day-climb.json). Both pass validate_trip.py and trip_rankmath_check.py (about 3,260 and 3,170 words; density 0.80% and 0.82%). As with 12549 and 12553, the draft files got "id", status "publish", force_slug false and revision 5; slugs already matched the live URLs and keywords use only slug words. SEO titles now have "Best" and the day count. FAQ answers wrapped in <p>, 5 each. No force_slug. US$ only.
 - Catch-up: none owed (26 Dec has 4 Trip Optimiser runs).

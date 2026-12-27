@@ -1846,3 +1846,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-27 | https://divulgeadventures.com/wp-content/uploads/2026/12/mombasa-old-town-3.jpg | diani-beach
 2026-12-27 | https://divulgeadventures.com/wp-content/uploads/2026/04/Divulge-Adventures-78-scaled.jpg | diani-beach
 2026-12-27 | https://divulgeadventures.com/wp-content/uploads/2026/01/DSC_0966-scaled.jpg | diani-beach
+2026-12-27 | https://divulgeadventures.com/wp-content/uploads/2025/11/5502-x-3668divulge_adventures-scaled.jpg | tanzania-easter-safari
+2026-12-27 | https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_safari-27.jpg | tanzania-easter-safari
+2026-12-27 | https://divulgeadventures.com/wp-content/uploads/2026/10/best-serengeti-camps-11.jpg | tanzania-easter-safari
+2026-12-27 | https://divulgeadventures.com/wp-content/uploads/2025/11/5563-x-3708divulge_adventures-scaled.jpg | tanzania-easter-safari
+2026-12-27 | https://divulgeadventures.com/wp-content/uploads/2026/02/neptune-serengeti-national-park.jpg | tanzania-easter-safari
