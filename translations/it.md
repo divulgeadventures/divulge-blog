@@ -59,3 +59,7 @@ Paste each into GTranslate's editor on the /it/ page, then change "to paste" to 
 ### /it/ol-pejeta-and-samburu-safari/ (2026-12-25) | status: to paste
 - Title (max 60 characters): Safari Kenya Ol Pejeta e Samburu: viaggio di 7 giorni
 - Meta description (max 155 characters): Viaggio kenya safari al nord: Ol Pejeta e Samburu in 7 giorni su strada o 9 giorni in volo, prezzi, tariffe dei parchi e mesi migliori.
+
+### /it/tanzania-safari-for-couples/ (2026-12-27) | status: to paste
+- Title (max 60 characters): Safari Tanzania per coppie: i migliori viaggi di 6-9 giorni
+- Meta description (max 155 characters): Viaggio tanzania safari per coppie: itinerari privati di 6-9 giorni, prezzi per due, mesi migliori e voli dall'Italia. Preventivo gratuito.

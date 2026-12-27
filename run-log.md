@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-27 13:31 | Market agent fr-it-es
+- "How Two People Can Plan a Tanzania Safari That Feels Like Their Own Trip" https://divulgeadventures.com/tanzania-safari-for-couples/ (SEO title "Tanzania Safari for Couples: Best Routes of 6 to 9 Days"; queue row 32). Status publish, scheduled 2026-12-27 15:00 +03:00 (13:00 and 14:00 taken); review score 8; about 2,640 words; validate.py PASS. Links trips northern-tanzania-safari (6 days, US$2,649), 9-day-tanzania-celebration-safari (US$3,540) and 8-day-midrange-tanzania-safari.
+- Images: 6 owner photos (featured male lion, Serengeti elephants, wildebeest and zebras, Serengeti sunset, giraffe, Stone Town aerial), none used earlier today; no Unsplash. Field note used: 2026-12-21 holiday supplements. All prices in US$ only.
+- Translation blocks added to translations/fr.md, it.md and es.md (status: to paste). No photo credits found in posts/market-*.json or required by validate.py; nothing to strip.
+- Catch-up: none owed (25 Dec has its fr-it-es entry; 26 Dec is even, not scheduled). Indexing brake: latest research/gsc-weekly.md report is 7 Dec, no pause. Queue now has 3 todo rows (33-35): next run tops it up. Next row: 33, "safari from diani".
+- Could not open: none. Neos 2027 Milan-Kilimanjaro schedule not confirmed; the post says it ran 14 Jul-20 Oct 2026 and asks readers to check for 2027.
+
 ## 2026-12-27 12:48 | Nothing to do
 - Today's work is already complete: 7 new general posts dated 27 Dec (2026-12-27-3 to -9, beach sprint) against a target of 2, and the daily refresh is done (diani-beach, 08:48 run). No catch-up owed (25 and 26 Dec each have 2 new posts).
 - No post changes this run. Could not open: none.

@@ -1858,3 +1858,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-27 | https://divulgeadventures.com/wp-content/uploads/2026/11/tanzania-school-trip.jpg | 3-week-kenya-and-tanzania-safari
 2026-12-27 | https://divulgeadventures.com/wp-content/uploads/2026/10/herd-of-wildebeest-walking-across-a-river.jpg | 3-week-kenya-and-tanzania-safari
 2026-12-27 | https://divulgeadventures.com/wp-content/uploads/2026/11/zanzibar-yoga-retreat-safari.jpg | 3-week-kenya-and-tanzania-safari
+2026-12-27 | https://divulgeadventures.com/wp-content/uploads/2026/10/male-lion-on-a-rock-in-the-serengeti.jpg | tanzania-safari-for-couples
+2026-12-27 | https://divulgeadventures.com/wp-content/uploads/2025/11/mother-and-baby-elephants-on-dry-grass-in-the-serengeti.jpg | tanzania-safari-for-couples
+2026-12-27 | https://divulgeadventures.com/wp-content/uploads/2026/10/wildebeest-and-zebras-grazing-on-the-serengeti-plains.jpg | tanzania-safari-for-couples
+2026-12-27 | https://divulgeadventures.com/wp-content/uploads/2026/11/tanzania-birthday-safari.jpg | tanzania-safari-for-couples
+2026-12-27 | https://divulgeadventures.com/wp-content/uploads/2026/10/serengeti-in-december.jpg | tanzania-safari-for-couples
+2026-12-27 | https://divulgeadventures.com/wp-content/uploads/2026/12/zanzibar-holidays.jpg | tanzania-safari-for-couples

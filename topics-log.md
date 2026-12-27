@@ -342,3 +342,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-12-27 | REFRESH | Destination Tips | diani beach | diani-beach
 2026-12-27 | MARKET uk-ie-au-nz | Safari Themes | tanzania easter safari | tanzania-easter-safari
 2026-12-27 | MARKET dach-nl-be | Safari Planning Tips | 3 week kenya and tanzania safari | 3-week-kenya-and-tanzania-safari
+2026-12-27 | MARKET fr-it-es | Safari Themes | tanzania safari for couples | tanzania-safari-for-couples
