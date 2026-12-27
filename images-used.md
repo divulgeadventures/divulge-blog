@@ -1851,3 +1851,10 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-27 | https://divulgeadventures.com/wp-content/uploads/2026/10/best-serengeti-camps-11.jpg | tanzania-easter-safari
 2026-12-27 | https://divulgeadventures.com/wp-content/uploads/2025/11/5563-x-3708divulge_adventures-scaled.jpg | tanzania-easter-safari
 2026-12-27 | https://divulgeadventures.com/wp-content/uploads/2026/02/neptune-serengeti-national-park.jpg | tanzania-easter-safari
+2026-12-27 | https://divulgeadventures.com/wp-content/uploads/2025/12/Divulge-Adventures-Copy1-58.jpg | 3-week-kenya-and-tanzania-safari
+2026-12-27 | https://divulgeadventures.com/wp-content/uploads/2026/04/5177-x-3082divulge_adventures-scaled.jpg | 3-week-kenya-and-tanzania-safari
+2026-12-27 | https://divulgeadventures.com/wp-content/uploads/2026/10/best-serengeti-camps-10.jpg | 3-week-kenya-and-tanzania-safari
+2026-12-27 | https://divulgeadventures.com/wp-content/uploads/2026/09/Tarangire-National-park-best-national-parks-in-Tanzania-Divulge-Adventures.jpeg | 3-week-kenya-and-tanzania-safari
+2026-12-27 | https://divulgeadventures.com/wp-content/uploads/2026/11/tanzania-school-trip.jpg | 3-week-kenya-and-tanzania-safari
+2026-12-27 | https://divulgeadventures.com/wp-content/uploads/2026/10/herd-of-wildebeest-walking-across-a-river.jpg | 3-week-kenya-and-tanzania-safari
+2026-12-27 | https://divulgeadventures.com/wp-content/uploads/2026/11/zanzibar-yoga-retreat-safari.jpg | 3-week-kenya-and-tanzania-safari

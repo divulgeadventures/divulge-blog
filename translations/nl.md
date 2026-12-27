@@ -50,3 +50,7 @@ Paste each into GTranslate's editor on the /nl/ page, then change "to paste" to 
 ### /nl/10-day-tanzania-safari/ (2026-12-25) | status: to paste
 - Title (max 60 characters): Tanzania safari 10 dagen: routes, prijzen en Zanzibar
 - Meta description (max 155 characters): Tanzania safari van 10 dagen: alleen safari met 4 nachten in de Serengeti, of safari en Zanzibar. Dag voor dag, met echte prijzen en vluchten uit Europa.
+
+### /nl/3-week-kenya-and-tanzania-safari/ (2026-12-27) | status: to paste
+- Title (max 60 characters): Kenia en Tanzania rondreis 3 weken: safari en strand
+- Meta description (max 155 characters): Kenia safari en Tanzania in 3 weken: Masai Mara, Serengeti en krater, daarna Zanzibar of Watamu. Dagplanning, prijzen in US$ en vluchten uit Europa.

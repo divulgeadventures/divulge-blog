@@ -119,3 +119,7 @@ Paste each into GTranslate's editor on the /de/ page, then change "to paste" to 
 ### /de/10-day-tanzania-safari/ (2026-12-25) | status: to paste
 - Title (max 60 characters): Tansania Safari 10 Tage: Routen, Preise und Sansibar
 - Meta description (max 155 characters): Tansania Safari in 10 Tagen: nur Safari mit 4 Nächten in der Serengeti oder Safari und Sansibar. Tag für Tag, mit echten Preisen und Flügen ab Europa.
+
+### /de/3-week-kenya-and-tanzania-safari/ (2026-12-27) | status: to paste
+- Title (max 60 characters): Kenia Tansania Rundreise 3 Wochen: Safari und Strand
+- Meta description (max 155 characters): Safari Kenia und Tansania in 3 Wochen: Masai Mara, Serengeti und Krater, danach Sansibar oder Watamu. Tagesplan, Preise in US$ und Flüge ab Europa.
