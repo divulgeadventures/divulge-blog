@@ -4,6 +4,9 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-27 23:15 Trip Optimiser
+- Trip queue finished: no rows with status `todo` left in TRIP_QUEUE.md. No trip files written or changed.
+
 ## 2026-12-27 20:15 Trip Optimiser
 - Trip queue finished: no rows with status `todo` left in TRIP_QUEUE.md. No trip files written or changed.
 - OWNER to decide: the trip queue is still empty; add new rows to TRIP_QUEUE.md (or pause this scheduled task) so future runs have work.
