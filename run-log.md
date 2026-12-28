@@ -4,6 +4,11 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-28 18:48 | Nothing to do
+- Today's work is already complete: today's new general posts are well past the target of 2 and the daily refresh (twin-rivers-tigoni-team-building) is marked done 2026-12-28.
+- No catch-up owed: 26 and 27 Dec each have at least 2 new posts.
+- No post changes this run. Could not open: none.
+
 ## 2026-12-28 14:17 Trip Optimiser
 - Done: 1 Day Mount Bisoke Hike to the Crater Lake (11533, "the mount bisoke hike", rwanda-11533-1-day-mount-bisoke-hike-crater-lake.json), GSC row G3. Only 1 `todo` row was left, so 1 trip this run. New SEO title "The Mount Bisoke Hike: Best 1 Day Crater Lake Climb, Kigali"; new meta with hike time (4 hours up, 2 to 3 down), difficulty, 3,711 m crater lake and "From USD 140"; new H2 "The Mount Bisoke hike: time, difficulty and permit at a glance" (hike time, difficulty, Kinigi start, permit USD 75 checked December 2026, minimum age 15, price); price box now says "budget friendly day trip". validate_trip.py PASS, trip_rankmath_check.py PASS (about 3,620 words, density 0.75%).
 - Keyword: the queue's "mount bisoke hike" fails validate_trip.py (needs 4+ words) and a title starting "Mount Bisoke" fails trip_rankmath_check.py (title must start with the keyword), so the keyword stays "the mount bisoke hike" and the title starts "The Mount Bisoke Hike".
