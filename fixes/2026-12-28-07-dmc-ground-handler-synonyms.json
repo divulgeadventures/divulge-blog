@@ -1,0 +1,17 @@
+{
+ "note": "Owner 28 Dec 2026: cover the synonyms 'Tanzania DMC' and 'Kenya ground handler' on the existing pages instead of new competing posts.",
+ "changes": [
+  {
+   "type": "seo_meta",
+   "id": 13231,
+   "seo_title": "Tanzania Ground Handler and DMC: Honest Operator Checklist",
+   "seo_desc": "What to ask a Tanzania ground handler or DMC before you sign: licences, vehicles, park fees, entry insurance, deposits and emergency cover."
+  },
+  {
+   "type": "seo_meta",
+   "id": 13187,
+   "seo_title": "Kenya Safari DMC and Ground Handler: Checks Before You Sign",
+   "seo_desc": "How to vet a Kenya safari DMC or ground handler: licence, vehicles, guides, deposits and emergency cover, with a test brief for tour operators."
+  }
+ ]
+}
