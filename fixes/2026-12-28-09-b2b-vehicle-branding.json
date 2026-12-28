@@ -1,0 +1,19 @@
+{
+ "note": "Owner 28 Dec 2026: agent vehicle branding = agent logo on wheel covers and two door side stickers.",
+ "changes": [
+  {
+   "type": "elementor_text",
+   "page": 7417,
+   "find": "you share the itinerary and documents with your clients on your own letterhead. We work in the background as your ground handler.",
+   "replace": "you share the itinerary and documents with your clients on your own letterhead. We work in the background as your ground handler, and we brand the safari vehicles for you with your logo on the wheel covers and two door side stickers.",
+   "count": 1
+  },
+  {
+   "type": "elementor_text",
+   "page": 7417,
+   "find": "Yes. You send the itinerary and documents to your clients on your own letterhead.",
+   "replace": "Yes. You send the itinerary and documents to your clients on your own letterhead, and we brand the safari vehicles with your logo on the wheel covers and two door side stickers.",
+   "count": 1
+  }
+ ]
+}
