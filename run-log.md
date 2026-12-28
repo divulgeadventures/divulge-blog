@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-28 20:15 Trip Optimiser
+- Trip queue finished: no rows with status `todo` left in TRIP_QUEUE.md. No trip files written or changed.
+- Price tiers: paused, no new trips (highest trip ID in site-data/trips.json is 14877).
+- Catch-up: not needed (queue empty).
+- Owner to decide: the trip queue is still empty; add new rows to TRIP_QUEUE.md (or pause this scheduled task).
+- Could not open: none.
+
 ## 2026-12-28 18:48 | Nothing to do
 - Today's work is already complete: today's new general posts are well past the target of 2 and the daily refresh (twin-rivers-tigoni-team-building) is marked done 2026-12-28.
 - No catch-up owed: 26 and 27 Dec each have at least 2 new posts.
