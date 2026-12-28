@@ -1,0 +1,12 @@
+{
+ "note": "Add live agent guides to the Guides for agents card on the B2B page.",
+ "changes": [
+  {
+   "type": "elementor_text",
+   "page": 7417,
+   "find": "Kenya incentive travel DMC services</a></li></ul>",
+   "replace": "Kenya incentive travel DMC services</a></li><li><a href=\"https://divulgeadventures.com/kenya-safari-dmc-for-american-travel-agents/\">Kenya safari DMC for American travel agents</a></li><li><a href=\"https://divulgeadventures.com/ground-handler-for-uk-tour-operators/\">Ground handler for UK tour operators</a></li><li><a href=\"https://divulgeadventures.com/kenya-tanzania-dmc-for-european-tour-operators/\">Kenya and Tanzania DMC for European tour operators</a></li><li><a href=\"https://divulgeadventures.com/safari-dmc-for-asian-tour-operators/\">Safari DMC for Asian tour operators</a></li><li><a href=\"https://divulgeadventures.com/zanzibar-dmc/\">Zanzibar DMC for safari and beach trips</a></li><li><a href=\"https://divulgeadventures.com/fam-trips-kenya-tanzania-travel-agents/\">FAM trips to Kenya and Tanzania for agents</a></li><li><a href=\"https://divulgeadventures.com/safari-travel-agent-fee/\">How agent pricing works on safari</a></li></ul>",
+   "count": 1
+  }
+ ]
+}
