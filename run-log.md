@@ -4,6 +4,12 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-28 12:48 | Refresh
+- "What to Do at Twin Rivers Resort Tigoni, and What a Day There Costs" https://divulgeadventures.com/twin-rivers-tigoni-team-building/ (SEO title "Twin Rivers Resort Tigoni: 12 Best Things to Do and Prices"). Kenya, Team Building; REFRESH_QUEUE Part 0 row 1 (GSC: searchers want the resort itself). New focus keyword "twin rivers resort tigoni"; added an H2 "Things to Do at Twin Rivers Resort Tigoni" with a 12-activity table near the top, family and couples sections, opening hours, best months, transport, a family budget and a 30-person budget. Review score 8; validate.py PASS (about 2,900 words). Done at 12:48 because today's 2 new posts already exist; the 18:48 run should find today's work complete.
+- Prices: the owner's November 2026 rate card in research/twin-rivers-tigoni.md (weekend sky-game rates and entry fee matched a December 2026 listing), in US$ only. The resort's own website could not be opened, so no official link for its rates; quad biking alone and camping rates are left "on request" because no reliable figure was found. Official links: Kenya Meteorological Department, NTSA, Kenya Law (PSV regulations), Tea Board of Kenya.
+- Images: 5 in the body, 1 owner photo (Twin Rivers tea hillside, 1080 px) and 4 Unsplash photos reused from the old post, now at w=2000 (Unsplash connector failed to connect and images.unsplash.com is blocked here, so their full pixel size could not be re-checked). Featured image unchanged. No credits.
+- Could not open: twinriversresort.co.ke/activities and twinriversresort.co.ke (permission request timed out); twinriversresort.vercel.app (metadata only); Unsplash connector (failed to connect).
+
 ## 2026-12-28 11:30 | Weekly Search Console review
 - Source: Windsor.ai (Chrome not available to this cloud run). 28 Nov-25 Dec: 698 clicks, 60,866 impr; last 14 days +126% clicks vs first 14. Full report in research/gsc-weekly.md (replaces the 09:34 summary, keeps the owner's CTR section).
 - REFRESH_QUEUE.md Part 0: 8 new `todo` rows at the top (twin-rivers-tigoni-team-building, kenya-park-fees, amboseli-lodges, kenya-fly-in-safari, great-migration-month-by-month, lake-bogoria-geysers-flamingos-rift-valley, kakamega-forest, lamu-island-guide). TRIP_QUEUE.md: G3 mount-bisoke-hike. Market queues: nothing. Country lines added to all 5 markets/*.md.

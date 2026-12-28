@@ -1874,3 +1874,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-28 | https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_safari-36.jpg | nairobi-to-masai-mara
 2026-12-28 | https://divulgeadventures.com/wp-content/uploads/2025/11/6000-x-4000divulge_adventures-12-scaled.jpg | nairobi-to-masai-mara
 2026-12-28 | https://divulgeadventures.com/wp-content/uploads/2025/12/divulge-adventures-leopard-scaled.jpg | nairobi-to-masai-mara
+2026-12-28 | https://divulgeadventures.com/wp-content/uploads/2026/11/twin-rivers-tigoni-team-building.jpg | twin-rivers-tigoni-team-building
+2026-12-28 | https://images.unsplash.com/photo-1775647423221-ac87d3ec338b?ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | twin-rivers-tigoni-team-building
+2026-12-28 | https://images.unsplash.com/photo-1776847651583-1d804b5cc339?ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | twin-rivers-tigoni-team-building
+2026-12-28 | https://images.unsplash.com/photo-1455157823797-3019317cbcf0?ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | twin-rivers-tigoni-team-building
+2026-12-28 | https://images.unsplash.com/photo-1734410096803-ab6f1a2fe5a7?ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | twin-rivers-tigoni-team-building
