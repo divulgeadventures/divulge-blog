@@ -4,6 +4,17 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-28 14:17 Trip Optimiser
+- Done: 1 Day Mount Bisoke Hike to the Crater Lake (11533, "the mount bisoke hike", rwanda-11533-1-day-mount-bisoke-hike-crater-lake.json), GSC row G3. Only 1 `todo` row was left, so 1 trip this run. New SEO title "The Mount Bisoke Hike: Best 1 Day Crater Lake Climb, Kigali"; new meta with hike time (4 hours up, 2 to 3 down), difficulty, 3,711 m crater lake and "From USD 140"; new H2 "The Mount Bisoke hike: time, difficulty and permit at a glance" (hike time, difficulty, Kinigi start, permit USD 75 checked December 2026, minimum age 15, price); price box now says "budget friendly day trip". validate_trip.py PASS, trip_rankmath_check.py PASS (about 3,620 words, density 0.75%).
+- Keyword: the queue's "mount bisoke hike" fails validate_trip.py (needs 4+ words) and a title starting "Mount Bisoke" fails trip_rankmath_check.py (title must start with the keyword), so the keyword stays "the mount bisoke hike" and the title starts "The Mount Bisoke Hike".
+- Photos: 5 owner + 0 Unsplash (featured 1200 x 800 landscape, gallery 1080-1200 px wide, all size-checked; unchanged gallery). No credits.
+- Fixed: nothing else needed (no itinerary typos, no lodges on this day trip, price matches the page).
+- Price tiers: paused, no new trips (highest trip ID in site-data/trips.json is 14877).
+- Catch-up: not needed (27 Dec had 6 Trip Optimiser runs; queue now empty).
+- Owner to decide: the trip queue is empty again; add new rows to TRIP_QUEUE.md (or pause this scheduled task). If you want the 3-word keyword "mount bisoke hike", allow it in validate_trip.py.
+- Could not open: none.
+- Next: none (queue empty).
+
 ## 2026-12-28 12:48 | Refresh
 - "What to Do at Twin Rivers Resort Tigoni, and What a Day There Costs" https://divulgeadventures.com/twin-rivers-tigoni-team-building/ (SEO title "Twin Rivers Resort Tigoni: 12 Best Things to Do and Prices"). Kenya, Team Building; REFRESH_QUEUE Part 0 row 1 (GSC: searchers want the resort itself). New focus keyword "twin rivers resort tigoni"; added an H2 "Things to Do at Twin Rivers Resort Tigoni" with a 12-activity table near the top, family and couples sections, opening hours, best months, transport, a family budget and a 30-person budget. Review score 8; validate.py PASS (about 2,900 words). Done at 12:48 because today's 2 new posts already exist; the 18:48 run should find today's work complete.
 - Prices: the owner's November 2026 rate card in research/twin-rivers-tigoni.md (weekend sky-game rates and entry fee matched a December 2026 listing), in US$ only. The resort's own website could not be opened, so no official link for its rates; quad biking alone and camping rates are left "on request" because no reliable figure was found. Official links: Kenya Meteorological Department, NTSA, Kenya Law (PSV regulations), Tea Board of Kenya.
