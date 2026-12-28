@@ -4,6 +4,12 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-28 11:30 | Weekly Search Console review
+- Source: Windsor.ai (Chrome not available to this cloud run). 28 Nov-25 Dec: 698 clicks, 60,866 impr; last 14 days +126% clicks vs first 14. Full report in research/gsc-weekly.md (replaces the 09:34 summary, keeps the owner's CTR section).
+- REFRESH_QUEUE.md Part 0: 8 new `todo` rows at the top (twin-rivers-tigoni-team-building, kenya-park-fees, amboseli-lodges, kenya-fly-in-safari, great-migration-month-by-month, lake-bogoria-geysers-flamingos-rift-valley, kakamega-forest, lamu-island-guide). TRIP_QUEUE.md: G3 mount-bisoke-hike. Market queues: nothing. Country lines added to all 5 markets/*.md.
+- Pages the owner fixed today and trips optimised in the last 14 days were skipped. 5 destination/other page fixes listed for the owner.
+- No indexing data (connector has no Indexing report). Nothing changed in Search Console or WordPress.
+
 ## 2026-12-28 09:34 Search Console CTR task
 - Weekly report sent to the owner (701 clicks, 62,539 impressions, 28 Nov-25 Dec). Summary added to research/gsc-weekly.md.
 - Owner approved applying the new SEO titles and meta descriptions, and applying them automatically in future weekly runs.

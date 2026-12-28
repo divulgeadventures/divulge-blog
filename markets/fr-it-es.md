@@ -80,3 +80,4 @@ GSC baseline Aug-Nov 2026: France 131 impressions, avg position 13.8; Italy 138 
 Volumes not yet measured (Semrush re-rank planned early Dec 2026).
 First 2026-11-25 check: "kenya safari from spain" is dominated by airline fare pages (Etihad, Ethiopian, KLM, Turkish, Emirates) and fare/route sites; Spanish-language "safari kenia desde España precio" is dominated by package-holiday listings with fixed EUR prices. Neither gives planning detail, so a Spanish-language version of the new post has a clear gap.
 2026-12-07 GSC 28d: France 0/112/pos 10.5; Italy 2/108/pos 15.7; Spain 1/230/pos 19.0
+2026-12-28 GSC 28d: France 47/2782/pos 20.7; Italy 61/4740/pos 15.8; Spain 51/5181/pos 26.4

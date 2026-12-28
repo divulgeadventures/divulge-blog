@@ -47,3 +47,4 @@
 2026-11-26: https://divulgeadventures.com/masai-mara-safari-packages/ (masai mara safari packages), score 8
 2026-11-25: https://divulgeadventures.com/kenya-safari-holidays/ (kenya safari holidays), score 8
 2026-12-07 GSC 28d: United Kingdom 15/2709/pos 24.7; Ireland 0/106/pos 12.6; Australia 6/510/pos 17.4; New Zealand 1/62/pos 10.1
+2026-12-28 GSC 28d: United Kingdom 26/3871/pos 19.0; Ireland 0/177/pos 16.1; Australia 9/546/pos 9.4; New Zealand 0/95/pos 6.9

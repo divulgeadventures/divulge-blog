@@ -125,9 +125,11 @@ Trip pages with impressions but no clicks in Google Search Console (28 days to 4
 |---|---|---|---|---|---|---|
 | G1 | Uganda | gorilla-and-chimpanzee-trekking-safari | 8738 | done 2026-12-07 | gorilla and chimpanzee trekking safari | uganda-8738-9-day-gorilla-and-chimpanzee-trekking-safari.json |
 | G2 | Rwanda | mount-bisoke-hike | 11533 | done 2026-12-07 | the mount bisoke hike | rwanda-11533-1-day-mount-bisoke-hike-crater-lake.json |
+| G3 | Rwanda | mount-bisoke-hike | 11533 | todo | mount bisoke hike | rwanda-11533-1-day-mount-bisoke-hike-crater-lake.json |
 
 - G1 note: GSC 2026-12-07: 65 impr, pos 8.4, 0 clicks (CTR 0%); fix: page 1 but no clicks, so rewrite the title and meta (days, gorillas + chimps in one trip, price from), and check the overview names Bwindi and Kibale in the first sentence.
 - G2 note: GSC 2026-12-07: 52 impr, pos 11.6, 0 clicks; "mount bisoke" 43 impr pos 12.2; fix: use "Mount Bisoke hike" in the title, first sentence and an H2; add hike time, distance, difficulty, permit fee (checked date) and the crater lake; a FAQ. It is a day trip: SEO fields and overview only.
+- G3 note: GSC 2026-12-28: 62 impr, pos 10.6, still 0 clicks 3 weeks after G2; top queries: "mount bisoke" 53 impr pos 11.0; the Spanish page /es/trip/mount-bisoke-hike/ gets 69 impr pos 9.6 (1 click) and French 27 pos 7.2. Fix: page 2 for the head term: start the SEO title with "Mount Bisoke" (e.g. "Mount Bisoke Hike: Crater Lake Day Trip from Musanze"), meta with hike time, difficulty and price-from; first overview sentence and an H2 "Mount Bisoke hike"; check permit fee is dated. Kenya and Tanzania trips with low CTR were all optimised in the last 14 days (R45, R47, R53, R54, R63, R67, R76, R78, R81, R83) or by the owner today (8080, 9527), so none were added.
 - Already `todo` in the Rank Math rows, so not added again: great-migration-photography-safari (R45: 67 impr, pos 17.3, 0 clicks), 7-day-kenya-wildlife-photography-safari (R46: 169 impr, pos 25.7, 0 clicks; "kenya safari for photographers" 55 impr pos 18.8), tanzania-safari-zanzibar-beach-safari (R53: 67 impr, pos 8.1, 0 clicks), 7-day-luxury-mara-river-crossing-safari (R63: 69 impr, pos 8.2, 0 clicks), 10-day-kilimanjaro-lemosho-route (R88: 31 impr, pos 13.6; "10 day lemosho route" 20 impr pos 15.7). Consider moving these up.
 
 ## Original queue

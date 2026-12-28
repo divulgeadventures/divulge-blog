@@ -36,3 +36,4 @@
 2026-11-29: https://divulgeadventures.com/masai-mara-package-from-mumbai/ (masai mara package from mumbai), score 8
 2026-11-25: https://divulgeadventures.com/kenya-tour-package-from-india/ (kenya tour package from india), score 9
 2026-12-07 GSC 28d: India 9/1220/pos 11.9; United Arab Emirates 1/180/pos 15.1; Malaysia 1/69/pos 10.9; Sri Lanka 0/23/pos 8.2
+2026-12-28 GSC 28d: India 8/1546/pos 19.1; United Arab Emirates 2/225/pos 12.7; Malaysia 2/61/pos 11.5; Sri Lanka 0/46/pos 7.2

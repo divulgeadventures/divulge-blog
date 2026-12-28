@@ -81,3 +81,4 @@
 | kenia rondreis | not yet measured | /kenya-safari-from-the-netherlands/, /7-day-kenya-safari-itinerary/ | 1st (NL): translate /kenya-safari-from-the-netherlands/ first |
 First 2026-11-25 check: top results for "kenya safari from germany" are airline fare pages (Etihad, Ethiopian, KLM, Kenya Airways) and booking/route sites; almost no planning guides, so a German-language version of the new post has a clear gap to fill.
 2026-12-07 GSC 28d: Germany 2/233/pos 10.1; Austria 1/49/pos 7.5; Switzerland 3/118/pos 10.0; Netherlands 3/336/pos 21.1; Belgium 2/96/pos 8.4
+2026-12-28 GSC 28d: Germany 51/5153/pos 21.0; Austria 8/825/pos 10.4; Switzerland 17/1530/pos 21.3; Netherlands 23/3127/pos 21.6; Belgium 17/823/pos 9.6
