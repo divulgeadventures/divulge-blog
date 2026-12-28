@@ -344,3 +344,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-12-27 | MARKET dach-nl-be | Safari Planning Tips | 3 week kenya and tanzania safari | 3-week-kenya-and-tanzania-safari
 2026-12-27 | MARKET fr-it-es | Safari Themes | tanzania safari for couples | tanzania-safari-for-couples
 2026-12-27 | MARKET asia-gulf | Safari Planning Tips | tanzania safari from dubai | tanzania-safari-from-dubai
+2026-12-28 | Kenya KE-025 | Safari Planning Tips | nairobi to masai mara | nairobi-to-masai-mara

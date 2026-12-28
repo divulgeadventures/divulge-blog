@@ -1869,3 +1869,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-27 | https://divulgeadventures.com/wp-content/uploads/2026/12/arusha-national-park.jpg | tanzania-safari-from-dubai
 2026-12-27 | https://divulgeadventures.com/wp-content/uploads/2025/11/4558-x-3248divulge_adventures-scaled.jpg | tanzania-safari-from-dubai
 2026-12-27 | https://divulgeadventures.com/wp-content/uploads/2026/05/zanzibar_island_boat.jpg | tanzania-safari-from-dubai
+2026-12-28 | https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_safari-12.jpg | nairobi-to-masai-mara
+2026-12-28 | https://divulgeadventures.com/wp-content/uploads/2026/01/mara-wildebeest-migration-2.jpg | nairobi-to-masai-mara
+2026-12-28 | https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_safari-36.jpg | nairobi-to-masai-mara
+2026-12-28 | https://divulgeadventures.com/wp-content/uploads/2025/11/6000-x-4000divulge_adventures-12-scaled.jpg | nairobi-to-masai-mara
+2026-12-28 | https://divulgeadventures.com/wp-content/uploads/2025/12/divulge-adventures-leopard-scaled.jpg | nairobi-to-masai-mara

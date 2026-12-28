@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-28 08:48 | New post 2
+- "Nairobi to Masai Mara by Road or by Air? How the Drive and the Flight Really Compare" https://divulgeadventures.com/nairobi-to-masai-mara/ (SEO title "Nairobi to Masai Mara by Road or Air: Best Options"). Kenya, Safari Planning Tips; LEADS FIRST group 2 core row KE-025 (keyword refined to "nairobi to masai mara"). Status publish, review score 9, scheduled 2026-12-28 10:00 +03:00; about 2,640 words; validate.py PASS. Numbered 2 because 2026-12-28-3 (kilimanjaro-and-safari) already counts as one of today's posts; no catch-up owed (26 and 27 Dec both have 2+ new posts).
+- Facts checked December 2026: drive times by gate, Narok-Sekenani road paved (Kenya News Agency), Mara Triangle routes and self-drive rules (Mara Conservancy), Safarilink Wilson departures 07:30/10:00/14:15/16:00, Mara fees (Narok County Finance Act). Trips linked: 4 Day Masai Mara Flight Safari (US$1,930), 4 Day Hell's Gate/Naivasha/Nakuru/Mara road safari (US$1,627), 7 Day Amboseli-Naivasha-Nakuru-Mara (US$1,860), 3 Day Mara fly-in (US$1,510). Field note: holiday supplements.
+- Images: featured + 4 body, all owner photos (viewed and size-checked, 1,500-2,048 px wide), 0 Unsplash (connector failed to connect). No credits. Skipped the "safari jeep beside light aircraft" photo: the aircraft shows another company's logo.
+- Skipped as already covered: KE-012/013/014 (Kenya safari in August/July/October posts), KE-020 (kenya-vs-tanzania-safari), KE-022 (luxury-masai-mara-safari and a market queue row), KE-023 (masai-mara-vs-serengeti). Owner idea "Mara River crossings guide" left unchecked: REFRESH_QUEUE.md row great-wildebeest-migration already targets "mara river crossing".
+- Could not open: tourismupdate.com Mara road article (page content missing), airkenya.com Masai Mara schedule news page (redirected to the news index), en.wikipedia.org Mara Serena Airport (permission request timed out).
+
 ## 2026-12-27 23:15 Trip Optimiser
 - Trip queue finished: no rows with status `todo` left in TRIP_QUEUE.md. No trip files written or changed.
 
@@ -1074,49 +1081,3 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 - Images: 1 owner photo (Stone Town aerial, last used 6 Dec), featured + 3 body from Unsplash (island aerial, sea turtle, divers, fruit bat), chosen from descriptions, not viewed. No credits; credit check on market posts: nothing to strip (validate.py already forbids credits). No field notes fit. Added pemba, misali, ngezi, snorkellers to spelling-allowlist.txt.
 - Queue topped up (3 todo rows were left): rows 19-24 added (an Easter row was dropped because /kenya-easter-safari/ was published today by another agent). Monday report added to markets/fr-it-es.md. Translation blocks for both posts added to fr.md, it.md and es.md. Indexing brake: latest gsc-weekly report is 7 Dec (over 8 days old, no warning), no pause.
 - Could not open: nothing failed; the Zanzibar marine fee page in The Citizen gave only a summary (Mnemba), so the PECCA fee rests on the ATTA notice.
-
-## 2026-12-20 20:14 Trip Optimiser
-- Done (Rank Math 90+ pass, existing files updated): 16 Day Kenya Migrant Birding Safari (11883, "Kenya migrant birding safari", birding-kenya-16-day-kenya-migrant-birding-safari.json), 14 Day Southern Kenya Birding Safari (11881, "southern Kenya birding safari", birding-kenya-14-day-southern-kenya-birding-safari.json). Both pass validate_trip.py and trip_rankmath_check.py (about 2,990 and 3,000 words; density 0.64% and 0.63%). Slugs unchanged, no force_slug.
-- Catch-up: 19 Dec has no Trip Optimiser run, but this run took 2 trips, not 3: no runs are logged on 17, 18 or 19 Dec, which points to the usage limit, so the catch-up was skipped as the task allows.
-- Prices as shown on the pages: Migrant from USD 5,550 (Luxury 8,630, Premium Luxury 13,490); Southern from USD 4,690 (Luxury 7,360, Premium Luxury 11,570).
-- Photos: Migrant 6 owner + 0 Unsplash (featured: saddle-billed storks), plus 2 owner photos in the overview (Mara River marabou stork, Rift Valley flamingos). Southern 7 owner + 0 Unsplash (featured: elephant herd in front of Kilimanjaro), plus 2 owner photos in the overview (Watamu beach, Tsavo red elephants). Old Unsplash copies replaced by the Media Library files. Chosen from titles and alt text, not viewed. No credits; WhatsApp CTA uses the official logo.
-- Fixed:
-  - Migrant itinerary (built on the 16 Dec lodges-11883 file), word for word except "Overnight at <lodge>" added on Days 2, 5, 6, 7, 8, 9, 10, 11, 13 and 15, from the page's lodge list and neighbouring days; Day 12 "Mara Serena Lodge or Mara West Camp" now Mara Serena Lodge only (one lodge per night).
-  - Migrant: white-cheeked turaco photo removed (not a Kenyan bird). "More than 1,000 resident species" was wrong (about 1,100 is Kenya's whole list, migrants included); fixed. "500 or more species" had no record behind it; now "can hope for 400 or more", as on the other birding trips. Featured and flamingo alt texts no longer carry another trip's keyword ("Lake Magadi birding safari").
-  - Southern itinerary, word for word except "Overnight at <lodge>" added on Days 3 (Ol Tukai Lodge), 4 (Kilaguni Serena Lodge) and 6-10 (Turtle Bay Beach Club), and the Day 8 typo "ant-eater thrush" corrected to "red-tailed ant-thrush" (the Arabuko-Sokoke forest thrush).
-  - Southern: old overview called the Taita white-eye critically endangered; it is endangered (the thrush and apalis are critically endangered). Featured image alt no longer carries the "6 day Mara Amboseli fly-in safari" keyword.
-  - No wrong tags seen on either page or their Related Trips cards.
-- Price tiers: the live price list (wp-json/dvg/v1/trip-prices) could not be opened (permission request not answered), so no tiers were checked this run. The last two runs found no untiered trips left.
-- OWNER to decide:
-  - Southern Day 5: the page says only "a lodge near the hills" for the Taita Hills night. Please name the lodge.
-  - Ol Tukai Lodge (Southern, 2 nights) is Luxury by your 15 Dec answer but sits in the Mid-range price. Name and price kept.
-  - Soi Lodge at Lake Baringo (Migrant, 2 nights): still waiting for your answer from 16 Dec (keep it, or use Lake Bogoria Spa Resort). Name kept.
-  - Migrant Day 1: the page names no Nairobi hotel ("your Nairobi hotel"); kept as is. Other birding trips use Boma Hotel if you want it named.
-- Checks: no fee figure quoted in either overview; both link Kenya Wildlife Service and Nature Kenya without a "checked" date (official pages not opened this run). The imports had not been checked on the live site when this was written.
-- Could not open: https://divulgeadventures.com/wp-json/dvg/v1/trip-prices (permission not answered).
-- Next: R40 14-day-kenya-birding-tour (11878), R41 kenya-birding-and-wildlife-safari (11861).
-
-## 2026-12-20 18:55 | Failed
-- Nothing published. Today's job was New post 1 (no new posts exist for 17, 18, 19 or 20 Dec, so 2 catch-up posts are also owed; the refresh waits behind them). Topic: next owner idea in the sprint, "Katavi National Park guide" (bank row TZ-206), left as todo.
-- Why: none of the official pages needed to verify the facts could be opened in this unattended run. Every fetch of tanzaniaparks.go.tz (Katavi page, General Brochure PDF, tariff PDF and tariff page), Wikipedia, foxesafrica.com and flysal.com stopped on a permission request nobody was there to answer. Without TANAPA's fee, the park's size and access, and confirmation that the camps are open, the post would rest on memory, so it was not written.
-- Read OK: Safari Air Link 2026-2027 rate sheet (Katavi flights Monday and Thursday, 1 Jun-31 Oct, 23 kg soft bags), i-escape Chada Katavi page (delisted there, no status given), BirdLife factsheet (empty, loads by script).
-- Could not open: tanzaniaparks.go.tz (homepage, General_Brochure_English PDF, TARIFFS 2023/24 PDF, /tourism/visitor-information/tariff), en.wikipedia.org/wiki/Katavi_National_Park, foxesafrica.com, flysal.com/pages/destinations/.
-- Owner: if web pages keep needing approval in scheduled runs, allow these sites for the task (or approve them once); later runs will pick up the Katavi post and the catch-ups.
-
-## 2026-12-20 14:30 Trip Optimiser
-- Done (Rank Math 90+ pass, existing files updated): 17 Day Samburu and Masai Mara Birding Safari (11887, "17 day Samburu birding safari", birding-kenya-17-day-samburu-birding-safari.json), 17 Day Kenya Birding Expedition (11885, "17 day Kenya birding expedition", birding-kenya-17-day-kenya-birding-expedition.json). Both pass validate_trip.py and trip_rankmath_check.py (about 3,060 and 3,100 words; density 0.69% and 0.65%). Keywords now start with "17 day" because validate_trip.py rejects 3-word keywords as too broad; all words are in the slugs. Slugs unchanged, no force_slug.
-- Catch-up: no Trip Optimiser run is logged since 16 Dec 14:11 (none on 17, 18 or 19 Dec), which suggests runs are failing on the usage limit, so this run took 2 trips, not 3.
-- Prices as shown on the pages and in the live list: Samburu from USD 6,340 (Luxury 9,630, Premium Luxury 14,810); Expedition from USD 5,940 (Luxury 9,230, Premium Luxury 14,410).
-- Photos: Samburu 6 owner + 0 Unsplash (featured: giraffe feeding on treetops in Samburu, from the Media Library), plus 2 owner photos in the overview (Samburu zebra, Lake Naivasha pelican). Expedition 7 owner + 0 Unsplash (replacing the old Unsplash set in the file), plus 2 owner photos in the overview (Mount Kenya, Lake Naivasha pelican). Chosen from titles and alt text, not viewed. No credits; WhatsApp CTA uses the official logo.
-- Fixed:
-  - Itineraries, word for word except "Overnight at <lodge>" added where a day did not say it, taken from each page's lodge list and neighbouring days. Samburu: Days 1, 3, 11, 12, 14, 15, 16 (Day 15 and 16 = Sarova Mara Camp, Day 14 = Mara Serena Lodge). Expedition: Days 1, 2, 5, 7, 8, 9, 10, 11, 13, 15 (built on the 16 Dec Ashnil Samburu Camp version).
-  - Expedition: white-cheeked turaco photo removed from the gallery (not a Kenyan bird, as on the Turaco trip). "Keen birders often record 500 species or more" had no record behind it; now "can hope for 400 or more". The FAQ now says the Lake Naivasha boat trip is included on Day 16, matching the itinerary.
-  - Samburu: old FAQ said "The first 13 days work as a complete trip"; Day 13 is the drive to the Mara, so it now says the trip can end in Nairobi after Lake Naivasha as a 13 day version. Old one-line FAQ answers replaced with full answers in <p> tags.
-  - No wrong tags seen on either page or their Related Trips cards.
-- Price tiers: no untiered trips left. Live list opened this run: 37 trips have no tiers, all day trips, half-day tours, climbs or treks, team building or Budget Safaris.
-- OWNER to decide:
-  - Soi Lodge at Lake Baringo (Expedition, 2 nights): still waiting for your answer from 16 Dec (keep it, or use Lake Bogoria Spa Resort). Name kept.
-  - Samburu trip quotes a 13 day version (ending after Lake Naivasha) in the FAQ, as the old page did; no separate price exists for it, so it is "price on request".
-- Checks: no fee figure is quoted in either overview. Both link the KWS Lake Nakuru National Park page and Nature Kenya without a "checked" date, as the KWS page could not be opened. The imports had not been checked on the live site when this was written.
-- Could not open: https://kws.go.ke/park/lake-nakuru-national-park/ (permission not answered).
-- Next: R38 16-day-kenya-migrant-birding-safari (11883), R39 14-day-southern-kenya-birding-safari (11881).
