@@ -1,0 +1,142 @@
+{
+ "note": "US dollars only: remove euro, pound, CAD, NZD, rupee and AED mentions from SEO titles and descriptions (owner, 28 Dec 2026).",
+ "changes": [
+  {
+   "type": "seo_meta",
+   "id": 15686,
+   "seo_title": "14 Day Kenya Safari: 3 Easy Routes, Honest US$ Prices",
+   "seo_desc": "A 14 day Kenya safari in 3 routes: Amboseli, the Masai Mara and the coast, or the north. Day-by-day plans, US dollar prices and flights from Europe."
+  },
+  {
+   "type": "seo_meta",
+   "id": 15701,
+   "seo_desc": "A 14 day Tanzania safari in 2 routes: Tarangire, 3 Serengeti nights and the crater, then Zanzibar. Day-by-day plan, US dollar prices, flights from Europe."
+  },
+  {
+   "type": "seo_meta",
+   "id": 15692,
+   "seo_desc": "An 8 day Kenya and Tanzania itinerary from Amboseli to the Ngorongoro Crater, with US dollar prices, flights from India and food. Get a free quote."
+  },
+  {
+   "type": "seo_meta",
+   "id": 15021,
+   "seo_desc": "Halal safari in Kenya: certified meat at lodges, prayer times on game drives, Ramadan 2027 timing and Lamu add-ons, priced in US dollars by our Nairobi team."
+  },
+  {
+   "type": "seo_meta",
+   "id": 15707,
+   "seo_title": "Kenya and Tanzania Honeymoon: 3 Best Routes, US$ Prices"
+  },
+  {
+   "type": "seo_meta",
+   "id": 15691,
+   "seo_title": "Kenya Safari and Beach Itinerary: 10 Easy Days, US$ Prices"
+  },
+  {
+   "type": "seo_meta",
+   "id": 14765,
+   "seo_title": "Kenya Safari for Indian Families: Safe 6-Day Plan, US$ Prices",
+   "seo_desc": "Kenya safari for Indian families: a 6-day plan for grandparents and children, Jain meals, yellow fever rules and US dollar costs from our Nairobi team."
+  },
+  {
+   "type": "seo_meta",
+   "id": 15049,
+   "seo_title": "Kenya Safari From Belgium: Best Routes and 3 US$ Budgets"
+  },
+  {
+   "type": "seo_meta",
+   "id": 15077,
+   "seo_title": "Kenya Safari From Canada: 3 Best Routes and US$ Prices",
+   "seo_desc": "Plan a Kenya safari from Canada: one-stop flights from Toronto and the West, prices in US dollars, the eTA, Canada's travel advice and March break timing."
+  },
+  {
+   "type": "seo_meta",
+   "id": 14709,
+   "seo_title": "Kenya Safari From France: 4 Best Circuits, US$ Prices"
+  },
+  {
+   "type": "seo_meta",
+   "id": 13900,
+   "seo_title": "Kenya Safari From Germany: Flights, eTA and US$ Prices",
+   "seo_desc": "Kenya safari from Germany, priced in US dollars: the Frankfurt nonstop, eTA rules, Foreign Office advice and real Divulge trip prices. Start planning today."
+  },
+  {
+   "type": "seo_meta",
+   "id": 14948,
+   "seo_title": "Kenya Safari From Ireland: 6 Easy Trips Priced in US$"
+  },
+  {
+   "type": "seo_meta",
+   "id": 15226,
+   "seo_title": "Kenya Safari From New Zealand: 2 Best Routes, US$ Prices",
+   "seo_desc": "Kenya safari from New Zealand: the 2 best flight routes, trip prices in US dollars, 2027 school holiday timing, SafeTravel advice and biosecurity rules."
+  },
+  {
+   "type": "seo_meta",
+   "id": 13926,
+   "seo_desc": "Plan a Kenya safari from Spain: one-stop flights from Madrid and Barcelona, eTA and health cover, US dollar budgets and the best months. Quotes from Nairobi."
+  },
+  {
+   "type": "seo_meta",
+   "id": 13927,
+   "seo_title": "Kenya Tour Package From India: 7 Best US$ Price Tips",
+   "seo_desc": "Plan a Kenya tour package from India: nonstop Mumbai flights, eTA, the yellow fever rule, veg and Jain food, and US dollar budgets. Quotes from Nairobi."
+  },
+  {
+   "type": "seo_meta",
+   "id": 14696,
+   "seo_title": "Kenya Visa for Indians: 6 Easy eTA Steps and US$ Costs"
+  },
+  {
+   "type": "seo_meta",
+   "id": 15302,
+   "seo_title": "Kilimanjaro Climb From France: Best Routes, US$ Prices"
+  },
+  {
+   "type": "seo_meta",
+   "id": 13993,
+   "seo_desc": "A Masai Mara package from Mumbai in 4-6 days: overnight nonstop, same-day flight to the reserve, US dollar prices and the best months. Planned in Nairobi."
+  },
+  {
+   "type": "seo_meta",
+   "id": 13934,
+   "seo_title": "Masai Mara Safari Packages: 7 Honest Comparisons in US$"
+  },
+  {
+   "type": "seo_meta",
+   "id": 13994,
+   "seo_title": "Private Kenya Safari Cost: 6 Honest US$ Price Guides",
+   "seo_desc": "Private Kenya safari cost in US dollars: real 4- to 10-day prices, park fees, flights from Europe and why group size matters. Plan with our Nairobi team."
+  },
+  {
+   "type": "seo_meta",
+   "id": 15716,
+   "seo_desc": "Private Tanzania safari cost in US dollars: from about US$2,190 for 5 days at mid-range level, why couples pay more than groups of 6, and what is included."
+  },
+  {
+   "type": "seo_meta",
+   "id": 15717,
+   "seo_title": "Tanzania Fly-In Safari: 3 Best Routes With US$ Prices"
+  },
+  {
+   "type": "seo_meta",
+   "id": 14686,
+   "seo_title": "Tanzania Safari From Germany: Best Flights, US$ Prices"
+  },
+  {
+   "type": "seo_meta",
+   "id": 15719,
+   "seo_title": "Tanzania Safari From India: 8 Best Days, US$ Prices"
+  },
+  {
+   "type": "seo_meta",
+   "id": 15016,
+   "seo_title": "Tanzania Safari From Italy: Easy Milan Flights, US$ Prices"
+  },
+  {
+   "type": "seo_meta",
+   "id": 15309,
+   "seo_title": "Zanzibar Package From India: 5 Best Trips, US$ Prices"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "note": "SEO scan 28 Dec 2026 point 4: expand African safari cost with Kenya and Tanzania detail; link flying doctors, travel insurance and reviews pages from the terms; link the birding trip and mission trip pages.",
+ "changes": [
+  {
+   "type": "elementor_text",
+   "page": 13787,
+   "find": "Prices are per adult sharing, low season, and are checked when you enquire.",
+   "replace": "Prices are per adult sharing, low season, and are checked when you enquire.</p><h2>Kenya safari cost in detail</h2><p>In Kenya, the African safari cost starts at about US$220 per person a day on a shared budget trip. A mid-range private safari by road comes to about US$390 to US$440 a day, and about US$470 to US$500 a day when you fly between parks. A week at mid-range is around US$2,700 per person before international flights and tips.</p><p>Park fees are a large part of the bill. Kenya Wildlife Service charges non-resident adults US$90 a day for Amboseli and Lake Nakuru, and US$80 for Nairobi National Park and the Tsavo parks. The Masai Mara charges US$100 a day from January to June and US$200 from July to December, so your travel month changes the price more than anything else. See <a href=\"https://divulgeadventures.com/kenya-park-fees/\">Kenya park fees</a> and our full <a href=\"https://divulgeadventures.com/kenya-safari-cost/\">Kenya safari cost</a> guide.</p><h2>Tanzania safari cost in detail</h2><p>In Tanzania, our <a href=\"https://divulgeadventures.com/trip/5-day-budget-tanzania-camping-safari/\">5 day budget camping safari</a> costs from US$1,280, about US$256 a day. A private mid-range safari starts from about US$2,190 for 5 days, roughly US$440 a day. Flights into the Serengeti and a beach finish on Zanzibar add to the total. See <a href=\"https://divulgeadventures.com/private-tanzania-safari-cost/\">private Tanzania safari cost</a> for real examples.</p><p>Tanzania park fees must be paid in advance and include 18% VAT. The Serengeti costs US$82.60 per adult per 24 hours in high season, the Ngorongoro Conservation Area US$70.80 plus US$295 per vehicle for each crater descent, and Tarangire and Lake Manyara US$59. Sleeping inside the Serengeti also adds a concession fee. See <a href=\"https://divulgeadventures.com/tanzania-park-fees/\">Tanzania park fees</a> and <a href=\"https://divulgeadventures.com/serengeti-safari-cost/\">Serengeti safari cost</a>.</p><h2>Kenya or Tanzania: which costs less?</h2><p>Day for day, the two are close. The Masai Mara fee of US$200 in the second half of the year is higher than Serengeti entry, but Tanzania adds the concession and crater fees, and its parks are further apart, so trips often need more driving days or flights. Many travellers combine both countries in one trip: see <a href=\"https://divulgeadventures.com/kenya-and-tanzania-safari-cost/\">Kenya and Tanzania safari cost</a> and <a href=\"https://divulgeadventures.com/kenya-vs-tanzania-safari/\">Kenya vs Tanzania safari</a> to compare.",
+   "count": 1
+  },
+  {
+   "type": "elementor_text",
+   "page": 14,
+   "find": "we have partnered with <strong>AMREF Flying Doctors</strong> for emergency air evacuation",
+   "replace": "we have partnered with <strong><a href=\"https://divulgeadventures.com/flying-doctors-services-divulge-adventures/\">AMREF Flying Doctors</a></strong> for emergency air evacuation",
+   "count": 1
+  },
+  {
+   "type": "elementor_text",
+   "page": 14,
+   "find": "We strongly recommend comprehensive insurance covering",
+   "replace": "We strongly recommend comprehensive <a href=\"https://divulgeadventures.com/travel-insurance-divulge-adventures/\">travel insurance</a> covering",
+   "count": 1
+  },
+  {
+   "type": "elementor_text",
+   "page": 14,
+   "find": "(phone or WhatsApp) or at <strong><a href=\"mailto:support@divulgeadventures.com\">support@divulgeadventures.com</a></strong>.</p>",
+   "replace": "(phone or WhatsApp) or at <strong><a href=\"mailto:support@divulgeadventures.com\">support@divulgeadventures.com</a></strong>.</p>\n<p>To hear from travellers who have been with us, read our <a href=\"https://divulgeadventures.com/divulge-adventures-reviews/\">Divulge Adventures reviews</a>.</p>",
+   "count": 1
+  },
+  {
+   "type": "elementor_text",
+   "page": 9985,
+   "find": "It is one of the quieter Kenya national parks and works well on a Tsavo and Amboseli route.",
+   "replace": "It is one of the quieter Kenya national parks and works well on a Tsavo and Amboseli route, as on our <a href=\"https://divulgeadventures.com/trip/14-day-southern-kenya-birding-safari/\">14 day southern Kenya birding safari</a>.",
+   "count": 1
+  },
+  {
+   "type": "elementor_text",
+   "page": 12180,
+   "find": "Rotary, alumni, and faith groups. Theme-focused",
+   "replace": "Rotary, alumni, and faith groups, including a <a href=\"https://divulgeadventures.com/tanzania-mission-trip/\">Tanzania mission trip</a> with a safari. Theme-focused",
+   "count": 1
+  }
+ ]
+}
