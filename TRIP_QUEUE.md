@@ -2,6 +2,8 @@
 
 Work top to bottom: the scheduled task takes the first 2 rows with status `todo` each run (see TRIP_GUIDE.md).
 Status values: `todo`, `done YYYY-MM-DD`, `skip (<reason>)`. When you finish a trip, fill in its ID, status, keyword and file.
+
+> **CTR SEO titles (owner, 28 Dec 2026):** the weekly Search Console click task may change a trip's Rank Math SEO title and description through a small `trips/seo-*-ctr-*.json` file. If you later edit that trip's main file, use the newest values from that small file for `rank_math_title` and `rank_math_desc`, not the older ones, and keep the focus keyword unchanged.
 The first 10 Kenya rows are in the owner's priority order. Rwanda trips were optimised earlier and are not in this list.
 `4-day-wildebeest-migration-safari`: confirmed as a Tanzania trip on 2026-10-23 (destination term 31, breadcrumb "Trips > Tanzania", Serengeti itinerary) and moved to the top of the Tanzania block.
 

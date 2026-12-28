@@ -29,6 +29,8 @@
  *                     Find and replace inside the trip's Includes/Excludes lists only. count = expected matches.
  *  - page_draft:      { "type":"page_draft", "slug":"my-page", "title":"My Page", "elementor":[...], "seo_title":"", "seo_desc":"", "focus_keyword":"", "featured_image":123 }
  *                     Creates a new page as a DRAFT that opens in Elementor. Never publishes and never changes a page that already exists.
+ *  - seo_meta:        { "type":"seo_meta", "id":123, "expect_seo_title":"Old SEO title", "seo_title":"New", "seo_desc":"New meta description" }
+ *                     Rank Math SEO title and meta description only. Skipped unless both contain the page's focus keyword. Backup kept.
  * Every "expect..." value is checked first; if the site does not match, that change is skipped and logged.
  */
 
@@ -43,7 +45,7 @@ add_action( 'init', function () {
 	if ( ! wp_next_scheduled( 'dvg_site_fixes' ) ) {
 		wp_schedule_event( time() + 120, 'hourly', 'dvg_site_fixes' );
 	}
-	if ( '5' !== get_option( 'dvg_fixes_version' ) && ! get_transient( 'dvg_fixes_soon' ) ) {
+	if ( '6' !== get_option( 'dvg_fixes_version' ) && ! get_transient( 'dvg_fixes_soon' ) ) {
 		set_transient( 'dvg_fixes_soon', 1, HOUR_IN_SECONDS );
 		wp_schedule_single_event( time() + 5, 'dvg_site_fixes', array( 'update' ) ); // run right after this snippet is updated
 	}
@@ -252,7 +254,57 @@ if ( ! function_exists( 'dvg_fix_apply' ) ) {
 			return dvg_fix_page_draft( $c );
 		}
 
+		if ( 'seo_meta' === $type ) {
+			return dvg_fix_seo_meta( $c );
+		}
+
 		return 'unknown change type "' . $type . '", skipped.';
+	}
+}
+
+if ( ! function_exists( 'dvg_fix_seo_meta' ) ) {
+	// Changes only the Rank Math SEO title and meta description of a published trip, post or page.
+	// Never touches the focus keyword, content, URL or schema. Skips the change (and logs why) when:
+	// the stored SEO title differs from expect_seo_title, the page has no focus keyword, or the new
+	// title or description does not contain that keyword. The old values are kept as a backup.
+	function dvg_fix_seo_meta( $c ) {
+		$id = isset( $c['id'] ) ? (int) $c['id'] : 0;
+		$p  = $id ? get_post( $id ) : null;
+		if ( ! $p || ! in_array( $p->post_type, array( 'trip', 'post', 'page' ), true ) || 'publish' !== $p->post_status ) {
+			return 'seo_meta ' . $id . ': not found or not published.';
+		}
+		$old_t = (string) get_post_meta( $id, 'rank_math_title', true );
+		$old_d = (string) get_post_meta( $id, 'rank_math_description', true );
+		if ( isset( $c['expect_seo_title'] ) && $c['expect_seo_title'] !== $old_t ) {
+			return 'seo_meta ' . $id . ': skipped, SEO title is now "' . $old_t . '" (expected "' . $c['expect_seo_title'] . '").';
+		}
+		$kws = array_filter( array_map( 'trim', explode( ',', (string) get_post_meta( $id, 'rank_math_focus_keyword', true ) ) ) );
+		$kw  = strtolower( (string) reset( $kws ) );
+		if ( '' === $kw ) {
+			return 'seo_meta ' . $id . ': skipped, no Rank Math focus keyword set.';
+		}
+		$new_t = isset( $c['seo_title'] ) ? sanitize_text_field( $c['seo_title'] ) : '';
+		$new_d = isset( $c['seo_desc'] ) ? sanitize_text_field( $c['seo_desc'] ) : '';
+		if ( '' === $new_t && '' === $new_d ) {
+			return 'seo_meta ' . $id . ': nothing to change.';
+		}
+		foreach ( array( 'title' => $new_t, 'description' => $new_d ) as $what => $val ) {
+			if ( '' !== $val && false === strpos( strtolower( $val ), $kw ) ) {
+				return 'seo_meta ' . $id . ': skipped, new ' . $what . ' does not contain the focus keyword "' . $kw . '".';
+			}
+		}
+		update_post_meta( $id, '_dvg_seo_backup_' . gmdate( 'YmdHis' ), array( 'title' => $old_t, 'description' => $old_d ) );
+		$out = array();
+		if ( '' !== $new_t && $new_t !== $old_t ) {
+			update_post_meta( $id, 'rank_math_title', $new_t );
+			$out[] = 'SEO title "' . $old_t . '" -> "' . $new_t . '"';
+		}
+		if ( '' !== $new_d && $new_d !== $old_d ) {
+			update_post_meta( $id, 'rank_math_description', $new_d );
+			$out[] = 'meta description updated';
+		}
+		dvg_fix_purge_caches( $id );
+		return 'seo_meta "' . $p->post_title . '" (' . $id . '): ' . ( $out ? implode( '; ', $out ) : 'already up to date' ) . ' (keyword "' . $kw . '" kept, backup kept).';
 	}
 }
 
@@ -685,14 +737,14 @@ if ( ! function_exists( 'dvg_fixes_run' ) ) {
 		$done = is_array( $done ) ? $done : array();
 		$hist = get_option( 'dvg_fixes_log', array() );
 		$hist = is_array( $hist ) ? $hist : array();
-		if ( '5' !== get_option( 'dvg_fixes_version' ) ) {
+		if ( '6' !== get_option( 'dvg_fixes_version' ) ) {
 			// Files an older version of this snippet did not understand are tried again once.
 			foreach ( $hist as $h ) {
 				if ( isset( $h['file'], $h['results'] ) && false !== strpos( implode( ' ', (array) $h['results'] ), 'unknown change type' ) ) {
 					$done = array_values( array_diff( $done, array( $h['file'] ) ) );
 				}
 			}
-			update_option( 'dvg_fixes_version', '5', false );
+			update_option( 'dvg_fixes_version', '6', false );
 		}
 		$log  = array();
 

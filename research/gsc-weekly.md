@@ -1,5 +1,20 @@
 # Weekly Search Console review (newest first, keep the latest 12)
 
+## 2026-12-28
+
+**How this run read the data:** Windsor.ai (Search Console, sc-domain:divulgeadventures.com). The Free plan keeps only 30 days, so the comparison is 28 Nov-11 Dec against 12-25 Dec. No indexing data, so there is no publishing-pace warning this week.
+
+### Totals
+- 28 days (28 Nov-25 Dec): 701 clicks, 62,539 impressions (CTR 1.1%).
+- 28 Nov-11 Dec: 216 clicks, 19,225 impressions. 12-25 Dec: 485 clicks (+125%), 43,314 impressions (+125%).
+
+### Top gainers / losers (clicks, first 14 days -> last 14 days)
+- Up: /safari-while-pregnant/ 1 -> 11, /botswana-in-december/ 0 -> 10, /tipping-in-kenya/ 7 -> 14, /de/mafia-island/ 0 -> 7, /it/tipping-in-kenya/ 0 -> 6.
+- Down: /best-team-building-venues-near-nairobi/ 34 -> 23, /yellow-fever-requirements-ke-tz/ 8 -> 1, /kibeho-pilgrimage/ 7 -> 1, /botswana-in-january/ 6 -> 1, /diani-beach/ 4 -> 0.
+
+### SEO titles and meta descriptions changed for CTR (owner approved 28 Dec 2026)
+Pages: 8352 yellow-fever-requirements-ke-tz, 11789 tipping-in-kenya, 13507 diani-beach, 13896 ngare-ndare-forest, 11517 ngorongoro-crater-lodges, 14958 masai-mara-with-kids, 14771 mandatory-travel-insurance-kenya-tanzania, 11765 tanzania-park-fees (fixes/2026-12-28-01-ctr-seo-titles.json, type seo_meta), trips 8080 and 9527 (trips/seo-2026-12-28-ctr-8080-9527.json). Focus keywords unchanged. Check their CTR again from about 11 Jan 2027 (two weeks after the change).
+
 ## 2026-12-07
 
 **How this run read the data:** Claude in Chrome was not available to this scheduled run, so the figures come from Search Console through the Windsor.ai connector (read-only, property sc-domain:divulgeadventures.com). Its trial only reaches back 30 days, so the "previous 28 days" comparison was not possible: the comparison below is the first 14 days (7-20 Nov) against the last 14 days (21 Nov-4 Dec) of the 28-day window 7 Nov-4 Dec 2026. The Indexing > Pages report is not available through the connector, so there are no "not indexed" counts this week.

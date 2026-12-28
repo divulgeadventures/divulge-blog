@@ -4,6 +4,8 @@ One older post is rewritten in place each day (same URL and publish date) and br
 
 > **DAILY REFRESH ON (owner decision, 24 Nov 2026):** refresh ONE post per day: take the first `todo` row from the top of this file (Part 0 first, then the parts below, in order). Skip rows whose status starts with `skip`.
 
+> **CTR SEO titles (owner, 28 Dec 2026):** the weekly Search Console click task rewrites SEO titles and meta descriptions to win more clicks (see `fixes/*-ctr-seo-titles.json` and `trips/seo-*-ctr-*.json`). When you refresh one of those posts, copy its CURRENT live SEO title and meta description into `meta_title` and `meta_description` (unless it fails validate.py), so the refresh does not undo the click fix. Keep the focus keyword unchanged.
+
 Columns: slug Reading the current post for any refresh: use site-data/post-content/<slug>.json (full HTML saved twice a day by the snapshot job for every todo row) instead of opening divulgeadventures.com.
 
 | focus keyword | category | notes | status

@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-28 09:34 Search Console CTR task
+- Weekly report sent to the owner (701 clicks, 62,539 impressions, 28 Nov-25 Dec). Summary added to research/gsc-weekly.md.
+- Owner approved applying the new SEO titles and meta descriptions, and applying them automatically in future weekly runs.
+- New change type seo_meta in wpcode/divulge-site-fixes.php (snippet version 6): changes only the Rank Math SEO title and meta description, skips the change if the stored SEO title differs from the expected one or if the new text lacks the page's focus keyword, and keeps a backup. NOT LIVE until the owner pastes the updated snippet in WPCode; fixes/2026-12-28-01-ctr-seo-titles.json (8 posts/pages) is applied right after that.
+- trips/seo-2026-12-28-ctr-8080-9527.json: new SEO title and meta for trips 8080 and 9527 (only those two fields), imported by the Trip Optimiser within about 5 minutes.
+- Could not open: none.
+
 ## 2026-12-28 09:15 Trip Optimiser
 - Trip queue finished: no rows with status `todo` left in TRIP_QUEUE.md. No trip files written or changed.
 - Price tiers: paused, no new trips (highest trip ID in site-data/trips.json is 14877).
