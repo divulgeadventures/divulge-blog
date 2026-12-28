@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-28 09:15 Trip Optimiser
+- Trip queue finished: no rows with status `todo` left in TRIP_QUEUE.md. No trip files written or changed.
+- Price tiers: paused, no new trips (highest trip ID in site-data/trips.json is 14877).
+- Catch-up: not needed (queue empty).
+- OWNER to decide: the trip queue is still empty; add new rows to TRIP_QUEUE.md (or pause this scheduled task) so future runs have work.
+- Could not open: none.
+
 ## 2026-12-28 08:48 | New post 2
 - "Nairobi to Masai Mara by Road or by Air? How the Drive and the Flight Really Compare" https://divulgeadventures.com/nairobi-to-masai-mara/ (SEO title "Nairobi to Masai Mara by Road or Air: Best Options"). Kenya, Safari Planning Tips; LEADS FIRST group 2 core row KE-025 (keyword refined to "nairobi to masai mara"). Status publish, review score 9, scheduled 2026-12-28 10:00 +03:00; about 2,640 words; validate.py PASS. Numbered 2 because 2026-12-28-3 (kilimanjaro-and-safari) already counts as one of today's posts; no catch-up owed (26 and 27 Dec both have 2+ new posts).
 - Facts checked December 2026: drive times by gate, Narok-Sekenani road paved (Kenya News Agency), Mara Triangle routes and self-drive rules (Mara Conservancy), Safarilink Wilson departures 07:30/10:00/14:15/16:00, Mara fees (Narok County Finance Act). Trips linked: 4 Day Masai Mara Flight Safari (US$1,930), 4 Day Hell's Gate/Naivasha/Nakuru/Mara road safari (US$1,627), 7 Day Amboseli-Naivasha-Nakuru-Mara (US$1,860), 3 Day Mara fly-in (US$1,510). Field note: holiday supplements.
