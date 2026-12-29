@@ -3,6 +3,11 @@
 Every run of the Divulge daily blog task adds a short entry at the TOP of this list (newest first): when it ran, what it did, the post title and link, and any links or pages it could not open. A day with fewer than 4 entries means some runs did not finish.
 
 ---
+## 2026-12-29 18:48 | Nothing to do
+- Today's work is complete: 2 new posts already written (/kenya-or-botswana-safari/ and /safari-from-arusha/) and today's refresh done (/kenya-park-fees/).
+- Catch-up: none owed (27 and 28 Dec each have 2+ new general posts). Refresh queue still has todo rows (not paused).
+- Could not open: none.
+
 ## 2026-12-29 15:45 | Market agent asia-gulf
 - "A Kenya Safari From Saudi Arabia Starts With a Four-Hour Flight and No Time Change" https://divulgeadventures.com/kenya-safari-from-saudi-arabia/ (SEO title "Kenya Safari From Saudi Arabia: Best 6 and 7 Day Trips"; queue row 21; no TOPIC_BANK row). Status publish, scheduled 2026-12-29 16:00 +03:00; review score 9; about 2,600 words; validate.py PASS.
 - Trips: 6 Day Kenya Family Safari (US$2,380 / 3,410 / 5,030) and 7 Day Amboseli, Naivasha, Nakuru, Masai Mara (US$1,860 / 3,100 / 5,040). Checked today: Saudia JED-NBO about 8 a week, 3h50 (01:30-05:20 and 21:15); flynas RUH-NBO 3 a week since 2 Oct 2025, 22:25-03:20, 4h55 (flynas release, FlightConnections); Kenya eTA from US$30, 3 business days, expedited +US$100 (etakenya.go.ke FAQs); Saudi yellow fever certificate from 9 months for arrivals from risk countries (TravelHealthPro). Reused: Narok Mara fee US$200 Jul-Dec, Eid 2027 estimates. Saudi 1448 school break dates not published on the MOE page, so the post tells readers to check their school calendar. US$ only. Field note: holiday supplements.
@@ -1056,42 +1061,4 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 ## 2026-12-21 15:25 | Market agent asia-gulf: nothing to do (duplicate run)
 - Scheduled run fired at 15:23 after today's asia-gulf work was already done: normal post /kilimanjaro-trek-from-india/ and the catch-up for 19 Dec /zanzibar-package-from-india/ (both 00:32 runs). No new post written.
 - Catch-up: none owed (19 Dec caught up; 20 Dec is an even date). Credit check: no photo credit captions in posts/market-*.json.
-
-## 2026-12-21 14:14 Trip Optimiser
-- Done (Rank Math 90+ pass, existing files updated): 9 Day Rift Valley Birding Safari (11859, "9 day rift valley birding safari", birding-kenya-9-day-rift-valley-birding-safari.json), 9 Day Kenya Coast Birding Safari (11854, "9 day kenya coast birding safari", birding-kenya-9-day-kenya-coast-birding-safari.json). Both pass validate_trip.py and trip_rankmath_check.py (about 3,130 and 2,960 words; density 0.64% each). Slugs unchanged, no force_slug.
-- Catch-up: 20 Dec has only 2 Trip Optimiser runs, but this run took 2 trips, not 3, because the usage limit still looks close (runs failed on 17-19 Dec and one on 20 Dec).
-- Prices as shown on the pages (tiers already set): Rift Valley from USD 3,280 (Luxury 4,930, Premium Luxury 7,520); Kenya Coast from USD 2,600 (Luxury 4,250, Premium Luxury 6,840). Both match the quick method for 8 lodge nights.
-- Photos: Rift Valley 7 owner + 0 Unsplash (featured: flamingos wading in a Rift Valley lake), plus 2 owner photos in the overview (Hell's Gate, Lake Naivasha pelican). Kenya Coast 7 owner + 0 Unsplash (featured: Fischer's turaco), plus 2 owner photos in the overview (Watamu beach, Fischer's turaco). Old Unsplash copies in both files replaced by the Media Library files. Chosen from titles and alt text, not viewed. "Taveta golden weaver" alt shortened to "Weaver nests hanging from a palm" (Taveta is inland, not on this route). No credits; WhatsApp CTA uses the official logo.
-- Fixed:
-  - Rift Valley itinerary, word for word except "Overnight at <lodge>" added on Days 1 (Nairobi Safari Club), 2 (Lake Elementaita Lodge), 5 (Lake Nakuru Lodge), 7 and 8 (Mara Sopa Lodge).
-  - Coast itinerary, word for word except "Overnight at <lodge>" added on Days 1 (Nairobi Boma Hotel), 2 (Shimba Hills Lodge) and 4-8 (Turtle Bay Beach Club).
-  - Old overviews: Rift Valley FAQ "most guests record between 250 and 350 species" had no record behind it; now "can hope for 250 or more". Both old meta descriptions said "Price on request" on priced trips; now "From USD 3,280" and "From USD 2,600". Old one-line FAQ answers replaced with full answers in <p> tags. The two trips now link to each other.
-  - No wrong tags seen on either page or their Related Trips cards (cards are Mount Kenya, photography, Solio and budget trips, chosen by destination).
-- Price tiers: the live price list (wp-json/dvg/v1/trip-prices) could not be opened (permission request not answered), so no new tiers this run. The 20 Dec 14:30 run found no untiered trips left.
-- OWNER to decide:
-  - Kenya Coast: Day 2 "Fly or drive to Mombasa" and Day 9 "flight to Nairobi" from Mombasa or Malindi, but the includes and excludes do not say whether the domestic flights are in the USD 2,600 price. Please say which, so the page can state it.
-  - Kenya Coast: please confirm Shimba Hills Lodge is taking bookings (name kept as on the page).
-- Checks: no fee figure quoted in either overview; both link Kenya Wildlife Service and Nature Kenya without a "checked" date (official pages not opened this run). Imports not yet checked on the live site.
-- Could not open: https://divulgeadventures.com/wp-json/dvg/v1/trip-prices (permission not answered).
-- Next: R44 8-day-calving-season-photo-safari (11846), R45 great-migration-photography-safari (11835).
-
-## 2026-12-21 13:25 | Market agent fr-it-es: nothing to do (duplicate run)
-- Scheduled run fired at 13:23 after today's fr-it-es work was already done: normal post /pemba-island/ (01:30 run) and the catch-up for 19 Dec /kilimanjaro-climb-from-france/ (01:40 run). No new post written.
-- Catch-up: none owed (19 Dec caught up; 20 Dec is an even date). Credit check: no photo credit captions in posts/market-*.json.
-- Next queue row: 19, "usambara mountains".
-
-## 2026-12-21 13:20 | New post 2
-- "Kenya Safari in October: Late Herds, the First Short Rains and Quieter Camps" https://divulgeadventures.com/kenya-safari-in-october/ (SEO title "Kenya Safari in October: Best 4 Parks Before the Rains"). Kenya, Destination Tips; next Kenya line of the card sprint (owner idea, bank row KE-102 done). Status publish, review score 9, scheduled 2026-12-21 14:00 +03:00; about 2,600 words; validate.py PASS.
-- Facts (checked December 2026): Kenya Met OND 2026 seasonal outlook (short-rain onset by county) and October 2026 agromet bulletin (September 2026 rainfall: Mombasa 244.6 mm, Malindi 138.9 mm, Narok 2.9 mm); Mara Triangle October and November 2025 reports (herds back early October, a few thousand until the 30th, most gone early November; 7,023 overseas visitors in October 2025); Narok and KWS fees as in this month's posts; whale shark months from a 2021 Standard article; migrant birds from a KenyaBirdsNet post. Divulge trips linked: 16 day migrant birding safari, 6 day Mara and Amboseli fly-in.
-- Images: featured + 6 body; 4 owner photos (Masai Mara acacia sunset, Mara Triangle wildebeest, Samburu giraffe, lilac-breasted roller) and 3 Unsplash (Maasai Mara track, storm clouds over savanna, two elephants). No credits. No field notes fit.
-- Today's target is still 4 (2 + 2 catch-up for 19 and 20 Dec): the 18:48 run should write New post 3; post 4 and the refresh are still owed.
-- Could not open: none (the October 2026 bulletin holds September readings, not October ones; the Mara Triangle fee table is an image, so fees were taken from this month's verified posts).
-
-## 2026-12-21 11:45 | Market agent dach-nl-be (catch-up for 19 Dec)
-- "Point Lenana in Four or Five Days: Planning a Mount Kenya Climb From Europe" https://divulgeadventures.com/mount-kenya-climb/ (SEO title "Mount Kenya Climb: 4 Routes to Point Lenana, Clear Prices"; queue row 17, focus keyword refined to "mount kenya climb"; TOPIC_BANK KE-024 marked done). Safari Planning Tips; status publish, scheduled 2026-12-21 12:00 +03:00; review score 9; about 3,200 words; validate.py PASS. First Mount Kenya post on the site.
-- Why a catch-up: 19 Dec (odd date) had no dach-nl-be entry and is still inside the 2-day window today (the 00:26 run skipped it); today's normal post is the 00:26 entry. 20 Dec is even, so nothing else is owed.
-- Topic order: row 14 (Kilimanjaro climb from Germany) left `todo` for the next run, because /kilimanjaro-climb-from-france/ and /kilimanjaro-trek-from-india/ both went out today with the same EUR prices and routes, and a third one today would look mass-produced. Row 15 set to skip (overlaps /tanzania-safari-from-germany/, which already covers Amsterdam). Row 16 (German-speaking guides) left `todo`: the field note is one line, so the owner should add detail (lead time, extra cost, which trips) before it is written. 3 todo rows left (14, 16, 18).
-- Facts: Mount Kenya park fee US$70 adult / US$35 child (KWS fee PDF, as read in this morning's run; the PDF could not be opened again in this run). Flights reused from this market's posts with their sources (Lufthansa FRA, KLM/Kenya Airways AMS, Brussels Airlines BRU, no nonstop from AT/CH), eTA and US$44 health cover, NHS altitude sickness, NHS Fit for Travel malaria. Routes, camps, start times and prices from 7 Divulge trip pages; euros/francs at ECB 14 Dec (US$1.0754, CHF 0.9306 per euro). Field note used: German- and Dutch-speaking guides (16 Dec).
-- Images: featured + 5 body, all owner photos of Mount Kenya climbs (none used before), 0 Unsplash; chosen from titles, not viewed; no captions or credits. Credit check: no credit captions in posts/market-*.json and no credit requirement in the rule files or validate.py. DE/NL title and meta added to translations (to paste). Note for uk-ie-au-nz: its row 18 "mount kenya trekking holiday" now overlaps this post.
-- Could not open: KWS fee PDF and the UNESCO Mount Kenya page (fetch permission not answered); UNESCO is linked for the World Heritage status only.
 
