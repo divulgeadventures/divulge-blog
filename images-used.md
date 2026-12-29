@@ -1884,3 +1884,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2025/12/4527-x-2741divulge_adventures_1-9-scaled.jpg | samburu-and-masai-mara-itinerary
 2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2026/10/young-giraffe-in-a-misty-clearing-at-sunrise-in-samburu.jpg | samburu-and-masai-mara-itinerary
 2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2026/05/masai-mara-accommodations-angama-mara-premium-lodge-3-scaled.jpg | samburu-and-masai-mara-itinerary
+2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2025/11/DSC_1727edited-scaled.jpg | kenya-or-botswana-safari
+2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2026/02/mara-wildebeest-migration-1.jpg | kenya-or-botswana-safari
+2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2026/11/etosha-vs-okavango.jpg | kenya-or-botswana-safari
+2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2026/06/7-day-chobe-moremi-and-khwai-safari-herd-of-elephants-drinking-in-the-chobe-rive.jpg | kenya-or-botswana-safari
+2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2026/11/masai-mara-elephant.jpeg | kenya-or-botswana-safari
+2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2026/06/male-red-lechwe-antelope-standing-in-tall-grass.jpg | kenya-or-botswana-safari
