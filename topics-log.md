@@ -350,3 +350,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-12-29 | Kenya KE-260 | Destination Tips | kenya or botswana | kenya-or-botswana-safari
 2026-12-29 | MARKET uk-ie-au-nz | Safari Planning Tips | when to book a safari | when-to-book-a-safari
 2026-12-29 | MARKET dach-nl-be | Safari Planning Tips | tanzania safari all inclusive | tanzania-safari-all-inclusive
+2026-12-29 | REFRESH | Safari Planning Tips | kenya park fees | kenya-park-fees

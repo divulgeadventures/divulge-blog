@@ -1900,3 +1900,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2026/12/safari-from-arusha.jpg | tanzania-safari-all-inclusive
 2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2026/11/tanzania-mission-trip.jpg | tanzania-safari-all-inclusive
 2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2026/01/6000-x-4000divulge_adventures-30-scaled.jpg | tanzania-safari-all-inclusive
+2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2025/11/IMG_5895-scaled.jpg | kenya-park-fees
+2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2025/12/6-day-amboseli-and-masai-mara-safari-wildebeest-migration-herds-in-kenya.jpg | kenya-park-fees
+2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2026/02/Tsavo-West-National-Park-8.jpg | kenya-park-fees
+2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2025/11/6000-x-4000divulge_adventures-36-scaled.jpg | kenya-park-fees
+2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2025/12/IMG_7362-scaled.jpg | kenya-park-fees
