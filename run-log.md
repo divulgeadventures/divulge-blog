@@ -3,6 +3,13 @@
 Every run of the Divulge daily blog task adds a short entry at the TOP of this list (newest first): when it ran, what it did, the post title and link, and any links or pages it could not open. A day with fewer than 4 entries means some runs did not finish.
 
 ---
+## 2026-12-29 14:15 Trip Optimiser
+- Trip queue finished: no rows with status `todo` left in TRIP_QUEUE.md. No trip files written or changed.
+- Price tiers: paused, no new trips (highest trip ID in site-data/trips.json is 14877).
+- Catch-up: not needed (queue empty).
+- Owner to decide: the trip queue is still empty; add new rows to TRIP_QUEUE.md (or pause this scheduled task).
+- Could not open: none.
+
 ## 2026-12-29 13:55 | Market agent fr-it-es
 - "What a Day in the Ngorongoro Crater Really Costs, and Why Your Group Size Matters Most" https://divulgeadventures.com/ngorongoro-crater-cost/ (SEO title "Ngorongoro Crater Cost: An Honest Breakdown by Group Size"; queue row 34, keyword refined from "ngorongoro crater safari cost" to "ngorongoro crater cost" so the density reads naturally; TOPIC_BANK TZ-010 marked done). Status publish, scheduled 2026-12-29 14:00 +03:00; review score 8; about 2,800 words; validate.py PASS. US$ only.
 - Fee examples for 4 group sizes (couple Karatu / couple rim / family of 4 / 6 sharing), rim vs Karatu, the double conservation fee on Serengeti routes. Trips: 5 Day Budget Camping (US$1,280), 5 Days Northern Tanzania (US$2,195), 7 Day Kenya and Tanzania (US$2,540), 8 Day Premium Parks (US$3,395). US$70.80 and US$295 checked December 2026 (match our October check and a December 2026 fee summary); US$59 concession kept as "checked October 2026". Paris/Milan/Madrid flights from this month's checks in the from-France/Italy/Spain posts. Field note: holiday supplements.
