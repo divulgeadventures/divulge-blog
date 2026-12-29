@@ -1879,3 +1879,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-28 | https://images.unsplash.com/photo-1776847651583-1d804b5cc339?ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | twin-rivers-tigoni-team-building
 2026-12-28 | https://images.unsplash.com/photo-1455157823797-3019317cbcf0?ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | twin-rivers-tigoni-team-building
 2026-12-28 | https://images.unsplash.com/photo-1734410096803-ab6f1a2fe5a7?ixlib=rb-4.1.0&w=2000&q=85&fm=jpg&fit=max | twin-rivers-tigoni-team-building
+2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2026/01/Gravy-Zebra-samburu.jpg | samburu-and-masai-mara-itinerary
+2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_safari-17.jpg | samburu-and-masai-mara-itinerary
+2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2025/12/4527-x-2741divulge_adventures_1-9-scaled.jpg | samburu-and-masai-mara-itinerary
+2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2026/10/young-giraffe-in-a-misty-clearing-at-sunrise-in-samburu.jpg | samburu-and-masai-mara-itinerary
+2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2026/05/masai-mara-accommodations-angama-mara-premium-lodge-3-scaled.jpg | samburu-and-masai-mara-itinerary

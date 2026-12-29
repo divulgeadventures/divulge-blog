@@ -508,3 +508,4 @@ EXISTING CONTENT SCORES (owner, 7 Dec 2026): published posts and pages that scor
 - https://divulgeadventures.com/10-day-tanzania-safari/ (10 day tanzania safari)
 - https://divulgeadventures.com/ol-pejeta-and-samburu-safari/ (ol pejeta and samburu safari)
 - https://divulgeadventures.com/9-day-kenya-safari/ (9 day kenya safari)
+- https://divulgeadventures.com/samburu-and-masai-mara-itinerary/ (samburu and masai mara itinerary)

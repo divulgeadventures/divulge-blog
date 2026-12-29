@@ -4,6 +4,12 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-29 07:50 | Market agent us-canada
+- Post: "How to Pair Samburu With the Masai Mara on One Kenya Trip From the US" https://divulgeadventures.com/samburu-and-masai-mara-itinerary/ (queue row 26; keyword refined to "samburu and masai mara itinerary" because "samburu and masai mara safari" has the same tokens as /samburu-vs-masai-mara/ and fails the overlap gate). Status publish, scheduled 08:00 Nairobi, review score 9, about 2,700 words, passes validate.py.
+- Links the 6 Day Samburu and Masai Mara Fly-in (from US$2,820), the 7 day road photography route (US$2,890), the 7 day luxury fly-in (US$3,320) and the 9 day fly-in (US$4,260); quote link in paragraph 2. Images: 5 owner photos (featured Grevy's zebra + 4 body), no Unsplash (connector failed to connect); no photo credits. Field note: 2026-12-21 holiday supplements. Facts checked December 2026: Narok Mara fee, Safarilink Wilson-Mara flights and Samburu connection, Kenya Airways JFK nonstop, Kenya eTA, State Department advisory.
+- Catch-up check: 27 Dec has a us-canada entry and 28 Dec is even, so no catch-up owed. Indexing brake: latest gsc-weekly report (28 Dec) gives no indexing warning, no pause. No credit captions found in market posts; validate.py already rejects credits.
+- Could not open: flightsfrom.com Samburu-Mara route page (error), so no Samburu-Mara direct flight schedule is quoted; no official Samburu County fee page found, so no Samburu reserve fee is quoted (fees are inside our prices).
+
 ## 2026-12-28 20:15 Trip Optimiser
 - Trip queue finished: no rows with status `todo` left in TRIP_QUEUE.md. No trip files written or changed.
 - Price tiers: paused, no new trips (highest trip ID in site-data/trips.json is 14877).

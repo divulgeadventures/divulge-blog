@@ -346,3 +346,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-12-27 | MARKET asia-gulf | Safari Planning Tips | tanzania safari from dubai | tanzania-safari-from-dubai
 2026-12-28 | Kenya KE-025 | Safari Planning Tips | nairobi to masai mara | nairobi-to-masai-mara
 2026-12-28 | REFRESH | Team Building | twin rivers resort tigoni | twin-rivers-tigoni-team-building
+2026-12-29 | MARKET us-canada | Safari Planning Tips | samburu and masai mara itinerary | samburu-and-masai-mara-itinerary
