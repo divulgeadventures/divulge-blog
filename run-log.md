@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-29 09:15 Trip Optimiser
+- Trip queue finished: no rows with status `todo` left in TRIP_QUEUE.md. No trip files written or changed.
+- Price tiers: paused, no new trips (highest trip ID in site-data/trips.json is 14877).
+- Catch-up: not needed (queue empty).
+- Owner to decide: the trip queue is still empty; add new rows to TRIP_QUEUE.md (or pause this scheduled task).
+- Could not open: none.
+
 ## 2026-12-29 08:48 | New post 2
 - "Kenya or Botswana for Your Safari? How the Two Compare on Wildlife, Cost and Seasons" https://divulgeadventures.com/kenya-or-botswana-safari/ (SEO title "Kenya or Botswana Safari? 5 Honest Ways to Choose"). Kenya, Destination Tips; LEADS FIRST group 1 comparison row KE-260 (keyword refined from "kenya vs botswana safari" to "kenya or botswana" so the 1.05% density validate.py needs reads naturally). Status publish, review score 9, scheduled 2026-12-29 10:00 +03:00; about 2,840 words; validate.py PASS. Numbered 2 because 2026-12-29-3 (safari-from-arusha, Tanzania) already counts as one of today's posts; no catch-up owed (27 and 28 Dec both have 2+ new posts).
 - Trips linked with From prices: 7 Day Amboseli/Naivasha/Nakuru/Mara road (US$1,860), 7 Day Luxury Kenya Fly-in (US$3,320), 7 Day Chobe/Khwai/Okavango (US$4,870), 7 Day Luxury Botswana Fly-In (US$5,510), 7 Day Botswana Family Camping (US$2,890). Facts checked December 2026: Mara fees (Narok County), Amboseli fee (KWS PDF), Kenya eTA from US$30 (etakenya.go.ke), Botswana P380 to P500 park fee proposal (Botswana Daily News); no Botswana levy figure quoted because its current status could not be confirmed. Field note: holiday supplements.
