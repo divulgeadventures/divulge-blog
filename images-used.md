@@ -1890,3 +1890,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2026/06/7-day-chobe-moremi-and-khwai-safari-herd-of-elephants-drinking-in-the-chobe-rive.jpg | kenya-or-botswana-safari
 2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2026/11/masai-mara-elephant.jpeg | kenya-or-botswana-safari
 2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2026/06/male-red-lechwe-antelope-standing-in-tall-grass.jpg | kenya-or-botswana-safari
+2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2026/01/divulge-adventures-safari-3-scaled.jpg | when-to-book-a-safari
+2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2026/11/divulge-adventures-safari-4.jpg | when-to-book-a-safari
+2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2026/10/best-serengeti-camps-3.jpg | when-to-book-a-safari
+2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2026/04/divulge_adventures_safari-scaled.jpg | when-to-book-a-safari
+2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_safari-291-scaled.jpg | when-to-book-a-safari

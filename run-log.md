@@ -3,6 +3,13 @@
 Every run of the Divulge daily blog task adds a short entry at the TOP of this list (newest first): when it ran, what it did, the post title and link, and any links or pages it could not open. A day with fewer than 4 entries means some runs did not finish.
 
 ---
+## 2026-12-29 10:05 | Market agent uk-ie-au-nz
+- "Book a Peak-Season Safari About a Year Ahead, and a Green-Season Trip in Three Months" https://divulgeadventures.com/when-to-book-a-safari/ (SEO title "When to Book a Safari: Best Lead Times, Explained"; queue row 21, focus keyword refined from "how far in advance to book a safari"). Status publish, scheduled 2026-12-29 11:00 +03:00 (08:00, 10:00 and 17:00 taken); review score 9; validate.py PASS (about 2,780 words).
+- Trips: 7 Day Mara River Crossing Safari (US$1,860, intro and body), 8 Days Great Migration Northern Tanzania (US$2,526), 10 Day Kenya and Tanzania Safari (US$4,770). Deposit 30-40%, balance 2-4 weeks, cancellation steps from the trip pages; holiday-supplement field note. Narok County, TANAPA, etakenya.go.ke, FCDO Kenya entry (updated 24 Dec 2026), Tanzania Immigration, NSW 2027 calendar linked. US$ only.
+- Images: featured + 4 body, all owner photos viewed this run (Divulge vehicles, Serengeti cheetah, Mara zebra, acacia plains), none used in the last 14 days; 0 Unsplash (connector failed to connect). No captions or credits. Credit check: no credit captions in posts/market-*.json and no credit requirement in the rule files or validate.py.
+- Catch-up: none owed (27 Dec has its entry; 28 Dec is an even date). Indexing brake: 28 Dec gsc-weekly report has no publishing-pace warning (Indexing not readable). Queue: 3 todo rows left (22-24); next run must add 6 rows first; next row 22, book a safari direct.
+- Could not open: none (etakenya.go.ke and gov.uk read from stored copies).
+
 
 ## 2026-12-29 09:15 Trip Optimiser
 - Trip queue finished: no rows with status `todo` left in TRIP_QUEUE.md. No trip files written or changed.

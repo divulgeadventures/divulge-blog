@@ -1,5 +1,6 @@
 # UK, Ireland, Australia & NZ market agent reports (newest first)
 
+2026-12-29: https://divulgeadventures.com/when-to-book-a-safari/ (when to book a safari), score 9
 2026-12-27: https://divulgeadventures.com/tanzania-easter-safari/ (tanzania easter safari), score 9
 2026-12-25: https://divulgeadventures.com/may-half-term-safari/ (may half term safari), score 9
 2026-12-23: https://divulgeadventures.com/october-half-term-safari/ (october half term safari), score 9 (owner sprint)
