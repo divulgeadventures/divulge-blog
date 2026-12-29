@@ -63,3 +63,7 @@ Paste each into GTranslate's editor on the /it/ page, then change "to paste" to 
 ### /it/tanzania-safari-for-couples/ (2026-12-27) | status: to paste
 - Title (max 60 characters): Safari Tanzania per coppie: i migliori viaggi di 6-9 giorni
 - Meta description (max 155 characters): Viaggio tanzania safari per coppie: itinerari privati di 6-9 giorni, prezzi per due, mesi migliori e voli dall'Italia. Preventivo gratuito.
+
+### /it/ngorongoro-crater-cost/ (2026-12-29) | status: to paste
+- Title (max 60 characters): Ngorongoro safari prezzi: tasse del cratere e costi reali
+- Meta description (max 155 characters): Quanto costa il cratere di Ngorongoro: tassa di conservazione, tassa per veicolo, notte sul bordo o a Karatu ed esempi per coppie, famiglie e gruppi.

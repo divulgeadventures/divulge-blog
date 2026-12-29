@@ -1905,3 +1905,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2026/02/Tsavo-West-National-Park-8.jpg | kenya-park-fees
 2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2025/11/6000-x-4000divulge_adventures-36-scaled.jpg | kenya-park-fees
 2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2025/12/IMG_7362-scaled.jpg | kenya-park-fees
+2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2026/10/tanzania-northern-circuit-itinerary.jpg | ngorongoro-crater-cost
+2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2026/11/tanzania-school-trip.jpg | ngorongoro-crater-cost
+2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2026/05/elephants-at-a-waterhole-with-baobab-trees-in-tanzania.jpg | ngorongoro-crater-cost
+2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2025/11/6000-x-4000divulge_adventures-2-1-scaled.jpg | ngorongoro-crater-cost
+2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2025/11/5563-x-3708divulge_adventures-scaled.jpg | ngorongoro-crater-cost

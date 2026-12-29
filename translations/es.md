@@ -67,3 +67,7 @@ Paste each into GTranslate's editor on the /es/ page, then change "to paste" to 
 ### /es/tanzania-safari-for-couples/ (2026-12-27) | status: to paste
 - Title (max 60 characters): Safari en Tanzania en pareja: mejores rutas de 6 a 9 días
 - Meta description (max 155 characters): Safari tanzania en pareja: rutas privadas de 6 a 9 días, precios para dos, los mejores meses y vuelos desde España. Presupuesto gratis.
+
+### /es/ngorongoro-crater-cost/ (2026-12-29) | status: to paste
+- Title (max 60 characters): Precio safari Ngorongoro: tasas del cráter y coste real
+- Meta description (max 155 characters): Precio del safari en el cráter del Ngorongoro: tasa de conservación, tasa por vehículo, noche en el borde o en Karatu y ejemplos para parejas y grupos.
