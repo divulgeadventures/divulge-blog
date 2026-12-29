@@ -3,6 +3,12 @@
 Every run of the Divulge daily blog task adds a short entry at the TOP of this list (newest first): when it ran, what it did, the post title and link, and any links or pages it could not open. A day with fewer than 4 entries means some runs did not finish.
 
 ---
+## 2026-12-29 15:45 | Market agent asia-gulf
+- "A Kenya Safari From Saudi Arabia Starts With a Four-Hour Flight and No Time Change" https://divulgeadventures.com/kenya-safari-from-saudi-arabia/ (SEO title "Kenya Safari From Saudi Arabia: Best 6 and 7 Day Trips"; queue row 21; no TOPIC_BANK row). Status publish, scheduled 2026-12-29 16:00 +03:00; review score 9; about 2,600 words; validate.py PASS.
+- Trips: 6 Day Kenya Family Safari (US$2,380 / 3,410 / 5,030) and 7 Day Amboseli, Naivasha, Nakuru, Masai Mara (US$1,860 / 3,100 / 5,040). Checked today: Saudia JED-NBO about 8 a week, 3h50 (01:30-05:20 and 21:15); flynas RUH-NBO 3 a week since 2 Oct 2025, 22:25-03:20, 4h55 (flynas release, FlightConnections); Kenya eTA from US$30, 3 business days, expedited +US$100 (etakenya.go.ke FAQs); Saudi yellow fever certificate from 9 months for arrivals from risk countries (TravelHealthPro). Reused: Narok Mara fee US$200 Jul-Dec, Eid 2027 estimates. Saudi 1448 school break dates not published on the MOE page, so the post tells readers to check their school calendar. US$ only. Field note: holiday supplements.
+- Images: featured + 4 body, all owner photos (viewed and size-checked: featured 2048x1366 landscape, body 1080 px+), 0 Unsplash (connector failed to connect), no captions or credits. Skipped a Lake Naivasha boat photo with a readable boat name and an Amboseli photo of guests. Credit check: none required by rule files or validate.py; no credit captions in posts/market-*.json.
+- Catch-up: none owed (27 Dec has its asia-gulf entry; 28 Dec is even). Indexing brake: latest research/gsc-weekly.md report (28 Dec) gives no publishing-pace warning. Queue: 3 `todo` rows left after this one. Next row: 22, luxury kenya safari from india. Could not open: flightsfrom.com route pages (client error).
+
 ## 2026-12-29 14:15 Trip Optimiser
 - Trip queue finished: no rows with status `todo` left in TRIP_QUEUE.md. No trip files written or changed.
 - Price tiers: paused, no new trips (highest trip ID in site-data/trips.json is 14877).

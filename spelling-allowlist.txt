@@ -232,3 +232,5 @@ diyas
 mithai
 qar
 colobridges
+flynas
+iqama

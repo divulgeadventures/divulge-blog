@@ -1910,3 +1910,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2026/05/elephants-at-a-waterhole-with-baobab-trees-in-tanzania.jpg | ngorongoro-crater-cost
 2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2025/11/6000-x-4000divulge_adventures-2-1-scaled.jpg | ngorongoro-crater-cost
 2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2025/11/5563-x-3708divulge_adventures-scaled.jpg | ngorongoro-crater-cost
+2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_safari-246-scaled.jpg | kenya-safari-from-saudi-arabia
+2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2025/11/6000-x-4000divulge_adventures-35-scaled.jpg | kenya-safari-from-saudi-arabia
+2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2026/11/kenya-incentive-travel-dmc.jpg | kenya-safari-from-saudi-arabia
+2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2026/11/iten-running-camp.jpg | kenya-safari-from-saudi-arabia
+2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_safari-scaled.jpg | kenya-safari-from-saudi-arabia
