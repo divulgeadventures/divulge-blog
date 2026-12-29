@@ -1,5 +1,5 @@
 {
- "checked_at_utc": "2026-12-29 10:10",
+ "checked_at_utc": "2026-12-29 18:25",
  "feeds": {
   "divulge": [
    {
@@ -10,8 +10,18 @@
     "xml_ok": true,
     "items": 9,
     "items_with_image": 8,
-    "newest": "Tue, 29 Dec 2026 09:24:32 +0000",
+    "newest": "Tue, 29 Dec 2026 13:24:28 +0000",
     "sample": [
+     {
+      "title": "A Kenya Safari From Saudi Arabia Starts With a Four-Hour Flight and No Time Change",
+      "date": "Tue, 29 Dec 2026 13:24:28 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_safari-246-1024x683.jpg"
+     },
+     {
+      "title": "What a Day in the Ngorongoro Crater Really Costs, and Why Your Group Size Matters Most",
+      "date": "Tue, 29 Dec 2026 11:25:23 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/tanzania-northern-circuit-itinerary-1024x683.jpg"
+     },
      {
       "title": "Is a Tanzania Safari Ever Truly All Inclusive? What Our Prices Cover",
       "date": "Tue, 29 Dec 2026 09:24:32 +0000",
@@ -26,16 +36,6 @@
       "title": "Kenya or Botswana for Your Safari? How the Two Compare on Wildlife, Cost and Seasons",
       "date": "Tue, 29 Dec 2026 07:00:00 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2025/11/DSC_1727edited-1024x683.jpg"
-     },
-     {
-      "title": "How to Pair Samburu With the Masai Mara on One Kenya Trip From the US",
-      "date": "Tue, 29 Dec 2026 05:24:36 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/01/Gravy-Zebra-samburu-1024x683.jpg"
-     },
-     {
-      "title": "Booking a Whole Safari Camp in Kenya or Tanzania for Your Incentive Group",
-      "date": "Mon, 28 Dec 2026 13:55:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/africa-group-safaris-family-1024x768.jpeg"
      }
     ]
    },
@@ -158,8 +158,18 @@
     "xml_ok": true,
     "items": 9,
     "items_with_image": 8,
-    "newest": "Tue, 29 Dec 2026 09:24:32 +0000",
+    "newest": "Tue, 29 Dec 2026 13:24:28 +0000",
     "sample": [
+     {
+      "title": "A Kenya Safari From Saudi Arabia Starts With a Four-Hour Flight and No Time Change",
+      "date": "Tue, 29 Dec 2026 13:24:28 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_safari-246-1024x683.jpg"
+     },
+     {
+      "title": "What a Day in the Ngorongoro Crater Really Costs, and Why Your Group Size Matters Most",
+      "date": "Tue, 29 Dec 2026 11:25:23 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/tanzania-northern-circuit-itinerary-1024x683.jpg"
+     },
      {
       "title": "Is a Tanzania Safari Ever Truly All Inclusive? What Our Prices Cover",
       "date": "Tue, 29 Dec 2026 09:24:32 +0000",
@@ -174,16 +184,6 @@
       "title": "How to Pair Samburu With the Masai Mara on One Kenya Trip From the US",
       "date": "Tue, 29 Dec 2026 05:24:36 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2026/01/Gravy-Zebra-samburu-1024x683.jpg"
-     },
-     {
-      "title": "Do You Pay a Travel Agent Fee on an African Safari? How Agent Pricing Works",
-      "date": "Mon, 28 Dec 2026 13:55:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/africa-group-safaris-divulge-adventures-4-1024x681.jpg"
-     },
-     {
-      "title": "Short Kenya Safaris for UAE Travel Agents and Gulf Clients",
-      "date": "Mon, 28 Dec 2026 13:53:07 +0000",
-      "image": null
      }
     ]
    },
@@ -377,8 +377,13 @@
     "xml_ok": true,
     "items": 9,
     "items_with_image": 8,
-    "newest": "Tue, 29 Dec 2026 08:00:00 +0000",
+    "newest": "Tue, 29 Dec 2026 13:24:28 +0000",
     "sample": [
+     {
+      "title": "A Kenya Safari From Saudi Arabia Starts With a Four-Hour Flight and No Time Change",
+      "date": "Tue, 29 Dec 2026 13:24:28 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_safari-246-1024x683.jpg"
+     },
      {
       "title": "Book a Peak-Season Safari About a Year Ahead, and a Green-Season Trip in Three Months",
       "date": "Tue, 29 Dec 2026 08:00:00 +0000",
@@ -398,11 +403,6 @@
       "title": "Do You Pay a Travel Agent Fee on an African Safari? How Agent Pricing Works",
       "date": "Mon, 28 Dec 2026 13:55:00 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/africa-group-safaris-divulge-adventures-4-1024x681.jpg"
-     },
-     {
-      "title": "Booking a Whole Safari Camp in Kenya or Tanzania for Your Incentive Group",
-      "date": "Mon, 28 Dec 2026 13:55:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/africa-group-safaris-family-1024x768.jpeg"
      }
     ]
    },
@@ -752,7 +752,7 @@
     "newest": "Fri, 16 Oct 2026 11:00:00 +0000",
     "sample": [
      {
-      "title": "Kenya Park Fees: KWS, Masai Mara and Conservancy Rates Explained",
+      "title": "Kenya Park Fees Per Person at the Mara, Amboseli, Nakuru, Nairobi and Tsavo",
       "date": "Fri, 16 Oct 2026 11:00:00 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2025/11/5501-x-3667divulge_adventures-1024x683.jpg"
      }
@@ -783,8 +783,13 @@
     "xml_ok": true,
     "items": 9,
     "items_with_image": 9,
-    "newest": "Tue, 29 Dec 2026 08:00:00 +0000",
+    "newest": "Tue, 29 Dec 2026 13:24:28 +0000",
     "sample": [
+     {
+      "title": "A Kenya Safari From Saudi Arabia Starts With a Four-Hour Flight and No Time Change",
+      "date": "Tue, 29 Dec 2026 13:24:28 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_safari-246-1024x683.jpg"
+     },
      {
       "title": "Book a Peak-Season Safari About a Year Ahead, and a Green-Season Trip in Three Months",
       "date": "Tue, 29 Dec 2026 08:00:00 +0000",
@@ -804,11 +809,6 @@
       "title": "Nairobi to Masai Mara by Road or by Air? How the Drive and the Flight Really Compare",
       "date": "Mon, 28 Dec 2026 07:00:00 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_safari-12-1024x683.jpg"
-     },
-     {
-      "title": "Planning a 9 Day Kenya Safari? Road via Hell’s Gate or Fly-In From Samburu to Amboseli",
-      "date": "Sun, 27 Dec 2026 05:24:32 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_8_days_safari_edited-21-1024x683.jpg"
      }
     ]
    },
@@ -962,19 +962,14 @@
     "content_type": "application/rss+xml; charset=UTF-8",
     "starts_with": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\"\n\txmlns:content=\"http://purl.org/rss/1.0/modules/content/\"\n\txmln",
     "xml_ok": true,
-    "items": 3,
-    "items_with_image": 3,
+    "items": 2,
+    "items_with_image": 2,
     "newest": "Sat, 17 Oct 2026 07:00:00 +0000",
     "sample": [
      {
       "title": "Is Kenya Safe for Safari? An Honest Guide From Nairobi",
       "date": "Sat, 17 Oct 2026 07:00:00 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2026/02/6000-x-4000divulge_adventures-147-1024x683.jpg"
-     },
-     {
-      "title": "Kenya Park Fees: KWS, Masai Mara and Conservancy Rates Explained",
-      "date": "Fri, 16 Oct 2026 11:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2025/11/5501-x-3667divulge_adventures-1024x683.jpg"
      },
      {
       "title": "Kenya eTA for Tourists: Cost, Documents and How to Apply",
@@ -1147,7 +1142,7 @@
     "newest": "Fri, 16 Oct 2026 11:00:00 +0000",
     "sample": [
      {
-      "title": "Kenya Park Fees: KWS, Masai Mara and Conservancy Rates Explained",
+      "title": "Kenya Park Fees Per Person at the Mara, Amboseli, Nakuru, Nairobi and Tsavo",
       "date": "Fri, 16 Oct 2026 11:00:00 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2025/11/5501-x-3667divulge_adventures-1024x683.jpg"
      }
@@ -1489,8 +1484,13 @@
     "xml_ok": true,
     "items": 9,
     "items_with_image": 8,
-    "newest": "Tue, 29 Dec 2026 09:24:32 +0000",
+    "newest": "Tue, 29 Dec 2026 11:25:23 +0000",
     "sample": [
+     {
+      "title": "What a Day in the Ngorongoro Crater Really Costs, and Why Your Group Size Matters Most",
+      "date": "Tue, 29 Dec 2026 11:25:23 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/tanzania-northern-circuit-itinerary-1024x683.jpg"
+     },
      {
       "title": "Is a Tanzania Safari Ever Truly All Inclusive? What Our Prices Cover",
       "date": "Tue, 29 Dec 2026 09:24:32 +0000",
@@ -1510,11 +1510,6 @@
       "title": "Booking a Whole Safari Camp in Kenya or Tanzania for Your Incentive Group",
       "date": "Mon, 28 Dec 2026 13:55:00 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/africa-group-safaris-family-1024x768.jpeg"
-     },
-     {
-      "title": "Short Kenya Safaris for UAE Travel Agents and Gulf Clients",
-      "date": "Mon, 28 Dec 2026 13:53:07 +0000",
-      "image": null
      }
     ]
    },
@@ -1638,6 +1633,23 @@
     ]
    },
    {
+    "url": "https://divulgeadventures.com/tag/tanzania-park-fees/feed/",
+    "status": 200,
+    "content_type": "application/rss+xml; charset=UTF-8",
+    "starts_with": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\"\n\txmlns:content=\"http://purl.org/rss/1.0/modules/content/\"\n\txmln",
+    "xml_ok": true,
+    "items": 1,
+    "items_with_image": 1,
+    "newest": "Tue, 29 Dec 2026 11:25:23 +0000",
+    "sample": [
+     {
+      "title": "What a Day in the Ngorongoro Crater Really Costs, and Why Your Group Size Matters Most",
+      "date": "Tue, 29 Dec 2026 11:25:23 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/tanzania-northern-circuit-itinerary-1024x683.jpg"
+     }
+    ]
+   },
+   {
     "url": "https://divulgeadventures.com/tag/tanzania-safari/feed/",
     "status": 200,
     "content_type": "application/rss+xml; charset=UTF-8",
@@ -1680,10 +1692,15 @@
     "content_type": "application/rss+xml; charset=UTF-8",
     "starts_with": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\"\n\txmlns:content=\"http://purl.org/rss/1.0/modules/content/\"\n\txmln",
     "xml_ok": true,
-    "items": 1,
-    "items_with_image": 1,
-    "newest": "Mon, 02 Nov 2026 15:00:00 +0000",
+    "items": 2,
+    "items_with_image": 2,
+    "newest": "Tue, 29 Dec 2026 11:25:23 +0000",
     "sample": [
+     {
+      "title": "What a Day in the Ngorongoro Crater Really Costs, and Why Your Group Size Matters Most",
+      "date": "Tue, 29 Dec 2026 11:25:23 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/tanzania-northern-circuit-itinerary-1024x683.jpg"
+     },
      {
       "title": "How Much Does a Serengeti Safari Cost Once Fees, Camps and Flights Are Counted?",
       "date": "Mon, 02 Nov 2026 15:00:00 +0000",
@@ -2682,6 +2699,7 @@
    "safari-from-india",
    "safari-from-italy",
    "safari-from-qatar",
+   "safari-from-saudi-arabia",
    "safari-from-spain",
    "safari-from-switzerland",
    "safari-from-the-netherlands",
@@ -2744,6 +2762,7 @@
    "tanzania-honeymoon",
    "tanzania-lodges",
    "tanzania-mission-trip",
+   "tanzania-park-fees",
    "tanzania-safari",
    "tanzania-safari-cost",
    "tanzania-safari-vaccinations",
