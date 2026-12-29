@@ -1895,3 +1895,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2026/10/best-serengeti-camps-3.jpg | when-to-book-a-safari
 2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2026/04/divulge_adventures_safari-scaled.jpg | when-to-book-a-safari
 2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_safari-291-scaled.jpg | when-to-book-a-safari
+2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2026/01/6000-x-4000divulge_adventures-25-scaled.jpg | tanzania-safari-all-inclusive
+2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2026/11/divulge-adventures-safari-8.jpg | tanzania-safari-all-inclusive
+2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2026/12/safari-from-arusha.jpg | tanzania-safari-all-inclusive
+2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2026/11/tanzania-mission-trip.jpg | tanzania-safari-all-inclusive
+2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2026/01/6000-x-4000divulge_adventures-30-scaled.jpg | tanzania-safari-all-inclusive

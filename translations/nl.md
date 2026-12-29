@@ -54,3 +54,7 @@ Paste each into GTranslate's editor on the /nl/ page, then change "to paste" to 
 ### /nl/3-week-kenya-and-tanzania-safari/ (2026-12-27) | status: to paste
 - Title (max 60 characters): Kenia en Tanzania rondreis 3 weken: safari en strand
 - Meta description (max 155 characters): Kenia safari en Tanzania in 3 weken: Masai Mara, Serengeti en krater, daarna Zanzibar of Watamu. Dagplanning, prijzen in US$ en vluchten uit Europa.
+
+### /nl/tanzania-safari-all-inclusive/ (2026-12-29) | status: to paste
+- Title (max 60 characters): Tanzania safari all inclusive: 8 of 11 dagen vergeleken
+- Meta description (max 155 characters): Wat een Tanzania safari all inclusive dekt: park- en kratertarieven, visum, verzekering, fooien en vluchten, met onze reizen van 8 en 11 dagen met prijzen.

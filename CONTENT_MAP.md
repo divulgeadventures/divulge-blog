@@ -461,6 +461,7 @@ The original 8 clusters were moved into TOPIC_BANK.csv on 2026-10-08 (their unwr
 - https://divulgeadventures.com/best-time-to-visit-uganda/ (best time to visit uganda)
 - https://divulgeadventures.com/kenya-and-tanzania-safari-cost/ (kenya and tanzania safari cost)
 - https://divulgeadventures.com/kenya-and-rwanda-safari/ (kenya and rwanda safari)
+- https://divulgeadventures.com/tanzania-safari-all-inclusive/ (tanzania safari all inclusive)
 
 ## Indexing brake (owner rule, 30 Nov 2026)
 

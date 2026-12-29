@@ -123,3 +123,7 @@ Paste each into GTranslate's editor on the /de/ page, then change "to paste" to 
 ### /de/3-week-kenya-and-tanzania-safari/ (2026-12-27) | status: to paste
 - Title (max 60 characters): Kenia Tansania Rundreise 3 Wochen: Safari und Strand
 - Meta description (max 155 characters): Safari Kenia und Tansania in 3 Wochen: Masai Mara, Serengeti und Krater, danach Sansibar oder Watamu. Tagesplan, Preise in US$ und Flüge ab Europa.
+
+### /de/tanzania-safari-all-inclusive/ (2026-12-29) | status: to paste
+- Title (max 60 characters): Tansania Safari all inclusive: 8 oder 11 Tage im Vergleich
+- Meta description (max 155 characters): Was eine Tansania Safari all inclusive abdeckt: Park- und Kratergebühren, Visum, Versicherung, Trinkgeld und Flüge, mit Reisen von 8 und 11 Tagen.
