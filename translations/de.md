@@ -23,11 +23,11 @@ Paste each into GTranslate's editor on the /de/ page, then change "to paste" to 
 - Meta description (max 155 characters): Kenia Safari in der Kleingruppe: max. 6 Gäste pro Geländewagen, Preise in Euro und Franken, Mindestteilnehmerzahl und 5 Fragen vor der Buchung.
 
 
-### /de/self-drive-safari-kenya/ (2026-12-21) | status: to paste
+### /de/self-drive-safari-kenya/ (2026-12-21) | status: pasted 2026-12-30
 - Title (max 60 characters): Kenia Safari selbst fahren oder mit Guide? 7 ehrliche Punkte
 - Meta description (max 155 characters): Kenia Safari als Selbstfahrer: Führerschein, Linksverkehr, Parkgebühren und Straßen im Vergleich zur privaten Kenia Rundreise mit deutschsprachigem Guide.
 
-### /de/14-day-kenya-safari/ (2026-12-23) | status: to paste
+### /de/14-day-kenya-safari/ (2026-12-23) | status: pasted 2026-12-30
 - Title (max 60 characters): Kenia Safari 14 Tage: 3 Routen mit Strand und Euro-Preisen
 - Meta description (max 155 characters): Kenia Safari 14 Tage: 3 Routen über Amboseli, Masai Mara, Tsavo und Watamu, Tag für Tag, mit Preisen in Euro und Franken und Flügen ab Europa.
 
@@ -104,26 +104,26 @@ Paste each into GTranslate's editor on the /de/ page, then change "to paste" to 
 - Title (max 60 characters): 8 Tage Tansania Safari: Große Tierwanderung und Krater
 - Meta description (max 155 characters): 8 Tage Safari in Nordtansania zur Großen Tierwanderung: 3 Nächte in der Serengeti, Ngorongoro-Krater, Tarangire und Lake Eyasi. Ab USD 2,526 pro Person.
 
-### /de/german-speaking-safari-kenya/ (2026-12-23) | status: to paste
+### /de/german-speaking-safari-kenya/ (2026-12-23) | status: pasted 2026-12-30
 - Title (max 60 characters): Kenia Safari mit deutschsprachigem Guide: 6 Reisen
 - Meta description (max 155 characters): Kenia Safari mit deutschsprachigem Guide: 6 private Reisen, Preise in Euro und Franken, und so fragen Sie bei der Buchung nach dem richtigen Guide.
 
-### /de/14-day-tanzania-safari/ (2026-12-23) | status: to paste
+### /de/14-day-tanzania-safari/ (2026-12-23) | status: pasted 2026-12-30
 - Title (max 60 characters): Tansania Safari 14 Tage: 2 Routen mit Sansibar
 - Meta description (max 155 characters): Tansania Safari in 14 Tagen: 2 Routen mit Tarangire, 3 Nächten in der Serengeti und dem Krater, dann Sansibar. Tag für Tag, mit Preisen in Euro.
 
-### /de/all-inclusive-kenya-safari/ (2026-12-23) | status: to paste
+### /de/all-inclusive-kenya-safari/ (2026-12-23) | status: pasted 2026-12-30
 - Title (max 60 characters): Kenia Safari all inclusive: 2 Reisen, ehrliche Preise
 - Meta description (max 155 characters): Was eine Kenia Safari all inclusive abdeckt und was nicht: Parkgebühren, Mahlzeiten, Getränke, Flüge und Trinkgeld, mit 2 unserer Reisen in Euro.
 
-### /de/10-day-tanzania-safari/ (2026-12-25) | status: to paste
+### /de/10-day-tanzania-safari/ (2026-12-25) | status: pasted 2026-12-30
 - Title (max 60 characters): Tansania Safari 10 Tage: Routen, Preise und Sansibar
 - Meta description (max 155 characters): Tansania Safari in 10 Tagen: nur Safari mit 4 Nächten in der Serengeti oder Safari und Sansibar. Tag für Tag, mit echten Preisen und Flügen ab Europa.
 
-### /de/3-week-kenya-and-tanzania-safari/ (2026-12-27) | status: to paste
+### /de/3-week-kenya-and-tanzania-safari/ (2026-12-27) | status: pasted 2026-12-30
 - Title (max 60 characters): Kenia Tansania Rundreise 3 Wochen: Safari und Strand
 - Meta description (max 155 characters): Safari Kenia und Tansania in 3 Wochen: Masai Mara, Serengeti und Krater, danach Sansibar oder Watamu. Tagesplan, Preise in US$ und Flüge ab Europa.
 
-### /de/tanzania-safari-all-inclusive/ (2026-12-29) | status: to paste
+### /de/tanzania-safari-all-inclusive/ (2026-12-29) | status: pasted 2026-12-30
 - Title (max 60 characters): Tansania Safari all inclusive: 8 oder 11 Tage im Vergleich
 - Meta description (max 155 characters): Was eine Tansania Safari all inclusive abdeckt: Park- und Kratergebühren, Visum, Versicherung, Trinkgeld und Flüge, mit Reisen von 8 und 11 Tagen.

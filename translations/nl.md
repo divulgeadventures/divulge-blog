@@ -23,38 +23,38 @@ Paste each into GTranslate's editor on the /nl/ page, then change "to paste" to 
 - Meta description (max 155 characters): Kenia safari in een kleine groep: max. 6 gasten per 4x4, prijzen in euro, het minimum aantal deelnemers en 5 vragen voor je een Kenia rondreis boekt.
 
 
-### /nl/self-drive-safari-kenya/ (2026-12-21) | status: to paste
+### /nl/self-drive-safari-kenya/ (2026-12-21) | status: pasted 2026-12-30
 - Title (max 60 characters): Kenia safari zelf rijden of met gids? 7 eerlijke punten
 - Meta description (max 155 characters): Kenia safari zelf rijden: rijbewijs, links rijden, parkkosten en wegen, vergeleken met een privé Kenia rondreis met Nederlandstalige gids.
 
-### /nl/mount-kenya-climb/ (2026-12-21) | status: to paste
+### /nl/mount-kenya-climb/ (2026-12-21) | status: pasted 2026-12-30
 - Title (max 60 characters): Mount Kenya beklimmen: 4 routes naar Point Lenana, prijzen
 - Meta description (max 155 characters): Mount Kenya beklimmen vanuit Europa: 4 routes naar Point Lenana, vluchten naar Nairobi, beste maanden en prijzen in euro. Ideaal met een Kenia rondreis.
 
-### /nl/14-day-kenya-safari/ (2026-12-23) | status: to paste
+### /nl/14-day-kenya-safari/ (2026-12-23) | status: pasted 2026-12-30
 - Title (max 60 characters): Kenia rondreis 14 dagen: 3 routes met safari en strand
 - Meta description (max 155 characters): Kenia rondreis van 14 dagen: 3 routes langs Amboseli, de Masai Mara en de kust, dag voor dag, met prijzen in euro en een Nederlandstalige gids.
 
-### /nl/german-speaking-safari-kenya/ (2026-12-23) | status: to paste
+### /nl/german-speaking-safari-kenya/ (2026-12-23) | status: pasted 2026-12-30
 - Title (max 60 characters): Kenia safari met Nederlandstalige gids: 6 reizen
 - Meta description (max 155 characters): Kenia safari met een Nederlands- of Duitstalige gids: 6 privéreizen, prijzen in euro en zo vraagt u bij het boeken naar de juiste gids.
 
-### /nl/14-day-tanzania-safari/ (2026-12-23) | status: to paste
+### /nl/14-day-tanzania-safari/ (2026-12-23) | status: pasted 2026-12-30
 - Title (max 60 characters): Tanzania rondreis 14 dagen: 2 routes met Zanzibar
 - Meta description (max 155 characters): Tanzania safari van 14 dagen in 2 routes: Tarangire, 3 nachten in de Serengeti en de krater, dan Zanzibar. Dag voor dag, met prijzen in euro.
 
-### /nl/all-inclusive-kenya-safari/ (2026-12-23) | status: to paste
+### /nl/all-inclusive-kenya-safari/ (2026-12-23) | status: pasted 2026-12-30
 - Title (max 60 characters): Kenia safari all inclusive: 2 reizen, eerlijke prijzen
 - Meta description (max 155 characters): Wat een all inclusive Kenia safari wel en niet dekt: parkgelden, maaltijden, drankjes, vluchten en fooien, met 2 van onze reizen in euro.
 
-### /nl/10-day-tanzania-safari/ (2026-12-25) | status: to paste
+### /nl/10-day-tanzania-safari/ (2026-12-25) | status: pasted 2026-12-30
 - Title (max 60 characters): Tanzania safari 10 dagen: routes, prijzen en Zanzibar
 - Meta description (max 155 characters): Tanzania safari van 10 dagen: alleen safari met 4 nachten in de Serengeti, of safari en Zanzibar. Dag voor dag, met echte prijzen en vluchten uit Europa.
 
-### /nl/3-week-kenya-and-tanzania-safari/ (2026-12-27) | status: to paste
+### /nl/3-week-kenya-and-tanzania-safari/ (2026-12-27) | status: pasted 2026-12-30
 - Title (max 60 characters): Kenia en Tanzania rondreis 3 weken: safari en strand
 - Meta description (max 155 characters): Kenia safari en Tanzania in 3 weken: Masai Mara, Serengeti en krater, daarna Zanzibar of Watamu. Dagplanning, prijzen in US$ en vluchten uit Europa.
 
-### /nl/tanzania-safari-all-inclusive/ (2026-12-29) | status: to paste
+### /nl/tanzania-safari-all-inclusive/ (2026-12-29) | status: pasted 2026-12-30
 - Title (max 60 characters): Tanzania safari all inclusive: 8 of 11 dagen vergeleken
 - Meta description (max 155 characters): Wat een Tanzania safari all inclusive dekt: park- en kratertarieven, visum, verzekering, fooien en vluchten, met onze reizen van 8 en 11 dagen met prijzen.
