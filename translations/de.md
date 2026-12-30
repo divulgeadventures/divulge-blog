@@ -8,19 +8,19 @@ Paste each into GTranslate's editor on the /de/ page, then change "to paste" to 
 3. Everything marked "priority: low" last.
 
 
-### /de/kenya-safari-from-belgium/ (2026-12-13) | status: pasted 2026-12-16
-- Title (max 60 characters): Kenia Safari ab Belgien: Nonstop-Flug und Preise in Euro
-- Meta description (max 155 characters): Kenia Safari ab Brüssel planen: Nonstop-Flug nach Nairobi, Preise in Euro, eTA, belgische Reisehinweise und Schulferien. Kenia Rundreise ab ca. 2.300 €.
+### /de/kenya-safari-from-belgium/ (2026-12-13) | status: pasted 2026-12-30
+- Title (max 60 characters): Kenia Safari ab Belgien: Nonstop-Flug, US$, € oder £
+- Meta description (max 155 characters): Kenia Safari ab Brüssel planen: Nonstop-Flug nach Nairobi, Preise in US$, € oder £, eTA, belgische Reisehinweise und Schulferien für Ihre Kenia Rundreise.
 
 
-### /de/kenya-safari-from-austria/ (2026-12-13) | status: pasted 2026-12-16
+### /de/kenya-safari-from-austria/ (2026-12-13) | status: pasted 2026-12-30
 - Title (max 60 characters): Kenia Safari ab Österreich: Semesterferien perfekt nutzen
-- Meta description (max 155 characters): Kenia Safari ab Wien, Salzburg oder Graz: Flüge, Preise in Euro, eTA, Sicherheitsstufen und Semesterferien 2027. Kenia Rundreise ab ca. 2.300 €.
+- Meta description (max 155 characters): Kenia Safari ab Wien, Salzburg oder Graz: Flüge, Preise in US$, € oder £, eTA, Sicherheitsstufen und Semesterferien 2027. Kenia Rundreise nach Maß.
 
 
-### /de/small-group-safari-kenya/ (2026-12-15) | status: pasted 2026-12-16
+### /de/small-group-safari-kenya/ (2026-12-15) | status: pasted 2026-12-30
 - Title (max 60 characters): Kenia Safari in der Kleingruppe: Preise und 5 Tipps
-- Meta description (max 155 characters): Kenia Safari in der Kleingruppe: max. 6 Gäste pro Geländewagen, Preise in Euro und Franken, Mindestteilnehmerzahl und 5 Fragen vor der Buchung.
+- Meta description (max 155 characters): Kenia Safari in der Kleingruppe: max. 6 Gäste pro Geländewagen, Preise in US$, € oder £, Mindestteilnehmerzahl und 5 Fragen vor der Buchung.
 
 
 ### /de/self-drive-safari-kenya/ (2026-12-21) | status: pasted 2026-12-30
@@ -28,12 +28,12 @@ Paste each into GTranslate's editor on the /de/ page, then change "to paste" to 
 - Meta description (max 155 characters): Kenia Safari als Selbstfahrer: Führerschein, Linksverkehr, Parkgebühren und Straßen im Vergleich zur privaten Kenia Rundreise mit deutschsprachigem Guide.
 
 ### /de/14-day-kenya-safari/ (2026-12-23) | status: pasted 2026-12-30
-- Title (max 60 characters): Kenia Safari 14 Tage: 3 Routen mit Strand und Euro-Preisen
-- Meta description (max 155 characters): Kenia Safari 14 Tage: 3 Routen über Amboseli, Masai Mara, Tsavo und Watamu, Tag für Tag, mit Preisen in Euro und Franken und Flügen ab Europa.
+- Title (max 60 characters): Kenia Safari 14 Tage: 3 Routen, Preise in US$, € oder £
+- Meta description (max 155 characters): Kenia Safari 14 Tage: 3 Routen über Amboseli, Masai Mara, Tsavo und Watamu, Tag für Tag, mit Preisen in US$, € oder £ und Flügen ab Europa.
 
-### /de/mount-kenya-climb/ (2026-12-21) | status: pasted 2026-12-21
+### /de/mount-kenya-climb/ (2026-12-21) | status: pasted 2026-12-30
 - Title (max 60 characters): Mount Kenya Besteigung: 4 Routen zum Point Lenana, Preise
-- Meta description (max 155 characters): Mount Kenya Besteigung ab Europa: 4 Routen zum Point Lenana, Flüge nach Nairobi, beste Monate, Preise in Euro und Franken. Ideal mit einer Kenia Safari.
+- Meta description (max 155 characters): Mount Kenya Besteigung ab Europa: 4 Routen zum Point Lenana, Flüge nach Nairobi, beste Monate, Preise in US$, € oder £. Ideal mit einer Kenia Safari.
 ## Core Kenya and Tanzania pages (drafted 2026-12-21)
 
 ### /de/ (2026-12-21) | status: pasted 2026-12-21
@@ -106,15 +106,15 @@ Paste each into GTranslate's editor on the /de/ page, then change "to paste" to 
 
 ### /de/german-speaking-safari-kenya/ (2026-12-23) | status: pasted 2026-12-30
 - Title (max 60 characters): Kenia Safari mit deutschsprachigem Guide: 6 Reisen
-- Meta description (max 155 characters): Kenia Safari mit deutschsprachigem Guide: 6 private Reisen, Preise in Euro und Franken, und so fragen Sie bei der Buchung nach dem richtigen Guide.
+- Meta description (max 155 characters): Kenia Safari mit deutschsprachigem Guide: 6 private Reisen, Preise in US$, € oder £, und so fragen Sie bei der Buchung nach dem richtigen Guide.
 
 ### /de/14-day-tanzania-safari/ (2026-12-23) | status: pasted 2026-12-30
 - Title (max 60 characters): Tansania Safari 14 Tage: 2 Routen mit Sansibar
-- Meta description (max 155 characters): Tansania Safari in 14 Tagen: 2 Routen mit Tarangire, 3 Nächten in der Serengeti und dem Krater, dann Sansibar. Tag für Tag, mit Preisen in Euro.
+- Meta description (max 155 characters): Tansania Safari in 14 Tagen: 2 Routen mit Tarangire, 3 Nächten in der Serengeti und dem Krater, dann Sansibar. Tag für Tag, mit Preisen in US$, € oder £.
 
 ### /de/all-inclusive-kenya-safari/ (2026-12-23) | status: pasted 2026-12-30
 - Title (max 60 characters): Kenia Safari all inclusive: 2 Reisen, ehrliche Preise
-- Meta description (max 155 characters): Was eine Kenia Safari all inclusive abdeckt und was nicht: Parkgebühren, Mahlzeiten, Getränke, Flüge und Trinkgeld, mit 2 unserer Reisen in Euro.
+- Meta description (max 155 characters): Was eine Kenia Safari all inclusive abdeckt und was nicht: Parkgebühren, Mahlzeiten, Getränke, Flüge und Trinkgeld, mit 2 unserer Reisen in US$, € oder £.
 
 ### /de/10-day-tanzania-safari/ (2026-12-25) | status: pasted 2026-12-30
 - Title (max 60 characters): Tansania Safari 10 Tage: Routen, Preise und Sansibar

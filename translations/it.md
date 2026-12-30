@@ -8,25 +8,25 @@ Paste each into GTranslate's editor on the /it/ page, then change "to paste" to 
 3. Everything marked "priority: low" last.
 
 
-### /it/tanzania-safari-from-spain/ (2026-12-08) | status: pasted 2026-12-16
+### /it/tanzania-safari-from-spain/ (2026-12-08) | status: pasted 2026-12-30
 - Title (max 60 characters): Safari Tanzania dalla Spagna: voli, prezzi e Zanzibar
-- Meta description (max 155 characters): Viaggio in Tanzania con safari dalla Spagna: volo diretto Madrid-Zanzibar, scalo per il Kilimangiaro, prezzi in euro, visto e assicurazione obbligatoria.
+- Meta description (max 155 characters): Viaggio in Tanzania con safari dalla Spagna: volo diretto Madrid-Zanzibar, scalo per il Kilimangiaro, prezzi in US$, € o £, visto e assicurazione.
 
-### /it/tanzania-safari-from-italy/ (2026-12-08) | status: pasted 2026-12-16
+### /it/tanzania-safari-from-italy/ (2026-12-08) | status: pasted 2026-12-30
 - Title (max 60 characters): Safari Tanzania dall'Italia: voli da Milano e Zanzibar
-- Meta description (max 155 characters): Viaggio in Tanzania con safari: voli Neos da Milano per Zanzibar e Kilimangiaro, prezzi in euro, visto, assicurazione e periodo migliore.
+- Meta description (max 155 characters): Viaggio in Tanzania con safari: voli Neos da Milano per Zanzibar e Kilimangiaro, prezzi in US$, € o £, visto, assicurazione e periodo migliore.
 
-### /it/lamu-island-guide/ (2026-12-13) | status: pasted 2026-12-16
+### /it/lamu-island-guide/ (2026-12-13) | status: pasted 2026-12-30
 - Title (max 60 characters): Isola di Lamu, Kenya: voli, sicurezza e safari e mare
-- Meta description (max 155 characters): Guida all'isola di Lamu in Kenya: voli via Nairobi, sicurezza, dove dormire, periodo migliore e prezzi in euro. Unisci safari e mare in Kenya.
+- Meta description (max 155 characters): Guida all'isola di Lamu in Kenya: voli via Nairobi, sicurezza, dove dormire, periodo migliore e prezzi in US$, € o £. Unisci safari e mare in Kenya.
 
-### /it/mombasa-old-town/ (2026-12-13) | status: pasted 2026-12-16
+### /it/mombasa-old-town/ (2026-12-13) | status: pasted 2026-12-30
 - Title (max 60 characters): Mombasa città vecchia: Fort Jesus e safari e mare Kenya
-- Meta description (max 155 characters): Guida alla città vecchia di Mombasa e a Fort Jesus: voli Neos dall'Italia, treno da Nairobi, spiagge, escursioni e prezzi in euro. Safari e mare in Kenya.
+- Meta description (max 155 characters): Guida alla città vecchia di Mombasa e a Fort Jesus: voli Neos dall'Italia, treno da Nairobi, spiagge, escursioni e prezzi in US$, € o £. Safari e mare.
 
-### /it/mafia-island/ (2026-12-15) | status: pasted 2026-12-16
+### /it/mafia-island/ (2026-12-15) | status: pasted 2026-12-30
 - Title (max 60 characters): Isola di Mafia, Tanzania: squali balena, mare e safari
-- Meta description (max 155 characters): Isola di Mafia in Tanzania: quando vedere gli squali balena, voli da Milano via Zanzibar, tassa del parco marino, dove dormire e prezzi in euro.
+- Meta description (max 155 characters): Isola di Mafia in Tanzania: quando vedere gli squali balena, voli da Milano via Zanzibar, tassa del parco marino, dove dormire e prezzi in US$, € o £.
 
 ### /it/pemba-island/ (2026-12-21) | status: pasted 2026-12-30
 - Title (max 60 characters): Isola di Pemba, Tanzania: immersioni, mare e safari
