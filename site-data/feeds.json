@@ -1,5 +1,5 @@
 {
- "checked_at_utc": "2026-12-30 10:03",
+ "checked_at_utc": "2026-12-30 18:12",
  "feeds": {
   "divulge": [
    {
@@ -1996,8 +1996,18 @@
     "xml_ok": true,
     "items": 10,
     "items_with_image": 10,
-    "newest": "Tue, 29 Dec 2026 10:00:22 +0000",
+    "newest": "Wed, 30 Dec 2026 10:31:05 +0000",
     "sample": [
+     {
+      "title": "Compression Shorts for Hiking: Do You Need Them, and Which Pair Works?",
+      "date": "Wed, 30 Dec 2026 10:31:05 +0000",
+      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/11/a-hiker-standing-on-top-of-a-bare-dirt-hill-like-the-loose-summits-of--1024x683.jpg"
+     },
+     {
+      "title": "Shira Plateau: How to Walk Kilimanjaro’s High Western Moorland in a Day",
+      "date": "Wed, 30 Dec 2026 10:30:59 +0000",
+      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/07/dirt-path-through-scrub-towards-kilimanjaro-on-the-rongai-route-the-st-1024x681.jpg"
+     },
      {
       "title": "Lightweight Hiking Boots: When Going Light Is Right, and When It Is Not",
       "date": "Tue, 29 Dec 2026 10:00:22 +0000",
@@ -2012,16 +2022,6 @@
       "title": "Rucksack vs Backpack: Which One Do You Need for Hiking?",
       "date": "Mon, 28 Dec 2026 10:05:39 +0000",
       "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/10/brown-hiking-backpack-resting-on-a-grassy-hillside-ready-for-the-next--1024x768.jpg"
-     },
-     {
-      "title": "Mt Kipipiri: A Hiker’s Guide to the Quiet Mountain Beside the Aberdares",
-      "date": "Mon, 28 Dec 2026 09:00:45 +0000",
-      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/12/Mt-Kipipiri-Hike-1024x664.jpeg"
-     },
-     {
-      "title": "Travel Pillow Guide: How to Choose One for Buses, Camping and Long Trips",
-      "date": "Sun, 27 Dec 2026 11:30:28 +0000",
-      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/12/Quality-Ultralight-Inflatable-Camping-Pillow.jpeg"
      }
     ]
    },
@@ -2033,8 +2033,13 @@
     "xml_ok": true,
     "items": 10,
     "items_with_image": 10,
-    "newest": "Tue, 29 Dec 2026 10:00:22 +0000",
+    "newest": "Wed, 30 Dec 2026 10:31:05 +0000",
     "sample": [
+     {
+      "title": "Compression Shorts for Hiking: Do You Need Them, and Which Pair Works?",
+      "date": "Wed, 30 Dec 2026 10:31:05 +0000",
+      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/11/a-hiker-standing-on-top-of-a-bare-dirt-hill-like-the-loose-summits-of--1024x683.jpg"
+     },
      {
       "title": "Lightweight Hiking Boots: When Going Light Is Right, and When It Is Not",
       "date": "Tue, 29 Dec 2026 10:00:22 +0000",
@@ -2054,11 +2059,6 @@
       "title": "Walking Stick vs Trekking Pole: Which One Do You Need for Hiking?",
       "date": "Sat, 26 Dec 2026 10:01:02 +0000",
       "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/10/trekking-poles-in-nairobi-buyers-compare-a-pair-of-hiking-poles-held-u-1024x683.jpg"
-     },
-     {
-      "title": "Hydration Vest Guide: How to Choose One for Kenyan Trails",
-      "date": "Fri, 25 Dec 2026 10:01:10 +0000",
-      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/10/woman-walking-a-grassy-ridge-trail-at-golden-hour-in-hiking-shoes-for--1024x683.jpg"
      }
     ]
    },
@@ -2107,8 +2107,13 @@
     "xml_ok": true,
     "items": 10,
     "items_with_image": 10,
-    "newest": "Tue, 29 Dec 2026 09:01:03 +0000",
+    "newest": "Wed, 30 Dec 2026 10:30:59 +0000",
     "sample": [
+     {
+      "title": "Shira Plateau: How to Walk Kilimanjaro’s High Western Moorland in a Day",
+      "date": "Wed, 30 Dec 2026 10:30:59 +0000",
+      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/07/dirt-path-through-scrub-towards-kilimanjaro-on-the-rongai-route-the-st-1024x681.jpg"
+     },
      {
       "title": "Mount Kenya National Park: A Visitor’s Guide to Gates, Fees and Day Hikes",
       "date": "Tue, 29 Dec 2026 09:01:03 +0000",
@@ -2128,11 +2133,6 @@
       "title": "Mount Longido: A Hiker’s Guide to Tanzania’s Border Summit",
       "date": "Sat, 26 Dec 2026 10:00:53 +0000",
       "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/11/acacia-tree-in-dry-bush-country-with-hills-on-the-horizon-towards-samb-1024x695.jpg"
-     },
-     {
-      "title": "Point Lenana: Climbing Mount Kenya’s Trekking Summit at Sunrise",
-      "date": "Fri, 25 Dec 2026 10:01:03 +0000",
-      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/10/mt-kenyas-snow-streaked-peaks-seen-from-a-distance-the-end-goal-for-ma-1024x768.jpg"
      }
     ]
    },
@@ -2309,10 +2309,15 @@
     "content_type": "application/rss+xml; charset=UTF-8",
     "starts_with": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\"\n\txmlns:content=\"http://purl.org/rss/1.0/modules/content/\"\n\txmln",
     "xml_ok": true,
-    "items": 2,
-    "items_with_image": 2,
-    "newest": "Sat, 26 Dec 2026 10:00:53 +0000",
+    "items": 3,
+    "items_with_image": 3,
+    "newest": "Wed, 30 Dec 2026 10:30:59 +0000",
     "sample": [
+     {
+      "title": "Shira Plateau: How to Walk Kilimanjaro’s High Western Moorland in a Day",
+      "date": "Wed, 30 Dec 2026 10:30:59 +0000",
+      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/07/dirt-path-through-scrub-towards-kilimanjaro-on-the-rongai-route-the-st-1024x681.jpg"
+     },
      {
       "title": "Mount Longido: A Hiker’s Guide to Tanzania’s Border Summit",
       "date": "Sat, 26 Dec 2026 10:00:53 +0000",
@@ -2820,7 +2825,6 @@
    "whale-sharks",
    "wheelchair-travel",
    "when-to-go",
-   "where-to-stay-in-kenya",
    "white-water-rafting",
    "wildlife-photography",
    "wilson-airport",
@@ -2846,6 +2850,7 @@
    "arusha-national-park",
    "athi-plains",
    "backpack-fitting",
+   "baika-shorts",
    "balaclava",
    "barranco-wall",
    "base-layers",
@@ -2875,6 +2880,7 @@
    "canoeing",
    "canopy-walk",
    "caves-in-kenya",
+   "chafing",
    "cherangani-hills",
    "chogoria-route",
    "christmas-gifts-kenya",
@@ -2885,6 +2891,7 @@
    "cold-weather-hiking",
    "coleman",
    "columbia",
+   "compression-shorts",
    "convertible-trousers",
    "cost-of-climbing-mount-kenya",
    "counterfeit-boots",
@@ -2927,6 +2934,7 @@
    "hiking-boots-nairobi",
    "hiking-brands",
    "hiking-clothes",
+   "hiking-clothes-kenya",
    "hiking-clothing",
    "hiking-clothing-nairobi",
    "hiking-footwear",
@@ -2956,6 +2964,7 @@
    "hiking-shirts",
    "hiking-shoes",
    "hiking-shoes-kenya",
+   "hiking-shorts",
    "hiking-socks",
    "hiking-sunglasses",
    "hiking-tips-kenya",
@@ -3110,6 +3119,8 @@
    "second-hand-hiking-boots",
    "second-hand-outdoor-gear",
    "shiptons-camp",
+   "shira-cathedral",
+   "shira-plateau",
    "short-rains-hiking",
    "sirimon-route",
    "size-conversion",
