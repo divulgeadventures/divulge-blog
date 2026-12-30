@@ -3,6 +3,13 @@
 Every run of the Divulge daily blog task adds a short entry at the TOP of this list (newest first): when it ran, what it did, the post title and link, and any links or pages it could not open. A day with fewer than 4 entries means some runs did not finish.
 
 ---
+## 2026-12-30 20:15 Trip Optimiser
+- Trip queue finished: no rows with status `todo` left in TRIP_QUEUE.md. No trip files written or changed.
+- Price tiers: paused, no new trips (highest trip ID in site-data/trips.json is 14877).
+- Catch-up: not needed (queue empty).
+- Owner to decide: the trip queue is still empty; add new rows to TRIP_QUEUE.md (or pause this scheduled task).
+- Could not open: none.
+
 ## 2026-12-30 18:48 | Nothing to do
 - Today's work is complete: 2 new posts (walking-safari-in-kenya, lake-manyara-safari) and the daily refresh (amboseli-lodges, done 2026-12-30 at 12:48) already exist. No catch-up owed (28 and 29 Dec both have 2+ new posts). No post changes.
 - Could not open: none.
