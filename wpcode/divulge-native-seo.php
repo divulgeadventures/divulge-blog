@@ -119,9 +119,10 @@ add_action( 'template_redirect', function () {
 	if ( ! in_array( $path, dvg_nseo_pages(), true ) ) {
 		return;
 	}
-	// Cloudflare cannot tell GTranslate from a visitor, so it must not store these pages. LiteSpeed still does.
+	// Cloudflare cannot tell GTranslate from a visitor, so it must not store these pages ("private").
+	// LiteSpeed has its own header and still stores the English page.
 	if ( ! headers_sent() ) {
-		header( 'Cloudflare-CDN-Cache-Control: no-store' );
+		header( 'Cache-Control: private, max-age=0, must-revalidate' );
 	}
 
 	$lang = isset( $_SERVER['HTTP_X_GT_LANG'] ) ? strtolower( trim( (string) $_SERVER['HTTP_X_GT_LANG'] ) ) : '';
