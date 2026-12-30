@@ -10,20 +10,36 @@
  * 3. Marks them "notranslate" so GTranslate leaves them alone.
  *
  * Editing an English title no longer loses the translations. To change one, edit the .md file in the repo.
+ * Needs the "Divulge Native SEO" rule in .htaccess (right after "# END LSCACHE"), so GTranslate skips
+ * LiteSpeed's stored English page while visitors still get the fast stored copy:
+ *   <IfModule LiteSpeed>
+ *   RewriteEngine On
+ *   RewriteCond %{HTTP:X-GT-Lang} !^$
+ *   RewriteRule .* - [E=Cache-Control:no-cache]
+ *   </IfModule>
+ *
  * Normal visitors always get the English page unchanged. Deactivate the snippet to undo everything.
  *
  * Check it or run it now: Tools > Divulge Native SEO.
  */
 
 // ---- Settings -------------------------------------------------------------
-// TEST MODE: only these pages are handled. Do not add more until the test has passed.
-if ( ! defined( 'DVG_NSEO_PAGES' ) ) define( 'DVG_NSEO_PAGES', '/ngorongoro-crater-cost/' ); // comma-separated paths
+// 'all' = every page that has a text in the files, or comma-separated paths to limit it.
+if ( ! defined( 'DVG_NSEO_PAGES' ) ) define( 'DVG_NSEO_PAGES', '/ngorongoro-crater-cost/' );
 if ( ! defined( 'DVG_NSEO_LANGS' ) ) define( 'DVG_NSEO_LANGS', 'fr,it,es,de,nl' );
 if ( ! defined( 'DVG_NSEO_SOURCE' ) ) define( 'DVG_NSEO_SOURCE', 'https://raw.githubusercontent.com/divulgeadventures/divulge-blog/main/translations/' );
 // ---------------------------------------------------------------------------
 
 if ( ! function_exists( 'dvg_nseo_pages' ) ) {
 	function dvg_nseo_pages() {
+		if ( 'all' === DVG_NSEO_PAGES ) {
+			$paths = array();
+			foreach ( (array) get_option( 'dvg_nseo_data', array() ) as $rows ) {
+				$paths += (array) $rows;
+			}
+			ksort( $paths );
+			return array_keys( $paths );
+		}
 		return array_filter( array_map( 'trim', explode( ',', DVG_NSEO_PAGES ) ) );
 	}
 
@@ -61,9 +77,6 @@ if ( ! function_exists( 'dvg_nseo_pages' ) ) {
 		}
 		if ( $new !== $old ) {
 			update_option( 'dvg_nseo_data', $new, false );
-			foreach ( dvg_nseo_pages() as $path ) {
-				do_action( 'litespeed_purge_url', home_url( $path ) );
-			}
 		}
 		update_option( 'dvg_nseo_log', array( 'time' => wp_date( 'j M Y, H:i' ), 'log' => $log ), false );
 		return $log;
@@ -107,14 +120,8 @@ add_action( 'template_redirect', function () {
 	if ( ! in_array( $path, dvg_nseo_pages(), true ) ) {
 		return;
 	}
-	// LiteSpeed and Cloudflare must not store this page: a stored English copy would reach GTranslate
-	// before this code runs, and a stored French copy could reach English visitors.
-	if ( ! defined( 'DONOTCACHEPAGE' ) ) {
-		define( 'DONOTCACHEPAGE', true );
-	}
-	do_action( 'litespeed_control_set_nocache', 'Divulge Native SEO' );
+	// Cloudflare cannot tell GTranslate from a visitor, so it must not store these pages. LiteSpeed still does.
 	if ( ! headers_sent() ) {
-		header( 'Cache-Control: no-cache, no-store, must-revalidate, max-age=0' );
 		header( 'Cloudflare-CDN-Cache-Control: no-store' );
 	}
 
@@ -127,7 +134,13 @@ add_action( 'template_redirect', function () {
 		return;
 	}
 	list( $title, $desc ) = $data[ $lang ][ $path ];
+	// A translated copy must never be stored, or English visitors could get it.
+	if ( ! defined( 'DONOTCACHEPAGE' ) ) {
+		define( 'DONOTCACHEPAGE', true );
+	}
+	do_action( 'litespeed_control_set_nocache', 'Divulge Native SEO' );
 	if ( ! headers_sent() ) {
+		header( 'Cache-Control: no-cache, no-store, must-revalidate, max-age=0' );
 		header( 'X-DVG-Native-SEO: ' . $lang );
 	}
 	ob_start( function ( $html ) use ( $title, $desc ) {
