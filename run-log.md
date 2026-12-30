@@ -3,6 +3,13 @@
 Every run of the Divulge daily blog task adds a short entry at the TOP of this list (newest first): when it ran, what it did, the post title and link, and any links or pages it could not open. A day with fewer than 4 entries means some runs did not finish.
 
 ---
+## 2026-12-30 08:48 | New post 2
+- "How a Walking Safari in Kenya Works, From Mara Conservancy Trails to Laikipia Rhino Country" https://divulgeadventures.com/walking-safari-in-kenya/ (SEO title "Walking Safari in Kenya: Best Places, Prices and Rules"). Kenya, Safari Themes; LEADS FIRST group 2 core row KE-030. Status publish, review score 9, scheduled 2026-12-30 10:00 +03:00; about 2,500 words; validate.py PASS. Numbered 2 because 2026-12-30-3 (lake-manyara-safari, Tanzania, guest post) already counts as one of today's posts; no catch-up owed (28 and 29 Dec both have 2+ new posts).
+- Trips: 4 Day Masai Mara Conservancy Walking Safari (US$2,070) and 9 Day Kenya Fly-in Safari (US$4,260). Checked today: Ol Pejeta 2026 tariff (entry US$110/US$55, bush walk US$70, lion tracking US$70/US$35, Run the Wild US$40, under-12s not suitable), KWS Hell's Gate (US$50, hiking/cycling/climbing), Chyulu Hills (US$40), Tsavo West (9,065 km2). Mara fee reused from the 29 Dec check. Field notes: holiday supplements, guide languages.
+- Images: featured + 4 body, all owner photos (sizes checked, 1080 px+; no visible branding), 0 Unsplash (connector failed to connect). No credits.
+- Skipped: KE-261 "kenya vs rwanda" (a full draft failed the overlap gate against /kenya-and-rwanda-safari/; marked skip). Group 1 Kenya rows left are P3 park cost rows or already in market queues.
+- Could not open: visitrwandabookings.rdb.rw gorilla page and etakenya.go.ke (permission not answered; only needed for the skipped Rwanda draft).
+
 ## 2026-12-30 | Market agent uk-ie-au-nz (owner follow-up)
 - Cancellation terms brought in line with the live Terms and Conditions (60+ days: deposit only, held as an 18-month travel credit less lodge charges and a US$250 admin fee; 30-59 days 50%; 15-29 days 75%; 14 days or less 100%, on the amount paid; free date change 15+ days out).
 - fixes/2026-12-30-05-how-to-book-cancellation.json: How to Book page (13784) cancellation text and bands, cash currencies (USD, EUR, GBP), price-fixed-after-deposit line, deposit wording.

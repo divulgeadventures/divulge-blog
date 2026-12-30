@@ -1915,3 +1915,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2026/11/kenya-incentive-travel-dmc.jpg | kenya-safari-from-saudi-arabia
 2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2026/11/iten-running-camp.jpg | kenya-safari-from-saudi-arabia
 2026-12-29 | https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_safari-scaled.jpg | kenya-safari-from-saudi-arabia
+2026-12-30 | https://divulgeadventures.com/wp-content/uploads/2025/12/6000-x-4000divulge_adventures-scaled.jpg | walking-safari-in-kenya
+2026-12-30 | https://divulgeadventures.com/wp-content/uploads/2026/02/Laikipia-Wilderness-Wild-Dogs.jpg | walking-safari-in-kenya
+2026-12-30 | https://divulgeadventures.com/wp-content/uploads/2026/05/olare-motorogi-.jpg | walking-safari-in-kenya
+2026-12-30 | https://divulgeadventures.com/wp-content/uploads/2026/11/university-study-tour-kenya.jpg | walking-safari-in-kenya
+2026-12-30 | https://divulgeadventures.com/wp-content/uploads/2026/02/Black-Leopard.jpg | walking-safari-in-kenya
