@@ -3,6 +3,10 @@
 Every run of the Divulge daily blog task adds a short entry at the TOP of this list (newest first): when it ran, what it did, the post title and link, and any links or pages it could not open. A day with fewer than 4 entries means some runs did not finish.
 
 ---
+## 2026-12-30 | Owner request (asia-gulf follow-up): Gulf notes on 2 Kenya trip pages
+- Added an H3 "Flying in from Saudi Arabia or the Gulf?" to the overview of trips 13055 (6 Day Kenya Family Safari) and 2762 (7 Day Amboseli, Naivasha, Nakuru, Masai Mara): Nairobi hotel room for night arrivals (added to the quote), Saudi yellow fever certificate rule (TravelHealthPro, checked December 2026), halal meals, link to /kenya-safari-from-saudi-arabia/. Nothing else changed. validate_trip.py PASS on both.
+- Review request for Gulf families: drafted for the owner in chat (owner sends it; nothing sent from here).
+
 ## 2026-12-29 23:15 Trip Optimiser
 - Trip queue finished: no rows with status `todo` left in TRIP_QUEUE.md. No trip files written or changed.
 - Catch-up: not needed (queue empty).
