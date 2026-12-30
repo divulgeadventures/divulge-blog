@@ -1,0 +1,12 @@
+{
+ "note": "Trip 9504 (11 Days Tanzania Safari and Zanzibar Beach Holiday): show the Arusha to Zanzibar flight as an option we can add to the quote (requested by Erick on 30 Dec 2026)",
+ "changes": [
+  {
+   "type": "trip_cost",
+   "id": 9504,
+   "find": "International and Domestic flights",
+   "replace": "International flights. The Arusha to Zanzibar flight is optional: we can book it for you and add it to your quote",
+   "count": 1
+  }
+ ]
+}
