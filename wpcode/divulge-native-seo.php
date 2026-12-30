@@ -29,7 +29,7 @@
 
 // ---- Settings -------------------------------------------------------------
 // 'all' = every page that has a text in the files, or comma-separated paths to limit it.
-if ( ! defined( 'DVG_NSEO_PAGES' ) ) define( 'DVG_NSEO_PAGES', '/ngorongoro-crater-cost/' );
+if ( ! defined( 'DVG_NSEO_PAGES' ) ) define( 'DVG_NSEO_PAGES', 'all' );
 if ( ! defined( 'DVG_NSEO_LANGS' ) ) define( 'DVG_NSEO_LANGS', 'fr,it,es,de,nl' );
 if ( ! defined( 'DVG_NSEO_SOURCE' ) ) define( 'DVG_NSEO_SOURCE', 'https://raw.githubusercontent.com/divulgeadventures/divulge-blog/main/translations/' );
 // ---------------------------------------------------------------------------
