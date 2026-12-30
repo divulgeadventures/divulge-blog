@@ -107,24 +107,24 @@ Paste each into GTranslate's editor on the /fr/ page, then change "to paste" to 
 - Meta description (max 155 characters): Safari de 8 jours en Tanzanie du Nord : 3 nuits dans le Serengeti pour la Grande Migration, cratère du Ngorongoro, Tarangire et lac Eyasi. Dès USD 2,526.
 
 ### /fr/kenya-safari-and-beach-itinerary/ (2026-12-23) | status: pasted 2026-12-30
-- Title (max 60 characters): Safari Kenya et plage : itinéraire de 10 jours en euros
-- Meta description (max 155 characters): Safari kenya et plage en 10 jours : Masai Mara et Diani ou Tsavo et Watamu, jour par jour, prix en euros, vols depuis Paris. Circuit kenya de 9 à 12 jours.
+- Title (max 60 characters): Safari Kenya et plage : 10 jours, prix en US$, € ou £
+- Meta description (max 155 characters): Safari kenya et plage en 10 jours : Masai Mara et Diani ou Tsavo et Watamu, jour par jour, prix en US$, € ou £, vols depuis Paris. Circuit de 9 à 12 jours.
 
 ### /fr/tanzania-fly-in-safari/ (2026-12-23) | status: pasted 2026-12-30
-- Title (max 60 characters): Safari en avion en Tanzanie : 3 itinéraires et prix en euros
-- Meta description (max 155 characters): Safari tanzanie en avion léger : 3 circuits d'Arusha au Serengeti et à Zanzibar, durée des vols, bagages de 15 kg et prix en euros.
+- Title (max 60 characters): Safari en avion en Tanzanie : 3 circuits en US$, € ou £
+- Meta description (max 155 characters): Safari tanzanie en avion léger : 3 circuits d'Arusha au Serengeti et à Zanzibar, durée des vols, bagages de 15 kg et prix en US$, € ou £.
 
 ### /fr/private-tanzania-safari-cost/ (2026-12-23) | status: pasted 2026-12-30
 - Title (max 60 characters): Prix d'un safari privé en Tanzanie : tarifs dès 5 jours
-- Meta description (max 155 characters): Prix d'un safari privé en Tanzanie en euros : dès environ 2 050 € pour 5 jours, pourquoi un couple paie plus qu'un groupe de 6, et ce qui est inclus.
+- Meta description (max 155 characters): Prix d'un safari privé en Tanzanie en US$, € ou £ : dès environ 2 190 US$ (5 jours), pourquoi un couple paie plus qu'un groupe de 6, et ce qui est inclus.
 
 ### /fr/masai-mara-and-amboseli-safari-itinerary/ (2026-12-23) | status: pasted 2026-12-30
 - Title (max 60 characters): Safari Masai Mara et Amboseli : itinéraire de 6 jours
-- Meta description (max 155 characters): Safari kenya Masai Mara et Amboseli en 6 jours : circuit par la route ou en avion, jour par jour, prix en euros, meilleurs mois et extension plage.
+- Meta description (max 155 characters): Safari kenya Masai Mara et Amboseli en 6 jours : circuit par la route ou en avion, jour par jour, prix en US$, € ou £, meilleurs mois et extension plage.
 
 ### /fr/kenya-and-tanzania-honeymoon/ (2026-12-23) | status: pasted 2026-12-30
-- Title (max 60 characters): Voyage de noces Kenya et Tanzanie : 3 itinéraires en euros
-- Meta description (max 155 characters): Voyage de noces safari kenya tanzanie en 12 à 14 jours : 3 circuits par le Masai Mara, le Serengeti et Zanzibar, prix en euros et meilleurs mois.
+- Title (max 60 characters): Voyage de noces Kenya Tanzanie : 3 circuits en US$, € ou £
+- Meta description (max 155 characters): Voyage de noces safari kenya tanzanie en 12 à 14 jours : 3 circuits par le Masai Mara, le Serengeti et Zanzibar, prix en US$, € ou £ et meilleurs mois.
 
 ### /fr/ol-pejeta-and-samburu-safari/ (2026-12-25) | status: pasted 2026-12-30
 - Title (max 60 characters): Safari Kenya Ol Pejeta et Samburu : circuit de 7 jours
