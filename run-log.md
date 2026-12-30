@@ -3,6 +3,10 @@
 Every run of the Divulge daily blog task adds a short entry at the TOP of this list (newest first): when it ran, what it did, the post title and link, and any links or pages it could not open. A day with fewer than 4 entries means some runs did not finish.
 
 ---
+## 2026-12-30 18:48 | Nothing to do
+- Today's work is complete: 2 new posts (walking-safari-in-kenya, lake-manyara-safari) and the daily refresh (amboseli-lodges, done 2026-12-30 at 12:48) already exist. No catch-up owed (28 and 29 Dec both have 2+ new posts). No post changes.
+- Could not open: none.
+
 ## 2026-12-30 14:15 Trip Optimiser
 - Trip queue finished: no rows with status `todo` left in TRIP_QUEUE.md. No trip files written or changed.
 - Price tiers: paused, no new trips (highest trip ID in site-data/trips.json is 14877).
@@ -1012,18 +1016,3 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 - Checks: no fee figure quoted; TANAPA and NCAA linked without a "checked" date (not opened this run). Imports not yet checked on the live site.
 - Could not open: https://divulgeadventures.com/wp-json/dvg/v1/trip-prices, https://www.tanzaniaparks.go.tz/, https://www.ncaa.go.tz/ (permission requests not answered).
 - Next: R52 8-day-midrange-tanzania-safari (9532), R53 tanzania-safari-zanzibar-beach-safari (9527).
-
-## 2026-12-22 19:25 | Owner follow-up: best-time-to-visit-uganda
-- Owner confirmed: Uganda gorilla permit US$800 for foreign non-residents, low-season rate US$600 in April, May and November. Added to FIELD_NOTES.md.
-- /best-time-to-visit-uganda/ updated before its 20:00 publish: the permit section now states these rates (no longer "provisional"; the Nile Post and US$1,000 reports removed); month table, Insider Tips, the cheapest-time FAQ and the meta description mention the low-season permit. Saved as the new-post file and a refresh file (in case the first version was already imported). validate.py PASS.
-- Still open for the owner: trip pages and older posts (e.g. /bwindi-gorilla-trekking/) may not mention the US$600 low-season rate.
-- Could not open: none.
-
-## 2026-12-22 19:30 | New post 5 (catch-up for 20 Dec)
-- "When Is the Best Time to Visit Uganda for Gorillas, Chimps and Savannah Parks?" https://divulgeadventures.com/best-time-to-visit-uganda/ (SEO title "Best Time to Visit Uganda: 12 Months, Honest Picks"). Uganda, Destination Tips; owner idea (new bank row UG-326, done). Status publish, review score 8, scheduled 2026-12-22 20:00 +03:00; about 3,150 words; validate.py PASS. This was the second and last catch-up post owed for 20 Dec, so the refresh (diani-beach) waits until tomorrow; a missed refresh is not caught up.
-- Skipped owner ideas this run: Mountain Gorilla View Lodge and Chobe Safari Lodge (still no official site, see 12:56 entry); Uganda gorilla permit cost and Botswana safari cost (both prices are in flux and no current official tariff could be confirmed: UWA's 2024-26 tariff has expired, a Nile Post report of 27 Oct 2026 says UWA cut the permit from US$800 to US$600 with no end date, and operator blogs claim both US$1,000 and a US$600 low-season rate from Jan 2027; Botswana's park-fee increase was reported as put on hold). They stay unticked. Kilimanjaro climb cost is taken by markets/queue-us-canada.md. Ticked as covered: Kenya vs Tanzania, Private vs group safari, How many days (existing posts); untick any you still want.
-- OWNER: please confirm the current Uganda gorilla permit price with UWA; the post calls the 2026 changes provisional and trip pages may still say US$800.
-- Facts (checked December 2026): seasons, rainfall and temperature from the World Bank Climate Knowledge Portal (1991-2020); permit history from the Daily Monitor (2024-26 tariff) and Nile Post via allAfrica; malaria, yellow fever and mpox from TravelHealthPro; Ebola status from GOV.UK health advice. Trips linked: 4-day Bwindi gorilla trekking safari, 4-day Kidepo safari, 17-day shoebill birding safari. No field notes fit.
-- Images: owner featured + 5 body images, all owner photos (Bwindi gorilla x2, Kidepo savannah, Kibale chimp, Murchison Falls rainbow, shoebill), 0 Unsplash. No credits.
-- Could not open: https://www.fitfortravel.nhs.uk/destinations/africa/uganda and https://www.gov.uk/foreign-travel-advice/uganda (permission requests not answered; TravelHealthPro and the GOV.UK health page were used instead).
-
