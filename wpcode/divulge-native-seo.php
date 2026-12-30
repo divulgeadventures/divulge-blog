@@ -1,5 +1,10 @@
 /**
  * Divulge Native SEO (translated titles and descriptions)
+ *
+ * !! DO NOT ACTIVATE YET (30 Dec 2026). Cloudflare stores every page for 4 hours whatever this site tells it,
+ * !! and does not look at X-GT-Lang. It could store a translated title and show it to English visitors.
+ * !! First the Cloudflare cache rule must skip requests that have the X-GT-Lang header.
+ *
  * WPCode: Code Snippets > Add Snippet > Add Your Custom Code > PHP Snippet > paste everything below.
  * Insert Method: Auto Insert, Location: Run Everywhere > set to Active > Save.
  *
@@ -118,11 +123,6 @@ add_action( 'template_redirect', function () {
 	$path = (string) wp_parse_url( isset( $_SERVER['REQUEST_URI'] ) ? $_SERVER['REQUEST_URI'] : '', PHP_URL_PATH );
 	if ( ! in_array( $path, dvg_nseo_pages(), true ) ) {
 		return;
-	}
-	// Cloudflare cannot tell GTranslate from a visitor, so it must not store these pages ("private").
-	// LiteSpeed has its own header and still stores the English page.
-	if ( ! headers_sent() ) {
-		header( 'Cache-Control: private, max-age=0, must-revalidate' );
 	}
 
 	$lang = isset( $_SERVER['HTTP_X_GT_LANG'] ) ? strtolower( trim( (string) $_SERVER['HTTP_X_GT_LANG'] ) ) : '';
