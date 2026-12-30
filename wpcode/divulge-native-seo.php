@@ -1,9 +1,8 @@
 /**
  * Divulge Native SEO (translated titles and descriptions)
  *
- * !! DO NOT ACTIVATE YET (30 Dec 2026). Cloudflare stores every page for 4 hours whatever this site tells it,
- * !! and does not look at X-GT-Lang. It could store a translated title and show it to English visitors.
- * !! First the Cloudflare cache rule must skip requests that have the X-GT-Lang header.
+ * Also needs the Cloudflare cache rule condition: not any(http.request.headers["x-gt-lang"][*] ne "")
+ * (added 30 Dec 2026). Without it Cloudflare could show a translated title to English visitors.
  *
  * WPCode: Code Snippets > Add Snippet > Add Your Custom Code > PHP Snippet > paste everything below.
  * Insert Method: Auto Insert, Location: Run Everywhere > set to Active > Save.
@@ -30,7 +29,7 @@
 
 // ---- Settings -------------------------------------------------------------
 // 'all' = every page that has a text in the files, or comma-separated paths to limit it.
-if ( ! defined( 'DVG_NSEO_PAGES' ) ) define( 'DVG_NSEO_PAGES', 'all' );
+if ( ! defined( 'DVG_NSEO_PAGES' ) ) define( 'DVG_NSEO_PAGES', '/ngorongoro-crater-cost/' );
 if ( ! defined( 'DVG_NSEO_LANGS' ) ) define( 'DVG_NSEO_LANGS', 'fr,it,es,de,nl' );
 if ( ! defined( 'DVG_NSEO_SOURCE' ) ) define( 'DVG_NSEO_SOURCE', 'https://raw.githubusercontent.com/divulgeadventures/divulge-blog/main/translations/' );
 // ---------------------------------------------------------------------------
