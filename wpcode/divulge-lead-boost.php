@@ -246,7 +246,7 @@ add_filter( 'the_content', function ( $content ) {
 		. '<li><strong>Quote:</strong> free, tailor-made for your dates and group.</li>'
 		. '<li><strong>Deposit:</strong> 30% to 40% to confirm your booking.</li>'
 		. '<li><strong>Balance:</strong> due 2 to 4 weeks before the safari starts.</li>'
-		. '<li><strong>Cancellation:</strong> the deposit is not refundable. Charges are 50% at 60 to 90 days before departure, 75% at 31 to 59 days and 100% at 30 days or less, so we recommend travel insurance.</li>'
+		. '<li><strong>Cancellation:</strong> 60 days or more before your start date, only the deposit is charged and what you paid is held as a travel credit for 18 months (less lodge charges and a US$250 admin fee). Charges are 50% at 30 to 59 days, 75% at 15 to 29 days and 100% at 14 days or less, on the amount already paid. Moving to a new date 15 days or more ahead has no charge. We recommend travel insurance.</li>'
 		. '</ul><p style="margin:0;"><a href="https://divulgeadventures.com/terms-and-conditions/" style="color:#043D0E; font-weight:bold;">Read the full booking terms</a></p></div>';
 }, 35 );
 

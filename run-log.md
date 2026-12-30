@@ -3,6 +3,13 @@
 Every run of the Divulge daily blog task adds a short entry at the TOP of this list (newest first): when it ran, what it did, the post title and link, and any links or pages it could not open. A day with fewer than 4 entries means some runs did not finish.
 
 ---
+## 2026-12-30 | Market agent uk-ie-au-nz (owner follow-up)
+- Cancellation terms brought in line with the live Terms and Conditions (60+ days: deposit only, held as an 18-month travel credit less lodge charges and a US$250 admin fee; 30-59 days 50%; 15-29 days 75%; 14 days or less 100%, on the amount paid; free date change 15+ days out).
+- fixes/2026-12-30-05-how-to-book-cancellation.json: How to Book page (13784) cancellation text and bands, cash currencies (USD, EUR, GBP), price-fixed-after-deposit line, deposit wording.
+- wpcode/divulge-lead-boost.php: "Booking and payment at a glance" box on about 150 trip pages now shows the new bands. NOT LIVE until the owner re-pastes the snippet in WPCode.
+- posts/refresh-2026-12-30-when-to-book-a-safari.json: deposit section, table and FAQ updated (validate.py PASS).
+- Still showing the old bands: /tanzania-safari-all-inclusive/, /kenya-honeymoon-package-from-india/, /masai-mara-safari-cost/ (not changed; owner to decide).
+
 ## 2026-12-30 | Owner request (asia-gulf follow-up): Gulf notes on 2 Kenya trip pages
 - Added an H3 "Flying in from Saudi Arabia or the Gulf?" to the overview of trips 13055 (6 Day Kenya Family Safari) and 2762 (7 Day Amboseli, Naivasha, Nakuru, Masai Mara): Nairobi hotel room for night arrivals (added to the quote), Saudi yellow fever certificate rule (TravelHealthPro, checked December 2026), halal meals, link to /kenya-safari-from-saudi-arabia/. Nothing else changed. validate_trip.py PASS on both.
 - Review request for Gulf families: drafted for the owner in chat (owner sends it; nothing sent from here).

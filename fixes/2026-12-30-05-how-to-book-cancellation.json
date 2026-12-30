@@ -1,0 +1,20 @@
+{
+ "note": "How to Book a Safari page (13784): deposit, cancellation, cash and price lines match the live Terms and Conditions (owner, 30 Dec 2026). Each change is skipped safely if the text is not found exactly once.",
+ "changes": [
+  {
+   "type": "elementor_text",
+   "page": 13784,
+   "find": "Please tell us about any cancellation in writing as soon as possible. The deposit is non-refundable. Charges depend on how long before departure we receive your notice:",
+   "replace": "Please tell us about any cancellation in writing as soon as possible. What you have paid is held as a Divulge travel credit for a new date within 18 months, less lodge charges and an administration fee of US$250 per booking; mountain climb fees and gorilla and chimpanzee permits are non-refundable. If you cancel 15 days or more before your start date and move to a new date instead, there is no cancellation charge and no admin fee. Otherwise these charges apply, and only to the amount you have already paid:",
+   "count": 1
+  },
+  {"type": "elementor_text", "page": 13784, "find": "More than 90 days", "replace": "60 days or more", "count": 1},
+  {"type": "elementor_text", "page": 13784, "find": "Deposit retained.", "replace": "Deposit only, held as a travel credit.", "count": 1},
+  {"type": "elementor_text", "page": 13784, "find": "90 to 60 days", "replace": "30 to 59 days", "count": 1},
+  {"type": "elementor_text", "page": 13784, "find": "59 to 31 days", "replace": "15 to 29 days", "count": 1},
+  {"type": "elementor_text", "page": 13784, "find": "30 days or less", "replace": "14 days or less", "count": 1},
+  {"type": "elementor_text", "page": 13784, "find": "Accepted in US dollars, euros or Kenya shillings.", "replace": "Accepted in US dollars, euros or British pounds.", "count": 1},
+  {"type": "elementor_text", "page": 13784, "find": "Prices can change if fares, park fees or supplier costs change before you pay in full.", "replace": "Once your deposit is paid, your price is fixed; we only pass on changes in government park fees or taxes.", "count": 1},
+  {"type": "elementor_text", "page": 13784, "find": "secures your booking, depending on how far away your start date is.", "replace": "secures your booking, depending on lodge reservation charges and items paid upfront, such as permits, local flights and Tanzania park fees.", "count": 1}
+ ]
+}
