@@ -28,46 +28,46 @@ Paste each into GTranslate's editor on the /es/ page, then change "to paste" to 
 - Title (max 60 characters): Isla de Mafia, Tanzania: tiburón ballena, playa y safari
 - Meta description (max 155 characters): Isla de Mafia en Tanzania: cuándo ver el tiburón ballena, vuelos desde Madrid vía Zanzíbar, tasa del parque marino, dónde dormir y precios en euros.
 
-### /es/pemba-island/ (2026-12-21) | status: to paste
+### /es/pemba-island/ (2026-12-21) | status: pasted 2026-12-30
 - Title (max 60 characters): Isla de Pemba, Tanzania: buceo, playa y safari
 - Meta description (max 155 characters): Isla de Pemba en Tanzania: mejores meses para bucear, vuelos de 30 minutos desde Zanzíbar, Misali y precios en euros. Combínala con un safari.
 
-### /es/kilimanjaro-climb-from-france/ (2026-12-21) | status: to paste
+### /es/kilimanjaro-climb-from-france/ (2026-12-21) | status: pasted 2026-12-30
 - Title (max 60 characters): Subir el Kilimanjaro: vuelo desde París, rutas y precios
 - Meta description (max 155 characters): Subir el Kilimanjaro: vuelo directo desde París, las mejores rutas, precios en euros con tasas del parque, temporadas y entrenamiento.
 
-### /es/mount-kilimanjaro/ (2026-12-21) | status: to paste | priority: high (GSC: 270 impressions for "mount kilimanjaro" at position 4.2, 0 clicks)
+### /es/mount-kilimanjaro/ (2026-12-21) | status: pasted 2026-12-30 | priority: high (GSC: 270 impressions for "mount kilimanjaro" at position 4.2, 0 clicks)
 - Title (max 60 characters): Monte Kilimanjaro: guía 2027 para subir, 6 rutas y costes
 - Meta description (max 155 characters): Sube al Monte Kilimanjaro: las mejores rutas, cuándo ir, dificultad, costes, equipaje, consejos de altitud y cómo añadir un safari en Tanzania.
 
-### /es/kenya-safari-and-beach-itinerary/ (2026-12-23) | status: to paste
+### /es/kenya-safari-and-beach-itinerary/ (2026-12-23) | status: pasted 2026-12-30
 - Title (max 60 characters): Safari en Kenia y playa: itinerario de 10 días en euros
 - Meta description (max 155 characters): Viaje a Kenia con safari y playa en 10 días: Masai Mara y Diani o Tsavo y Watamu, día a día, precios en euros y vuelos desde Madrid. Rutas de 9 a 12 días.
 
-### /es/tanzania-fly-in-safari/ (2026-12-23) | status: to paste
+### /es/tanzania-fly-in-safari/ (2026-12-23) | status: pasted 2026-12-30
 - Title (max 60 characters): Safari en Tanzania en avioneta: 3 rutas y precios en euros
 - Meta description (max 155 characters): Safari en Tanzania en avioneta: 3 rutas de Arusha al Serengeti y Zanzíbar, tiempos de vuelo, equipaje de 15 kg y precios en euros.
 
-### /es/private-tanzania-safari-cost/ (2026-12-23) | status: to paste
+### /es/private-tanzania-safari-cost/ (2026-12-23) | status: pasted 2026-12-30
 - Title (max 60 characters): Precio de un safari privado en Tanzania: desde 5 días
 - Meta description (max 155 characters): Precio de un safari privado en Tanzania en euros: desde unos 2.050 € por 5 días, por qué una pareja paga más que un grupo de 6 y qué incluye.
 
-### /es/masai-mara-and-amboseli-safari-itinerary/ (2026-12-23) | status: to paste
+### /es/masai-mara-and-amboseli-safari-itinerary/ (2026-12-23) | status: pasted 2026-12-30
 - Title (max 60 characters): Safari en Masai Mara y Amboseli: itinerario de 6 días
 - Meta description (max 155 characters): Safari en Kenia por Masai Mara y Amboseli en 6 días: por carretera o en avioneta, día a día, precios en euros, mejores meses y playa.
 
-### /es/kenya-and-tanzania-honeymoon/ (2026-12-23) | status: to paste
+### /es/kenya-and-tanzania-honeymoon/ (2026-12-23) | status: pasted 2026-12-30
 - Title (max 60 characters): Luna de miel en Kenia y Tanzania: 3 rutas en euros
 - Meta description (max 155 characters): Luna de miel en Kenia y Tanzania en 12 a 14 días: 3 rutas por Masai Mara, Serengeti y Zanzíbar, precios en euros y los mejores meses.
 
-### /es/ol-pejeta-and-samburu-safari/ (2026-12-25) | status: to paste
+### /es/ol-pejeta-and-samburu-safari/ (2026-12-25) | status: pasted 2026-12-30
 - Title (max 60 characters): Safari Kenia Ol Pejeta y Samburu: ruta de 7 días
 - Meta description (max 155 characters): Safari kenia por el norte: Ol Pejeta y Samburu en 7 días por carretera o 9 días en avioneta, precios, tasas de los parques y mejores meses.
 
-### /es/tanzania-safari-for-couples/ (2026-12-27) | status: to paste
+### /es/tanzania-safari-for-couples/ (2026-12-27) | status: pasted 2026-12-30
 - Title (max 60 characters): Safari en Tanzania en pareja: mejores rutas de 6 a 9 días
 - Meta description (max 155 characters): Safari tanzania en pareja: rutas privadas de 6 a 9 días, precios para dos, los mejores meses y vuelos desde España. Presupuesto gratis.
 
-### /es/ngorongoro-crater-cost/ (2026-12-29) | status: to paste
+### /es/ngorongoro-crater-cost/ (2026-12-29) | status: pasted 2026-12-30
 - Title (max 60 characters): Precio safari Ngorongoro: tasas del cráter y coste real
 - Meta description (max 155 characters): Precio del safari en el cráter del Ngorongoro: tasa de conservación, tasa por vehículo, noche en el borde o en Karatu y ejemplos para parejas y grupos.

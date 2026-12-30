@@ -28,42 +28,42 @@ Paste each into GTranslate's editor on the /it/ page, then change "to paste" to 
 - Title (max 60 characters): Isola di Mafia, Tanzania: squali balena, mare e safari
 - Meta description (max 155 characters): Isola di Mafia in Tanzania: quando vedere gli squali balena, voli da Milano via Zanzibar, tassa del parco marino, dove dormire e prezzi in euro.
 
-### /it/pemba-island/ (2026-12-21) | status: to paste
+### /it/pemba-island/ (2026-12-21) | status: pasted 2026-12-30
 - Title (max 60 characters): Isola di Pemba, Tanzania: immersioni, mare e safari
 - Meta description (max 155 characters): Isola di Pemba in Tanzania: mesi migliori per le immersioni, voli di 30 minuti da Zanzibar, Misali e prezzi in euro. Da unire a un viaggio safari.
 
-### /it/kilimanjaro-climb-from-france/ (2026-12-21) | status: to paste
+### /it/kilimanjaro-climb-from-france/ (2026-12-21) | status: pasted 2026-12-30
 - Title (max 60 characters): Scalare il Kilimanjaro: volo da Parigi, vie e prezzi
 - Meta description (max 155 characters): Scalare il Kilimanjaro: volo diretto da Parigi, le vie migliori, prezzi in euro con tasse del parco incluse, stagioni giuste e allenamento.
 
-### /it/kenya-safari-and-beach-itinerary/ (2026-12-23) | status: to paste
+### /it/kenya-safari-and-beach-itinerary/ (2026-12-23) | status: pasted 2026-12-30
 - Title (max 60 characters): Safari e mare Kenya: itinerario di 10 giorni con prezzi
 - Meta description (max 155 characters): Viaggio Kenya safari e mare in 10 giorni: Masai Mara e Diani o Tsavo e Watamu, giorno per giorno, prezzi in euro e voli per Mombasa. Da 9 a 12 giorni.
 
-### /it/tanzania-fly-in-safari/ (2026-12-23) | status: to paste
+### /it/tanzania-fly-in-safari/ (2026-12-23) | status: pasted 2026-12-30
 - Title (max 60 characters): Safari in Tanzania in aereo: 3 itinerari e prezzi in euro
 - Meta description (max 155 characters): Safari Tanzania con voli interni: 3 itinerari da Arusha al Serengeti e a Zanzibar, tempi di volo, bagaglio da 15 kg e prezzi in euro.
 
-### /it/private-tanzania-safari-cost/ (2026-12-23) | status: to paste
+### /it/private-tanzania-safari-cost/ (2026-12-23) | status: pasted 2026-12-30
 - Title (max 60 characters): Costo di un safari privato in Tanzania: prezzi da 5 giorni
 - Meta description (max 155 characters): Costo di un safari privato in Tanzania in euro: da circa 2.050 € per 5 giorni, perché una coppia paga più di un gruppo di 6 e cosa è incluso.
 
-### /it/masai-mara-and-amboseli-safari-itinerary/ (2026-12-23) | status: to paste
+### /it/masai-mara-and-amboseli-safari-itinerary/ (2026-12-23) | status: pasted 2026-12-30
 - Title (max 60 characters): Safari Masai Mara e Amboseli: itinerario di 6 giorni
 - Meta description (max 155 characters): Viaggio Kenya safari tra Masai Mara e Amboseli in 6 giorni: su strada o in aereo, giorno per giorno, prezzi in euro, mesi migliori e mare.
 
-### /it/kenya-and-tanzania-honeymoon/ (2026-12-23) | status: to paste
+### /it/kenya-and-tanzania-honeymoon/ (2026-12-23) | status: pasted 2026-12-30
 - Title (max 60 characters): Viaggio di nozze Kenya e Tanzania: 3 itinerari in euro
 - Meta description (max 155 characters): Viaggio di nozze in Kenya e Tanzania in 12-14 giorni: 3 itinerari tra Masai Mara, Serengeti e Zanzibar, prezzi in euro e mesi migliori.
 
-### /it/ol-pejeta-and-samburu-safari/ (2026-12-25) | status: to paste
+### /it/ol-pejeta-and-samburu-safari/ (2026-12-25) | status: pasted 2026-12-30
 - Title (max 60 characters): Safari Kenya Ol Pejeta e Samburu: viaggio di 7 giorni
 - Meta description (max 155 characters): Viaggio kenya safari al nord: Ol Pejeta e Samburu in 7 giorni su strada o 9 giorni in volo, prezzi, tariffe dei parchi e mesi migliori.
 
-### /it/tanzania-safari-for-couples/ (2026-12-27) | status: to paste
+### /it/tanzania-safari-for-couples/ (2026-12-27) | status: pasted 2026-12-30
 - Title (max 60 characters): Safari Tanzania per coppie: i migliori viaggi di 6-9 giorni
 - Meta description (max 155 characters): Viaggio tanzania safari per coppie: itinerari privati di 6-9 giorni, prezzi per due, mesi migliori e voli dall'Italia. Preventivo gratuito.
 
-### /it/ngorongoro-crater-cost/ (2026-12-29) | status: to paste
+### /it/ngorongoro-crater-cost/ (2026-12-29) | status: pasted 2026-12-30
 - Title (max 60 characters): Ngorongoro safari prezzi: tasse del cratere e costi reali
 - Meta description (max 155 characters): Quanto costa il cratere di Ngorongoro: tassa di conservazione, tassa per veicolo, notte sul bordo o a Karatu ed esempi per coppie, famiglie e gruppi.
