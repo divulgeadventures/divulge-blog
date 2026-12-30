@@ -125,21 +125,24 @@ add_action( 'template_redirect', function () {
 	}
 
 	$lang = isset( $_SERVER['HTTP_X_GT_LANG'] ) ? strtolower( trim( (string) $_SERVER['HTTP_X_GT_LANG'] ) ) : '';
-	if ( ! in_array( $lang, explode( ',', DVG_NSEO_LANGS ), true ) ) {
-		return;
+	if ( '' === $lang ) {
+		return; // a normal visitor
 	}
-	$data = (array) get_option( 'dvg_nseo_data', array() );
-	if ( empty( $data[ $lang ][ $path ] ) ) {
-		return;
-	}
-	list( $title, $desc ) = $data[ $lang ][ $path ];
-	// A translated copy must never be stored, or English visitors could get it.
+	// For every language, also those without a text here: GTranslate shares one stored original between
+	// languages, so "no-cache" is needed each time. It also keeps translated copies out of LiteSpeed.
 	if ( ! defined( 'DONOTCACHEPAGE' ) ) {
 		define( 'DONOTCACHEPAGE', true );
 	}
 	do_action( 'litespeed_control_set_nocache', 'Divulge Native SEO' );
 	if ( ! headers_sent() ) {
 		header( 'Cache-Control: no-cache, no-store, must-revalidate, max-age=0' );
+	}
+	$data = (array) get_option( 'dvg_nseo_data', array() );
+	if ( ! in_array( $lang, explode( ',', DVG_NSEO_LANGS ), true ) || empty( $data[ $lang ][ $path ] ) ) {
+		return;
+	}
+	list( $title, $desc ) = $data[ $lang ][ $path ];
+	if ( ! headers_sent() ) {
 		header( 'X-DVG-Native-SEO: ' . $lang );
 	}
 	ob_start( function ( $html ) use ( $title, $desc ) {
