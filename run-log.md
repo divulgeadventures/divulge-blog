@@ -3,6 +3,13 @@
 Every run of the Divulge daily blog task adds a short entry at the TOP of this list (newest first): when it ran, what it did, the post title and link, and any links or pages it could not open. A day with fewer than 4 entries means some runs did not finish.
 
 ---
+## 2026-12-30 14:15 Trip Optimiser
+- Trip queue finished: no rows with status `todo` left in TRIP_QUEUE.md. No trip files written or changed.
+- Price tiers: paused, no new trips (highest trip ID in site-data/trips.json is 14877).
+- Catch-up: not needed (queue empty).
+- Owner to decide: the trip queue is still empty; add new rows to TRIP_QUEUE.md (or pause this scheduled task).
+- Could not open: none.
+
 ## 2026-12-30 12:48 | Refresh
 - "Amboseli Lodges by Location, Kilimanjaro View and Price Per Night" https://divulgeadventures.com/amboseli-lodges/ (SEO title "Amboseli Lodges: 6 Best Picks Inside and Outside the Park"). Kenya, Accommodation Guide; REFRESH_QUEUE Part 0 row amboseli-lodges marked done 2026-12-30. Review score 9; about 2,900 words; validate.py PASS. Today's 2 new posts were already written (08:48 run), no catch-up owed.
 - Changes: "Amboseli National Park lodges" in the first sentence, meta description and an H2; new comparison table (location/view, budget tier, price from) using published rates checked today (Tortilis US$333-765 pppn full board; Angama 2027 US$1,950-2,450 pppn; Ol Tukai, Serena, Sopa and Tawi publish no rates, so the table shows Divulge trip From prices instead); fee table with KWS US$90/45, Tsavo West package US$150, Kimana levy US$80 + US$20; Amboseli trips with From prices; link to /amboseli-national-park/; removed the link to the redirected /8-best-of-amboseli-national-park-attractions/ and two low-resolution Unsplash images. Field note used: holiday supplements. No live CTR-fix SEO title existed for this post.
