@@ -64,9 +64,9 @@ Paste each into GTranslate's editor on the /de/ page, then change "to paste" to 
 - Title (max 60 characters): Kenia Safari Kosten: Ehrliche Preise ab 220 $ pro Tag
 - Meta description (max 155 characters): Was kostet eine Kenia Safari? Echte Preise pro Person: ca. 220 US$ am Tag in der Gruppe, ab 400 US$ Mittelklasse, plus Parkgebühren und günstige Monate.
 
-### /de/masai-mara-safari-cost/ (2026-12-21) | status: pasted 2026-12-21
-- Title (max 60 characters): Masai Mara Safari Kosten: 7 ehrliche Preise nach Budget
-- Meta description (max 155 characters): Masai Mara Safari Kosten nach Budget und Saison: Parkgebühren, Camp-Preise, Anreise per Straße oder Flug und Beispielbudgets pro Person aus Nairobi.
+### /de/masai-mara-safari-cost/ (2026-12-21) | status: pasted 2026-12-30
+- Title (max 60 characters): Masai Mara Safari Kosten: 8 ehrliche Preise im Vergleich
+- Meta description (max 155 characters): Masai Mara Safari Kosten ab 880 US$ für 4 Tage: 8 echte Reisepreise nach Komfort, Unterschied zwischen 2 und 6 Gästen, Parkgebühren, günstigste Monate.
 
 ### /de/serengeti-safari-cost/ (2026-12-21) | status: pasted 2026-12-21
 - Title (max 60 characters): Serengeti Safari Kosten: Parkgebühren und Tagespreise
@@ -80,11 +80,11 @@ Paste each into GTranslate's editor on the /de/ page, then change "to paste" to 
 - Title (max 60 characters): Große Tierwanderung Monat für Monat: alle 12 Monate
 - Meta description (max 155 characters): Die Große Tierwanderung Monat für Monat: wo die Herden in allen 12 Monaten sind, wann Flussüberquerungen und Kalbungszeit sind und wie Sie planen.
 
-### /de/zanzibar-holidays/ (2026-12-21) | status: pasted 2026-12-21
+### /de/zanzibar-holidays/ (2026-12-21) | status: pasted 2026-12-30
 - Title (max 60 characters): Sansibar Urlaub: Die 4 besten Orte und die beste Reisezeit
 - Meta description (max 155 characters): Sansibar Urlaub planen: die 4 besten Gegenden zum Übernachten, die trockensten Monate, Einreise und wie Sie eine kurze Safari in Tansania anhängen.
 
-### /de/winter-sun-safari/ (2026-12-21) | status: pasted 2026-12-21
+### /de/winter-sun-safari/ (2026-12-21) | status: pasted 2026-12-30
 - Title (max 60 characters): Winter-Safari in Kenia und Tansania: Die 3 besten Monate
 - Meta description (max 155 characters): Winter-Safari in Kenia oder Tansania: die 3 besten Monate für Sonne, Safari und Strand, mit Flugzeiten, Kosten und Einreiseregeln.
 
@@ -92,7 +92,7 @@ Paste each into GTranslate's editor on the /de/ page, then change "to paste" to 
 - Title (max 60 characters): 10 Tage Masai Mara und Serengeti: Kenia & Tansania Safari
 - Meta description (max 155 characters): 10 Tage Kenia und Tansania Safari: 3 Nächte in der Masai Mara, 3 in der Serengeti, dazu Ngorongoro-Krater und Tarangire. Ab USD 4,770 pro Person.
 
-### /de/trip/5-days-northern-tanzania-safari/ (2026-12-21) | status: pasted 2026-12-21
+### /de/trip/5-days-northern-tanzania-safari/ (2026-12-21) | status: pasted 2026-12-30
 - Title (max 60 characters): 5 Tage Tansania Safari: Manyara, Ngorongoro und Serengeti
 - Meta description (max 155 characters): 5 Tage Tansania Safari: Lake Manyara, Ngorongoro-Krater, 3 Nächte in der Serengeti und Flug nach Sansibar. Ab USD 2,195 pro Person.
 
@@ -100,7 +100,7 @@ Paste each into GTranslate's editor on the /de/ page, then change "to paste" to 
 - Title (max 60 characters): Günstige Kenia Safari, 4 Tage: Masai Mara und Lake Nakuru
 - Meta description (max 155 characters): Günstige Kenia Safari in 4 Tagen: 2 Nächte an der Masai Mara, eine Nacht am Lake Naivasha, Pirschfahrt am Lake Nakuru, inkl. Parkgebühren. Ab USD 880.
 
-### /de/trip/8-day-great-migration-northern-tanzania/ (2026-12-21) | status: pasted 2026-12-21
+### /de/trip/8-day-great-migration-northern-tanzania/ (2026-12-21) | status: pasted 2026-12-30
 - Title (max 60 characters): 8 Tage Tansania Safari: Große Tierwanderung und Krater
 - Meta description (max 155 characters): 8 Tage Safari in Nordtansania zur Großen Tierwanderung: 3 Nächte in der Serengeti, Ngorongoro-Krater, Tarangire und Lake Eyasi. Ab USD 2,526 pro Person.
 

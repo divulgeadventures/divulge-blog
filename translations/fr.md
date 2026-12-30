@@ -66,9 +66,9 @@ Paste each into GTranslate's editor on the /fr/ page, then change "to paste" to 
 - Title (max 60 characters): Prix d'un safari au Kenya : tarifs réels dès 220 $ par jour
 - Meta description (max 155 characters): Combien coûte un safari au Kenya ? Prix réels par personne : environ 220 $ US par jour en groupe, dès 400 $ US en milieu de gamme, plus les frais de parc.
 
-### /fr/masai-mara-safari-cost/ (2026-12-21) | status: pasted 2026-12-21
-- Title (max 60 characters): Prix d'un safari au Masai Mara : 7 budgets réels
-- Meta description (max 155 characters): Prix d'un safari au Masai Mara selon le budget et la saison : droits d'entrée, tarifs des camps, route ou avion et budgets types par personne.
+### /fr/masai-mara-safari-cost/ (2026-12-21) | status: pasted 2026-12-30
+- Title (max 60 characters): Prix d'un safari au Masai Mara : 8 tarifs réels
+- Meta description (max 155 characters): Prix d'un safari au Masai Mara dès 880 US$ pour 4 jours : 8 tarifs réels par gamme, écart entre 2 et 6 voyageurs, droits d'entrée et mois les moins chers.
 
 ### /fr/serengeti-safari-cost/ (2026-12-21) | status: pasted 2026-12-21
 - Title (max 60 characters): Prix d'un safari au Serengeti : droits d'entrée et tarifs
@@ -82,11 +82,11 @@ Paste each into GTranslate's editor on the /fr/ page, then change "to paste" to 
 - Title (max 60 characters): La Grande Migration mois par mois : guide des 12 mois
 - Meta description (max 155 characters): La Grande Migration mois par mois : où sont les troupeaux sur les 12 mois, quand voir les traversées et les naissances, et comment préparer le safari.
 
-### /fr/zanzibar-holidays/ (2026-12-21) | status: pasted 2026-12-21
+### /fr/zanzibar-holidays/ (2026-12-21) | status: pasted 2026-12-30
 - Title (max 60 characters): Vacances à Zanzibar : 4 meilleurs quartiers et quand partir
 - Meta description (max 155 characters): Vacances à Zanzibar : les 4 meilleures zones où loger, les mois les plus secs, formalités d'entrée et comment ajouter un court safari en Tanzanie.
 
-### /fr/winter-sun-safari/ (2026-12-21) | status: pasted 2026-12-21
+### /fr/winter-sun-safari/ (2026-12-21) | status: pasted 2026-12-30
 - Title (max 60 characters): Safari au soleil en hiver : les 3 meilleurs mois
 - Meta description (max 155 characters): Safari d'hiver au Kenya ou en Tanzanie : les 3 meilleurs mois pour le soleil, la brousse et la plage, temps de vol, budget et formalités d'entrée.
 
@@ -94,7 +94,7 @@ Paste each into GTranslate's editor on the /fr/ page, then change "to paste" to 
 - Title (max 60 characters): Safari 10 jours Masai Mara et Serengeti : Kenya et Tanzanie
 - Meta description (max 155 characters): Safari de 10 jours au Kenya et en Tanzanie : 3 nuits au Masai Mara, 3 au Serengeti, plus le cratère du Ngorongoro et Tarangire. Dès USD 4,770 par adulte.
 
-### /fr/trip/5-days-northern-tanzania-safari/ (2026-12-21) | status: pasted 2026-12-21
+### /fr/trip/5-days-northern-tanzania-safari/ (2026-12-21) | status: pasted 2026-12-30
 - Title (max 60 characters): Safari 5 jours en Tanzanie : Manyara, Ngorongoro, Serengeti
 - Meta description (max 155 characters): Safari de 5 jours en Tanzanie : lac Manyara, cratère du Ngorongoro, 3 nuits dans le Serengeti et vol vers Zanzibar. Dès USD 2,195 par adulte.
 
@@ -102,7 +102,7 @@ Paste each into GTranslate's editor on the /fr/ page, then change "to paste" to 
 - Title (max 60 characters): Safari Kenya pas cher 4 jours : Masai Mara et lac Nakuru
 - Meta description (max 155 characters): Safari de 4 jours au Kenya à petit prix : 2 nuits près du Masai Mara, une nuit au lac Naivasha et safari au lac Nakuru, droits de parc inclus. Dès USD 880.
 
-### /fr/trip/8-day-great-migration-northern-tanzania/ (2026-12-21) | status: pasted 2026-12-21
+### /fr/trip/8-day-great-migration-northern-tanzania/ (2026-12-21) | status: pasted 2026-12-30
 - Title (max 60 characters): Safari 8 jours en Tanzanie : Grande Migration et cratère
 - Meta description (max 155 characters): Safari de 8 jours en Tanzanie du Nord : 3 nuits dans le Serengeti pour la Grande Migration, cratère du Ngorongoro, Tarangire et lac Eyasi. Dès USD 2,526.
 
