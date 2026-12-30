@@ -1,0 +1,19 @@
+{
+ "note": "Group Safaris page: 7th place free everywhere (no 16th), cancellation bands match the live Terms and Conditions.",
+ "changes": [
+  {
+   "type": "elementor_text",
+   "page": 12180,
+   "find": "On top of that, in every group of 16 the 16th place is free.",
+   "replace": "On top of that, every 7th traveller goes free: a group of 7 in total gets one free place, a group of 14 gets two, and so on.",
+   "count": 1
+  },
+  {
+   "type": "elementor_text",
+   "page": 12180,
+   "find": "The deposit is non-refundable; cancellations 90 to 60 days before departure cost 50%, 59 to 31 days cost 75%, and 30 days or less cost 100%.",
+   "replace": "If you cancel 60 days or more before your start date, the charge is the deposit only, and it is held for you as a travel credit to use within 18 months. The charge is 50% of the total cost at 30 to 59 days, 75% at 15 to 29 days, and 100% at 14 days or less, and it applies only to the amount you have already paid. Lodge charges, a US$250 administration fee per booking and non-refundable items such as gorilla and chimpanzee permits are deducted from the credit.",
+   "count": 1
+  }
+ ]
+}
