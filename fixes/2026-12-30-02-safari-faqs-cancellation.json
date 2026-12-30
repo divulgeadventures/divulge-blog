@@ -1,0 +1,12 @@
+{
+ "note": "Safari FAQs: cancellation answer matches the live Terms and Conditions.",
+ "changes": [
+  {
+   "type": "elementor_text",
+   "page": 2875,
+   "find": "The deposit is non-refundable. Cancellation charges depend on how close to departure you cancel: 90 days or more, the deposit is forfeited; 60–90 days, 50%; 31–59 days, 75%; 30 days or less, 100%.",
+   "replace": "Cancellation charges depend on how close to your start date you cancel: 60 days or more, the deposit only, held for you as a travel credit to use within 18 months; 30–59 days, 50% of the total cost; 15–29 days, 75%; 14 days or less, 100%. Charges apply only to the amount you have already paid. Lodge charges, a US$250 administration fee per booking and non-refundable items such as gorilla and chimpanzee permits are deducted from the credit.",
+   "count": 1
+  }
+ ]
+}
