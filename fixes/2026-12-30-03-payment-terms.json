@@ -1,0 +1,68 @@
+{
+ "note": "Payment wording on three pages matches the live Terms and Conditions: British pounds, cash on arrival, fixed price.",
+ "changes": [
+  {
+   "type": "elementor_text",
+   "page": 2875,
+   "find": "US Dollars, Euros or Kenya Shillings",
+   "replace": "US Dollars, Euros or British Pounds",
+   "count": 1
+  },
+  {
+   "type": "elementor_text",
+   "page": 2875,
+   "find": "The balance is due 2–4 weeks before your safari begins.",
+   "replace": "You can pay the balance by bank transfer or card 2–4 weeks before your safari, or in cash (US dollars, euros or British pounds) when you arrive, before the safari begins.",
+   "count": 1
+  },
+  {
+   "type": "elementor_text",
+   "page": 12180,
+   "find": "The balance is due 2 to 4 weeks before the safari starts, and last-minute bookings are paid in full.",
+   "replace": "You can pay the balance by bank transfer or card 2 to 4 weeks before the safari starts, or in cash (US dollars, euros or British pounds) when you arrive, before the safari begins. Last-minute bookings may need full payment when you book.",
+   "count": 1
+  },
+  {
+   "type": "elementor_text",
+   "page": 13784,
+   "find": "Accepted in US dollars, euros or Kenya shillings.",
+   "replace": "Accepted in US dollars, euros or British pounds. You can pay your balance in cash when you arrive, before the safari begins.",
+   "count": 1
+  },
+  {
+   "type": "elementor_text",
+   "page": 13784,
+   "find": "The balance is due 2 to 4 weeks before you travel.",
+   "replace": "Pay the balance by bank transfer or card 2 to 4 weeks before you travel, or in cash on arrival.",
+   "count": 1
+  },
+  {
+   "type": "elementor_text",
+   "page": 13784,
+   "find": "before travel: balance",
+   "replace": "before travel, or cash on arrival: balance",
+   "count": 1
+  },
+  {
+   "type": "elementor_text",
+   "page": 13784,
+   "find": "Balance: full payment 2 to 4 weeks before departure.",
+   "replace": "Balance: by bank transfer or card 2 to 4 weeks before departure, or in cash on arrival before the safari begins.",
+   "count": 1
+  },
+  {
+   "type": "elementor_text",
+   "page": 13784,
+   "find": "with the balance due 2 to 4 weeks before travel.",
+   "replace": "with the balance due 2 to 4 weeks before travel, or in cash when you arrive.",
+   "count": 1
+  },
+  {
+   "type": "elementor_text",
+   "page": 13784,
+   "find": "Prices can change if fares, park fees or supplier costs change before you pay in full.",
+   "replace": "Once your deposit is paid, your price is fixed. We only pass on changes in government park fees or taxes.",
+   "count": 1
+  }
+ ]
+}
