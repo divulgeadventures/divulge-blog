@@ -1,5 +1,5 @@
 {
- "checked_at_utc": "2026-12-29 18:25",
+ "checked_at_utc": "2026-12-30 10:03",
  "feeds": {
   "divulge": [
    {
@@ -9,9 +9,14 @@
     "starts_with": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\"\n\txmlns:content=\"http://purl.org/rss/1.0/modules/content/\"\n\txmln",
     "xml_ok": true,
     "items": 9,
-    "items_with_image": 8,
-    "newest": "Tue, 29 Dec 2026 13:24:28 +0000",
+    "items_with_image": 9,
+    "newest": "Wed, 30 Dec 2026 07:00:00 +0000",
     "sample": [
+     {
+      "title": "How a Walking Safari in Kenya Works, From Mara Conservancy Trails to Laikipia Rhino Countr",
+      "date": "Wed, 30 Dec 2026 07:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2025/12/6000-x-4000divulge_adventures-1024x683.jpg"
+     },
      {
       "title": "A Kenya Safari From Saudi Arabia Starts With a Four-Hour Flight and No Time Change",
       "date": "Tue, 29 Dec 2026 13:24:28 +0000",
@@ -31,11 +36,6 @@
       "title": "Book a Peak-Season Safari About a Year Ahead, and a Green-Season Trip in Three Months",
       "date": "Tue, 29 Dec 2026 08:00:00 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2026/01/divulge-adventures-safari-3-1024x681.jpg"
-     },
-     {
-      "title": "Kenya or Botswana for Your Safari? How the Two Compare on Wildlife, Cost and Seasons",
-      "date": "Tue, 29 Dec 2026 07:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2025/11/DSC_1727edited-1024x683.jpg"
      }
     ]
    },
@@ -195,8 +195,13 @@
     "xml_ok": true,
     "items": 9,
     "items_with_image": 9,
-    "newest": "Mon, 28 Dec 2026 13:55:00 +0000",
+    "newest": "Wed, 30 Dec 2026 07:00:00 +0000",
     "sample": [
+     {
+      "title": "How a Walking Safari in Kenya Works, From Mara Conservancy Trails to Laikipia Rhino Countr",
+      "date": "Wed, 30 Dec 2026 07:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2025/12/6000-x-4000divulge_adventures-1024x683.jpg"
+     },
      {
       "title": "Booking a Whole Safari Camp in Kenya or Tanzania for Your Incentive Group",
       "date": "Mon, 28 Dec 2026 13:55:00 +0000",
@@ -216,11 +221,6 @@
       "title": "Easter Lands at the End of Calving: How to Plan a Safari in Tanzania Over the Break",
       "date": "Sun, 27 Dec 2026 08:00:00 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2025/11/5502-x-3668divulge_adventures-1024x683.jpg"
-     },
-     {
-      "title": "Mumbai Flight, Mara Tent, Diani Sand: Building a Kenya Honeymoon Package From India",
-      "date": "Fri, 25 Dec 2026 13:24:38 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2025/12/6000-x-4000divulge_adventures-25-1024x683.jpg"
      }
     ]
    },
@@ -377,8 +377,13 @@
     "xml_ok": true,
     "items": 9,
     "items_with_image": 8,
-    "newest": "Tue, 29 Dec 2026 13:24:28 +0000",
+    "newest": "Wed, 30 Dec 2026 07:00:00 +0000",
     "sample": [
+     {
+      "title": "How a Walking Safari in Kenya Works, From Mara Conservancy Trails to Laikipia Rhino Countr",
+      "date": "Wed, 30 Dec 2026 07:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2025/12/6000-x-4000divulge_adventures-1024x683.jpg"
+     },
      {
       "title": "A Kenya Safari From Saudi Arabia Starts With a Four-Hour Flight and No Time Change",
       "date": "Tue, 29 Dec 2026 13:24:28 +0000",
@@ -398,11 +403,6 @@
       "title": "How to Pair Samburu With the Masai Mara on One Kenya Trip From the US",
       "date": "Tue, 29 Dec 2026 05:24:36 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2026/01/Gravy-Zebra-samburu-1024x683.jpg"
-     },
-     {
-      "title": "Do You Pay a Travel Agent Fee on an African Safari? How Agent Pricing Works",
-      "date": "Mon, 28 Dec 2026 13:55:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/africa-group-safaris-divulge-adventures-4-1024x681.jpg"
      }
     ]
    },
