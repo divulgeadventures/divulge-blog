@@ -465,6 +465,9 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-30 | Owner corrections: samburu-and-masai-mara-itinerary
+- Owner confirmed: Samburu National Reserve fee US$85 per non-resident adult per 24 hours, and Samburu-Mara flights run direct or via Nairobi Wilson. Added to the post (Quick Facts, cost section, day 3 table row, FAQ) through posts/refresh-2026-12-30-samburu-and-masai-mara-itinerary.json, and as two FIELD_NOTES.md notes. validate.py PASS.
+
 ## 2026-12-25 15:45 | Market agent asia-gulf
 - "Mumbai Flight, Mara Tent, Diani Sand: Building a Kenya Honeymoon Package From India" https://divulgeadventures.com/kenya-honeymoon-package-from-india/ (SEO title "Kenya Honeymoon Package From India: Best 7 Day Plan"; queue row 19, focus keyword "kenya honeymoon package"; no TOPIC_BANK match). Status publish, scheduled 2026-12-25 16:00 +03:00; review score 9; about 2,980 words; validate.py PASS.
 - Trips: 7 Day Kenya Honeymoon Safari Mara and Diani (US$2,850 / 4,090 / 6,030), 7 Day Luxury Kenya Fly-in (US$3,320), 7 Day Tsavo and Watamu Bush and Beach (US$1,610); private-for-two caveat stated. Checked today: Safarilink Wilson-Diani twice daily, about 1h10-1h15. Reused from posts checked Nov-Dec 2026: Mumbai nonstops (Kenya Airways, IndiGo), eTA and insurance, India yellow fever rule, Narok Mara fees, India 2% TCS. US$ only. Field notes: coast hotels open April 2027, holiday supplements.
