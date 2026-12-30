@@ -6,8 +6,8 @@
  * 1. Every hour, reads the approved titles and meta descriptions from translations/fr.md, it.md, es.md,
  *    de.md and nl.md in the GitHub repo.
  * 2. When GTranslate asks for a page (it sends the language in the X-GT-Lang header), puts that language's
- *    title and description into the page, also for social sharing (og: and twitter: tags).
- * 3. Marks them "notranslate" so GTranslate leaves them alone.
+ *    title and description into the page. Social sharing tags (og:, twitter:) stay with GTranslate.
+ * 3. Protects both so GTranslate leaves them as written.
  *
  * Editing an English title no longer loses the translations. To change one, edit the .md file in the repo.
  * Needs the "Divulge Native SEO" rule in .htaccess (right after "# END LSCACHE"), so GTranslate skips
@@ -95,12 +95,11 @@ if ( ! function_exists( 'dvg_nseo_pages' ) ) {
 		if ( null === $new ) {
 			return $html;
 		}
-		$new = preg_replace_callback( '#<meta\b[^>]*\b(?:name|property)=(["\'])(description|og:title|og:description|twitter:title|twitter:description)\1[^>]*>#i', function ( $m ) use ( $title, $desc ) {
-			$key  = strtolower( $m[2] );
-			$attr = ( 0 === strpos( $key, 'og:' ) ) ? 'property' : 'name';
-			$text = ( false !== strpos( $key, 'title' ) ) ? $title : $desc;
-			return '<meta class="notranslate" translate="no" ' . $attr . '="' . $key . '" content="' . esc_attr( $text ) . '" />';
-		}, $new );
+		// GTranslate ignores "notranslate" on descriptions and looks for name="description" in lower case.
+		// HTML treats the name the same in any case, so "Description" keeps the approved text as written.
+		$new = preg_replace_callback( '#<meta\b[^>]*\bname=(["\'])description\1[^>]*>#i', function () use ( $desc ) {
+			return '<meta name="Description" class="notranslate" translate="no" content="' . esc_attr( $desc ) . '" />';
+		}, $new, 1 );
 		return ( null === $new ) ? $html : $new . substr( $html, $end );
 	}
 }
