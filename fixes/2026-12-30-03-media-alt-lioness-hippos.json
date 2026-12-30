@@ -1,0 +1,7 @@
+{
+  "note": "Media Library alt text fixes requested by Erick on 30 Dec 2026: two photos were labelled as Ngorongoro Crater views but show a lioness in a tree and a hippo pool",
+  "changes": [
+    { "type": "image_alt", "id": 6854, "expect_alt": "View over the Ngorongoro Crater in northern Tanzania", "alt": "Lioness leaping down from a tree trunk on a safari in northern Tanzania", "title": "Lioness leaping from a tree in northern Tanzania" },
+    { "type": "image_alt", "id": 6853, "expect_alt": "5 days northern Tanzania safari: scenery on the drive to the Ngorongoro Crater", "alt": "Hippos crowded together in a pool in northern Tanzania", "title": "Hippo pool in northern Tanzania" }
+  ]
+}
