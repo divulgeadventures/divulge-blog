@@ -1920,3 +1920,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-30 | https://divulgeadventures.com/wp-content/uploads/2026/05/olare-motorogi-.jpg | walking-safari-in-kenya
 2026-12-30 | https://divulgeadventures.com/wp-content/uploads/2026/11/university-study-tour-kenya.jpg | walking-safari-in-kenya
 2026-12-30 | https://divulgeadventures.com/wp-content/uploads/2026/02/Black-Leopard.jpg | walking-safari-in-kenya
+2026-12-30 | https://divulgeadventures.com/wp-content/uploads/2025/11/IMG_5622-scaled.jpg | amboseli-lodges
+2026-12-30 | https://divulgeadventures.com/wp-content/uploads/2026/04/Divulge-Adventures-56-scaled.jpg | amboseli-lodges
+2026-12-30 | https://divulgeadventures.com/wp-content/uploads/2025/11/divulge_adventures_safari-407-scaled.jpg | amboseli-lodges
+2026-12-30 | https://divulgeadventures.com/wp-content/uploads/2025/11/5501-x-3667divulge_adventures-scaled.jpg | amboseli-lodges
+2026-12-30 | https://divulgeadventures.com/wp-content/uploads/2026/10/herd-of-elephants-crossing-the-plains-below-kilimanjaro.jpg | amboseli-lodges
