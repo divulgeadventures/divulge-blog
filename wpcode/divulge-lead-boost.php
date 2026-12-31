@@ -520,7 +520,7 @@ function dvg_lb_is_climb( $text ) {
 }
 
 function dvg_lb_match_trips( $post_id ) {
-	$key  = 'dvg_lb_mt5_' . $post_id;
+	$key  = 'dvg_lb_mt6_' . $post_id;
 	$hit  = get_transient( $key );
 	if ( is_array( $hit ) ) {
 		return $hit;
@@ -578,6 +578,7 @@ function dvg_lb_match_trips( $post_id ) {
 
 function dvg_lb_trip_cards( $post_id ) {
 	$ids = dvg_lb_match_trips( $post_id );
+	$ids = array_values( array_filter( (array) $ids, function ( $t ) { return 'publish' === get_post_status( $t ); } ) ); // retired (draft) trips never show
 	if ( ! $ids ) {
 		return '';
 	}
