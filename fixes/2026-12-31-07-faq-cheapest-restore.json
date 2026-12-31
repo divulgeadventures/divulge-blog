@@ -1,0 +1,627 @@
+{
+ "note": "Owner 31 Dec 2026: keep 'cheapest' in FAQ questions (search wording); restore FAQ schema text to match headings.",
+ "changes": [
+  {
+   "type": "faq_replace",
+   "id": 8912,
+   "pairs": [
+    [
+     "is the best value",
+     "is cheapest"
+    ],
+    [
+     "are the best value",
+     "are cheapest"
+    ],
+    [
+     "Best Value?",
+     "Cheapest?"
+    ],
+    [
+     "best value?",
+     "cheapest?"
+    ],
+    [
+     "the best-value",
+     "the cheapest"
+    ],
+    [
+     "The best-value",
+     "The cheapest"
+    ],
+    [
+     "Best-value",
+     "Cheapest"
+    ],
+    [
+     "best-value",
+     "cheapest"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 9911,
+   "pairs": [
+    [
+     "is the best value",
+     "is cheapest"
+    ],
+    [
+     "are the best value",
+     "are cheapest"
+    ],
+    [
+     "Best Value?",
+     "Cheapest?"
+    ],
+    [
+     "best value?",
+     "cheapest?"
+    ],
+    [
+     "the best-value",
+     "the cheapest"
+    ],
+    [
+     "The best-value",
+     "The cheapest"
+    ],
+    [
+     "Best-value",
+     "Cheapest"
+    ],
+    [
+     "best-value",
+     "cheapest"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 11277,
+   "pairs": [
+    [
+     "is the best value",
+     "is cheapest"
+    ],
+    [
+     "are the best value",
+     "are cheapest"
+    ],
+    [
+     "Best Value?",
+     "Cheapest?"
+    ],
+    [
+     "best value?",
+     "cheapest?"
+    ],
+    [
+     "the best-value",
+     "the cheapest"
+    ],
+    [
+     "The best-value",
+     "The cheapest"
+    ],
+    [
+     "Best-value",
+     "Cheapest"
+    ],
+    [
+     "best-value",
+     "cheapest"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 11769,
+   "pairs": [
+    [
+     "is the best value",
+     "is cheapest"
+    ],
+    [
+     "are the best value",
+     "are cheapest"
+    ],
+    [
+     "Best Value?",
+     "Cheapest?"
+    ],
+    [
+     "best value?",
+     "cheapest?"
+    ],
+    [
+     "the best-value",
+     "the cheapest"
+    ],
+    [
+     "The best-value",
+     "The cheapest"
+    ],
+    [
+     "Best-value",
+     "Cheapest"
+    ],
+    [
+     "best-value",
+     "cheapest"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 12242,
+   "pairs": [
+    [
+     "is the best value",
+     "is cheapest"
+    ],
+    [
+     "are the best value",
+     "are cheapest"
+    ],
+    [
+     "Best Value?",
+     "Cheapest?"
+    ],
+    [
+     "best value?",
+     "cheapest?"
+    ],
+    [
+     "the best-value",
+     "the cheapest"
+    ],
+    [
+     "The best-value",
+     "The cheapest"
+    ],
+    [
+     "Best-value",
+     "Cheapest"
+    ],
+    [
+     "best-value",
+     "cheapest"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 12417,
+   "pairs": [
+    [
+     "is the best value",
+     "is cheapest"
+    ],
+    [
+     "are the best value",
+     "are cheapest"
+    ],
+    [
+     "Best Value?",
+     "Cheapest?"
+    ],
+    [
+     "best value?",
+     "cheapest?"
+    ],
+    [
+     "the best-value",
+     "the cheapest"
+    ],
+    [
+     "The best-value",
+     "The cheapest"
+    ],
+    [
+     "Best-value",
+     "Cheapest"
+    ],
+    [
+     "best-value",
+     "cheapest"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 12522,
+   "pairs": [
+    [
+     "is the best value",
+     "is cheapest"
+    ],
+    [
+     "are the best value",
+     "are cheapest"
+    ],
+    [
+     "Best Value?",
+     "Cheapest?"
+    ],
+    [
+     "best value?",
+     "cheapest?"
+    ],
+    [
+     "the best-value",
+     "the cheapest"
+    ],
+    [
+     "The best-value",
+     "The cheapest"
+    ],
+    [
+     "Best-value",
+     "Cheapest"
+    ],
+    [
+     "best-value",
+     "cheapest"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 12858,
+   "pairs": [
+    [
+     "is the best value",
+     "is cheapest"
+    ],
+    [
+     "are the best value",
+     "are cheapest"
+    ],
+    [
+     "Best Value?",
+     "Cheapest?"
+    ],
+    [
+     "best value?",
+     "cheapest?"
+    ],
+    [
+     "the best-value",
+     "the cheapest"
+    ],
+    [
+     "The best-value",
+     "The cheapest"
+    ],
+    [
+     "Best-value",
+     "Cheapest"
+    ],
+    [
+     "best-value",
+     "cheapest"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 13994,
+   "pairs": [
+    [
+     "is the best value",
+     "is cheapest"
+    ],
+    [
+     "are the best value",
+     "are cheapest"
+    ],
+    [
+     "Best Value?",
+     "Cheapest?"
+    ],
+    [
+     "best value?",
+     "cheapest?"
+    ],
+    [
+     "the best-value",
+     "the cheapest"
+    ],
+    [
+     "The best-value",
+     "The cheapest"
+    ],
+    [
+     "Best-value",
+     "Cheapest"
+    ],
+    [
+     "best-value",
+     "cheapest"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 14683,
+   "pairs": [
+    [
+     "is the best value",
+     "is cheapest"
+    ],
+    [
+     "are the best value",
+     "are cheapest"
+    ],
+    [
+     "Best Value?",
+     "Cheapest?"
+    ],
+    [
+     "best value?",
+     "cheapest?"
+    ],
+    [
+     "the best-value",
+     "the cheapest"
+    ],
+    [
+     "The best-value",
+     "The cheapest"
+    ],
+    [
+     "Best-value",
+     "Cheapest"
+    ],
+    [
+     "best-value",
+     "cheapest"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 14932,
+   "pairs": [
+    [
+     "is the best value",
+     "is cheapest"
+    ],
+    [
+     "are the best value",
+     "are cheapest"
+    ],
+    [
+     "Best Value?",
+     "Cheapest?"
+    ],
+    [
+     "best value?",
+     "cheapest?"
+    ],
+    [
+     "the best-value",
+     "the cheapest"
+    ],
+    [
+     "The best-value",
+     "The cheapest"
+    ],
+    [
+     "Best-value",
+     "Cheapest"
+    ],
+    [
+     "best-value",
+     "cheapest"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 15078,
+   "pairs": [
+    [
+     "is the best value",
+     "is cheapest"
+    ],
+    [
+     "are the best value",
+     "are cheapest"
+    ],
+    [
+     "Best Value?",
+     "Cheapest?"
+    ],
+    [
+     "best value?",
+     "cheapest?"
+    ],
+    [
+     "the best-value",
+     "the cheapest"
+    ],
+    [
+     "The best-value",
+     "The cheapest"
+    ],
+    [
+     "Best-value",
+     "Cheapest"
+    ],
+    [
+     "best-value",
+     "cheapest"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 15366,
+   "pairs": [
+    [
+     "is the best value",
+     "is cheapest"
+    ],
+    [
+     "are the best value",
+     "are cheapest"
+    ],
+    [
+     "Best Value?",
+     "Cheapest?"
+    ],
+    [
+     "best value?",
+     "cheapest?"
+    ],
+    [
+     "the best-value",
+     "the cheapest"
+    ],
+    [
+     "The best-value",
+     "The cheapest"
+    ],
+    [
+     "Best-value",
+     "Cheapest"
+    ],
+    [
+     "best-value",
+     "cheapest"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 15653,
+   "pairs": [
+    [
+     "is the best value",
+     "is cheapest"
+    ],
+    [
+     "are the best value",
+     "are cheapest"
+    ],
+    [
+     "Best Value?",
+     "Cheapest?"
+    ],
+    [
+     "best value?",
+     "cheapest?"
+    ],
+    [
+     "the best-value",
+     "the cheapest"
+    ],
+    [
+     "The best-value",
+     "The cheapest"
+    ],
+    [
+     "Best-value",
+     "Cheapest"
+    ],
+    [
+     "best-value",
+     "cheapest"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 16136,
+   "pairs": [
+    [
+     "is the best value",
+     "is cheapest"
+    ],
+    [
+     "are the best value",
+     "are cheapest"
+    ],
+    [
+     "Best Value?",
+     "Cheapest?"
+    ],
+    [
+     "best value?",
+     "cheapest?"
+    ],
+    [
+     "the best-value",
+     "the cheapest"
+    ],
+    [
+     "The best-value",
+     "The cheapest"
+    ],
+    [
+     "Best-value",
+     "Cheapest"
+    ],
+    [
+     "best-value",
+     "cheapest"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 15676,
+   "pairs": [
+    [
+     "When Is a Kenya and Tanzania Safari Best Value?",
+     "When Is a Kenya and Tanzania Safari Cheapest?"
+    ],
+    [
+     "the best-value",
+     "the cheapest"
+    ],
+    [
+     "The best-value",
+     "The cheapest"
+    ],
+    [
+     "Best-value",
+     "Cheapest"
+    ],
+    [
+     "best-value",
+     "cheapest"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 15716,
+   "pairs": [
+    [
+     "When is a private Tanzania safari best value?",
+     "When is a private Tanzania safari cheapest?"
+    ],
+    [
+     "the best-value",
+     "the cheapest"
+    ],
+    [
+     "The best-value",
+     "The cheapest"
+    ],
+    [
+     "Best-value",
+     "Cheapest"
+    ],
+    [
+     "best-value",
+     "cheapest"
+    ]
+   ]
+  }
+ ]
+}
