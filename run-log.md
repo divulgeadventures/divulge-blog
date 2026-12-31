@@ -3,6 +3,13 @@
 Every run of the Divulge daily blog task adds a short entry at the TOP of this list (newest first): when it ran, what it did, the post title and link, and any links or pages it could not open. A day with fewer than 4 entries means some runs did not finish.
 
 ---
+
+## 2026-12-31 09:15 Trip Optimiser
+- Trip queue finished: no rows with status `todo` left in TRIP_QUEUE.md. No trip files written or changed.
+- Price tiers: paused, no new trips (highest trip ID in site-data/trips.json is 14877).
+- Catch-up: not needed (queue empty).
+- Owner to decide: the trip queue is still empty; add new rows to TRIP_QUEUE.md (or pause this scheduled task).
+- Could not open: none.
 ## 2026-12-31 08:48 | New post 2
 - "Tented Camp vs Lodge in Kenya, Decided by Sleep, Budget and Who Travels With You" https://divulgeadventures.com/tented-camp-vs-lodge/ (SEO title "Tented Camp vs Lodge in Kenya: 7 Honest Trade-Offs"). Kenya, Safari Planning Tips; LEADS FIRST group 2 core row KE-028 (P1 85). Status publish, review score 9, scheduled 2026-12-31 10:00 +03:00; validate.py PASS. Numbered 2 because 2026-12-31-3 (amboseli-vs-tarangire, group 1 comparison) already counts as one of today's posts; no catch-up owed (29 and 30 Dec both have 2 new posts).
 - Trips linked: 6 Day Amboseli and Masai Mara Safari (US$2,620 Mid-range, US$3,650 Luxury), 6 Day Samburu and Mara Fly-in Safari (US$2,820), 7 Day Kenya Honeymoon Safari (US$2,850). Facts: Mara Serena Safari Lodge details from its own site (checked today); Mara US$100/US$200 and Amboseli US$90 fees as checked in December 2026 (official pages blocked today, see below). Field notes: holiday supplements, guide languages.
