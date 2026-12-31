@@ -1,5 +1,35 @@
 [
  {
+  "id": 16419,
+  "slug": "3-day-murchison-falls-safari",
+  "url": "https://divulgeadventures.com/trip/3-day-murchison-falls-safari/",
+  "title": "3 Day Murchison Falls Safari: Rhinos, Nile Cruise and Game Drives",
+  "destination": [
+   27
+  ],
+  "modified": "2026-12-31T18:28:24",
+  "featured_image": {
+   "id": 12866,
+   "url": "https://divulgeadventures.com/wp-content/uploads/2026/05/rainbow-over-murchison-falls-on-the-nile-in-uganda.jpg",
+   "alt": "Rainbow over Murchison Falls on the Nile in Uganda"
+  }
+ },
+ {
+  "id": 16417,
+  "slug": "10-day-rwanda-gorilla-chimpanzee-safari",
+  "url": "https://divulgeadventures.com/trip/10-day-rwanda-gorilla-chimpanzee-safari/",
+  "title": "10 Day Rwanda Safari: Gorillas, Chimpanzees, Akagera and Lake Kivu",
+  "destination": [
+   33
+  ],
+  "modified": "2026-12-31T18:28:23",
+  "featured_image": {
+   "id": 13377,
+   "url": "https://divulgeadventures.com/wp-content/uploads/2026/11/rwanda-family-gorilla-trekking.jpg",
+   "alt": "Mountain gorilla resting in the grass on a 10 day Rwanda safari"
+  }
+ },
+ {
   "id": 14877,
   "slug": "shimba-hills-day-trip-from-diani",
   "url": "https://divulgeadventures.com/trip/shimba-hills-day-trip-from-diani/",
@@ -390,7 +420,7 @@
   "featured_image": {
    "id": 13377,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/11/rwanda-family-gorilla-trekking.jpg",
-   "alt": "Family gorilla trekking in Rwanda – a mountain gorilla resting in the grass"
+   "alt": "Mountain gorilla resting in the grass on a 10 day Rwanda safari"
   }
  },
  {
@@ -436,66 +466,6 @@
    "id": 12997,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/06/herd-of-elephants-walking-across-open-ground-in-chobe-national-park-botswana.jpg",
    "alt": "7 day botswana celebration safari: herd of elephants in Chobe National Park"
-  }
- },
- {
-  "id": 13680,
-  "slug": "3-day-budget-uganda-safari-murchison-falls",
-  "url": "https://divulgeadventures.com/trip/3-day-budget-uganda-safari-murchison-falls/",
-  "title": "3 Day Budget Uganda Safari: Murchison Falls",
-  "destination": [
-   27
-  ],
-  "modified": "2026-11-25T13:28:21",
-  "featured_image": {
-   "id": 12866,
-   "url": "https://divulgeadventures.com/wp-content/uploads/2026/05/rainbow-over-murchison-falls-on-the-nile-in-uganda.jpg",
-   "alt": "Rainbow over Murchison Falls on the Nile in Uganda"
-  }
- },
- {
-  "id": 13678,
-  "slug": "5-day-budget-tanzania-camping-safari",
-  "url": "https://divulgeadventures.com/trip/5-day-budget-tanzania-camping-safari/",
-  "title": "5 Day Budget Tanzania Camping Safari: Tarangire, Serengeti and Ngorongoro",
-  "destination": [
-   31
-  ],
-  "modified": "2026-12-07T20:13:18",
-  "featured_image": {
-   "id": 13287,
-   "url": "https://divulgeadventures.com/wp-content/uploads/2026/11/serengeti-photography-tour.jpg",
-   "alt": "Budget Tanzania camping safari: sunset over the tree line in Serengeti National Park, Tanzania"
-  }
- },
- {
-  "id": 13676,
-  "slug": "5-day-budget-namibia-camping-safari",
-  "url": "https://divulgeadventures.com/trip/5-day-budget-namibia-camping-safari/",
-  "title": "5 Day Budget Namibia Camping Safari: Sossusvlei and Swakopmund",
-  "destination": [
-   37
-  ],
-  "modified": "2026-11-25T13:28:19",
-  "featured_image": {
-   "id": 13209,
-   "url": "https://divulgeadventures.com/wp-content/uploads/2026/06/the-deadvlei-clay-pan-surrounded-by-tall-red-dunes-in-namib-naukluft-national-pa.jpg",
-   "alt": "The Deadvlei clay pan surrounded by tall red dunes in Namib-Naukluft National Park"
-  }
- },
- {
-  "id": 13674,
-  "slug": "4-day-budget-kenya-safari-masai-mara-lake-nakuru",
-  "url": "https://divulgeadventures.com/trip/4-day-budget-kenya-safari-masai-mara-lake-nakuru/",
-  "title": "4 Day Budget Kenya Safari: Masai Mara and Lake Nakuru",
-  "destination": [
-   19
-  ],
-  "modified": "2026-12-07T20:13:17",
-  "featured_image": {
-   "id": 11283,
-   "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/best-masai-mara-camps-by-budget.jpg",
-   "alt": "4 day budget Kenya safari: acacia trees across golden savanna under a clear blue sky in the Masai Mara"
   }
  },
  {
@@ -781,21 +751,6 @@
    "id": 9857,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/06/Moremi-Khwai-and-Savuti.jpg",
    "alt": "Wildlife in the Moremi, Khwai and Savuti areas of Botswana"
-  }
- },
- {
-  "id": 13063,
-  "slug": "7-day-botswana-family-camping-safari",
-  "url": "https://divulgeadventures.com/trip/7-day-botswana-family-camping-safari/",
-  "title": "7 Day Botswana Family Camping Safari: Moremi, Khwai and Savuti",
-  "destination": [
-   49
-  ],
-  "modified": "2026-11-25T13:22:04",
-  "featured_image": {
-   "id": 9855,
-   "url": "https://divulgeadventures.com/wp-content/uploads/2026/06/Moremi-Khwai.jpg",
-   "alt": "On safari in the Moremi and Khwai area of Botswana"
   }
  },
  {
@@ -1633,21 +1588,6 @@
    "id": 11592,
    "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/Gorilla-Trekking-Rwanda-luxury-safari.jpeg",
    "alt": "Rwanda primate safari"
-  }
- },
- {
-  "id": 11562,
-  "slug": "budget-rwanda-safari",
-  "url": "https://divulgeadventures.com/trip/budget-rwanda-safari/",
-  "title": "10 Days Rwanda Budget Gorilla and Chimpanzee Safari",
-  "destination": [
-   33
-  ],
-  "modified": "2026-11-25T13:22:44",
-  "featured_image": {
-   "id": 11674,
-   "url": "https://divulgeadventures.com/wp-content/uploads/2026/10/gorilla-eating-leaves-in-volcanoes-national-park-rwanda-1.jpg",
-   "alt": "Mountain gorilla eating leaves in Volcanoes National Park, Rwanda"
   }
  },
  {
