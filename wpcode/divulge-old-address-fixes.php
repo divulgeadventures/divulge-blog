@@ -16,7 +16,6 @@ $dvg_old_map = array(
 	'/trip/budget-rwanda-safari/' => '/trip/9-days-rwanda-safari/',
 	'/trip/3-day-budget-uganda-safari-murchison-falls/' => '/trip/8-day-luxury-uganda-gorilla-chimpanzee-safari/',
 	'/activities/budget-safaris/' => '/activities/luxury-safaris/',
-	'/tanzania-safari-guide/' => '/tanzania-safari-cost/',
 );
 $dvg_old_path = isset( $_SERVER['REQUEST_URI'] ) ? strtok( (string) $_SERVER['REQUEST_URI'], '?' ) : '';
 $dvg_old_path = rtrim( (string) $dvg_old_path, '/' ) . '/';
