@@ -520,3 +520,4 @@ EXISTING CONTENT SCORES (owner, 7 Dec 2026): published posts and pages that scor
 - https://divulgeadventures.com/walking-safari-in-kenya/ (walking safari in kenya)
 - https://divulgeadventures.com/tented-camp-vs-lodge/ (tented camp vs lodge)
 - https://divulgeadventures.com/luxury-kenya-safari-cost/ (luxury kenya safari)
+- https://divulgeadventures.com/kenya-group-tour-from-india/ (kenya group tour from india)

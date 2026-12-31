@@ -1956,3 +1956,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2025/11/divulge-adventures-Ol-Pejeta-Conservancy.jpeg | mount-kenya-and-masai-mara
 2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2025/12/4527-x-2741divulge_adventures_1-42-scaled.jpg | mount-kenya-and-masai-mara
 2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2026/02/6000-x-4000divulge_adventures-147-scaled.jpg | mount-kenya-and-masai-mara
+2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2025/11/4527-x-2741divulge_adventures_1-5-scaled.jpg | kenya-group-tour-from-india
+2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2026/01/4160-x-1971divulge_adventures-scaled.jpg | kenya-group-tour-from-india
+2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2026/10/flamingos-taking-flight-over-lake-nakuru-kenya.jpg | kenya-group-tour-from-india
+2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2025/11/4020-x-3125divulge_adventures_1-1-scaled.jpg | kenya-group-tour-from-india
+2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2026/10/large-herd-of-wildebeest-crossing-a-river-during-the-migration.jpg | kenya-group-tour-from-india
+2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2025/11/divulge_adventures_safari-31-4-scaled.jpg | kenya-group-tour-from-india

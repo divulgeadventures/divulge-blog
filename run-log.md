@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-31 15:40 | Market agent asia-gulf
+- "Planning a Kenya Group Tour From India for Your Family, Friends or Society" https://divulgeadventures.com/kenya-group-tour-from-india/ (SEO title "Kenya Group Tour From India: Free 7th Place, Best Value"; queue row 23). Status publish, publish_at 2026-12-31 16:00 +03:00; review score 9; validate.py PASS (about 3,200 words). US$ only; links the 7 Day Amboseli-Naivasha-Nakuru-Mara (US$1,860) and 10 Day Amboseli-Nakuru-Mara (US$3,015) trips; Sopa circuit in the price table.
+- Row 22 (luxury kenya safari from india) set to skip: overlaps /luxury-kenya-safari-cost/ (published today by dach-nl-be) and /luxury-masai-mara-safari/. Queue had 3 todo rows, so 6 rows added first (25-30: eid safari kenya, masai mara migration package from dubai, kenya safari from oman, kuwait, bangalore, bahrain). Next row: 24, "kenya safari in may from india".
+- Images: featured + 5 body, all owner photos, viewed and size-checked (1,200-2,048 px wide; vehicles show only Divulge branding); none used today; 0 Unsplash (connector failed to connect). No captions or credits; none found in posts/market-*.json and no credit rule left in the rule files or validate.py. Field note: holiday supplements.
+- Facts (flights, eTA, health cover, yellow fever, Narok and KWS fees, TCS) reused from this month's verified asia-gulf posts with their check dates. Catch-up: none owed (29 Dec has its entry; 30 Dec is even). Indexing brake: 28 Dec gsc-weekly report has no publishing-pace warning.
+- Could not open: etakenya.go.ke/faqs and kenya-airways.com (fetch permission not granted in this scheduled run), flightsfrom.com BOM-NBO (site error).
+
 ## 2026-12-31 14:16 Trip Optimiser
 - Trip queue finished: no rows with status `todo` left in TRIP_QUEUE.md. No trip files written or changed.
 - Price tiers: paused, no new trips (highest trip ID in site-data/trips.json is 14877).
