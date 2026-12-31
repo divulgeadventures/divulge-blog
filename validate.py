@@ -164,6 +164,13 @@ def check(path):
         return errs
 
     kw = p["focus_keyword"].lower().strip()
+    # Owner rule 31 Dec 2026: Divulge is a private mid-range, luxury and premium safari company.
+    # No budget, cheap or camping-safari options in titles, metas or recommendations ("your budget" is fine).
+    _pos_text = " ".join([p.get("title", ""), p.get("meta_title", ""), p.get("meta_description", ""), p.get("excerpt", ""),
+                          re.sub(r"<[^>]+>", " ", p.get("content", ""))]).lower()
+    _pos_bad = re.findall(r"\b(?:budget (?:safari|safaris|camp|camps|camping|lodge|lodges|option|options|tour|tours|trip|trips|level|tier|traveller|travellers|operator|operators|package|packages|accommodation|hotel|hotels)|cheap(?:est|er)?|backpacker|camping safari)\b", _pos_text)
+    if _pos_bad:
+        errs.append("positioning: remove budget/cheap wording (" + ", ".join(sorted(set(_pos_bad))[:5]) + "); recommend private mid-range, luxury and premium options only")
     if p["category"] not in CATEGORIES:
         errs.append(f"bad category: {p['category']}")
     if p["category"] == "Team Building" and re.search(r"incentive|conference|gorilla|safari|tanzania|uganda|rwanda|botswana|namibia|zanzibar|serengeti|masai mara", kw + " " + p["title"].lower()) and not re.search(r"team building|team retreat|team-building", kw + " " + p["title"].lower()):

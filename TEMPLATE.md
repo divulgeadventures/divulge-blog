@@ -154,3 +154,7 @@ Table style (copy exactly; every <th> carries its own light background and dark 
 ### In-content image:
 
 <img src="[IMAGE URL]" alt="[scene description with keyword]" style="width:100%; height:auto; border-radius:8px; margin:20px 0;" />
+
+## Positioning (owner rule, 31 Dec 2026)
+
+Private mid-range, luxury and premium safaris only. No budget, cheap, backpacker or camping-safari options or wording ("your budget" is fine). Price tables: Mid-range, Luxury, Premium. See MARKET_AGENT.md.

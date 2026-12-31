@@ -33,3 +33,7 @@
   Required only when the post has no owner photo.
 - Market agent posts are saved as `posts/market-YYYY-MM-DD-<slug>.json` so they never clash with the
   daily task's numbered files (any .json in posts/ is imported).
+
+## Positioning (owner rule, 31 Dec 2026)
+
+Private mid-range, luxury and premium safaris only. No budget, cheap, backpacker or camping-safari options or wording ("your budget" is fine). Price tables: Mid-range, Luxury, Premium. See MARKET_AGENT.md.

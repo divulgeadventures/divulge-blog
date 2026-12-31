@@ -106,3 +106,12 @@ backlinks, partners, translations); the next queue row.
 Keep the current posting rate, but never let it look like mass-produced content to Google:
 - Before writing a NEW post, read the top report in `research/gsc-weekly.md` (if the file exists). If that report is dated within the last 8 days and its warning says recent posts are "Crawled - currently not indexed" (the publishing-pace warning), write no new post this run: do the refresh if one is due, otherwise log "Paused: indexing warning in research/gsc-weekly.md" and stop. Refreshes are still allowed.
 - Every new post must add something the site does not already have (own field notes, owner photos, verified local detail, prices from our own trips). If the only angle left is a reworded version of an existing post (for example the same cost guide in another currency), skip the topic and log it.
+
+## Positioning (owner rule, 31 Dec 2026)
+
+Divulge Adventures is a **private mid-range, luxury and premium safari company**. Every trip runs with the client's own vehicle and driver-guide.
+
+- Never recommend budget, cheap, backpacker or camping-safari options, and never write "budget safari", "budget lodge", "budget camp", "cheap" or "cheapest". Phrases like "your budget" or "a budget of" are fine.
+- Price tables use three tiers: **Mid-range**, **Luxury** and **Premium** (exclusive-use camps, fly-in, private conservancies).
+- Link only to private mid-range, luxury and premium trips.
+- validate.py fails any post that breaks this rule.
