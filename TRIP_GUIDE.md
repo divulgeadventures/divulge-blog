@@ -132,3 +132,7 @@ The "Rank Math 90+ pass" rows at the top of TRIP_QUEUE.md come first. On 7 Dec 2
 7. **FAQs:** 4-6. Wrap EVERY answer in the "faq" field in `<p>...</p>`: WP Travel Engine adds them to the page unwrapped and Rank Math then fails the short-paragraph test (all 6 trips on 7 Dec lost 3 points this way). The keyword words, including "and", must all be in the slug, or the permalink test fails.
 8. Run `python3 validate_trip.py <file>` AND `python3 trip_rankmath_check.py <file>`. Both must print PASS before committing.
 9. Day trips, short excursions and the 6 budget-trip price rules are unchanged. Budget trips keep their WordPress title, lodges and single price; only SEO fields and the overview change.
+
+## Retired budget trips (owner, 31 Dec 2026)
+
+Divulge sells private mid-range, luxury and premium safaris only. Trips 13674, 13678, 13676, 13680, 13063 and 11562 (the budget and camping trips) are drafted and 301-redirected to mid-range or luxury equivalents (wpcode/divulge-old-address-fixes.php). Their files are in trips/retired/. Never re-publish them, and never create budget or camping trips.
