@@ -1951,3 +1951,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2026/10/elephant-herd-walking-in-front-of-kilimanjaro.jpg | kenya-fly-in-safari
 2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2026/01/6000-x-4000divulge_adventures-40-1-scaled.jpg | kenya-fly-in-safari
 2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2025/11/beisa-oryx-at-lewa-conservancy-with-mount-kenya-in-the-background.jpg | kenya-fly-in-safari
+2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2025/11/DSC_1572-scaled.jpg | mount-kenya-and-masai-mara
+2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2022/03/snow-capped-peaks-of-mount-kenya-seen-from-a-distance.jpg | mount-kenya-and-masai-mara
+2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2025/11/divulge-adventures-Ol-Pejeta-Conservancy.jpeg | mount-kenya-and-masai-mara
+2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2025/12/4527-x-2741divulge_adventures_1-42-scaled.jpg | mount-kenya-and-masai-mara
+2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2026/02/6000-x-4000divulge_adventures-147-scaled.jpg | mount-kenya-and-masai-mara

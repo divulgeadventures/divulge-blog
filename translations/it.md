@@ -67,3 +67,7 @@ Paste each into GTranslate's editor on the /it/ page, then change "to paste" to 
 ### /it/ngorongoro-crater-cost/ (2026-12-29) | status: pasted 2026-12-30
 - Title (max 60 characters): Ngorongoro safari prezzi: tasse del cratere e costi reali
 - Meta description (max 155 characters): Quanto costa il cratere di Ngorongoro: tassa di conservazione, tassa per veicolo, notte sul bordo o a Karatu ed esempi per coppie, famiglie e gruppi.
+
+### /it/mount-kenya-and-masai-mara/ (2026-12-31) | status: to paste
+- Title (max 60 characters): Safari Kenya: Monte Kenya e Masai Mara in 8 o 10 giorni
+- Meta description (max 155 characters): Trekking sul Monte Kenya e safari nel Masai Mara in 8 o 10 giorni: itinerari, prezzi, tasse dei parchi, mesi migliori e voli dall'Italia.

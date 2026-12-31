@@ -201,6 +201,7 @@ The original 8 clusters were moved into TOPIC_BANK.csv on 2026-10-08 (their unwr
 - https://divulgeadventures.com/ol-pejeta-conservancy/
 
 ### Published by the daily task
+- https://divulgeadventures.com/mount-kenya-and-masai-mara/ (mount kenya and masai mara)
 - https://divulgeadventures.com/ngorongoro-crater-cost/ (ngorongoro crater cost)
 - https://divulgeadventures.com/nairobi-to-masai-mara/ (nairobi to masai mara)
 - https://divulgeadventures.com/tanzania-safari-from-dubai/ (tanzania safari from dubai)

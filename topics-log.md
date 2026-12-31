@@ -360,3 +360,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-12-31 | MARKET uk-ie-au-nz | Safari Planning Tips | kenya vs south africa safari | kenya-vs-south-africa-safari
 2026-12-31 | MARKET dach-nl-be | Safari Planning Tips | luxury kenya safari | luxury-kenya-safari-cost
 2026-12-31 | REFRESH | Safari Planning Tips | kenya fly-in safari | kenya-fly-in-safari
+2026-12-31 | MARKET fr-it-es | Safari Planning Tips | mount kenya and masai mara | mount-kenya-and-masai-mara

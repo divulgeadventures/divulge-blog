@@ -4,6 +4,12 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-31 13:55 | Market agent fr-it-es
+- "How to Climb Mount Kenya and Then Go on Safari in the Masai Mara" https://divulgeadventures.com/mount-kenya-and-masai-mara/ (SEO title "Mount Kenya and Masai Mara in 8 or 10 Days, the Easy Way"; queue row 35). Status publish, publish_at 2026-12-31 14:00 +03:00; review score 9; validate.py PASS (about 2,800 words). Keyword refined from "mount kenya trek and safari" to "mount kenya and masai mara", because the 10 day and 8 day trip pages already own "mount kenya trek and safari" and "mount kenya climb and safari"; the post links both trips (From US$2,750 and US$1,950) as the booking pages.
+- Images: featured + 4 body images, all owner photos (sizes checked, 1080-2048 px wide, no third-party branding); 0 Unsplash (connector failed to connect). No credits. Field notes: Samburu fee, Samburu-Mara flights, holiday supplements. FR/IT/ES title and meta blocks added (status: to paste).
+- Catch-up: none owed (29 Dec has its fr-it-es entry; 30 Dec is even, not scheduled). Indexing brake: latest research/gsc-weekly.md report (28 Dec) has no publishing-pace warning. Queue: 6 todo rows left (37-42), no top-up needed. Next row: 37, "12 day kenya safari itinerary".
+- Could not open: none (competitor check limited to 3 searches, non-Monday run).
+
 ## 2026-12-31 12:48 | Refresh
 - "How a Kenya Fly-In Safari Turns Long Road Days Into Short Hops Between Parks" https://divulgeadventures.com/kenya-fly-in-safari/ (SEO title "Kenya Fly-In Safari: 5 Best Routes, Prices From US$1,100"; REFRESH_QUEUE Part 0 row, GSC CTR fix). Kenya, Safari Planning Tips; review score 9; validate.py PASS (about 2,900 words). Today's 2 new posts were already done (12-31-2 and 12-31-3) and no catch-up was owed (29 and 30 Dec have 2 each), so this run did the refresh.
 - Added a 5-route table (Mara, Amboseli, Samburu, Lewa/Laikipia, Diani) with flight times and Divulge From prices, a trip price table (US$1,100-US$2,830 mid-range, from site-data trip pages; 7 and 9 day fly-in pages were blocked in the snapshot so no price quoted for them), Airkenya baggage terms (15 kg incl. 5 kg hand, US$5/kg excess, free storage), Safarilink Mara departures, Mara/Amboseli/Samburu/Ol Pejeta fees (checked Dec/Oct 2026). Removed the unsourced "4.7 on SafariBookings" line and the generic "why book" section. Field notes: Samburu-Mara flights, Samburu fee, holiday supplements.
