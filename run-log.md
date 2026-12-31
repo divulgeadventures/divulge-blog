@@ -3,6 +3,13 @@
 Every run of the Divulge daily blog task adds a short entry at the TOP of this list (newest first): when it ran, what it did, the post title and link, and any links or pages it could not open. A day with fewer than 4 entries means some runs did not finish.
 
 ---
+## 2026-12-31 07:45 | Market agent us-canada
+- Post: "Planning Your First Tanzania Safari From the US, One Decision at a Time" https://divulgeadventures.com/first-tanzania-safari/ (queue row 27, SEO title "First Tanzania Safari: 6 Honest Choices to Get Right"). Status publish, scheduled 2026-12-31 08:00 Nairobi, review score 9, about 2,970 words, passes validate.py.
+- Links the 8 Day Midrange Tanzania Safari (from US$2,725; Luxury US$4,170, Premium US$6,430), 6 Days Northern Tanzania (US$2,649), 11 Days Tanzania and Zanzibar (US$3,908) and 5 Days Northern Tanzania (US$2,195); quote link in paragraph 2. Facts: State Department Level 2 (Oct 16, 2026; Level 3 Mtwara only) re-checked today; visa US$100, insurance US$44, TANAPA and NCAA fees, KLM routes as checked in Oct/Dec 2026. Field note: 2026-12-21 holiday supplements.
+- Images: 5 owner photos (featured cheetah + 4 body), no Unsplash (connector failed to connect); no photo credits. Note: best-serengeti-camps-2 to -15 in the Media Library are all the same cheetah file; a lion-cub photo with a small watermark was skipped. OWNER: more full-size Serengeti and Ngorongoro photos would help.
+- Catch-up check: 29 Dec has a us-canada entry and 30 Dec is even, so none owed. Indexing brake: 28 Dec gsc-weekly report has no indexing warning. No credit captions in market posts; validate.py already rejects credits. Queue: 3 todo rows left after today, so the next run adds 6 rows first.
+- Could not open: none.
+
 ## 2026-12-30 20:15 Trip Optimiser
 - Trip queue finished: no rows with status `todo` left in TRIP_QUEUE.md. No trip files written or changed.
 - Price tiers: paused, no new trips (highest trip ID in site-data/trips.json is 14877).

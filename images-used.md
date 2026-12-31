@@ -1925,3 +1925,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-30 | https://divulgeadventures.com/wp-content/uploads/2025/11/divulge_adventures_safari-407-scaled.jpg | amboseli-lodges
 2026-12-30 | https://divulgeadventures.com/wp-content/uploads/2025/11/5501-x-3667divulge_adventures-scaled.jpg | amboseli-lodges
 2026-12-30 | https://divulgeadventures.com/wp-content/uploads/2026/10/herd-of-elephants-crossing-the-plains-below-kilimanjaro.jpg | amboseli-lodges
+2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2026/10/best-serengeti-camps-8.jpg | first-tanzania-safari
+2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2025/12/Tanzania-Serengeti-safari.jpg | first-tanzania-safari
+2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2026/10/wildebeest-and-zebras-grazing-on-the-serengeti-plains.jpg | first-tanzania-safari
+2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2026/05/white-sand-beach-with-palm-trees-and-a-wooden-pier-in-zanzibar.jpg | first-tanzania-safari
+2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2026/10/tanzania-spectacular-impala-scaled.jpg | first-tanzania-safari

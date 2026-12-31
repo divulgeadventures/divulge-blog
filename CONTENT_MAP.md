@@ -232,6 +232,7 @@ The original 8 clusters were moved into TOPIC_BANK.csv on 2026-10-08 (their unwr
 - https://divulgeadventures.com/tanzania-safari-vaccinations/ (tanzania safari vaccinations)
 - https://divulgeadventures.com/winter-sun-safari/ (winter sun safari)
 (append new posts here: - URL (focus keyword))
+- https://divulgeadventures.com/first-tanzania-safari/ (first tanzania safari)
 - https://divulgeadventures.com/when-to-book-a-safari/ (when to book a safari)
 - https://divulgeadventures.com/all-inclusive-kenya-safari/ (all inclusive kenya safari)
 - https://divulgeadventures.com/14-day-tanzania-safari/ (14 day tanzania safari)

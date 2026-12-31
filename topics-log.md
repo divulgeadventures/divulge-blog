@@ -355,3 +355,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-12-29 | MARKET asia-gulf | Safari Planning Tips | kenya safari from saudi arabia | kenya-safari-from-saudi-arabia
 2026-12-30 | Kenya KE-030 | Safari Themes | walking safari in kenya | walking-safari-in-kenya
 2026-12-30 | REFRESH | Accommodation Guide | amboseli lodges | amboseli-lodges
+2026-12-31 | MARKET us-canada | Safari Planning Tips | first tanzania safari | first-tanzania-safari
