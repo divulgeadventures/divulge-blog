@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-31 11:50 | Market agent dach-nl-be
+- "What a Luxury Kenya Safari Really Costs When You Step Up From Mid-Range Camps" https://divulgeadventures.com/luxury-kenya-safari-cost/ (SEO title "Luxury Kenya Safari Cost: What the Best Camps Really Add"; queue row 28, focus keyword refined to "luxury kenya safari"; TOPIC_BANK KE-215 marked done). Status publish, scheduled 2026-12-31 12:00 +03:00; review score 9; validate.py PASS (about 3,000 words). US$ only.
+- Prices for 8 Kenya trips at Luxury / Premium Luxury from site-data (4 Day Mara Flight US$2,550/3,520 up to 11 Day Special Five US$6,490/9,730); road vs fly-in comparison; Narok County, KWS fee PDF, etakenya.go.ke and NHS Fit for Travel linked (December 2026 checks). Field notes: Samburu fee, Samburu-Mara flights, holiday supplements, coast hotels, guide languages.
+- Images: featured + 5 body, all owner photos, viewed and size-checked (featured 3,719 x 2,474; body 1,080-2,048 px wide), none used in the last 14 days; 0 Unsplash (connector failed to connect). No captions or credits; no credit captions in posts/market-*.json and no credit requirement in the rule files or validate.py.
+- Queue: only 3 todo rows were left, so 6 new rows added first (31-36). Rows 29 (masai mara fly in safari) and 30 (tanzania safari for families) look close to /kenya-fly-in-safari/, /masai-mara-safari-packages/ and /tanzania-family-safari/; the next run should check them for overlap. DE/NL title and meta added to translations (to paste). Catch-up: none owed (29 Dec has its entry; 30 Dec is even). Indexing brake: 28 Dec gsc-weekly report has no publishing-pace warning.
+- Could not open: none (3 searches only; trip prices from site-data).
+
 ## 2026-12-31 10:05 | Market agent uk-ie-au-nz
 - Post: "Torn Between Kenya and South Africa? How Wildlife, Flights and Costs Compare for a Week on Safari" https://divulgeadventures.com/kenya-vs-south-africa-safari/ (queue row 25, new; SEO title "Kenya vs South Africa Safari: Best Pick for 7 Days"). Status publish, scheduled 2026-12-31 11:00 Nairobi, review score 9, about 2,830 words, validate.py PASS.
 - Queue: rows 22, 23 and 24 marked skip (each overlaps 2-3 published posts; indexing brake), so 6 new rows added (25-30, from TOPIC_BANK KE-249, KE-048, TZ-039, KE-044, TZ-019, TZ-197); KE-249 marked done in TOPIC_BANK.csv. Next row: 26, 5 day kenya safari itinerary.

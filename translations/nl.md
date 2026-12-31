@@ -58,3 +58,7 @@ Paste each into GTranslate's editor on the /nl/ page, then change "to paste" to 
 ### /nl/tanzania-safari-all-inclusive/ (2026-12-29) | status: pasted 2026-12-30
 - Title (max 60 characters): Tanzania safari all inclusive: 8 of 11 dagen vergeleken
 - Meta description (max 155 characters): Wat een Tanzania safari all inclusive dekt: park- en kratertarieven, visum, verzekering, fooien en vluchten, met onze reizen van 8 en 11 dagen met prijzen.
+
+### /nl/luxury-kenya-safari-cost/ (2026-12-31) | status: to paste
+- Title (max 60 characters): Luxe safari Kenia: kosten en wat de beste camps bieden
+- Meta description (max 155 characters): Wat een luxe Kenia safari per dag kost: echte prijzen van onze reizen, wat de meerprijs oplevert, over de weg of vliegsafari en wat inbegrepen is.

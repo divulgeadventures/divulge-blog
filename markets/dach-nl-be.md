@@ -1,5 +1,6 @@
 # Germany, Austria, Switzerland, Netherlands & Belgium market agent reports (newest first)
 
+2026-12-31: https://divulgeadventures.com/luxury-kenya-safari-cost/ (luxury kenya safari; queue row 28 'luxury kenya safari cost', TOPIC_BANK KE-215), score 9
 2026-12-29: https://divulgeadventures.com/tanzania-safari-all-inclusive/ (tanzania safari all inclusive; queue row 27), score 9
 2026-12-27: https://divulgeadventures.com/3-week-kenya-and-tanzania-safari/ (3 week kenya and tanzania safari; queue row 26), score 9
 2026-12-25: https://divulgeadventures.com/10-day-tanzania-safari/ (10 day tanzania safari; queue row 25, TOPIC_BANK TZ-014), score 9

@@ -1940,3 +1940,9 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2026/10/reticulated-giraffe-in-the-shade-of-an-acacia-tree-in-northern-kenya.jpg | kenya-vs-south-africa-safari
 2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2026/02/Mara-Wildebeest-Migration.jpg | kenya-vs-south-africa-safari
 2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2026/12/malindi-travel-guide.jpg | kenya-vs-south-africa-safari
+2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2026/11/divulge-adventures-safari-2.jpg | luxury-kenya-safari-cost
+2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2026/10/divulge-adventures-safari-jeep-beside-light-aircraft-fly-in-safari-scaled.jpg | luxury-kenya-safari-cost
+2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2026/11/divulge-adventures-safari-7.jpg | luxury-kenya-safari-cost
+2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2026/05/hot-air-baloon-safari.jpg | luxury-kenya-safari-cost
+2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2026/11/girls-trip-to-kenya-12.jpg | luxury-kenya-safari-cost
+2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2026/11/safari-net-rates-for-travel-agents.jpg | luxury-kenya-safari-cost
