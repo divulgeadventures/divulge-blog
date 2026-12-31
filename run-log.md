@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-31 14:16 Trip Optimiser
+- Trip queue finished: no rows with status `todo` left in TRIP_QUEUE.md. No trip files written or changed.
+- Price tiers: paused, no new trips (highest trip ID in site-data/trips.json is 14877).
+- Catch-up: not needed (queue empty).
+- Owner to decide: the trip queue is still empty; add new rows to TRIP_QUEUE.md (or pause this scheduled task).
+- Could not open: none.
+
 ## 2026-12-31 13:55 | Market agent fr-it-es
 - "How to Climb Mount Kenya and Then Go on Safari in the Masai Mara" https://divulgeadventures.com/mount-kenya-and-masai-mara/ (SEO title "Mount Kenya and Masai Mara in 8 or 10 Days, the Easy Way"; queue row 35). Status publish, publish_at 2026-12-31 14:00 +03:00; review score 9; validate.py PASS (about 2,800 words). Keyword refined from "mount kenya trek and safari" to "mount kenya and masai mara", because the 10 day and 8 day trip pages already own "mount kenya trek and safari" and "mount kenya climb and safari"; the post links both trips (From US$2,750 and US$1,950) as the booking pages.
 - Images: featured + 4 body images, all owner photos (sizes checked, 1080-2048 px wide, no third-party branding); 0 Unsplash (connector failed to connect). No credits. Field notes: Samburu fee, Samburu-Mara flights, holiday supplements. FR/IT/ES title and meta blocks added (status: to paste).
