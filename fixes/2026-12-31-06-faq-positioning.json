@@ -1,0 +1,1325 @@
+{
+ "note": "Positioning 31 Dec 2026: align FAQ schema with the cleaned post text (no budget options).",
+ "changes": [
+  {
+   "type": "faq_replace",
+   "id": 14039,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 15700,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 15762,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 15746,
+   "generic": true,
+   "pairs": [
+    [
+     "5 day budget camping safari",
+     "5 day northern Tanzania safari"
+    ],
+    [
+     "keeps the price down with public campsites, simple dome tents and a shared vehicle.",
+     "runs privately, with your own vehicle and guide and mid-range lodges."
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 15692,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 15704,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 12166,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 7215,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 15087,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 8816,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 11282,
+   "generic": true,
+   "pairs": [
+    [
+     "roughly US$100-250 per person per night at budget level, US$250-600 at mid-range",
+     "roughly US$250-600 per person per night at mid-range"
+    ],
+    [
+     "roughly US$100-250 per person on a budget, US$250-600 mid-range",
+     "roughly US$250-600 per person mid-range"
+    ]
+   ],
+   "drop": [
+    "Budget travellers stay in simple tented camps near the Talek or Sekenani gates"
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 11635,
+   "generic": true,
+   "pairs": [
+    [
+     "sets out realistic budget tiers",
+     "sets out realistic price tiers"
+    ],
+    [
+     "range from public campsites on the cheapest camping safaris to luxury camps",
+     "range from comfortable mid-range tented camps to luxury camps"
+    ],
+    [
+     "Tanzania safari on a budget</a>",
+     "Tanzania safari</a>"
+    ],
+    [
+     "roughly under US$200 per person per night at the budget end, about US$300-700",
+     "roughly US$300-700"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 12242,
+   "generic": true,
+   "pairs": [
+    [
+     "so the best time to visit Botswana on a budget is the green season",
+     "so the best-value time to visit Botswana is the green season"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 12417,
+   "generic": true,
+   "pairs": [
+    [
+     "Best time to visit Kenya on a budget",
+     "Best-value time to visit Kenya"
+    ],
+    [
+     "the best time to visit Kenya on a budget is",
+     "the best-value time to visit Kenya is"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 15653,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 13200,
+   "generic": true,
+   "pairs": [
+    [
+     "7 day Botswana family camping safari through Moremi, Khwai and Savuti",
+     "7 day Moremi, Khwai and Savuti safari"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 12668,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 13295,
+   "generic": true,
+   "pairs": [
+    [
+     "7 Day Botswana Family Camping Safari through Moremi, Khwai and Savuti",
+     "7 Day Moremi, Khwai and Savuti Safari"
+    ],
+    [
+     "Botswana camping safari",
+     "Botswana mobile safari"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 12138,
+   "generic": true,
+   "pairs": [
+    [
+     "roughly US$150-300 per person per night on a budget camping trip, US$300-1,000",
+     "roughly US$300-1,000"
+    ],
+    [
+     "most mobile camping safaris operate",
+     "most mobile safaris operate"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 11775,
+   "generic": true,
+   "pairs": [
+    [
+     "or choosing a mobile camping safari through Moremi and Khwai",
+     "or choosing a mobile safari through Moremi and Khwai"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 12858,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 13507,
+   "generic": true,
+   "drop": [
+    "Budget travellers find simple guesthouses and backpacker lodges"
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 13212,
+   "generic": true,
+   "pairs": [
+    [
+     "7 day Moremi, Khwai and Savuti camping safari",
+     "7 day Moremi, Khwai and Savuti mobile safari"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 15002,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 12605,
+   "generic": true,
+   "pairs": [
+    [
+     "Budget trips start around US$150-300, and luxury conservancy camps",
+     "Luxury conservancy camps"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 16176,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 13533,
+   "generic": true,
+   "pairs": [
+    [
+     "seasoned backpacker",
+     "seasoned hiker"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 13336,
+   "generic": true,
+   "pairs": [
+    [
+     "agree the budget tier as a group",
+     "agree the safari style as a group"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 11612,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 15357,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 13542,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 11288,
+   "generic": true,
+   "pairs": [
+    [
+     "cost by budget tier",
+     "cost by safari style"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 12188,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 11279,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 13547,
+   "generic": true,
+   "pairs": [
+    [
+     "and the budget tier.",
+     "and the safari style."
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 15021,
+   "generic": true,
+   "pairs": [
+    [
+     "For a halal safari on a budget, the 4 day trip is the cheapest way to see the Mara: shared vehicle, two tented camps on full board and park fees included.",
+     "For a shorter halal safari, the private 4 day trip is the best-value way to see the Mara: your own vehicle, mid-range lodges on full board and park fees included."
+    ],
+    [
+     "From US$880 per adult sharing for a 4 day budget safari, low season",
+     "From US$1,627 per adult sharing for a private 4 day safari, low season"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 15366,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 15385,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 11160,
+   "generic": true,
+   "pairs": [
+    [
+     "Birders and budget travellers",
+     "Birders and walkers"
+    ],
+    [
+     "Budget travellers and birders",
+     "Birders and quiet-season travellers"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 15707,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 12079,
+   "generic": true,
+   "pairs": [
+    [
+     "about US$3,500 to US$5,000 per person on a budget, US$5,500 to US$9,000 mid-range",
+     "about US$5,500 to US$9,000 per person mid-range"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 15676,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 15004,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 15299,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 13236,
+   "generic": true,
+   "pairs": [
+    [
+     "Budget trips start nearer US$150 to US$300 a day; luxury conservancy camps from about US$700.",
+     "Luxury conservancy camps start from about US$700 a day."
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 15071,
+   "generic": true,
+   "drop": [
+    "Shared budget trips suit older teenagers better than young children"
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 13470,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 15816,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 11648,
+   "generic": true,
+   "pairs": [
+    [
+     "Only for budget-minded couples",
+     "Best for couples who want low-season rates"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 16128,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 11773,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 11277,
+   "generic": true,
+   "pairs": [
+    [
+     "usually runs from about US$220 a day on a shared budget trip to about US$400-500 a day for a mid-range private safari in the low season, and US$800 or more at top camps.",
+     "usually runs from about US$400-500 a day for a mid-range private safari in the low season to US$800 or more at top camps."
+    ],
+    [
+     "from US$880 for four days on a shared budget trip to US$4,260",
+     "from US$1,627 for four private days to US$4,260"
+    ],
+    [
+     "Shared budget trips suit solo travellers and backpackers who value time in the bush over comfort; mid-range private safaris suit",
+     "Mid-range private safaris suit"
+    ],
+    [
+     "from about US$880 for a four-day shared budget trip, around US$2,700",
+     "from about US$1,627 for a four-day private safari, around US$2,700"
+    ],
+    [
+     "Budget about US$220 a day shared, about US$400-500 a day",
+     "Budget about US$400-500 a day"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 13850,
+   "generic": true,
+   "pairs": [
+    [
+     "about US$2,200 per person for a short shared budget trip and roughly",
+     "about US$2,950 per person for a short private 4-day safari and roughly"
+    ],
+    [
+     "The 4-day budget trip keeps the price down by sharing the vehicle with other travelers and using simple tented camps.",
+     "The 4-day private trip keeps the price lower with mid-range lodges, and you still have your own vehicle and guide."
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 14765,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 15072,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 14709,
+   "generic": true,
+   "pairs": [
+    [
+     "A shared four-day budget safari starts from about US$880 per adult.",
+     "A private four-day safari starts from about US$1,627 per adult."
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 13900,
+   "generic": true,
+   "pairs": [
+    [
+     "A shared 4-day budget safari comes to about US$1,770.",
+     "A private 4-day safari comes to about US$2,517."
+    ],
+    [
+     "about US$1,770 per person for a 4-day shared budget trip",
+     "about US$2,517 per person for a private 4-day trip"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 15050,
+   "generic": true,
+   "pairs": [
+    [
+     "from about RM 3,660 per person for a shared 4 day budget trip",
+     "from about RM 6,770 per person for a private 4 day trip"
+    ],
+    [
+     "The budget trip uses a shared vehicle; the others are private trips priced for a full vehicle.",
+     "All are private trips priced for a full vehicle."
+    ],
+    [
+     "is private unless you choose the shared budget trip, so you",
+     "is private, so you"
+    ],
+    [
+     "from about RM 3,660 per person for a 4 day shared budget trip, and",
+     "from about RM 6,770 per person for a private 4 day trip, and"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 15226,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 13926,
+   "generic": true,
+   "pairs": [
+    [
+     "A shared 4-day budget safari comes to roughly US$1,670.",
+     "A private 4-day safari comes to roughly US$2,417."
+    ],
+    [
+     "A shared 4-day budget safari is about US$1,670 all in.",
+     "A private 4-day safari is about US$2,417 all in."
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 15066,
+   "generic": true,
+   "pairs": [
+    [
+     "at each budget level",
+     "at each safari level"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 13991,
+   "generic": true,
+   "pairs": [
+    [
+     "A shared 4-day budget safari to the Masai Mara and Lake Nakuru comes to about US$1,850 including flights.",
+     "A private 4-day safari to Lake Naivasha, Lake Nakuru and the Masai Mara comes to about US$2,597 including flights."
+    ],
+    [
+     "about US$1,850 per person for a shared 4-day budget trip",
+     "about US$2,597 per person for a private 4-day trip"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 13898,
+   "generic": true,
+   "pairs": [
+    [
+     "from about US$880 per adult for a 4-day shared budget trip, US$2,711",
+     "from about US$1,627 per adult for a private 4-day trip, US$2,711"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 15233,
+   "generic": true,
+   "pairs": [
+    [
+     "US$250-400 per person per day for a budget lodge trip, US$450-800 mid-range",
+     "US$450-800 per person per day mid-range"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 11417,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 11595,
+   "generic": true,
+   "pairs": [
+    [
+     "about US$150-300 per person per day on a budget shared trip, US$300-600 mid-range",
+     "about US$300-600 per person per day mid-range"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 15094,
+   "generic": true,
+   "pairs": [
+    [
+     "about US$250-400 per person per day on a budget lodge trip, US$450-800 mid-range",
+     "about US$450-800 per person per day mid-range"
+    ],
+    [
+     "roughly US$250-400 per person per day on a budget lodge trip, US$450-800 mid-range",
+     "roughly US$450-800 per person per day mid-range"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 15327,
+   "generic": true,
+   "pairs": [
+    [
+     "roughly US$250-400 per person per day on a budget trip, US$450-800 mid-range",
+     "roughly US$450-800 per person per day mid-range"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 15265,
+   "generic": true,
+   "pairs": [
+    [
+     "US$250-400 per person per day for a budget lodge trip, US$450-800 mid-range",
+     "US$450-800 per person per day mid-range"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 13992,
+   "generic": true,
+   "pairs": [
+    [
+     "start from US$880 per adult for a 4-day shared budget safari with Divulge, and",
+     "start from US$1,627 per adult for a private 4-day safari with Divulge, and"
+    ],
+    [
+     "Our 4-day budget trip shares a pop-up roof vehicle to keep the price at US$880, while the private trips give you your own Land Cruiser",
+     "Every trip gives you your own Land Cruiser"
+    ],
+    [
+     "from US$880 to US$4,435",
+     "from US$1,627 to US$4,435"
+    ],
+    [
+     "start from US$880 per adult for a 4-day shared trip",
+     "start from US$1,627 per adult for a private 4-day trip"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 15078,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 13927,
+   "generic": true,
+   "pairs": [
+    [
+     "The shared 4-day budget safari starts near about US$880 on the ground.",
+     "The private 4-day safari starts near about US$1,627 on the ground."
+    ],
+    [
+     "A shared 4-day budget safari comes to roughly US$1,400 all in.",
+     "A private 4-day safari comes to roughly US$2,147 all in."
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 14696,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 14710,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 12137,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 13188,
+   "generic": true,
+   "pairs": [
+    [
+     "by budget tier",
+     "by safari style"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 15303,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 14494,
+   "generic": true,
+   "pairs": [
+    [
+     "less well, and budget travellers not at all.",
+     "less well."
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 15052,
+   "generic": true,
+   "pairs": [
+    [
+     "On a tighter budget, our",
+     "For a shorter trip, our"
+    ],
+    [
+     "4-day budget safari to the Masai Mara and Lake Nakuru",
+     "private 4-day Naivasha, Nakuru and Masai Mara safari"
+    ],
+    [
+     "from US$880 per person.",
+     "from US$1,627 per person."
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 15073,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 16069,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 14616,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 14771,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 9292,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 14688,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 9090,
+   "generic": true,
+   "pairs": [
+    [
+     "about US$300-500 on a budget, US$600-1,000 mid-range",
+     "about US$600-1,000 mid-range"
+    ],
+    [
+     "Lowest, with budget camps near the gates",
+     "Lowest, with mid-range camps near the gates"
+    ]
+   ],
+   "drop": [
+    "Budget camps cluster just outside the Masai Mara National Reserve gates"
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 13993,
+   "generic": true,
+   "pairs": [
+    [
+     "Students and backpackers happy with a shared vehicle",
+     "Students and first-time visitors on a short trip"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 13363,
+   "generic": true,
+   "pairs": [
+    [
+     "set the budget tier",
+     "set the safari style"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 8912,
+   "generic": true,
+   "pairs": [
+    [
+     "Luxury runs from US$2,250 to US$2,690 and a shared budget trip starts at US$880.",
+     "Luxury runs from US$2,250 to US$2,690."
+    ],
+    [
+     "about US$220 on the shared budget trip and US$300 to US$520 at mid-range",
+     "about US$300 to US$520 at mid-range"
+    ],
+    [
+     "A shared budget trip starts at US$880.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 13934,
+   "generic": true,
+   "pairs": [
+    [
+     "Budget trips may use a shared vehicle, which is cheaper but less flexible, so ask which one you are being quoted.",
+     "Some operators quote a shared vehicle, which is less flexible, so ask which one you are being quoted; every Divulge trip is private."
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 11915,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 15361,
+   "generic": true,
+   "pairs": [
+    [
+     "change your budget level",
+     "change your safari level"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 13942,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 16010,
+   "generic": true,
+   "pairs": [
+    [
+     "families on a budget",
+     "families watching costs"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 11520,
+   "generic": true,
+   "pairs": [
+    [
+     "Backpackers can give",
+     "Keen hikers can give"
+    ],
+    [
+     "5-day budget camping safari",
+     "5 Days Namibia Adventure"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 12877,
+   "generic": true,
+   "pairs": [
+    [
+     "Expect roughly US$200 to US$350 per person per day on a guided budget trip, and over US$700 at top lodges.",
+     "Expect mid-range lodge trips to cost well below the US$700 or more per person per day charged at top lodges."
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 13096,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 14960,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 16136,
+   "generic": true,
+   "pairs": [
+    [
+     "charge a camping fee instead, which our budget camping trip already includes.",
+     "charge a camping fee instead."
+    ],
+    [
+     "Four of our northern Tanzania trips include the crater, from a 5 day camping safari to an 8 day private route.",
+     "Several of our northern Tanzania trips include the crater, from a 5 day lodge safari to an 8 day private route."
+    ],
+    [
+     "the 5 Day Budget Tanzania Camping Safari from US$1,280 shows how the crater can still fit, because the shared vehicle spreads the US$295 fee across the group.",
+     "the 5 Days Northern Tanzania Safari from US$2,195 shows how the crater fits into a short private trip."
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 11517,
+   "generic": true,
+   "pairs": [
+    [
+     "suits families, budget-conscious travellers and anyone",
+     "suits families and anyone"
+    ],
+    [
+     "It suits budget travellers who want to sleep",
+     "It suits travellers who want to sleep"
+    ],
+    [
+     "Tanzania safari on a budget guide",
+     "Tanzania safari guide"
+    ],
+    [
+     "from simple Karatu lodges at the budget end to rim",
+     "from comfortable Karatu lodges to rim"
+    ]
+   ],
+   "drop": [
+    "Budget travellers usually skip Ngorongoro crater lodges on the rim"
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 11715,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 15873,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 13994,
+   "generic": true,
+   "pairs": [
+    [
+     "usually costs more per person than a shared budget trip, because you pay for the vehicle and guide on your own.",
+     "gives you the vehicle and guide to yourself, so the price reflects your own schedule and group size."
+    ],
+    [
+     "Our 4-day shared budget trip starts near about US$880, while the private 4-day trip starts",
+     "Our private 4-day trip starts"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 15716,
+   "generic": true,
+   "pairs": [
+    [
+     "Our shared 5 Day Budget Tanzania Camping Safari starts from about US$1,280, while our private 5 day lodge safari starts from about US$2,195.",
+     "Our private 5 day lodge safari starts from about US$2,195."
+    ],
+    [
+     "from about US$1,280 per adult, camping (<a href=\"https://divulgeadventures.com/trip/5-day-budget-tanzania-camping-safari/\">5 Day Budget Tanzania Camping Safari</a>)",
+     "not offered: every Divulge trip is private"
+    ],
+    [
+     "Our shared 5 Day Budget Tanzania Camping Safari starts from about US$1,280, while our private 5 day lodge safari starts from about US$2,190.",
+     "Our private 5 day lodge safari starts from about US$2,190."
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 13937,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 11769,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 12886,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 11794,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 14683,
+   "generic": true,
+   "pairs": [
+    [
+     "For safari holidays 2027 on a budget, the second week",
+     "For best-value safari holidays in 2027, the second week"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 15306,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 12078,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 15307,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 11639,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 13008,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 11782,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 13286,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 12522,
+   "generic": true,
+   "pairs": [
+    [
+     "roughly US$250-400 on a shared camping safari, US$350-800 with mid-range",
+     "roughly US$350-800 with mid-range"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 13920,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 15229,
+   "generic": true,
+   "pairs": [
+    [
+     "4 day budget safari to the Masai Mara and Lake Nakuru",
+     "private 4 day Naivasha, Nakuru and Masai Mara safari"
+    ],
+    [
+     "uses a shared 4",
+     "uses your own 4"
+    ],
+    [
+     "with a pop-up roof and simple tented camps.",
+     "with a pop-up roof and mid-range lodges."
+    ],
+    [
+     "The budget trip uses simple tented camps.",
+     ""
+    ],
+    [
+     "Our shared 4 day budget trip starts at US$880, while our private 4 day trip",
+     "Our private 4 day trip"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 15010,
+   "generic": true,
+   "pairs": [
+    [
+     "4 day budget Kenya safari to the Masai Mara and Lake Nakuru",
+     "private 4 day Naivasha, Nakuru and Masai Mara safari"
+    ],
+    [
+     "runs in a shared 4",
+     "runs in your own 4"
+    ],
+    [
+     "starts from US$880 per adult sharing",
+     "starts from US$1,627 per adult sharing"
+    ],
+    [
+     "5 day budget Tanzania camping safari",
+     "5 day northern Tanzania lodge safari"
+    ],
+    [
+     "starts from US$1,280 per adult sharing",
+     "starts from US$2,195 per adult sharing"
+    ],
+    [
+     "Going solo on a budget?",
+     "Going solo and watching costs?"
+    ],
+    [
+     "or sleeping in a budget camp where the gap is smaller",
+     "or choosing smaller mid-range camps where the gap is smaller"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 14618,
+   "generic": true,
+   "pairs": [
+    [
+     "5-day budget Namibia camping safari",
+     "5 Days Namibia Adventure"
+    ],
+    [
+     "camps at Sesriem by the gate;",
+     "stays at Namib Naukluft Lodge near the park;"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 15751,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 13298,
+   "generic": true,
+   "pairs": [
+    [
+     "which suits relaxed groups on a budget",
+     "which suits relaxed groups looking for value"
+    ],
+    [
+     "the budget level,",
+     "the safari level,"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 11505,
+   "generic": true,
+   "pairs": [
+    [
+     "Tanzania safari on a budget guide",
+     "Tanzania safari guide"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 16133,
+   "generic": true,
+   "pairs": [
+    [
+     "from about US$1,280 per adult for a 5-day camping safari to",
+     "from about US$2,195 per adult for a 5-day lodge safari to"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 10189,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 14932,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 16002,
+   "generic": true,
+   "pairs": [
+    [
+     "Couples on a budget who accept some rain",
+     "Couples who want low-season rates and accept some rain"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 16004,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 14686,
+   "generic": true,
+   "pairs": [
+    [
+     "A budget camping safari starts near about US$1,280, and",
+     "A private 5-day lodge safari starts near about US$2,195, and"
+    ],
+    [
+     "Budget camping starts near about US$1,280.",
+     "Private lodge safaris start near about US$2,195."
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 15719,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 15017,
+   "generic": true,
+   "pairs": [
+    [
+     "from about US$1,280 per adult for our 5-day camping safari and from about US$2,195 for 5 days in lodges",
+     "from about US$2,195 per adult for our 5-day lodge safari"
+    ]
+   ],
+   "drop": [
+    "On a tanzania safari from spain, the camping safari suits"
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 15308,
+   "generic": true,
+   "pairs": [
+    [
+     "from US$1,280 per adult for a 5 day camping safari, from US$2,195 for 5 days in mid-range lodges",
+     "from US$2,195 per adult for 5 days in mid-range lodges"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 14697,
+   "generic": true,
+   "pairs": [
+    [
+     "Budget camping starts near about US$1,280, and luxury lodges add",
+     "Luxury lodges add"
+    ]
+   ]
+  },
+  {
+   "type": "faq_replace",
+   "id": 11796,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 11799,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 14991,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 9911,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 13338,
+   "generic": true
+  },
+  {
+   "type": "faq_replace",
+   "id": 14711,
+   "generic": true
+  }
+ ]
+}

@@ -254,6 +254,47 @@ if ( ! function_exists( 'dvg_fix_apply' ) ) {
 			return dvg_fix_page_draft( $c );
 		}
 
+		if ( 'faq_replace' === $type ) {
+			// Replaces text inside the imported FAQ schema (_dvg_faq). pairs: [[find, replace], ...]; generic: also cheapest -> best-value.
+			$id  = isset( $c['id'] ) ? (int) $c['id'] : 0;
+			$faq = $id ? get_post_meta( $id, '_dvg_faq', true ) : '';
+			if ( empty( $faq ) || ! is_array( $faq ) ) {
+				return 'faq ' . $id . ': no FAQ schema.';
+			}
+			$pairs = isset( $c['pairs'] ) && is_array( $c['pairs'] ) ? $c['pairs'] : array();
+			$drop  = isset( $c['drop'] ) && is_array( $c['drop'] ) ? $c['drop'] : array();
+			$n     = 0;
+			$new   = array();
+			foreach ( $faq as $f ) {
+				foreach ( array( 'q', 'a' ) as $k ) {
+					$t = $f[ $k ];
+					foreach ( $pairs as $pr ) {
+						if ( is_array( $pr ) && 2 === count( $pr ) ) {
+							$t = str_replace( $pr[0], $pr[1], $t );
+						}
+					}
+					if ( ! empty( $c['generic'] ) ) {
+						$t = preg_replace( array( '/\b(is|are) cheapest\b/', '/\bthe cheapest\b/', '/\bThe cheapest\b/', '/\bCheapest\b/', '/\bcheapest\b/' ), array( '$1 the best value', 'the best-value', 'The best-value', 'Best-value', 'best-value' ), $t );
+					}
+					foreach ( $drop as $d ) {
+						$pos = strpos( $t, $d );
+						if ( false !== $pos ) {
+							$end = strpos( $t, '. ', $pos );
+							$t   = trim( substr( $t, 0, $pos ) . ( false === $end ? '' : substr( $t, $end + 2 ) ) );
+						}
+					}
+					$t = trim( preg_replace( '/ {2,}/', ' ', $t ) );
+					if ( $t !== $f[ $k ] ) {
+						$n++;
+					}
+					$f[ $k ] = $t;
+				}
+				$new[] = $f;
+			}
+			update_post_meta( $id, '_dvg_faq', $new );
+			return 'faq ' . $id . ': ' . $n . ' text(s) changed.';
+		}
+
 		if ( 'seo_meta' === $type ) {
 			return dvg_fix_seo_meta( $c );
 		}
