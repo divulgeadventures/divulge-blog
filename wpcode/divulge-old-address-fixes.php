@@ -8,6 +8,14 @@
 $dvg_old_map = array(
 	'/destination/mount-kilimanjaro/' => '/mount-kilimanjaro/',
 	'/destination/kilimanjaro/'       => '/mount-kilimanjaro/',
+	// 31 Dec 2026: budget trips retired (Divulge is private mid-range, luxury and premium only).
+	'/trip/4-day-budget-kenya-safari-masai-mara-lake-nakuru/' => '/trip/4-day-naivasha-nakuru-masai-mara-safari/',
+	'/trip/5-day-budget-tanzania-camping-safari/' => '/trip/5-days-northern-tanzania-safari/',
+	'/trip/5-day-budget-namibia-camping-safari/' => '/trip/5-days-namibia-adventure/',
+	'/trip/7-day-botswana-family-camping-safari/' => '/trip/7-day-moremi-khwai-and-savuti/',
+	'/trip/budget-rwanda-safari/' => '/trip/9-days-rwanda-safari/',
+	'/trip/3-day-budget-uganda-safari-murchison-falls/' => '/trip/8-day-luxury-uganda-gorilla-chimpanzee-safari/',
+	'/activities/budget-safaris/' => '/activities/luxury-safaris/',
 );
 $dvg_old_path = isset( $_SERVER['REQUEST_URI'] ) ? strtok( (string) $_SERVER['REQUEST_URI'], '?' ) : '';
 $dvg_old_path = rtrim( (string) $dvg_old_path, '/' ) . '/';
