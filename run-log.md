@@ -4,6 +4,10 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-31 18:48 | Nothing to do
+- Today's work is complete: 2 new posts (2026-12-31-2 tented-camp-vs-lodge, 2026-12-31-3 amboseli-vs-tarangire) and the daily refresh (kenya-fly-in-safari, done at 12:48). No catch-up owed (29 and 30 Dec each have 2 new posts). REFRESH_QUEUE.md still has todo rows, so the refresh is not paused.
+- Could not open: none.
+
 ## 2026-12-31 15:40 | Market agent asia-gulf
 - "Planning a Kenya Group Tour From India for Your Family, Friends or Society" https://divulgeadventures.com/kenya-group-tour-from-india/ (SEO title "Kenya Group Tour From India: Free 7th Place, Best Value"; queue row 23). Status publish, publish_at 2026-12-31 16:00 +03:00; review score 9; validate.py PASS (about 3,200 words). US$ only; links the 7 Day Amboseli-Naivasha-Nakuru-Mara (US$1,860) and 10 Day Amboseli-Nakuru-Mara (US$3,015) trips; Sopa circuit in the price table.
 - Row 22 (luxury kenya safari from india) set to skip: overlaps /luxury-kenya-safari-cost/ (published today by dach-nl-be) and /luxury-masai-mara-safari/. Queue had 3 todo rows, so 6 rows added first (25-30: eid safari kenya, masai mara migration package from dubai, kenya safari from oman, kuwait, bangalore, bahrain). Next row: 24, "kenya safari in may from india".
@@ -1000,39 +1004,3 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 - Images: featured + 4 body, all owner photos (Mara, Ngorongoro, Serengeti, Amboseli), none used in the last 14 days; 0 Unsplash; no captions or credits. Credit check: none in posts/market-*.json or rule files.
 - No indexing pause (latest GSC report 7 Dec). Catch-up: none owed (22 Dec even; 21 Dec has entries). Queue row 18 set to skip (overlaps /mount-kenya-climb/). 5 todo rows left.
 - Could not open: gov.uk Kenya entry requirements (fetch permission not answered); entry facts taken from etakenya.go.ke and the FCDO Tanzania page instead.
-
-## 2026-12-23 09:40 Trip Optimiser
-- Done (Rank Math 90+ pass, long-safari checks, existing files updated): 12 Day Magical Kenya & Tanzania Safari (7380, "12 day kenya tanzania safari", kenya-7380-12-day-kenya-and-tanzania-safari.json), 8 Day Midrange Tanzania Safari (9532, "8 day midrange tanzania safari", tanzania-9532-8-day-midrange-tanzania-safari.json). Both pass validate_trip.py and trip_rankmath_check.py (about 5,020 and 3,930 words; density 0.66% and 0.71%). 7380's old keyword had "and", which is not in the slug. Slugs unchanged, no force_slug.
-- Catch-up: none owed (22 Dec has 3 Trip Optimiser runs).
-- Long-safari checks (owner, 22 Dec): one best-season answer everywhere in the new text (7380 July to October; 9532 June to October); price in text = price box, all three tiers named, "6 guests, low season" stated; "price on request" removed from 7380; who it suits and what changes between levels; entry-rules FAQ (Kenya eTA + Tanzania visa for 7380, Tanzania visa for 9532) and a deposit and payment FAQ (30% to 40%, balance 2 to 4 weeks before, terms page link); WhatsApp and quote links in the first third and in the price box. FAQs cut to 5 each (validate_trip.py allows 4-5); the families answer moved into the overview.
-- Photos: 7380 7 owner + 0 Unsplash (featured Mara wildebeest, 6 gallery kept from the old file with flamingos at Lake Nakuru replacing the Amboseli elephants, which moved into the overview with the Mara River crossing photo). 9532 6 owner + 0 Unsplash, plus 2 in the overview (Tarangire elephants, crater rhinos). Chosen from titles and alt text, not viewed. No credits; WhatsApp CTA uses the green-logo pill.
-- Fixed:
-  - 7380 itinerary (new `itinerary` field, word for word except the fixes): day 1 "overnight Jacaranda Hotel" -> "overnight at Jacaranda Hotel."; day 2 "n ature"; day 3 "Masai Village; Immerse" -> "Maasai village. Immerse", title "National park"; "Prideinn" -> "PrideInn" (days 3, 4); day 4 "overs you" -> "offers you", unclosed "(Mara River."; day 5 "1000hr" -> "10:00"; day 6 said "two full days" in the Serengeti but there is one, and named meerkats, which do not live in the Serengeti (now dwarf mongooses); day 11 title "national Park"; missing full stops after lodge names.
-  - 9532 itinerary (new `itinerary` field): "Diner" (days 1, 6), stray closing quote, "Your adventure of your", "Around day time", day 4 named no overnight (now "Dinner and overnight at Moyo Tented Camp, Serengeti." as on day 3 and the FAQ), "you will be able to spot the rhino" -> "may be able", "worldwide known", "vehicle Later afternoon", "Tulia Hotel and SPA", "markinghte end if your", day titles "Arusha- Tarangire", "Park-Serengeti", "Park-Ngorongoro", "The Hadzabe".
-  - Old overviews: 7380 said "the price is on request" and gave January to June as best season; replaced. External official links added (KWS, TANAPA, NCAA) without a "checked" date, as the sites could not be opened.
-  - No wrong tags seen on either page or their Related Trips cards (9538, Shimba Hills day trip, 11820, 6 day northern Tanzania, 11846, 9 day Lemosho). 9532 title double space is already in fixes/2026-12-22-03.
-- Price tiers: the live price list could not be opened (permission request not answered), so no new tiers this run; the 20 Dec 14:30 run found no untiered trips left. Both trips this run already have tiers.
-- OWNER to decide:
-  - 7380: the trip facts box still says "Best season: January - June" (the importer cannot change trip facts). Please change it to July - October to match the new overview and FAQ.
-  - 7380 day 11: the page text names Jacaranda Hotel (as on day 1); the site copy does not show which hotel the day 11 link points to, so please check it on the live page.
-  - 7380 includes list says "3 Jeeps"; fine for a group, but odd for a 2-6 person private trip priced on one vehicle.
-- Could not open: https://divulgeadventures.com/wp-json/dvg/v1/trip-prices, https://www.tanzaniaparks.go.tz/, https://www.kws.go.ke/, https://www.ncaa.go.tz/ (permission requests not answered).
-- Next: R74 8-days-tanzania-zanzibar-classic-safari-beach (6840), R72 amboseli-nakuru-masai-mara-safari (7356).
-
-## 2026-12-23 08:59 | New post 2
-- "A Kenya and Rwanda Safari Puts the Mara and the Mountain Gorillas a 90-Minute Flight Apart" https://divulgeadventures.com/kenya-and-rwanda-safari/ (SEO title "Kenya and Rwanda Safari: 3 Best Routes With Gorillas"). Kenya (with Rwanda add-on), Safari Planning Tips; LEADS FIRST group 1 combo row KE-248. Status publish, review score 9, scheduled 2026-12-23 10:00 +03:00; about 2,780 words; validate.py PASS. Numbered 2 because the owner's guest post (2026-12-23-3, private-vs-group-safari) counts as one of today's files; no catch-up owed (21 and 22 Dec both had 2+ posts).
-- Trips linked with From prices: 7 day Amboseli, Naivasha, Nakuru and Masai Mara safari (US$2,711, in the second paragraph), 4 day Rwanda double gorilla trek (US$4,300), 6 day Rwanda gorilla and wildlife safari; quote form before halfway. Facts (checked December 2026): permit US$1,500, minimum age 15, 8 per group, 7:00 Kinigi briefing (RDB); 30% Nov-May discount with 2 nights Akagera/Nyungwe (RDB); yellow fever certificate required arriving from Kenya (Rwanda Biomedical Centre); malaria (TravelHealthPro); 35 NBO-KGL flights a week, about 1h30 (flightconnections); Mara 2026 fees (The Kenya Times, Narok County). Field notes used: holiday supplements, guide languages.
-- Skipped bank rows: TZ-084 tanzania and zanzibar holiday (covered by /tanzania-safari-and-zanzibar/, a refresh row), KE-042 kenya safari guide (covered by /kenya-safari-holidays/ and /first-kenya-safari/), KE-080 kenya safari and dubai stopover (taken by markets/queue-asia-gulf.md).
-- Images: owner featured + 5 body images, all owner photos (Mara game viewing, Volcanoes gorilla, golden monkey, Kigali skyline, Akagera zebras), 0 Unsplash. No credits.
-- Could not open: https://www.kws.go.ke/ and https://migration.gov.rw/visa-on-arrival (permission requests not answered); https://www.flightsfrom.com/NBO-KGL (client error). No East Africa Tourist Visa or eTA price is stated because no official page with the fee could be opened this run.
-
-## 2026-12-23 07:55 | Market agent us-canada
-- "How Much Does a Kenya and Tanzania Safari Cost Once Both Borders Are Priced In?" https://divulgeadventures.com/kenya-and-tanzania-safari-cost/ (queue row 0 LEADS, focus keyword "kenya and tanzania safari cost"; no TOPIC_BANK match). Status publish, scheduled 2026-12-23 09:00 +03:00; review score 9; validate.py PASS.
-- Prices from our 7, 10, 12 and 15 day Kenya and Tanzania trip pages (per-day rates worked out), both countries' park fees per route and season, US/Canada extras; links the 10 day (US$4,770) and 7 day (US$2,540) trips in the second paragraph and the quote form before halfway. Field note used: 2026-12-21 holiday supplements.
-- Images: featured + 4 body, all owner photos (none used in the last 14 days), 0 Unsplash; no captions or credits. Credit check: no rule file or validate.py requires a credit; no posts/market-*.json has one. No indexing pause (latest GSC report 7 Dec). No catch-up owed (21 Dec done, 22 Dec is even).
-- Could not open: KWS conservation fee PDF (served an HTML page; fees reused from the 8 Dec kenya-safari-cost refresh, checked December 2026). Next queue row: 0, 8 day tanzania safari itinerary.
-
-## 2026-12-22 23:35 | Owner session: refresh queue reordered from Search Console
-- REFRESH_QUEUE.md now starts with six Kenya and Tanzania posts that are close to ranking for booking searches: tanzania-safari-and-zanzibar, amboseli-national-park, safari-from-mombasa, masai-mara-safari-cost, zanzibar-holidays, kenya-safari-in-december.
-- Correction: the 7 day river crossing and 10 day Zanzibar trip pages are not close to page 1; their impressions were brand searches.
-
