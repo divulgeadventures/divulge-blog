@@ -516,3 +516,4 @@ EXISTING CONTENT SCORES (owner, 7 Dec 2026): published posts and pages that scor
 - https://divulgeadventures.com/samburu-and-masai-mara-itinerary/ (samburu and masai mara itinerary)
 - https://divulgeadventures.com/kenya-or-botswana-safari/ (kenya or botswana)
 - https://divulgeadventures.com/walking-safari-in-kenya/ (walking safari in kenya)
+- https://divulgeadventures.com/tented-camp-vs-lodge/ (tented camp vs lodge)

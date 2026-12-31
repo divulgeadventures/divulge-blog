@@ -3,6 +3,13 @@
 Every run of the Divulge daily blog task adds a short entry at the TOP of this list (newest first): when it ran, what it did, the post title and link, and any links or pages it could not open. A day with fewer than 4 entries means some runs did not finish.
 
 ---
+## 2026-12-31 08:48 | New post 2
+- "Tented Camp vs Lodge in Kenya, Decided by Sleep, Budget and Who Travels With You" https://divulgeadventures.com/tented-camp-vs-lodge/ (SEO title "Tented Camp vs Lodge in Kenya: 7 Honest Trade-Offs"). Kenya, Safari Planning Tips; LEADS FIRST group 2 core row KE-028 (P1 85). Status publish, review score 9, scheduled 2026-12-31 10:00 +03:00; validate.py PASS. Numbered 2 because 2026-12-31-3 (amboseli-vs-tarangire, group 1 comparison) already counts as one of today's posts; no catch-up owed (29 and 30 Dec both have 2 new posts).
+- Trips linked: 6 Day Amboseli and Masai Mara Safari (US$2,620 Mid-range, US$3,650 Luxury), 6 Day Samburu and Mara Fly-in Safari (US$2,820), 7 Day Kenya Honeymoon Safari (US$2,850). Facts: Mara Serena Safari Lodge details from its own site (checked today); Mara US$100/US$200 and Amboseli US$90 fees as checked in December 2026 (official pages blocked today, see below). Field notes: holiday supplements, guide languages.
+- Images: featured + 4 body, all owner photos (sizes checked, 1300 px+), 0 Unsplash (connector failed to connect). No tent photo exists in the Media Library; OWNER: photos of tents and lodge rooms from our camps would help. No credits.
+- Skipped: TZ-052 "serengeti in march", TZ-060 and TZ-064 (Tanzania in February/March) as covered by /tanzania-safari-in-february-and-march/ and /tanzania-easter-safari/.
+- Could not open: tanzaniaparks.go.tz, ncaa.go.tz, ashnilhotels.com Ashnil Mara Camp page, kws.go.ke fee PDF (permission requests not answered).
+
 ## 2026-12-31 07:45 | Market agent us-canada
 - Post: "Planning Your First Tanzania Safari From the US, One Decision at a Time" https://divulgeadventures.com/first-tanzania-safari/ (queue row 27, SEO title "First Tanzania Safari: 6 Honest Choices to Get Right"). Status publish, scheduled 2026-12-31 08:00 Nairobi, review score 9, about 2,970 words, passes validate.py.
 - Links the 8 Day Midrange Tanzania Safari (from US$2,725; Luxury US$4,170, Premium US$6,430), 6 Days Northern Tanzania (US$2,649), 11 Days Tanzania and Zanzibar (US$3,908) and 5 Days Northern Tanzania (US$2,195); quote link in paragraph 2. Facts: State Department Level 2 (Oct 16, 2026; Level 3 Mtwara only) re-checked today; visa US$100, insurance US$44, TANAPA and NCAA fees, KLM routes as checked in Oct/Dec 2026. Field note: 2026-12-21 holiday supplements.
@@ -996,37 +1003,3 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 - New change type tier_lead in wpcode/divulge-site-fixes.php (NOT LIVE until pasted); fixes/2026-12-22-04-luxury-trips-lead-price.json is applied right after that.
 - Trip Optimiser: on 8080 and 9538 the lead price is the Luxury one; keep it in the title, meta, overview and FAQs.
 
-## 2026-12-22 22:40 | Owner session: push for long Kenya and Tanzania safari leads
-- wpcode/divulge-lead-boost.php (NOT LIVE until the owner pastes it in WPCode): homepage slider features six Kenya and Tanzania safaris of 7 to 12 days (replacing Rwanda and Uganda); matching trips on blog posts are 4 days or more, longer ones first, no climbs unless the post is about climbing, shown about halfway down; "the price is on request" becomes the live From price; booking and payment summary on trips of 4+ days (from the Terms page).
-- TRIP_QUEUE.md: ten long safaris moved to the top with extra lead checks.
-- MARKET_AGENT.md and the five market queues: buying topics only, 8 new long-itinerary and cost rows; general-information rows put on hold.
-- fixes/2026-12-22-03-long-trip-titles.json: titles of 9532 (double space) and 8068 (retry; the & was stored as &amp;).
-- Why: 587 clicks in 28 days, 40% from Kenya, top page is team building; no trip page had more than 2 clicks.
-- Could not open: none.
-
-## 2026-12-22 20:45 | Owner follow-up: 9538 luxury, 8068 title and day tabs
-- 9538 "8 Day Tanzania Luxury Safari" (owner: make it luxury, lead with the Luxury price): itinerary lodges changed to Arusha Coffee Lodge (night 1), Tarangire Treetops (2), Four Seasons Safari Lodge Serengeti (3-4), Lemala Ngorongoro Tented Camp (5), The Manor at Ngorongoro, Karatu (6), Gran Meliá Arusha (7). Overview, FAQ, meta and price box now lead with USD 3,588 (Luxury); Premium Luxury 5,860 and the mid-range version 2,160 are still mentioned. Tiers unchanged. Both checks PASS.
-- 8068 "8 Day Tanzania Safari; Tarangire, Manyara, Serengeti, & Crater": title corrected to "8 Day Tanzania Safari: Tarangire, Manyara, Serengeti and Ngorongoro Crater" (fixes/2026-12-22-02-tanzania-8068-title.json, slug unchanged). The "Day 05 & 06" tab split into Day 5 and Day 6 (8 tabs), `duration` 8 and `nights` 7 set in the trip file so the card no longer says 9 days. Typos fixed ("walk ou", "exit Arush", "descent into", "Three full days" on day 4). validate_trip.py PASS. R64 (its Rank Math 90+ pass) still todo.
-- OWNER: the luxury lodge rates (Four Seasons, Lemala, Treetops) are likely above the USD 350 per night the Luxury tier assumes; check the USD 3,588 price. 9538 includes list still says "Local flight to Zanzibar" and "2nights in Arusha".
-- Other trips with a tab covering 2+ days: 11-day-kenya-special-five-and-big-five, 5-day-black-leopard-rhino-photo-safari, 7-day-best-of-solio-game-reserve-naivasha-and-masai-mara-triangle, 7-day-luxury-mara-river-crossing-safari, 7-day-moremi-khwai-and-savuti, 7-days-masai-mara-kenya-safari, 8-days-moremi-and-northern-exploration, 8-days-tanzania-zanzibar-classic-safari-beach, amboseli-nakuru-masai-mara-safari, sopa-lodges-circuit-amboseli-to-mara, tanzania-and-zanzibar-safari, tanzania-safari-zanzibar-beach-safari, tarangire-ngorongoro-serengeti-safari. Not changed yet.
-
-## 2026-12-22 20:15 Trip Optimiser
-- Done (Rank Math 90+ pass, existing files updated): 8 Days Great Migration Northern Tanzania (9539, "great migration northern tanzania", tanzania-9539-8-day-northern-tanzania-great-migration-safari.json), 8 Day Tanzania Luxury Safari (9538, "luxury safari in tanzania", tanzania-9538-8-day-serengeti-ngorongoro-and-lake-eyasi-safari.json). Both pass validate_trip.py and trip_rankmath_check.py (density 0.64% each). Old keywords used words not in the slugs; new ones use only slug words. Slugs unchanged, no force_slug.
-- Catch-up: none owed (21 Dec has 3 Trip Optimiser runs).
-- Prices as shown on the pages (tiers already set): 9539 from USD 2,526 (Luxury 3,970, Premium Luxury 6,240); 9538 from USD 2,160 (Luxury 3,588, Premium Luxury 5,860). Price boxes now show all three tiers with the "budget friendly" wording.
-- Photos: 9539 7 owner + 0 Unsplash (featured: wildebeest in the Serengeti), plus 2 owner photos in the overview (elephants with baobabs, two rhinos in the crater); the old low-resolution Unsplash baobab photo replaced by the owner's Media Library copy. 9538 7 owner + 0 Unsplash (featured: Tarangire elephants), plus 2 in the overview (Tarangire elephants, crater walls); "mara-wildebeest-migration-1.jpg" dropped (file name says Mara, trip is Tanzania) for the Serengeti herd photo. Chosen from titles and alt text, not viewed. No credits; WhatsApp CTA uses the green-logo pill (TEMPLATE.md).
-- Fixed:
-  - 9539 itinerary (new `itinerary` field, word for word except the fixes): day 2 "picinic" -> "picnic", "Farm of dream Lodge" -> "Farm of Dreams Lodge" (as in the page's own FAQ); day 3 ended with a bare "Moyo tented Camp", now "Dinner and overnight at Moyo Tented Camp."; day 4 "Moyo tented camp Serengeti" -> "Dinner and overnight at Moyo Tented Camp, Serengeti."; "Serengeti`s Name ... Therefore is home ... a lots" (days 4 and 6), "hippo's", "many others species", stray capitals and spaces, day 8 "vary much an equivalent way" and "purchasable by maker himself".
-  - 9539 title "8 Days  Great Migration Northern Tanzania" had a double space: fixes/2026-12-22-01-great-migration-title-space.json.
-  - 9538 itinerary (new `itinerary` field): "your will be received", "explore the cit.", "Africa.You", "Diner" (days 1 and 6), "pastures.Dinner", the garbled day 4 opening, "Later afternoon", "Raha wildlife resort" capitals.
-  - FAQ answers wrapped in <p> on both; old overviews linked no official source (TANAPA and NCAA added).
-  - No wrong tags seen on either page or their Related Trips cards (8068, 9481, 13079, Kilimanjaro Machame, 7 day Amboseli-Ngorongoro).
-- Price tiers: the live price list could not be opened (permission request not answered), so no new tiers this run; the 20 Dec 14:30 run found no untiered trips left.
-- OWNER to decide:
-  - 9538 "8 Day Tanzania Luxury Safari": the named lodges (Seronera Wildlife Lodge, Marera Mountain View, Kitela, Manyara Secret, Raha, Melia Arusha) are mid-range, not luxury. The overview now says these are the mid-range level and the Luxury tier upgrades them; please name the Luxury-level lodges or rename the trip.
-  - 9538 includes list says "Local flight to Zanzibar" and "2nights in Arusha", but the trip ends at Kilimanjaro Airport on day 8 with Zanzibar only as an extension, and only night 7 is clearly in Arusha (night 1 is Raha Wildlife Resort). Please confirm the includes; the overview does not mention the Zanzibar flight.
-  - 9538 keyword "luxury safari in tanzania" is close to the post "luxury-tanzania-safari" ("luxury tanzania safari"); the slug left no other choice. The trip page links to that post.
-  - 8068 "8 Day Tanzania Safari; Tarangire, Manyara, Serengeti, & Crater" shows "Duration 9 Days" on its Related Trips card but its itinerary is 8 days (queued as R64).
-- Checks: no fee figure quoted; TANAPA and NCAA linked without a "checked" date (not opened this run). Imports not yet checked on the live site.
-- Could not open: https://divulgeadventures.com/wp-json/dvg/v1/trip-prices, https://www.tanzaniaparks.go.tz/, https://www.ncaa.go.tz/ (permission requests not answered).
-- Next: R52 8-day-midrange-tanzania-safari (9532), R53 tanzania-safari-zanzibar-beach-safari (9527).

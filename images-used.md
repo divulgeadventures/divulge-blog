@@ -1930,3 +1930,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2026/10/wildebeest-and-zebras-grazing-on-the-serengeti-plains.jpg | first-tanzania-safari
 2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2026/05/white-sand-beach-with-palm-trees-and-a-wooden-pier-in-zanzibar.jpg | first-tanzania-safari
 2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2026/10/tanzania-spectacular-impala-scaled.jpg | first-tanzania-safari
+2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2026/05/masai-mara-accommodations-angama-mara-premium-lodge-3-1-scaled.jpg | tented-camp-vs-lodge
+2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2026/09/The-olpejeta-safari-cottages.jpeg | tented-camp-vs-lodge
+2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2026/11/divulge-adventures-masai-mara-national-reserve-narok-county-kenya-africa-45_4_11zon.jpg | tented-camp-vs-lodge
+2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2025/11/divulge_adventures_safari-31-8-scaled.jpg | tented-camp-vs-lodge
+2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2025/12/4527-x-2741divulge_adventures_1-2-scaled.jpg | tented-camp-vs-lodge
