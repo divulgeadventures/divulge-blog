@@ -1,0 +1,10 @@
+{
+ "note": "Positioning 31 Dec 2026, second sweep: FAQ schema text to match cleaned posts.",
+ "changes": [
+  {"type": "faq_replace", "id": 12513, "pairs": [["about US$150-300 per person per day on a budget shared trip, US$300-600 mid-range", "about US$300-600 per person per day mid-range"]]},
+  {"type": "faq_replace", "id": 12587, "pairs": [["costs roughly US$3,300-4,300 per person on a budget, US$4,800-6,800 mid-range and US$8,500", "costs roughly US$4,800-6,800 per person mid-range and US$8,500"]]},
+  {"type": "faq_replace", "id": 12086, "pairs": [["costs roughly US$3,000-4,000 per person on a budget, US$4,500-6,500 mid-range and US$8,000", "costs roughly US$4,500-6,500 per person mid-range and US$8,000"]]},
+  {"type": "faq_replace", "id": 12519, "pairs": [["costs about US$150-300 per person per night on a budget Kasane trip, US$300-700 mid-range", "costs about US$300-700 per person per night mid-range"]]},
+  {"type": "faq_replace", "id": 13005, "pairs": [["If budget is tight, a mobile camping trip in Moremi or a short mokoro camping trip from Maun gives you the Delta for a fraction of private concession rates.", "A mobile safari in Moremi or a mokoro trip from Maun is another way to experience the Delta."]]}
+ ]
+}
