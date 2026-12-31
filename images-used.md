@@ -1935,3 +1935,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2026/11/divulge-adventures-masai-mara-national-reserve-narok-county-kenya-africa-45_4_11zon.jpg | tented-camp-vs-lodge
 2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2025/11/divulge_adventures_safari-31-8-scaled.jpg | tented-camp-vs-lodge
 2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2025/12/4527-x-2741divulge_adventures_1-2-scaled.jpg | tented-camp-vs-lodge
+2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2026/02/Ghost-of-Giza.jpg | kenya-vs-south-africa-safari
+2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2026/10/tipping-in-kenya.jpg | kenya-vs-south-africa-safari
+2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2026/10/reticulated-giraffe-in-the-shade-of-an-acacia-tree-in-northern-kenya.jpg | kenya-vs-south-africa-safari
+2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2026/02/Mara-Wildebeest-Migration.jpg | kenya-vs-south-africa-safari
+2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2026/12/malindi-travel-guide.jpg | kenya-vs-south-africa-safari

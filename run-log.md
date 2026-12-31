@@ -4,6 +4,14 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-31 10:05 | Market agent uk-ie-au-nz
+- Post: "Torn Between Kenya and South Africa? How Wildlife, Flights and Costs Compare for a Week on Safari" https://divulgeadventures.com/kenya-vs-south-africa-safari/ (queue row 25, new; SEO title "Kenya vs South Africa Safari: Best Pick for 7 Days"). Status publish, scheduled 2026-12-31 11:00 Nairobi, review score 9, about 2,830 words, validate.py PASS.
+- Queue: rows 22, 23 and 24 marked skip (each overlaps 2-3 published posts; indexing brake), so 6 new rows added (25-30, from TOPIC_BANK KE-249, KE-048, TZ-039, KE-044, TZ-019, TZ-197); KE-249 marked done in TOPIC_BANK.csv. Next row: 26, 5 day kenya safari itinerary.
+- Links the 7 Day Amboseli, Naivasha, Nakuru and Masai Mara safari (from US$1,860), 7 Day Tsavo and Watamu (US$1,610) and 11 Day Special Five and Big Five (US$4,435); quote link in paragraph 2. New facts checked today: SANParks Kruger international fee 2026-27 (converted to about US$39 at the 29 Dec Bank of England rate), Heathrow-Johannesburg nonstop 11h05, NHS Fit for Travel South Africa malaria areas. Kenya facts (Mara fee, eTA, Heathrow-Nairobi, NHS Kenya) as checked in December 2026. Field notes: holiday supplements, Kenya coast beach hotels.
+- Images: featured + 4 body, all owner photos (sizes checked; featured 1600x1067), 0 Unsplash (connector failed to connect). No photo credits; validate.py already rejects credits and no market post has credit captions.
+- Catch-up check: 29 Dec has a uk-ie-au-nz entry and 30 Dec is even, so none owed. Indexing brake: 28 Dec gsc-weekly report has no indexing warning.
+- Could not open: fitfortravel.nhs.uk Kenya page (permission request not answered; December 2026 check from earlier posts used), flightsfrom.com.
+
 ## 2026-12-31 09:15 Trip Optimiser
 - Trip queue finished: no rows with status `todo` left in TRIP_QUEUE.md. No trip files written or changed.
 - Price tiers: paused, no new trips (highest trip ID in site-data/trips.json is 14877).

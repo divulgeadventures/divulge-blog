@@ -357,3 +357,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-12-30 | REFRESH | Accommodation Guide | amboseli lodges | amboseli-lodges
 2026-12-31 | MARKET us-canada | Safari Planning Tips | first tanzania safari | first-tanzania-safari
 2026-12-31 | Kenya KE-028 | Safari Planning Tips | tented camp vs lodge | tented-camp-vs-lodge
+2026-12-31 | MARKET uk-ie-au-nz | Safari Planning Tips | kenya vs south africa safari | kenya-vs-south-africa-safari

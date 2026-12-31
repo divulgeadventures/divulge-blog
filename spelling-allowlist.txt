@@ -234,3 +234,4 @@ qar
 colobridges
 flynas
 iqama
+kruger

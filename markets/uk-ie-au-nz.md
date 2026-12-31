@@ -1,5 +1,6 @@
 # UK, Ireland, Australia & NZ market agent reports (newest first)
 
+2026-12-31: https://divulgeadventures.com/kenya-vs-south-africa-safari/ (kenya vs south africa safari), score 9
 2026-12-29: https://divulgeadventures.com/when-to-book-a-safari/ (when to book a safari), score 9
 - Owner answers (30 Dec) to the 29 Dec to-dos: (1) no booking-deadline lines on trip pages, do not suggest them again; (2) yes, email past UK and Irish enquirers in January about summer 2027 Mara camps (draft being prepared); (3) use the latest Terms and Conditions everywhere: How to Book page fix (fixes/2026-12-30-05), trip-page booking box in wpcode/divulge-lead-boost.php (owner to re-paste), and the post refreshed.
 2026-12-27: https://divulgeadventures.com/tanzania-easter-safari/ (tanzania easter safari), score 9
