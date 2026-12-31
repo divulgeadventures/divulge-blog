@@ -1946,3 +1946,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2026/05/hot-air-baloon-safari.jpg | luxury-kenya-safari-cost
 2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2026/11/girls-trip-to-kenya-12.jpg | luxury-kenya-safari-cost
 2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2026/11/safari-net-rates-for-travel-agents.jpg | luxury-kenya-safari-cost
+2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2025/11/4527-x-2741divulge_adventures_1-19-scaled.jpg | kenya-fly-in-safari
+2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2026/10/male-lion-walking-across-the-plains-of-the-masai-mara.jpg | kenya-fly-in-safari
+2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2026/10/elephant-herd-walking-in-front-of-kilimanjaro.jpg | kenya-fly-in-safari
+2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2026/01/6000-x-4000divulge_adventures-40-1-scaled.jpg | kenya-fly-in-safari
+2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2025/11/beisa-oryx-at-lewa-conservancy-with-mount-kenya-in-the-background.jpg | kenya-fly-in-safari

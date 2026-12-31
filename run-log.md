@@ -4,6 +4,12 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2026-12-31 12:48 | Refresh
+- "How a Kenya Fly-In Safari Turns Long Road Days Into Short Hops Between Parks" https://divulgeadventures.com/kenya-fly-in-safari/ (SEO title "Kenya Fly-In Safari: 5 Best Routes, Prices From US$1,100"; REFRESH_QUEUE Part 0 row, GSC CTR fix). Kenya, Safari Planning Tips; review score 9; validate.py PASS (about 2,900 words). Today's 2 new posts were already done (12-31-2 and 12-31-3) and no catch-up was owed (29 and 30 Dec have 2 each), so this run did the refresh.
+- Added a 5-route table (Mara, Amboseli, Samburu, Lewa/Laikipia, Diani) with flight times and Divulge From prices, a trip price table (US$1,100-US$2,830 mid-range, from site-data trip pages; 7 and 9 day fly-in pages were blocked in the snapshot so no price quoted for them), Airkenya baggage terms (15 kg incl. 5 kg hand, US$5/kg excess, free storage), Safarilink Mara departures, Mara/Amboseli/Samburu/Ol Pejeta fees (checked Dec/Oct 2026). Removed the unsourced "4.7 on SafariBookings" line and the generic "why book" section. Field notes: Samburu-Mara flights, Samburu fee, holiday supplements.
+- Images: 5 body images, all owner photos (sizes checked, 1080-2048 px wide; aircraft photo shows only Divulge branding); 0 Unsplash (connector failed to connect). Featured image unchanged. No credits.
+- Could not open: flysafarilink.com Amboseli, Samburu and baggage pages (bot check); flightsfrom.com WIL-NYK; site-data trip text for 3-day-masai-mara, 3-day-lewa, 7-day-luxury and 9-day fly-in trips (blocked in the snapshot).
+
 ## 2026-12-31 11:50 | Market agent dach-nl-be
 - "What a Luxury Kenya Safari Really Costs When You Step Up From Mid-Range Camps" https://divulgeadventures.com/luxury-kenya-safari-cost/ (SEO title "Luxury Kenya Safari Cost: What the Best Camps Really Add"; queue row 28, focus keyword refined to "luxury kenya safari"; TOPIC_BANK KE-215 marked done). Status publish, scheduled 2026-12-31 12:00 +03:00; review score 9; validate.py PASS (about 3,000 words). US$ only.
 - Prices for 8 Kenya trips at Luxury / Premium Luxury from site-data (4 Day Mara Flight US$2,550/3,520 up to 11 Day Special Five US$6,490/9,730); road vs fly-in comparison; Narok County, KWS fee PDF, etakenya.go.ke and NHS Fit for Travel linked (December 2026 checks). Field notes: Samburu fee, Samburu-Mara flights, holiday supplements, coast hotels, guide languages.
@@ -1009,19 +1015,4 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 ## 2026-12-22 23:35 | Owner session: refresh queue reordered from Search Console
 - REFRESH_QUEUE.md now starts with six Kenya and Tanzania posts that are close to ranking for booking searches: tanzania-safari-and-zanzibar, amboseli-national-park, safari-from-mombasa, masai-mara-safari-cost, zanzibar-holidays, kenya-safari-in-december.
 - Correction: the 7 day river crossing and 10 day Zanzibar trip pages are not close to page 1; their impressions were brand searches.
-
-## 2026-12-22 22:58 | Owner session: website changes for more enquiries
-- wpcode/divulge-lead-boost.php (NOT LIVE until pasted): short quote form near the top of trip pages and under the matching trips on blog posts; booking terms moved below the trip's enquiry form; Kenya and Tanzania pages list 7 to 12 day safaris first; quote emails say which page they came from.
-- fixes/2026-12-22-05-quote-page-wording.json (applies by itself): quote page wording (24 hours, free, no obligation) and the homepage "Plan My Safari" button now opens the quote form.
-
-## 2026-12-22 22:55 | Owner session: lead topics widened
-- Owner: posts are for people planning, searching for and intending to book a Kenya or Tanzania safari of 4+ days, not only choosing and pricing. MARKET_AGENT.md and CONTENT_MAP.md updated (when to go, how many days, where to stay by area, getting there and how to book now fit). Two held rows are back: kenya election 2027 travel, kenya safari and dubai stopover.
-
-## 2026-12-22 22:50 | Owner session: daily blog task also on lead topics
-- CONTENT_MAP.md "How to pick today's post": new LEADS FIRST rule (Kenya and Tanzania itineraries, costs, comparisons, safari and beach, from-country posts only). It pauses owner ideas, the daily group post and lodge or park guides until the owner lifts it. Same rule as the market agents.
-
-## 2026-12-22 22:45 | Owner session: Luxury price leads on two luxury trips
-- Owner: 8080 "7 Day Luxury Mara River Crossing Safari" leads with Luxury (USD 2,850), not Mid-range (USD 1,620). Same change for 9538 "8 Day Tanzania Luxury Safari" (USD 3,588), which the owner had already asked to lead with Luxury but still showed USD 2,160 in its headline price. All three levels stay bookable.
-- New change type tier_lead in wpcode/divulge-site-fixes.php (NOT LIVE until pasted); fixes/2026-12-22-04-luxury-trips-lead-price.json is applied right after that.
-- Trip Optimiser: on 8080 and 9538 the lead price is the Luxury one; keep it in the title, meta, overview and FAQs.
 
