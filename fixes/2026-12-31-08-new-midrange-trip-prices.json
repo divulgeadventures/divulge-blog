@@ -1,0 +1,9 @@
+{
+ "note": "New mid-range trips replacing retired budget ones (owner 31 Dec 2026). Rwanda: 9 Days Rwanda Safari mid-range US$4,920 (same lodges) + 1 extra Volcanoes night, Bisoke US$75, golden monkeys US$100, 1 vehicle day. Murchison: Pakuba Safari Lodge 2 nights, UWA fees, Nile launch, Ziwa, private 4x4 for two. Tiers by the quick method (+190 / +490 per lodge night x 1.08).",
+ "changes": [
+  {"type": "trip_price", "id": 16417, "source_trip": 8080, "price": 5390},
+  {"type": "trip_tiers", "id": 16417, "source_trip": 8080, "mid": 5390, "luxury": 7240, "premium": 10160},
+  {"type": "trip_price", "id": 16419, "source_trip": 8080, "price": 960},
+  {"type": "trip_tiers", "id": 16419, "source_trip": 8080, "mid": 960, "luxury": 1380, "premium": 2020}
+ ]
+}
