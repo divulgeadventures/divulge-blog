@@ -1,119 +1,121 @@
-{
- "key": "new-midrange-rwanda-10d",
- "title": "10 Day Rwanda Safari: Gorillas, Chimpanzees, Akagera and Lake Kivu",
- "slug": "10-day-rwanda-gorilla-chimpanzee-safari",
- "focus_keyword": "10 day Rwanda safari",
- "rank_math_title": "10 Day Rwanda Safari: Best Gorillas, Chimps and Big Five",
- "rank_math_desc": "10 day Rwanda safari in mid-range lodges: Akagera Big Five, Nyungwe chimps, Lake Kivu, a gorilla trek, Mount Bisoke and golden monkeys. From USD 5,390.",
- "post_content": "<p>This 10 day Rwanda safari covers all four of Rwanda's highlights in comfortable mid-range lodges, with your own 4x4 and driver guide.</p>",
- "overview": "<p>This 10 day Rwanda safari covers all four of Rwanda's highlights in comfortable mid-range lodges, with your own 4x4 and driver guide throughout. You start with a Lake Ihema boat cruise and a Big Five game drive in Akagera, track chimpanzees and walk the canopy walkway in Nyungwe, cruise Lake Kivu, then spend three nights at the foot of the Virunga volcanoes for a gorilla trek, the Mount Bisoke crater hike and golden monkeys.</p><h2>Who this Rwanda safari suits</h2><p>It suits first-time visitors who want gorillas and classic wildlife in one private trip, couples and families with children of 15 or over (the minimum age for gorilla trekking), and active travellers who enjoy a full-day hike. The gorilla, chimpanzee, golden monkey and Bisoke permits are all included.</p><h2>Where you stay</h2><p>Park Inn by Radisson in Kigali, Akagera Game Lodge above Lake Ihema, Nyungwe Top View Hill Hotel on the forest edge, Cormoran Lodge on Lake Kivu and Da Vinci Gorilla Lodge in Kinigi, a short drive from the Volcanoes National Park headquarters.</p><h2>How much does this 10 day Rwanda safari cost?</h2><p>From USD 5,390 per adult sharing (low season, mid-range lodges), including the USD 1,500 gorilla permit. Luxury and premium lodge levels are quoted on request. We confirm the price for your dates in your written quote.</p><p>Read our <a href=\"https://divulgeadventures.com/gorilla-trekking-in-rwanda/\">gorilla trekking in Rwanda guide</a>. Permit fees are set by the <a href=\"https://visitrwandabookings.rdb.rw/rdbportal/web/rdb/mountain-gorilla-tracking\" target=\"_blank\" rel=\"noopener\">Rwanda Development Board</a> (checked December 2026).</p>",
- "highlights": [
-  "Lake Ihema boat cruise and a Big Five game drive in Akagera",
-  "Chimpanzee trek and canopy walk in Nyungwe",
-  "Lake Kivu boat trip, tea and coffee experiences",
-  "Gorilla trek, Mount Bisoke hike and golden monkeys",
-  "Mid-range lodges and a private 4x4 throughout"
- ],
- "faq": [
-  {
-   "q": "How much does this 10 day Rwanda safari cost?",
-   "a": "It starts from USD 5,390 per adult sharing in mid-range lodges, based on low-season rates and including the USD 1,500 gorilla permit. We confirm the price for your dates when you enquire."
-  },
-  {
-   "q": "Which permits are included?",
-   "a": "The gorilla, chimpanzee, golden monkey and Mount Bisoke permits, plus park fees in Akagera, Nyungwe and Volcanoes National Park and the Nyungwe canopy walk."
-  },
-  {
-   "q": "How fit do I need to be?",
-   "a": "Gorilla treks take 1 to 6 hours on steep, muddy trails. The Bisoke hike is a full day, about 4 hours up and 2 to 3 hours down, so you need good walking fitness for that day."
-  },
-  {
-   "q": "When is the best time for this safari?",
-   "a": "June to September and December to February are the driest months. March to May and November are wetter but quieter, with lower lodge rates."
-  }
- ],
- "featured_image": {
-  "url": "https://divulgeadventures.com/wp-content/uploads/2026/11/rwanda-family-gorilla-trekking.jpg",
-  "alt": "Mountain gorilla resting in the grass on a 10 day Rwanda safari"
- },
- "status": "publish",
- "force_slug": true,
- "duration": 10,
- "itinerary": [
-  {
-   "label": "Day 1",
-   "title": "Arrival in Kigali",
-   "content": "<p>Meet your driver guide at Kigali International Airport and transfer to your hotel, with time to exchange money. Dinner and overnight at Park Inn by Radisson Kigali.</p>"
-  },
-  {
-   "label": "Day 2",
-   "title": "Kigali to Akagera National Park and Lake Ihema cruise",
-   "content": "<p>Drive east to Akagera National Park, about 2.5 hours, with game viewing on the way to your lodge. After lunch, take a boat cruise on Lake Ihema past hippos, crocodiles and water birds. Dinner and overnight at Akagera Game Lodge.</p>"
-  },
-  {
-   "label": "Day 3",
-   "title": "Akagera full-day game drive, back to Kigali",
-   "content": "<p>Spend the day looking for lions, elephants, rhinos, buffaloes and leopards, with a picnic lunch in the park. Drive back to Kigali in the afternoon. Dinner and overnight at Park Inn by Radisson Kigali.</p>"
-  },
-  {
-   "label": "Day 4",
-   "title": "Kigali city tour, King's Palace and Nyungwe",
-   "content": "<p>Visit the Kigali Genocide Memorial, then drive southwest with a stop at the King's Palace Museum in Nyanza and lunch on the way. Arrive at Nyungwe in the evening. Dinner and overnight at Nyungwe Top View Hill Hotel.</p>"
-  },
-  {
-   "label": "Day 5",
-   "title": "Chimpanzee trek and canopy walk",
-   "content": "<p>Start early to track chimpanzees and spend one hour with a habituated group. After lunch, walk the canopy walkway above the rainforest. Dinner and overnight at Nyungwe Top View Hill Hotel.</p>"
-  },
-  {
-   "label": "Day 6",
-   "title": "Tea plantation and Lake Kivu",
-   "content": "<p>Join tea pickers on a local estate, then drive north along Lake Kivu to Karongi (Kibuye), about 3 hours. Relax by the lake in the afternoon. Dinner and overnight at Cormoran Lodge.</p>"
-  },
-  {
-   "label": "Day 7",
-   "title": "Lake Kivu boat trip, coffee tour and Volcanoes",
-   "content": "<p>Take a boat trip to Lake Kivu's islands and visit a coffee cooperative for a crop-to-cup tour. Continue north to Kinigi at the foot of the Virunga volcanoes. Dinner and overnight at Da Vinci Gorilla Lodge.</p>"
-  },
-  {
-   "label": "Day 8",
-   "title": "Mountain gorilla trekking",
-   "content": "<p>Report to the Kinigi park headquarters for your briefing, then trek into the forest to spend one hour with a mountain gorilla family. In the afternoon, visit the Gorilla Guardians Village for traditional dance and village life. Dinner and overnight at Da Vinci Gorilla Lodge.</p>"
-  },
-  {
-   "label": "Day 9",
-   "title": "Mount Bisoke hike",
-   "content": "<p>Hike up Mount Bisoke, about 4 hours, to the crater lake at the summit for a picnic lunch, then descend in 2 to 3 hours. Dinner and overnight at Da Vinci Gorilla Lodge.</p>"
-  },
-  {
-   "label": "Day 10",
-   "title": "Golden monkeys and departure",
-   "content": "<p>Trek through the bamboo forest to spend one hour with golden monkeys. Return to the lodge, check out and drive back to Kigali for your hotel or Kigali International Airport.</p>"
-  }
- ],
- "includes": [
-  "Private 4x4 Land Cruiser with pop-up roof and English-speaking driver guide",
-  "9 nights in mid-range lodges as listed, full board",
-  "Gorilla, chimpanzee, golden monkey and Mount Bisoke permits",
-  "Akagera, Nyungwe and Volcanoes park fees, Nyungwe canopy walk",
-  "Lake Ihema and Lake Kivu boat trips, tea and coffee experiences",
-  "Kigali city tour, Genocide Memorial and King's Palace Museum",
-  "Airport transfers and drinking water in the vehicle"
- ],
- "excludes": [
-  "International flights, visa and travel insurance",
-  "Porters on treks (optional, about USD 15 to 20 each)",
-  "Tips for guides and lodge staff",
-  "Drinks, laundry and personal expenses"
- ],
- "terms": {
-  "activities": [
-   "gorilla-trekking-safaris-tours",
-   "bush-safaris-wildlife-tours"
+[
+ {
+  "key": "new-midrange-rwanda-10d",
+  "title": "10 Day Rwanda Safari: Gorillas, Chimpanzees, Akagera and Lake Kivu",
+  "slug": "10-day-rwanda-gorilla-chimpanzee-safari",
+  "focus_keyword": "10 day Rwanda safari",
+  "rank_math_title": "10 Day Rwanda Safari: Best Gorillas, Chimps and Big Five",
+  "rank_math_desc": "10 day Rwanda safari in mid-range lodges: Akagera Big Five, Nyungwe chimps, Lake Kivu, a gorilla trek, Mount Bisoke and golden monkeys. From USD 5,390.",
+  "post_content": "<p>This 10 day Rwanda safari covers all four of Rwanda's highlights in comfortable mid-range lodges, with your own 4x4 and driver guide.</p>",
+  "overview": "<p>This 10 day Rwanda safari covers all four of Rwanda's highlights in comfortable mid-range lodges, with your own 4x4 and driver guide throughout. You start with a Lake Ihema boat cruise and a Big Five game drive in Akagera, track chimpanzees and walk the canopy walkway in Nyungwe, cruise Lake Kivu, then spend three nights at the foot of the Virunga volcanoes for a gorilla trek, the Mount Bisoke crater hike and golden monkeys.</p><h2>Who this Rwanda safari suits</h2><p>It suits first-time visitors who want gorillas and classic wildlife in one private trip, couples and families with children of 15 or over (the minimum age for gorilla trekking), and active travellers who enjoy a full-day hike. The gorilla, chimpanzee, golden monkey and Bisoke permits are all included.</p><h2>Where you stay</h2><p>Park Inn by Radisson in Kigali, Akagera Game Lodge above Lake Ihema, Nyungwe Top View Hill Hotel on the forest edge, Cormoran Lodge on Lake Kivu and Da Vinci Gorilla Lodge in Kinigi, a short drive from the Volcanoes National Park headquarters.</p><h2>How much does this 10 day Rwanda safari cost?</h2><p>From USD 5,390 per adult sharing (low season, mid-range lodges), including the USD 1,500 gorilla permit. Luxury and premium lodge levels are quoted on request. We confirm the price for your dates in your written quote.</p><p>Read our <a href=\"https://divulgeadventures.com/gorilla-trekking-in-rwanda/\">gorilla trekking in Rwanda guide</a>. Permit fees are set by the <a href=\"https://visitrwandabookings.rdb.rw/rdbportal/web/rdb/mountain-gorilla-tracking\" target=\"_blank\" rel=\"noopener\">Rwanda Development Board</a> (checked December 2026).</p>",
+  "highlights": [
+   "Lake Ihema boat cruise and a Big Five game drive in Akagera",
+   "Chimpanzee trek and canopy walk in Nyungwe",
+   "Lake Kivu boat trip, tea and coffee experiences",
+   "Gorilla trek, Mount Bisoke hike and golden monkeys",
+   "Mid-range lodges and a private 4x4 throughout"
   ],
-  "destination": [
-   "Rwanda"
+  "faq": [
+   {
+    "q": "How much does this 10 day Rwanda safari cost?",
+    "a": "It starts from USD 5,390 per adult sharing in mid-range lodges, based on low-season rates and including the USD 1,500 gorilla permit. We confirm the price for your dates when you enquire."
+   },
+   {
+    "q": "Which permits are included?",
+    "a": "The gorilla, chimpanzee, golden monkey and Mount Bisoke permits, plus park fees in Akagera, Nyungwe and Volcanoes National Park and the Nyungwe canopy walk."
+   },
+   {
+    "q": "How fit do I need to be?",
+    "a": "Gorilla treks take 1 to 6 hours on steep, muddy trails. The Bisoke hike is a full day, about 4 hours up and 2 to 3 hours down, so you need good walking fitness for that day."
+   },
+   {
+    "q": "When is the best time for this safari?",
+    "a": "June to September and December to February are the driest months. March to May and November are wetter but quieter, with lower lodge rates."
+   }
   ],
-  "trip_types": []
+  "featured_image": {
+   "url": "https://divulgeadventures.com/wp-content/uploads/2026/11/rwanda-family-gorilla-trekking.jpg",
+   "alt": "Mountain gorilla resting in the grass on a 10 day Rwanda safari"
+  },
+  "status": "publish",
+  "force_slug": true,
+  "duration": 10,
+  "itinerary": [
+   {
+    "label": "Day 1",
+    "title": "Arrival in Kigali",
+    "content": "<p>Meet your driver guide at Kigali International Airport and transfer to your hotel, with time to exchange money. Dinner and overnight at Park Inn by Radisson Kigali.</p>"
+   },
+   {
+    "label": "Day 2",
+    "title": "Kigali to Akagera National Park and Lake Ihema cruise",
+    "content": "<p>Drive east to Akagera National Park, about 2.5 hours, with game viewing on the way to your lodge. After lunch, take a boat cruise on Lake Ihema past hippos, crocodiles and water birds. Dinner and overnight at Akagera Game Lodge.</p>"
+   },
+   {
+    "label": "Day 3",
+    "title": "Akagera full-day game drive, back to Kigali",
+    "content": "<p>Spend the day looking for lions, elephants, rhinos, buffaloes and leopards, with a picnic lunch in the park. Drive back to Kigali in the afternoon. Dinner and overnight at Park Inn by Radisson Kigali.</p>"
+   },
+   {
+    "label": "Day 4",
+    "title": "Kigali city tour, King's Palace and Nyungwe",
+    "content": "<p>Visit the Kigali Genocide Memorial, then drive southwest with a stop at the King's Palace Museum in Nyanza and lunch on the way. Arrive at Nyungwe in the evening. Dinner and overnight at Nyungwe Top View Hill Hotel.</p>"
+   },
+   {
+    "label": "Day 5",
+    "title": "Chimpanzee trek and canopy walk",
+    "content": "<p>Start early to track chimpanzees and spend one hour with a habituated group. After lunch, walk the canopy walkway above the rainforest. Dinner and overnight at Nyungwe Top View Hill Hotel.</p>"
+   },
+   {
+    "label": "Day 6",
+    "title": "Tea plantation and Lake Kivu",
+    "content": "<p>Join tea pickers on a local estate, then drive north along Lake Kivu to Karongi (Kibuye), about 3 hours. Relax by the lake in the afternoon. Dinner and overnight at Cormoran Lodge.</p>"
+   },
+   {
+    "label": "Day 7",
+    "title": "Lake Kivu boat trip, coffee tour and Volcanoes",
+    "content": "<p>Take a boat trip to Lake Kivu's islands and visit a coffee cooperative for a crop-to-cup tour. Continue north to Kinigi at the foot of the Virunga volcanoes. Dinner and overnight at Da Vinci Gorilla Lodge.</p>"
+   },
+   {
+    "label": "Day 8",
+    "title": "Mountain gorilla trekking",
+    "content": "<p>Report to the Kinigi park headquarters for your briefing, then trek into the forest to spend one hour with a mountain gorilla family. In the afternoon, visit the Gorilla Guardians Village for traditional dance and village life. Dinner and overnight at Da Vinci Gorilla Lodge.</p>"
+   },
+   {
+    "label": "Day 9",
+    "title": "Mount Bisoke hike",
+    "content": "<p>Hike up Mount Bisoke, about 4 hours, to the crater lake at the summit for a picnic lunch, then descend in 2 to 3 hours. Dinner and overnight at Da Vinci Gorilla Lodge.</p>"
+   },
+   {
+    "label": "Day 10",
+    "title": "Golden monkeys and departure",
+    "content": "<p>Trek through the bamboo forest to spend one hour with golden monkeys. Return to the lodge, check out and drive back to Kigali for your hotel or Kigali International Airport.</p>"
+   }
+  ],
+  "includes": [
+   "Private 4x4 Land Cruiser with pop-up roof and English-speaking driver guide",
+   "9 nights in mid-range lodges as listed, full board",
+   "Gorilla, chimpanzee, golden monkey and Mount Bisoke permits",
+   "Akagera, Nyungwe and Volcanoes park fees, Nyungwe canopy walk",
+   "Lake Ihema and Lake Kivu boat trips, tea and coffee experiences",
+   "Kigali city tour, Genocide Memorial and King's Palace Museum",
+   "Airport transfers and drinking water in the vehicle"
+  ],
+  "excludes": [
+   "International flights, visa and travel insurance",
+   "Porters on treks (optional, about USD 15 to 20 each)",
+   "Tips for guides and lodge staff",
+   "Drinks, laundry and personal expenses"
+  ],
+  "terms": {
+   "activities": [
+    "gorilla-trekking-safaris-tours",
+    "bush-safaris-wildlife-tours"
+   ],
+   "destination": [
+    "Rwanda"
+   ],
+   "trip_types": []
+  }
  }
-}
+]

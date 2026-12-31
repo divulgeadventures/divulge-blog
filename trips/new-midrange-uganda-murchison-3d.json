@@ -1,76 +1,78 @@
-{
- "key": "new-midrange-uganda-murchison-3d",
- "title": "3 Day Murchison Falls Safari: Rhinos, Nile Cruise and Game Drives",
- "slug": "3-day-murchison-falls-safari",
- "focus_keyword": "3 day Murchison Falls safari",
- "rank_math_title": "3 Day Murchison Falls Safari: Best Rhinos and Nile Cruise",
- "rank_math_desc": "3 day Murchison Falls safari from Kampala: rhino tracking at Ziwa, a game drive, a Nile cruise to the falls and two nights at Pakuba Safari Lodge. From USD 960.",
- "post_content": "<p>This 3 day Murchison Falls safari takes you from Kampala to Uganda's largest national park in a private 4x4, with two nights at Pakuba Safari Lodge.</p>",
- "overview": "<p>This 3 day Murchison Falls safari takes you from Kampala to Uganda's largest national park in a private 4x4 with your own driver guide. You track white rhinos on foot at Ziwa Rhino Sanctuary on the way, stay two nights at Pakuba Safari Lodge on the northern bank, game drive on the Buligi plains, cruise up the Nile to the foot of the falls and stand at the top of Murchison Falls, where the river forces its way through a 7 metre gorge.</p><h2>Who this Murchison Falls safari suits</h2><p>It suits travellers with three days to spare before or after a gorilla trek, business visitors to Kampala, and families who want rhinos, giraffes, elephants and the falls without long drives every day.</p><h2>Where you stay</h2><p>Pakuba Safari Lodge is a mid-range lodge inside the park on the eastern bank of the Albert Nile, with a pool and views over the river. It is about 30 minutes from the Buligi game drive tracks.</p><h2>How much does this 3 day Murchison Falls safari cost?</h2><p>From USD 960 per adult sharing (low season, mid-range lodge, private vehicle for two). Luxury lodges are quoted on request. We confirm the price for your dates in your written quote.</p><p>Read our <a href=\"https://divulgeadventures.com/queen-elizabeth-vs-murchison-falls/\">Queen Elizabeth vs Murchison Falls guide</a>. Park fees are set by the <a href=\"https://ugandawildlife.org/\" target=\"_blank\" rel=\"noopener\">Uganda Wildlife Authority</a> (checked December 2026).</p>",
- "highlights": [
-  "Rhino tracking on foot at Ziwa Rhino Sanctuary",
-  "Game drive on the Buligi plains for giraffes, elephants and lions",
-  "Nile boat cruise to the foot of Murchison Falls",
-  "Top of the falls viewpoint",
-  "Two nights at Pakuba Safari Lodge with a private 4x4"
- ],
- "faq": [
-  {
-   "q": "How much does this 3 day Murchison Falls safari cost?",
-   "a": "It starts from USD 960 per adult sharing with a private vehicle for two, based on low-season rates at Pakuba Safari Lodge. We confirm the price for your dates when you enquire."
-  },
-  {
-   "q": "Can we add chimpanzee tracking?",
-   "a": "Yes. Budongo Forest, on the way to Murchison, offers chimpanzee tracking for an extra fee, or you can extend to Kibale Forest."
-  },
-  {
-   "q": "When is the best time for Murchison Falls?",
-   "a": "December to February and June to September are the driest months for game drives."
-  }
- ],
- "featured_image": {
-  "url": "https://divulgeadventures.com/wp-content/uploads/2026/05/rainbow-over-murchison-falls-on-the-nile-in-uganda.jpg",
-  "alt": "Rainbow over Murchison Falls on the Nile in Uganda"
- },
- "status": "publish",
- "force_slug": true,
- "duration": 3,
- "itinerary": [
-  {
-   "label": "Day 1",
-   "title": "Kampala to Ziwa Rhino Sanctuary and Murchison Falls",
-   "content": "<p>Drive north from Kampala and stop at Ziwa Rhino Sanctuary to track white rhinos on foot with a ranger. Continue to Murchison Falls National Park and cross the Nile on the Paraa ferry to the northern bank. Dinner and overnight at Pakuba Safari Lodge.</p>"
-  },
-  {
-   "label": "Day 2",
-   "title": "Game drive and Nile cruise to the falls",
-   "content": "<p>Set out early on the Buligi plains for giraffes, elephants, buffaloes, Uganda kob and lions. In the afternoon, take the boat cruise up the Nile to the foot of the falls, past hippos, crocodiles and fish eagles. Dinner and overnight at Pakuba Safari Lodge.</p>"
-  },
-  {
-   "label": "Day 3",
-   "title": "Top of the falls and return to Kampala",
-   "content": "<p>Take an early ferry back across the Nile and visit the top of Murchison Falls, then drive back to Kampala, arriving in the late afternoon.</p>"
-  }
- ],
- "includes": [
-  "Private 4x4 safari vehicle with pop-up roof and English-speaking driver guide",
-  "2 nights at Pakuba Safari Lodge, full board",
-  "Murchison Falls park fees, Nile boat cruise and Ziwa rhino tracking",
-  "Paraa ferry crossings and drinking water in the vehicle"
- ],
- "excludes": [
-  "International flights, visa and travel insurance",
-  "Tips for guides and lodge staff",
-  "Drinks, laundry and personal expenses",
-  "Optional activities such as chimpanzee tracking"
- ],
- "terms": {
-  "activities": [
-   "bush-safaris-wildlife-tours"
+[
+ {
+  "key": "new-midrange-uganda-murchison-3d",
+  "title": "3 Day Murchison Falls Safari: Rhinos, Nile Cruise and Game Drives",
+  "slug": "3-day-murchison-falls-safari",
+  "focus_keyword": "3 day Murchison Falls safari",
+  "rank_math_title": "3 Day Murchison Falls Safari: Best Rhinos and Nile Cruise",
+  "rank_math_desc": "3 day Murchison Falls safari from Kampala: rhino tracking at Ziwa, a game drive, a Nile cruise to the falls and two nights at Pakuba Safari Lodge. From USD 960.",
+  "post_content": "<p>This 3 day Murchison Falls safari takes you from Kampala to Uganda's largest national park in a private 4x4, with two nights at Pakuba Safari Lodge.</p>",
+  "overview": "<p>This 3 day Murchison Falls safari takes you from Kampala to Uganda's largest national park in a private 4x4 with your own driver guide. You track white rhinos on foot at Ziwa Rhino Sanctuary on the way, stay two nights at Pakuba Safari Lodge on the northern bank, game drive on the Buligi plains, cruise up the Nile to the foot of the falls and stand at the top of Murchison Falls, where the river forces its way through a 7 metre gorge.</p><h2>Who this Murchison Falls safari suits</h2><p>It suits travellers with three days to spare before or after a gorilla trek, business visitors to Kampala, and families who want rhinos, giraffes, elephants and the falls without long drives every day.</p><h2>Where you stay</h2><p>Pakuba Safari Lodge is a mid-range lodge inside the park on the eastern bank of the Albert Nile, with a pool and views over the river. It is about 30 minutes from the Buligi game drive tracks.</p><h2>How much does this 3 day Murchison Falls safari cost?</h2><p>From USD 960 per adult sharing (low season, mid-range lodge, private vehicle for two). Luxury lodges are quoted on request. We confirm the price for your dates in your written quote.</p><p>Read our <a href=\"https://divulgeadventures.com/queen-elizabeth-vs-murchison-falls/\">Queen Elizabeth vs Murchison Falls guide</a>. Park fees are set by the <a href=\"https://ugandawildlife.org/\" target=\"_blank\" rel=\"noopener\">Uganda Wildlife Authority</a> (checked December 2026).</p>",
+  "highlights": [
+   "Rhino tracking on foot at Ziwa Rhino Sanctuary",
+   "Game drive on the Buligi plains for giraffes, elephants and lions",
+   "Nile boat cruise to the foot of Murchison Falls",
+   "Top of the falls viewpoint",
+   "Two nights at Pakuba Safari Lodge with a private 4x4"
   ],
-  "destination": [
-   "Uganda"
+  "faq": [
+   {
+    "q": "How much does this 3 day Murchison Falls safari cost?",
+    "a": "It starts from USD 960 per adult sharing with a private vehicle for two, based on low-season rates at Pakuba Safari Lodge. We confirm the price for your dates when you enquire."
+   },
+   {
+    "q": "Can we add chimpanzee tracking?",
+    "a": "Yes. Budongo Forest, on the way to Murchison, offers chimpanzee tracking for an extra fee, or you can extend to Kibale Forest."
+   },
+   {
+    "q": "When is the best time for Murchison Falls?",
+    "a": "December to February and June to September are the driest months for game drives."
+   }
   ],
-  "trip_types": []
+  "featured_image": {
+   "url": "https://divulgeadventures.com/wp-content/uploads/2026/05/rainbow-over-murchison-falls-on-the-nile-in-uganda.jpg",
+   "alt": "Rainbow over Murchison Falls on the Nile in Uganda"
+  },
+  "status": "publish",
+  "force_slug": true,
+  "duration": 3,
+  "itinerary": [
+   {
+    "label": "Day 1",
+    "title": "Kampala to Ziwa Rhino Sanctuary and Murchison Falls",
+    "content": "<p>Drive north from Kampala and stop at Ziwa Rhino Sanctuary to track white rhinos on foot with a ranger. Continue to Murchison Falls National Park and cross the Nile on the Paraa ferry to the northern bank. Dinner and overnight at Pakuba Safari Lodge.</p>"
+   },
+   {
+    "label": "Day 2",
+    "title": "Game drive and Nile cruise to the falls",
+    "content": "<p>Set out early on the Buligi plains for giraffes, elephants, buffaloes, Uganda kob and lions. In the afternoon, take the boat cruise up the Nile to the foot of the falls, past hippos, crocodiles and fish eagles. Dinner and overnight at Pakuba Safari Lodge.</p>"
+   },
+   {
+    "label": "Day 3",
+    "title": "Top of the falls and return to Kampala",
+    "content": "<p>Take an early ferry back across the Nile and visit the top of Murchison Falls, then drive back to Kampala, arriving in the late afternoon.</p>"
+   }
+  ],
+  "includes": [
+   "Private 4x4 safari vehicle with pop-up roof and English-speaking driver guide",
+   "2 nights at Pakuba Safari Lodge, full board",
+   "Murchison Falls park fees, Nile boat cruise and Ziwa rhino tracking",
+   "Paraa ferry crossings and drinking water in the vehicle"
+  ],
+  "excludes": [
+   "International flights, visa and travel insurance",
+   "Tips for guides and lodge staff",
+   "Drinks, laundry and personal expenses",
+   "Optional activities such as chimpanzee tracking"
+  ],
+  "terms": {
+   "activities": [
+    "bush-safaris-wildlife-tours"
+   ],
+   "destination": [
+    "Uganda"
+   ],
+   "trip_types": []
+  }
  }
-}
+]
