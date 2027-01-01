@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2027-01-01 06:20 Trip Optimiser
+- Trip queue finished: no rows with status `todo` left in TRIP_QUEUE.md. No trip files written or changed.
+- Price tiers: new trip IDs 16417 (10 Day Rwanda Safari: Gorillas, Chimpanzees, Akagera and Lake Kivu) and 16419 (3 Day Murchison Falls Safari) found in site-data/trips.json; both already have a price and tiers in fixes/2026-12-31-08-new-midrange-trip-prices.json (US$5,390 / 7,240 / 10,160 and US$960 / 1,380 / 2,020), so the live price list was not opened. PAUSED number in TRIP_GUIDE.md raised from 14877 to 16419.
+- Catch-up: not needed (queue empty).
+- Owner to decide: the trip queue is empty; the two new trips (16417, 16419) have no Trip Optimiser file yet, so add them to TRIP_QUEUE.md if you want the Rank Math 90+ pass on them (or pause this scheduled task).
+- Could not open: none.
+
 ## 2027-01-01 08:48 | New post 2
 - "How to Time the Grumeti River Crossing in the Serengeti's Western Corridor" https://divulgeadventures.com/grumeti-river-crossing/ (SEO title "Grumeti River Crossing: When It Happens, 5 Best Tips"). Tanzania TZ-031, Great Migration & River Crossing. Status publish, review score 9, scheduled 2027-01-01 10:00 Nairobi; about 2,650 words, validate.py PASS.
 - Links the 8 Days Great Migration Northern Tanzania trip (from US$2,526, has a full Western Corridor/Grumeti day) and the 4-Day Serengeti Wildebeest Migration Safari (from US$3,392). Sources: TANAPA (Serengeti US$82.60, checked October 2026), Tanzania eVisa portal (US$50, checked October 2026), NCAA, Kirawira Serena official page. No field note fitted (owner photos used instead).
