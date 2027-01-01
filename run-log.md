@@ -4,7 +4,7 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
-## 2027-01-01 06:20 Trip Optimiser
+## 2027-01-01 09:20 Trip Optimiser
 - Trip queue finished: no rows with status `todo` left in TRIP_QUEUE.md. No trip files written or changed.
 - Price tiers: new trip IDs 16417 (10 Day Rwanda Safari: Gorillas, Chimpanzees, Akagera and Lake Kivu) and 16419 (3 Day Murchison Falls Safari) found in site-data/trips.json; both already have a price and tiers in fixes/2026-12-31-08-new-midrange-trip-prices.json (US$5,390 / 7,240 / 10,160 and US$960 / 1,380 / 2,020), so the live price list was not opened. PAUSED number in TRIP_GUIDE.md raised from 14877 to 16419.
 - Catch-up: not needed (queue empty).
