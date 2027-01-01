@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2027-01-01 15:40 | Market agent asia-gulf
+- "Dry Plains After Ramadan, Green Parks at Eid al-Adha: Planning an Eid Safari in Kenya" https://divulgeadventures.com/eid-safari-in-kenya/ (SEO title "Eid Safari in Kenya: Best 4 to 7 Day Trips for Each Break"; queue row 25, keyword refined to "eid safari in kenya"). Status publish, publish_at 2027-01-01 16:00 +03:00; review score 9; validate.py PASS (about 2,800 words). US$ only; links the 4 day Masai Mara flight safari (US$1,930), 6 day Mara-Amboseli fly-in (US$2,830), 6 day family safari (US$2,380) and 7 day luxury fly-in (US$3,320).
+- Row 24 (kenya safari in may from india) set to skip: overlaps /kenya-safari-for-indian-families/ (May-June school break) and /kenya-safari-in-march-april-and-may/ (indexing brake rule). Queue: 5 todo rows left, no top-up needed. Next row: 26, masai mara migration package from dubai.
+- Images: featured + 5 body, all owner photos, viewed and size-checked (2,048-3,538 px wide; vehicles show only Divulge branding); none used in the last 14 days; 0 Unsplash (connector failed to connect). No captions or credits; none found in posts/market-*.json and no credit rule left in the rule files or validate.py. Field note: holiday supplements. Added "adha" and "fitr" to spelling-allowlist.txt.
+- Sources: Khaleej Times (2027 Eid dates, UAE holiday spans, Eid booking advice), Malaysia 2027 public holiday list, Narok County, Kenya eTA FAQs, TravelHealthPro, Malaysia KLN yellow fever advisory, Emirates, flynas; flight and fee facts reused from this month's verified asia-gulf posts with check dates. Catch-up: none owed (31 Dec has its entry; 30 Dec is even). Indexing brake: 28 Dec gsc-weekly report has no publishing-pace warning.
+- Could not open: none.
+
 ## 2027-01-01 14:15 Trip Optimiser
 - Trip queue finished: no rows with status `todo` left in TRIP_QUEUE.md. No trip files written or changed.
 - Price tiers: paused, no new trips (highest trip ID in site-data/trips.json is 16419).

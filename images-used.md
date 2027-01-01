@@ -1989,3 +1989,9 @@ Format: YYYY-MM-DD | image URL | slug
 2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2026/10/giraffe-feeding-on-tree-tops-in-samburu-scaled.webp | 12-day-kenya-safari
 2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2026/11/lake-bogoria-geysers-flamingos-rift-valley.jpg | 12-day-kenya-safari
 2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2026/10/marabou-stork-and-vulture-at-a-wildebeest-carcass-by-the-mara-river.jpg | 12-day-kenya-safari
+2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_safari-256-scaled.jpg | eid-safari-in-kenya
+2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2026/11/divulge-adventures-safari-1.jpg | eid-safari-in-kenya
+2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2026/04/5688-x-3270divulge_adventures-scaled.jpg | eid-safari-in-kenya
+2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2025/12/6000-x-4000divulge_adventures-60-scaled.jpg | eid-safari-in-kenya
+2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2025/12/6000-x-4000divulge_adventures-1-scaled.jpg | eid-safari-in-kenya
+2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2025/11/6000-x-4000divulge_adventures-2-scaled.jpg | eid-safari-in-kenya
