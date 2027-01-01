@@ -4,6 +4,14 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2027-01-01 08:48 | New post 2
+- "How to Time the Grumeti River Crossing in the Serengeti's Western Corridor" https://divulgeadventures.com/grumeti-river-crossing/ (SEO title "Grumeti River Crossing: When It Happens, 5 Best Tips"). Tanzania TZ-031, Great Migration & River Crossing. Status publish, review score 9, scheduled 2027-01-01 10:00 Nairobi; about 2,650 words, validate.py PASS.
+- Links the 8 Days Great Migration Northern Tanzania trip (from US$2,526, has a full Western Corridor/Grumeti day) and the 4-Day Serengeti Wildebeest Migration Safari (from US$3,392). Sources: TANAPA (Serengeti US$82.60, checked October 2026), Tanzania eVisa portal (US$50, checked October 2026), NCAA, Kirawira Serena official page. No field note fitted (owner photos used instead).
+- Images: featured + 4 body, all 5 owner photos from the Media Library (1,200-2,048 px), 0 Unsplash (connector failed to connect); no credits.
+- Skipped: TZ-030 best time to visit zanzibar (covered by /zanzibar-holidays/). Catch-up: none owed (30 and 31 Dec each have 2 new posts).
+- OWNER NOTE: posts/2027-01-01-3-tsavo-east-vs-tsavo-west.json (and the slot-3 files dated 2 to 8 Jan) are pre-scheduled rewrites of already-published posts, but under the current count rule they count as one of the day's 2 new posts, so the daily task writes only 1 truly new post a day until 8 Jan unless the rule is changed. This run counted it and wrote post 2; the 12:48 run will likely do the refresh.
+- Could not open: tanzaniaparks.go.tz (fetch permission not answered in time; fee figure reused from the October 2026 check, matched by two recent secondary sources).
+
 ## 2027-01-01 07:38 | Market agent us-canada
 - Post: "Elephants Under Kilimanjaro, Then Lava and Springs: Planning an Amboseli and Tsavo Safari From the US" https://divulgeadventures.com/amboseli-and-tsavo-safari/ (queue row 29; focus keyword refined to "amboseli and tsavo"; SEO title "Amboseli and Tsavo Safari: The Best 11 Day Route"). Status publish, scheduled 2027-01-01 08:00 Nairobi, review score 9, about 2,760 words, passes validate.py.
 - Trips: 11 Day Kenya Special Five and Big Five (US$4,435 / 6,490 / 9,730; in paragraph 2 with the quote link), 14 Day Southern Kenya Birding (US$4,690), 7 Day Tsavo and Watamu (US$1,610). Facts reused from December 2026 checks (official pages could not be re-opened today): KWS fees US$90 Amboseli, US$80 each Tsavo, packages US$150 and US$215; Tsavo West 9,065 km2; Kenya Airways JFK nonstop; Kenya eTA from US$30; State Department Level 3 since 19 Oct 2026. Field note: 2026-12-21 holiday supplements.
@@ -998,23 +1006,3 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 - Catch-up: none owed (21 Dec done; 22 Dec is an even date). Indexing brake: latest research/gsc-weekly.md report is 7 Dec, older than 8 days, no pause.
 - Could not open: flightconnections.com Mombasa page (permission not answered); Neos Mombasa facts reused from our 7 Dec Watamu post (checked November 2026).
 
-## 2026-12-23 13:00 | Refresh (temporary rewrites task)
-- "Bush First, Beach After: How to Plan a Tanzania Safari and Zanzibar in 8 to 11 Days" https://divulgeadventures.com/tanzania-safari-and-zanzibar/ (SEO title "Tanzania Safari and Zanzibar: Perfect Trips of 8-11 Days"; focus keyword "tanzania safari and zanzibar"). First of the six booking-intent rewrites; review score 9; about 2,530 words; validate.py PASS. 5 of the six left.
-- Four routes from our own trips: 8 day family fly-in (US$4,120), 9 day honeymoon (US$3,242), 10 day (US$6,130), 11 day (US$3,908), each at three levels. Flight times and fares from the Flightlink (to May 2027) and Coastal timetables; visa and insurance from Tanzania Immigration, GOV.UK and the embassy in Rome; temperatures from WMO data (all checked December 2026). Field notes: holiday supplements, guide languages.
-- Images: 5 body, all owner photos and all viewed; 0 Unsplash; no credits. The dhow photo was last used 8 days ago (mafia-island), chosen because it is the sharpest Zanzibar photo.
-- OWNER: the task asks for 0.8-1% keyword density but validate.py only passes 1.05-1.3%, so the post is at about 1.07%. The 11 day trip page does not include the Arusha to Zanzibar flight while the 8, 9 and 10 day trips do; the post says so.
-- Could not open: flightsfrom.com/SEU-ZNZ (client error); GOV.UK safety and security page and UNESCO Stone Town page (permission not answered), so rainy seasons are described without figures.
-
-## 2026-12-23 11:45 | Market agent dach-nl-be
-- "How to Plan a 14 Day Kenya Safari From the Masai Mara to the Indian Ocean" https://divulgeadventures.com/14-day-kenya-safari/ (SEO title "14 Day Kenya Safari: 3 Easy Routes, Honest Euro Prices"; queue row 18, focus keyword refined from '14 day kenya safari itinerary' to '14 day kenya safari'; TOPIC_BANK KE-045 done). Status publish, scheduled 2026-12-23 12:00 +03:00; review score 9; about 2,880 words; validate.py PASS.
-- Three routes built from our trips: 7 Day Amboseli-Nakuru-Mara (US$2,711) + 7 Day Tsavo and Watamu (US$1,610); 7 Day Ol Pejeta-Meru-Samburu (US$2,915) + the Mara week; 11 Day Special Five (US$4,435) + coast nights in the quote. EUR/CHF at Banca d'Italia/ECB reference rates of 18 Dec (US$1.0704, CHF 0.9293 per euro). Field notes: guide languages, holiday supplements, coast hotels open at Easter. DE and NL title and meta added to translations (to paste).
-- Queue: row 0 (12 day kenya and tanzania safari) set to skip, as it overlaps /two-week-kenya-and-tanzania-itinerary/ published this morning by the uk-ie-au-nz agent on the same 12 day trip. 3 todo rows were left, so 6 new rows added (19-24). Next row: 14, kilimanjaro climb from germany.
-- Images: featured + 4 body, all owner photos (Lewa rhinos, Kilimanjaro elephants, Meru game drive, elephant in tall grass, south coast water); 0 Unsplash; no captions or credits. Credit check: none in posts/market-*.json or rule files. No indexing pause (latest GSC report 7 Dec). Catch-up: none owed (21 Dec has entries, 22 Dec even).
-- Could not open: auswaertiges-amt.de Kenya page (fetch failed); entry facts taken from the official eTA FAQs.
-
-## 2026-12-23 10:05 | Market agent uk-ie-au-nz
-- "Fourteen Days in Kenya and Tanzania: Two Routes That Fit the Mara, the Serengeti and the Crater" https://divulgeadventures.com/two-week-kenya-and-tanzania-itinerary/ (SEO title "Two Week Kenya and Tanzania Itinerary: 14 Perfect Days"; queue row 0 LEADS; no TOPIC_BANK match, KE-045/TZ-016 are single-country). Status publish, scheduled 2026-12-23 11:00 +03:00 (09:00 and 10:00 taken); review score 9; about 2,530 words; validate.py PASS.
-- Routes built on the 12 Day Magical Kenya and Tanzania Safari (US$3,895) plus 2 nights, and the 10 Day Kenya and Tanzania Safari (US$4,770) plus 4 Zanzibar nights (Zanzibar priced in the quote, not invented). GBP at about £0.74 per US$; no AUD/NZD (owner rule 21 Dec). Field notes: holiday supplements, coast hotels open, guide languages.
-- Images: featured + 4 body, all owner photos (Mara, Ngorongoro, Serengeti, Amboseli), none used in the last 14 days; 0 Unsplash; no captions or credits. Credit check: none in posts/market-*.json or rule files.
-- No indexing pause (latest GSC report 7 Dec). Catch-up: none owed (22 Dec even; 21 Dec has entries). Queue row 18 set to skip (overlaps /mount-kenya-climb/). 5 todo rows left.
-- Could not open: gov.uk Kenya entry requirements (fetch permission not answered); entry facts taken from etakenya.go.ke and the FCDO Tanzania page instead.

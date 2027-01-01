@@ -1967,3 +1967,8 @@ Format: YYYY-MM-DD | image URL | slug
 2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2026/01/Tsavo-West-National-Park.jpg | amboseli-and-tsavo-safari
 2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2026/01/DSC_0966-scaled.jpg | amboseli-and-tsavo-safari
 2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2026/10/elephant-family-with-young-below-kilimanjaro.jpg | amboseli-and-tsavo-safari
+2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2025/11/5563-x-3708divulge_adventures-scaled.jpg | grumeti-river-crossing
+2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2026/10/crocodiles-on-the-riverbank-as-wildebeest-cross-behind-them.jpg | grumeti-river-crossing
+2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2026/10/herd-of-wildebeest-walking-across-a-river.jpg | grumeti-river-crossing
+2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2025/11/6000-x-4000divulge_adventures-2-1-scaled.jpg | grumeti-river-crossing
+2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2026/10/wildebeest-herd-heading-across-the-serengeti-during-the-migration.jpg | grumeti-river-crossing

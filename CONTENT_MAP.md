@@ -468,6 +468,7 @@ The original 8 clusters were moved into TOPIC_BANK.csv on 2026-10-08 (their unwr
 - https://divulgeadventures.com/tanzania-safari-all-inclusive/ (tanzania safari all inclusive)
 - https://divulgeadventures.com/kenya-safari-from-saudi-arabia/ (kenya safari from saudi arabia)
 - https://divulgeadventures.com/kenya-vs-south-africa-safari/ (kenya vs south africa safari)
+- https://divulgeadventures.com/grumeti-river-crossing/ (grumeti river crossing)
 
 ## Indexing brake (owner rule, 30 Nov 2026)
 
