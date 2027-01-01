@@ -1972,3 +1972,9 @@ Format: YYYY-MM-DD | image URL | slug
 2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2026/10/herd-of-wildebeest-walking-across-a-river.jpg | grumeti-river-crossing
 2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2025/11/6000-x-4000divulge_adventures-2-1-scaled.jpg | grumeti-river-crossing
 2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2026/10/wildebeest-herd-heading-across-the-serengeti-during-the-migration.jpg | grumeti-river-crossing
+2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2026/10/best-serengeti-camps-7.jpg | northern-vs-southern-tanzania-safari
+2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_safari-167-scaled.jpg | northern-vs-southern-tanzania-safari
+2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2027/01/tanzania-safari-from-june-to-october.jpg | northern-vs-southern-tanzania-safari
+2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2026/12/tanzania-safari-in-february-and-march.jpg | northern-vs-southern-tanzania-safari
+2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2026/12/safari-from-arusha.jpg | northern-vs-southern-tanzania-safari
+2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2026/05/Julius-Nyerere-National-Park.jpg | northern-vs-southern-tanzania-safari

@@ -4,6 +4,14 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2027-01-01 09:55 | Market agent uk-ie-au-nz
+- Post: "Busy Serengeti or Quiet Ruaha? How to Choose Between Tanzania's North and South" https://divulgeadventures.com/northern-vs-southern-tanzania-safari/ (queue row 27; SEO title "Northern vs Southern Tanzania Safari: Which Suits You Best?"). Status publish, scheduled 2027-01-01 11:00 Nairobi, review score 8, about 2,800 words, validate.py PASS.
+- Queue: row 26 (5 day kenya safari itinerary) skipped: we sell no 5 day general Kenya safari from Nairobi to price, and the us-canada agent skipped the same keyword on 23 Dec for this reason. 3 todo rows left (28-30), so the next run must add 6 new rows first. TZ-039 marked done in TOPIC_BANK.csv.
+- Links the 6 Days Northern Tanzania Safari (from US$2,649), 8 Day Midrange Tanzania Safari (US$2,725) and 8 Day premium parks route (US$3,395), all three tiers in a table; quote link in paragraph 2. We have no southern Tanzania trip page, so southern trips are "quoted to your dates". Checked today: FCDO Tanzania summary (20 km Cabo Delgado border zone only), Nyerere size and 2019 gazettement (Wikipedia). Serengeti and NCAA fees as checked October 2026. Ruaha and Nyerere fees not given (TANAPA site could not be opened). Field note: holiday supplements.
+- Images: featured + 5 body, all owner photos (sizes checked, featured 2000x1335), 0 Unsplash (connector failed to connect). The three Media Library photos titled "Ruaha National Park" show rhinos, Amboseli elephants and guests, so were not used for Ruaha; OWNER may want to retitle them. No photo credits.
+- Catch-up check: 31 Dec has a uk-ie-au-nz entry and 30 Dec is even, so none owed. Indexing brake: 28 Dec gsc-weekly report has no indexing warning.
+- Could not open: tanzaniaparks.go.tz (permission request not answered).
+
 ## 2027-01-01 09:20 Trip Optimiser
 - Trip queue finished: no rows with status `todo` left in TRIP_QUEUE.md. No trip files written or changed.
 - Price tiers: new trip IDs 16417 (10 Day Rwanda Safari: Gorillas, Chimpanzees, Akagera and Lake Kivu) and 16419 (3 Day Murchison Falls Safari) found in site-data/trips.json; both already have a price and tiers in fixes/2026-12-31-08-new-midrange-trip-prices.json (US$5,390 / 7,240 / 10,160 and US$960 / 1,380 / 2,020), so the live price list was not opened. PAUSED number in TRIP_GUIDE.md raised from 14877 to 16419.
