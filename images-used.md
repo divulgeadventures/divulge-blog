@@ -1995,3 +1995,8 @@ Format: YYYY-MM-DD | image URL | slug
 2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2025/12/6000-x-4000divulge_adventures-60-scaled.jpg | eid-safari-in-kenya
 2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2025/12/6000-x-4000divulge_adventures-1-scaled.jpg | eid-safari-in-kenya
 2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2025/11/6000-x-4000divulge_adventures-2-scaled.jpg | eid-safari-in-kenya
+2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2026/10/flamingos-wading-in-a-rift-valley-lake.jpg | lake-bogoria-geysers-flamingos-rift-valley
+2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2025/12/lake-naivasha-in-kenyas-great-rift-valley.jpg | lake-bogoria-geysers-flamingos-rift-valley
+2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2026/10/flamingos-taking-flight-over-lake-nakuru-kenya.jpg | lake-bogoria-geysers-flamingos-rift-valley
+2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2025/12/IMG_7362-scaled.jpg | lake-bogoria-geysers-flamingos-rift-valley
+2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2026/11/lake-nakuru-safari-guide.jpg | lake-bogoria-geysers-flamingos-rift-valley

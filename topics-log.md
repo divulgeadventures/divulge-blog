@@ -368,3 +368,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2027-01-01 | MARKET dach-nl-be | Safari Planning Tips | serengeti and ngorongoro itinerary | serengeti-and-ngorongoro-itinerary
 2027-01-01 | MARKET fr-it-es | Safari Planning Tips | 12 day kenya safari | 12-day-kenya-safari
 2027-01-01 | MARKET asia-gulf | Safari Planning Tips | eid safari in kenya | eid-safari-in-kenya
+2027-01-01 | REFRESH | Destination Tips | lake bogoria | lake-bogoria-geysers-flamingos-rift-valley

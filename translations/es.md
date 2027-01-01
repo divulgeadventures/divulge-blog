@@ -79,3 +79,7 @@ Paste each into GTranslate's editor on the /es/ page, then change "to paste" to 
 ### /es/12-day-kenya-safari/ (2027-01-01) | status: to paste
 - Title (max 60 characters): Safari Kenia 12 días: cinco parques en el orden correcto
 - Meta description (max 155 characters): Viaje a Kenia de 12 días: Samburu, Ol Pejeta, Nakuru, Masai Mara y Amboseli día a día, con precios, tasas de los parques y vuelos desde España.
+
+### /es/lake-bogoria-geysers-flamingos-rift-valley/ (2027-01-01, English post refreshed) | status: to paste
+- Title (max 60 characters): Lago Bogoria, Kenia: aguas termales, flamencos y tarifas
+- Meta description (max 155 characters): Lago Bogoria hoy: aguas termales, géiseres bajo el agua, flamencos, entrada de unos US$50, cómo llegar desde Nairobi y la mejor época para tu safari.
