@@ -1978,3 +1978,9 @@ Format: YYYY-MM-DD | image URL | slug
 2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2026/12/tanzania-safari-in-february-and-march.jpg | northern-vs-southern-tanzania-safari
 2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2026/12/safari-from-arusha.jpg | northern-vs-southern-tanzania-safari
 2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2026/05/Julius-Nyerere-National-Park.jpg | northern-vs-southern-tanzania-safari
+2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2026/10/best-serengeti-camps-2.jpg | serengeti-and-ngorongoro-itinerary
+2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2026/10/ngorongoro-crater-lodges.jpg | serengeti-and-ngorongoro-itinerary
+2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2025/11/wgf_0489.jpg | serengeti-and-ngorongoro-itinerary
+2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2026/10/tanzania-park-fees.jpg | serengeti-and-ngorongoro-itinerary
+2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2026/12/tanzania-safari-holidays.jpg | serengeti-and-ngorongoro-itinerary
+2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2026/10/tanzania-visa.jpg | serengeti-and-ngorongoro-itinerary

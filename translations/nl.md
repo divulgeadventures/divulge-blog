@@ -62,3 +62,7 @@ Paste each into GTranslate's editor on the /nl/ page, then change "to paste" to 
 ### /nl/luxury-kenya-safari-cost/ (2026-12-31) | status: to paste
 - Title (max 60 characters): Luxe safari Kenia: kosten en wat de beste camps bieden
 - Meta description (max 155 characters): Wat een luxe Kenia safari per dag kost: echte prijzen van onze reizen, wat de meerprijs oplevert, over de weg of vliegsafari en wat inbegrepen is.
+
+### /nl/serengeti-and-ngorongoro-itinerary/ (2027-01-01) | status: to paste
+- Title (max 60 characters): Serengeti en Ngorongoro safari: rondreis van 4 of 5 dagen
+- Meta description (max 155 characters): Serengeti en Ngorongoro safari in 4 of 5 dagen: route per dag, slapen op de kraterrand of in Karatu, parktarieven en prijzen. Vraag een offerte aan.

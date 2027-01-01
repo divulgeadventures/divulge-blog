@@ -524,3 +524,4 @@ EXISTING CONTENT SCORES (owner, 7 Dec 2026): published posts and pages that scor
 - https://divulgeadventures.com/tented-camp-vs-lodge/ (tented camp vs lodge)
 - https://divulgeadventures.com/luxury-kenya-safari-cost/ (luxury kenya safari)
 - https://divulgeadventures.com/kenya-group-tour-from-india/ (kenya group tour from india)
+- https://divulgeadventures.com/serengeti-and-ngorongoro-itinerary/ (serengeti and ngorongoro itinerary)

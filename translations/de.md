@@ -131,3 +131,7 @@ Paste each into GTranslate's editor on the /de/ page, then change "to paste" to 
 ### /de/luxury-kenya-safari-cost/ (2026-12-31) | status: to paste
 - Title (max 60 characters): Luxus Safari Kenia: Kosten und was die besten Camps bieten
 - Meta description (max 155 characters): Was eine Luxus Safari in Kenia pro Tag kostet: echte Preise unserer Reisen, was der Aufpreis bringt, Straße oder Flugsafari und was inklusive ist.
+
+### /de/serengeti-and-ngorongoro-itinerary/ (2027-01-01) | status: to paste
+- Title (max 60 characters): Serengeti und Ngorongoro Safari: Rundreise in 4 oder 5 Tagen
+- Meta description (max 155 characters): Serengeti und Ngorongoro Safari in 4 oder 5 Tagen: Route Tag für Tag, Nacht am Kraterrand oder in Karatu, Parkgebühren und Preise. Angebot anfragen.
