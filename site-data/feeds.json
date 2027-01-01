@@ -1,5 +1,5 @@
 {
- "checked_at_utc": "2027-01-01 10:24",
+ "checked_at_utc": "2027-01-01 18:41",
  "feeds": {
   "divulge": [
    {
@@ -10,8 +10,18 @@
     "xml_ok": true,
     "items": 9,
     "items_with_image": 9,
-    "newest": "Fri, 01 Jan 2027 09:24:24 +0000",
+    "newest": "Fri, 01 Jan 2027 13:24:48 +0000",
     "sample": [
+     {
+      "title": "Dry Plains After Ramadan, Green Parks at Eid al-Adha: Planning an Eid Safari in Kenya",
+      "date": "Fri, 01 Jan 2027 13:24:48 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_safari-256-1024x683.jpg"
+     },
+     {
+      "title": "How to Spend 12 Days on Safari in Kenya, From Samburu to Amboseli",
+      "date": "Fri, 01 Jan 2027 12:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_safari-8-1024x683.jpg"
+     },
      {
       "title": "Serengeti and Ngorongoro in Five Days: Which Nights Go Where, and What the Trip Costs",
       "date": "Fri, 01 Jan 2027 09:24:24 +0000",
@@ -26,16 +36,6 @@
       "title": "How to Time the Grumeti River Crossing in the Serengeti’s Western Corridor",
       "date": "Fri, 01 Jan 2027 07:00:00 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2025/11/5563-x-3708divulge_adventures-1024x683.jpg"
-     },
-     {
-      "title": "Elephants Under Kilimanjaro, Then Lava and Springs: Planning an Amboseli and Tsavo Safari ",
-      "date": "Fri, 01 Jan 2027 05:24:38 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/01/tsavo-west-national-park-kenya-1024x683.jpg"
-     },
-     {
-      "title": "Planning a Kenya Group Tour From India for Your Family, Friends or Society",
-      "date": "Thu, 31 Dec 2026 13:25:41 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2025/11/4527-x-2741divulge_adventures_1-5-1024x679.jpg"
      }
     ]
    },
@@ -158,8 +158,18 @@
     "xml_ok": true,
     "items": 9,
     "items_with_image": 9,
-    "newest": "Fri, 01 Jan 2027 09:24:24 +0000",
+    "newest": "Fri, 01 Jan 2027 13:24:48 +0000",
     "sample": [
+     {
+      "title": "Dry Plains After Ramadan, Green Parks at Eid al-Adha: Planning an Eid Safari in Kenya",
+      "date": "Fri, 01 Jan 2027 13:24:48 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_safari-256-1024x683.jpg"
+     },
+     {
+      "title": "How to Spend 12 Days on Safari in Kenya, From Samburu to Amboseli",
+      "date": "Fri, 01 Jan 2027 12:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_safari-8-1024x683.jpg"
+     },
      {
       "title": "Serengeti and Ngorongoro in Five Days: Which Nights Go Where, and What the Trip Costs",
       "date": "Fri, 01 Jan 2027 09:24:24 +0000",
@@ -174,16 +184,6 @@
       "title": "Elephants Under Kilimanjaro, Then Lava and Springs: Planning an Amboseli and Tsavo Safari ",
       "date": "Fri, 01 Jan 2027 05:24:38 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2026/01/tsavo-west-national-park-kenya-1024x683.jpg"
-     },
-     {
-      "title": "Planning a Kenya Group Tour From India for Your Family, Friends or Society",
-      "date": "Thu, 31 Dec 2026 13:25:41 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2025/11/4527-x-2741divulge_adventures_1-5-1024x679.jpg"
-     },
-     {
-      "title": "How to Climb Mount Kenya and Then Go on Safari in the Masai Mara",
-      "date": "Thu, 31 Dec 2026 11:25:08 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2025/11/DSC_1572-1024x683.jpg"
      }
     ]
    },
@@ -377,8 +377,18 @@
     "xml_ok": true,
     "items": 9,
     "items_with_image": 9,
-    "newest": "Fri, 01 Jan 2027 05:24:38 +0000",
+    "newest": "Fri, 01 Jan 2027 13:24:48 +0000",
     "sample": [
+     {
+      "title": "Dry Plains After Ramadan, Green Parks at Eid al-Adha: Planning an Eid Safari in Kenya",
+      "date": "Fri, 01 Jan 2027 13:24:48 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_safari-256-1024x683.jpg"
+     },
+     {
+      "title": "How to Spend 12 Days on Safari in Kenya, From Samburu to Amboseli",
+      "date": "Fri, 01 Jan 2027 12:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_safari-8-1024x683.jpg"
+     },
      {
       "title": "Elephants Under Kilimanjaro, Then Lava and Springs: Planning an Amboseli and Tsavo Safari ",
       "date": "Fri, 01 Jan 2027 05:24:38 +0000",
@@ -393,16 +403,6 @@
       "title": "How to Climb Mount Kenya and Then Go on Safari in the Masai Mara",
       "date": "Thu, 31 Dec 2026 11:25:08 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2025/11/DSC_1572-1024x683.jpg"
-     },
-     {
-      "title": "What a Luxury Kenya Safari Really Costs When You Step Up From Mid-Range Camps",
-      "date": "Thu, 31 Dec 2026 09:24:34 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/11/divulge-adventures-safari-2-1024x681.jpg"
-     },
-     {
-      "title": "Torn Between Kenya and South Africa? How Wildlife, Flights and Costs Compare for a Week on",
-      "date": "Thu, 31 Dec 2026 08:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/02/Ghost-of-Giza-1024x683.jpg"
      }
     ]
    },
@@ -493,14 +493,19 @@
     "content_type": "application/rss+xml; charset=UTF-8",
     "starts_with": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\"\n\txmlns:content=\"http://purl.org/rss/1.0/modules/content/\"\n\txmln",
     "xml_ok": true,
-    "items": 1,
-    "items_with_image": 1,
+    "items": 2,
+    "items_with_image": 2,
     "newest": "Wed, 30 Sep 2026 06:04:05 +0000",
     "sample": [
      {
       "title": "Kakamega Forest: A Practical Guide to Kenya’s Last Rainforest",
       "date": "Wed, 30 Sep 2026 06:04:05 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2026/09/kakamega-forest-6.jpg"
+     },
+     {
+      "title": "Is Lake Bogoria Still Worth the Drive? Hot Springs, Flamingos and Fees Today",
+      "date": "Tue, 22 Sep 2026 08:07:25 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/11/lake-bogoria-geysers-flamingos-rift-valley-1024x683.jpg"
      }
     ]
    },
@@ -817,8 +822,18 @@
     "xml_ok": true,
     "items": 9,
     "items_with_image": 9,
-    "newest": "Fri, 01 Jan 2027 05:24:38 +0000",
+    "newest": "Fri, 01 Jan 2027 13:24:48 +0000",
     "sample": [
+     {
+      "title": "Dry Plains After Ramadan, Green Parks at Eid al-Adha: Planning an Eid Safari in Kenya",
+      "date": "Fri, 01 Jan 2027 13:24:48 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_safari-256-1024x683.jpg"
+     },
+     {
+      "title": "How to Spend 12 Days on Safari in Kenya, From Samburu to Amboseli",
+      "date": "Fri, 01 Jan 2027 12:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_safari-8-1024x683.jpg"
+     },
      {
       "title": "Elephants Under Kilimanjaro, Then Lava and Springs: Planning an Amboseli and Tsavo Safari ",
       "date": "Fri, 01 Jan 2027 05:24:38 +0000",
@@ -833,16 +848,6 @@
       "title": "How to Climb Mount Kenya and Then Go on Safari in the Masai Mara",
       "date": "Thu, 31 Dec 2026 11:25:08 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2025/11/DSC_1572-1024x683.jpg"
-     },
-     {
-      "title": "What a Luxury Kenya Safari Really Costs When You Step Up From Mid-Range Camps",
-      "date": "Thu, 31 Dec 2026 09:24:34 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/11/divulge-adventures-safari-2-1024x681.jpg"
-     },
-     {
-      "title": "Torn Between Kenya and South Africa? How Wildlife, Flights and Costs Compare for a Week on",
-      "date": "Thu, 31 Dec 2026 08:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/02/Ghost-of-Giza-1024x683.jpg"
      }
     ]
    },
@@ -933,6 +938,23 @@
       "title": "Kenya Safari Holidays From the UK: Pick the Length First, Then the School Holiday",
       "date": "Wed, 25 Nov 2026 08:00:00 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_safari-17-1024x683.jpg"
+     }
+    ]
+   },
+   {
+    "url": "https://divulgeadventures.com/tag/kenya-safari-itinerary/feed/",
+    "status": 200,
+    "content_type": "application/rss+xml; charset=UTF-8",
+    "starts_with": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\"\n\txmlns:content=\"http://purl.org/rss/1.0/modules/content/\"\n\txmln",
+    "xml_ok": true,
+    "items": 1,
+    "items_with_image": 1,
+    "newest": "Fri, 01 Jan 2027 12:00:00 +0000",
+    "sample": [
+     {
+      "title": "How to Spend 12 Days on Safari in Kenya, From Samburu to Amboseli",
+      "date": "Fri, 01 Jan 2027 12:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_safari-8-1024x683.jpg"
      }
     ]
    },
@@ -2505,6 +2527,7 @@
    "easter-safari",
    "educational-tours",
    "educational-travel",
+   "eid-holiday",
    "elephants",
    "entry-requirements",
    "etosha",
@@ -2542,6 +2565,7 @@
    "group-travel",
    "grumeti-river",
    "guided-safari",
+   "halal-safari",
    "halal-travel",
    "half-term",
    "hells-gate",
@@ -2551,7 +2575,6 @@
    "honeymoon-safari",
    "horse-riding-safari",
    "hot-air-balloon",
-   "hot-springs",
    "incentive-travel",
    "india",
    "india-travel",
@@ -2597,6 +2620,7 @@
    "kenya-safari-cost",
    "kenya-safari-dmc",
    "kenya-safari-holidays",
+   "kenya-safari-itinerary",
    "kenya-safari-lodges",
    "kenya-safari-packages",
    "kenya-safari-planning",
