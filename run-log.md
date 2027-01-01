@@ -4,6 +4,12 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2027-01-01 20:15 Trip Optimiser
+- Trip queue finished: no rows with status `todo` left in TRIP_QUEUE.md. No trip files written or changed.
+- Price tiers: paused, no new trips (highest trip ID in site-data/trips.json is 16419).
+- Owner to decide: the queue has been empty since the 09:20 run; add rows to TRIP_QUEUE.md or pause this scheduled task.
+- Could not open: none.
+
 ## 2027-01-01 18:48 | Refresh
 - "Is Lake Bogoria Still Worth the Drive? Hot Springs, Flamingos and Fees Today" https://divulgeadventures.com/lake-bogoria-geysers-flamingos-rift-valley/ (SEO title "Lake Bogoria Guide: Best Time, Fees and 5 Safety Rules"; focus keyword "lake bogoria"). Kenya, Destination Tips. Review score 9; validate.py PASS (about 2,700 words). REFRESH_QUEUE row done; Kakamega link moved to /kakamega-forest/.
 - New: "lake bogoria" in title, first sentence and H2s; entry-fee table (about US$50 non-resident adult, US$20 child, KES 500 citizen, checked January 2027); drive from Nairobi/Nakuru; month table; 5 hot spring safety rules; geyser and flooding update (Daily Nation warden figures, NASA, KWS July 2026 flamingo census); links the 15 Day Kenya Birding and Wildlife Safari (US$5,140), 17 Day Samburu Birding (US$6,340) and 9 Day Rift Valley Birding (US$3,280). Field note: holiday supplements.
