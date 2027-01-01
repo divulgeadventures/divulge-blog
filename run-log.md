@@ -4,6 +4,12 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2027-01-01 14:15 Trip Optimiser
+- Trip queue finished: no rows with status `todo` left in TRIP_QUEUE.md. No trip files written or changed.
+- Price tiers: paused, no new trips (highest trip ID in site-data/trips.json is 16419).
+- Owner to decide: the queue is still empty (same as the 09:20 run); add rows to TRIP_QUEUE.md (e.g. the new trips 16417 and 16419) or pause this scheduled task.
+- Could not open: none.
+
 ## 2027-01-01 13:55 | Market agent fr-it-es
 - "How to Spend 12 Days on Safari in Kenya, From Samburu to Amboseli" https://divulgeadventures.com/12-day-kenya-safari/ (SEO title "12 Day Kenya Safari: Five Great Parks in the Right Order"; queue row 37, keyword refined to "12 day kenya safari" like the 9 and 14 day posts). Status publish, scheduled 2027-01-01 15:00 +03:00; review score 8; validate.py PASS (about 2,750 words). US$ only.
 - Route: Nairobi 1, Samburu 2, Ol Pejeta 2, Nakuru 1, Masai Mara 3, Amboseli 2 nights, one Mara-Amboseli flight. We sell no 12 day Kenya-only trip, so the post links the 10 Day Amboseli, Nakuru and Masai Mara (from US$3,015, paragraph 1) and the 11 Day Special Five and Big Five (US$4,435), plus the 9 Day fly-in and the 12 Day Kenya and Tanzania trips, and says a 12 day version is quoted. OWNER IDEA: a fixed "12 Day Kenya Safari" trip page would give this post a page to book. Fees: KWS schedule, Ol Pejeta tariff, Narok County (checked December 2026); Samburu fee and Samburu-Mara flights from field notes. FR/IT/ES titles and meta added (to paste).
