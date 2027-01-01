@@ -1,5 +1,6 @@
 # US & Canada market agent reports (newest first)
 
+2027-01-01: https://divulgeadventures.com/amboseli-and-tsavo-safari/ (amboseli and tsavo), score 9
 2026-12-31: https://divulgeadventures.com/first-tanzania-safari/ (first tanzania safari), score 9
 2026-12-29: https://divulgeadventures.com/samburu-and-masai-mara-itinerary/ (samburu and masai mara itinerary), score 9
 2026-12-27: https://divulgeadventures.com/9-day-kenya-safari/ (9 day kenya safari), score 9

@@ -1962,3 +1962,8 @@ Format: YYYY-MM-DD | image URL | slug
 2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2025/11/4020-x-3125divulge_adventures_1-1-scaled.jpg | kenya-group-tour-from-india
 2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2026/10/large-herd-of-wildebeest-crossing-a-river-during-the-migration.jpg | kenya-group-tour-from-india
 2026-12-31 | https://divulgeadventures.com/wp-content/uploads/2025/11/divulge_adventures_safari-31-4-scaled.jpg | kenya-group-tour-from-india
+2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2026/01/tsavo-west-national-park-kenya.jpg | amboseli-and-tsavo-safari
+2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2026/10/elephants-grazing-below-mount-kilimanjaro-in-amboseli.jpg | amboseli-and-tsavo-safari
+2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2026/01/Tsavo-West-National-Park.jpg | amboseli-and-tsavo-safari
+2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2026/01/DSC_0966-scaled.jpg | amboseli-and-tsavo-safari
+2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2026/10/elephant-family-with-young-below-kilimanjaro.jpg | amboseli-and-tsavo-safari

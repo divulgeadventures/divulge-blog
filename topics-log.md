@@ -362,3 +362,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2026-12-31 | REFRESH | Safari Planning Tips | kenya fly-in safari | kenya-fly-in-safari
 2026-12-31 | MARKET fr-it-es | Safari Planning Tips | mount kenya and masai mara | mount-kenya-and-masai-mara
 2026-12-31 | MARKET asia-gulf | Safari Planning Tips | kenya group tour from india | kenya-group-tour-from-india
+2027-01-01 | MARKET us-canada | Safari Planning Tips | amboseli and tsavo | amboseli-and-tsavo-safari

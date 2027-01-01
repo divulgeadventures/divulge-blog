@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2027-01-01 07:38 | Market agent us-canada
+- Post: "Elephants Under Kilimanjaro, Then Lava and Springs: Planning an Amboseli and Tsavo Safari From the US" https://divulgeadventures.com/amboseli-and-tsavo-safari/ (queue row 29; focus keyword refined to "amboseli and tsavo"; SEO title "Amboseli and Tsavo Safari: The Best 11 Day Route"). Status publish, scheduled 2027-01-01 08:00 Nairobi, review score 9, about 2,760 words, passes validate.py.
+- Trips: 11 Day Kenya Special Five and Big Five (US$4,435 / 6,490 / 9,730; in paragraph 2 with the quote link), 14 Day Southern Kenya Birding (US$4,690), 7 Day Tsavo and Watamu (US$1,610). Facts reused from December 2026 checks (official pages could not be re-opened today): KWS fees US$90 Amboseli, US$80 each Tsavo, packages US$150 and US$215; Tsavo West 9,065 km2; Kenya Airways JFK nonstop; Kenya eTA from US$30; State Department Level 3 since 19 Oct 2026. Field note: 2026-12-21 holiday supplements.
+- Images: 5 owner photos (featured Tsavo West elephant 2048x1366 + 4 body, 1200 px+), none used in today's tsavo-east-vs-tsavo-west post; 0 Unsplash (connector failed to connect); no captions or credits. All Amboseli/Tsavo owner photos were used in the last 14 days; OWNER: more full-size Tsavo West and Amboseli photos would help.
+- Queue: row 28 (mount kenya climb and safari) skipped, overlaps /mount-kenya-and-masai-mara/ (31 Dec); 6 rows added (31-36). Catch-up: none owed (31 Dec has its entry; 30 Dec is even). Indexing brake: 28 Dec gsc-weekly report has no indexing warning. Credits: none in posts/market-*.json; validate.py already rejects them. Next row: 30, tanzania safari with teenagers.
+- Could not open: kws.go.ke fee PDF and travel.state.gov Kenya advisory (fetch permission not answered), flightsfrom.com JFK-NBO (client error).
+
 ## 2026-12-31 20:15 Trip Optimiser
 - Trip queue finished: no rows with status `todo` left in TRIP_QUEUE.md. No trip files written or changed.
 - Price tiers: paused, no new trips (highest trip ID in site-data/trips.json is 14877).
