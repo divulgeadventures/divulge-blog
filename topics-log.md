@@ -366,3 +366,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2027-01-01 | Tanzania TZ-031 | Great Migration & River Crossing | grumeti river crossing | grumeti-river-crossing
 2027-01-01 | MARKET uk-ie-au-nz | Safari Planning Tips | northern vs southern tanzania safari | northern-vs-southern-tanzania-safari
 2027-01-01 | MARKET dach-nl-be | Safari Planning Tips | serengeti and ngorongoro itinerary | serengeti-and-ngorongoro-itinerary
+2027-01-01 | MARKET fr-it-es | Safari Planning Tips | 12 day kenya safari | 12-day-kenya-safari

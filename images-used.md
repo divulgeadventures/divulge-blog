@@ -1984,3 +1984,8 @@ Format: YYYY-MM-DD | image URL | slug
 2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2026/10/tanzania-park-fees.jpg | serengeti-and-ngorongoro-itinerary
 2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2026/12/tanzania-safari-holidays.jpg | serengeti-and-ngorongoro-itinerary
 2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2026/10/tanzania-visa.jpg | serengeti-and-ngorongoro-itinerary
+2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2025/12/divulge_adventures_safari-8.jpg | 12-day-kenya-safari
+2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2026/10/african-safari-kenya.jpg | 12-day-kenya-safari
+2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2026/10/giraffe-feeding-on-tree-tops-in-samburu-scaled.webp | 12-day-kenya-safari
+2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2026/11/lake-bogoria-geysers-flamingos-rift-valley.jpg | 12-day-kenya-safari
+2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2026/10/marabou-stork-and-vulture-at-a-wildebeest-carcass-by-the-mara-river.jpg | 12-day-kenya-safari

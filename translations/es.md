@@ -75,3 +75,7 @@ Paste each into GTranslate's editor on the /es/ page, then change "to paste" to 
 ### /es/mount-kenya-and-masai-mara/ (2026-12-31) | status: to paste
 - Title (max 60 characters): Safari Kenia: Monte Kenia y Masai Mara en 8 o 10 días
 - Meta description (max 155 characters): Viaje a Kenia: sube al Monte Kenia y haz un safari en el Masai Mara en 8 o 10 días. Precios, tasas, mejores meses y vuelos desde España.
+
+### /es/12-day-kenya-safari/ (2027-01-01) | status: to paste
+- Title (max 60 characters): Safari Kenia 12 días: cinco parques en el orden correcto
+- Meta description (max 155 characters): Viaje a Kenia de 12 días: Samburu, Ol Pejeta, Nakuru, Masai Mara y Amboseli día a día, con precios, tasas de los parques y vuelos desde España.

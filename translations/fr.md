@@ -141,3 +141,7 @@ Paste each into GTranslate's editor on the /fr/ page, then change "to paste" to 
 ### /fr/mount-kenya-and-masai-mara/ (2026-12-31) | status: to paste
 - Title (max 60 characters): Safari kenya : Mont Kenya et Masai Mara en 8 ou 10 jours
 - Meta description (max 155 characters): Circuit kenya : ascension du Mont Kenya puis safari au Masai Mara en 8 ou 10 jours. Prix, droits d'entrée, meilleurs mois et vols depuis Paris.
+
+### /fr/12-day-kenya-safari/ (2027-01-01) | status: to paste
+- Title (max 60 characters): Safari kenya 12 jours : cinq parcs dans le bon ordre
+- Meta description (max 155 characters): Circuit kenya de 12 jours : Samburu, Ol Pejeta, Nakuru, Masai Mara et Amboseli jour par jour, avec prix, droits d'entrée et vols depuis Paris.

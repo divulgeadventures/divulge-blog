@@ -71,3 +71,7 @@ Paste each into GTranslate's editor on the /it/ page, then change "to paste" to 
 ### /it/mount-kenya-and-masai-mara/ (2026-12-31) | status: to paste
 - Title (max 60 characters): Safari Kenya: Monte Kenya e Masai Mara in 8 o 10 giorni
 - Meta description (max 155 characters): Trekking sul Monte Kenya e safari nel Masai Mara in 8 o 10 giorni: itinerari, prezzi, tasse dei parchi, mesi migliori e voli dall'Italia.
+
+### /it/12-day-kenya-safari/ (2027-01-01) | status: to paste
+- Title (max 60 characters): Viaggio Kenya safari 12 giorni: cinque parchi in ordine
+- Meta description (max 155 characters): Safari in Kenya di 12 giorni: Samburu, Ol Pejeta, Nakuru, Masai Mara e Amboseli giorno per giorno, con prezzi, tasse dei parchi e voli dall'Italia.
