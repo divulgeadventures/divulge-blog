@@ -1,5 +1,5 @@
 {
- "checked_at_utc": "2026-12-31 18:23",
+ "checked_at_utc": "2027-01-01 10:24",
  "feeds": {
   "divulge": [
    {
@@ -10,32 +10,32 @@
     "xml_ok": true,
     "items": 9,
     "items_with_image": 9,
-    "newest": "Thu, 31 Dec 2026 13:25:41 +0000",
+    "newest": "Fri, 01 Jan 2027 09:24:24 +0000",
     "sample": [
+     {
+      "title": "Serengeti and Ngorongoro in Five Days: Which Nights Go Where, and What the Trip Costs",
+      "date": "Fri, 01 Jan 2027 09:24:24 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/best-serengeti-camps-2-1024x684.jpg"
+     },
+     {
+      "title": "Busy Serengeti or Quiet Ruaha? How to Choose Between Tanzania’s North and South",
+      "date": "Fri, 01 Jan 2027 08:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/best-serengeti-camps-7-1024x684.jpg"
+     },
+     {
+      "title": "How to Time the Grumeti River Crossing in the Serengeti’s Western Corridor",
+      "date": "Fri, 01 Jan 2027 07:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2025/11/5563-x-3708divulge_adventures-1024x683.jpg"
+     },
+     {
+      "title": "Elephants Under Kilimanjaro, Then Lava and Springs: Planning an Amboseli and Tsavo Safari ",
+      "date": "Fri, 01 Jan 2027 05:24:38 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/01/tsavo-west-national-park-kenya-1024x683.jpg"
+     },
      {
       "title": "Planning a Kenya Group Tour From India for Your Family, Friends or Society",
       "date": "Thu, 31 Dec 2026 13:25:41 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2025/11/4527-x-2741divulge_adventures_1-5-1024x679.jpg"
-     },
-     {
-      "title": "How to Climb Mount Kenya and Then Go on Safari in the Masai Mara",
-      "date": "Thu, 31 Dec 2026 11:25:08 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2025/11/DSC_1572-1024x683.jpg"
-     },
-     {
-      "title": "What a Luxury Kenya Safari Really Costs When You Step Up From Mid-Range Camps",
-      "date": "Thu, 31 Dec 2026 09:24:34 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/11/divulge-adventures-safari-2-1024x681.jpg"
-     },
-     {
-      "title": "Torn Between Kenya and South Africa? How Wildlife, Flights and Costs Compare for a Week on",
-      "date": "Thu, 31 Dec 2026 08:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/02/Ghost-of-Giza-1024x683.jpg"
-     },
-     {
-      "title": "Tented Camp vs Lodge in Kenya, Decided by Sleep, Budget and Who Travels With You",
-      "date": "Thu, 31 Dec 2026 07:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/05/masai-mara-accommodations-angama-mara-premium-lodge-3-1-1024x683.jpg"
      }
     ]
    },
@@ -121,8 +121,13 @@
     "xml_ok": true,
     "items": 9,
     "items_with_image": 9,
-    "newest": "Mon, 28 Dec 2026 13:40:00 +0000",
+    "newest": "Fri, 01 Jan 2027 07:00:00 +0000",
     "sample": [
+     {
+      "title": "How to Time the Grumeti River Crossing in the Serengeti’s Western Corridor",
+      "date": "Fri, 01 Jan 2027 07:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2025/11/5563-x-3708divulge_adventures-1024x683.jpg"
+     },
      {
       "title": "Great Migration Groups for Tour Operators, Month by Month",
       "date": "Mon, 28 Dec 2026 13:40:00 +0000",
@@ -142,11 +147,6 @@
       "title": "Calving Season and Beyond: Tanzania in February and March",
       "date": "Mon, 21 Dec 2026 19:41:15 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2026/12/tanzania-safari-in-february-and-march-1024x682.jpg"
-     },
-     {
-      "title": "School Holidays and the Mara River: Timing Your Great Migration Trip From Britain and Irel",
-      "date": "Mon, 21 Dec 2026 08:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/12/kenya-safari-in-august-1024x682.jpg"
      }
     ]
    },
@@ -158,8 +158,23 @@
     "xml_ok": true,
     "items": 9,
     "items_with_image": 9,
-    "newest": "Thu, 31 Dec 2026 13:25:41 +0000",
+    "newest": "Fri, 01 Jan 2027 09:24:24 +0000",
     "sample": [
+     {
+      "title": "Serengeti and Ngorongoro in Five Days: Which Nights Go Where, and What the Trip Costs",
+      "date": "Fri, 01 Jan 2027 09:24:24 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/best-serengeti-camps-2-1024x684.jpg"
+     },
+     {
+      "title": "Busy Serengeti or Quiet Ruaha? How to Choose Between Tanzania’s North and South",
+      "date": "Fri, 01 Jan 2027 08:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/best-serengeti-camps-7-1024x684.jpg"
+     },
+     {
+      "title": "Elephants Under Kilimanjaro, Then Lava and Springs: Planning an Amboseli and Tsavo Safari ",
+      "date": "Fri, 01 Jan 2027 05:24:38 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/01/tsavo-west-national-park-kenya-1024x683.jpg"
+     },
      {
       "title": "Planning a Kenya Group Tour From India for Your Family, Friends or Society",
       "date": "Thu, 31 Dec 2026 13:25:41 +0000",
@@ -169,21 +184,6 @@
       "title": "How to Climb Mount Kenya and Then Go on Safari in the Masai Mara",
       "date": "Thu, 31 Dec 2026 11:25:08 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2025/11/DSC_1572-1024x683.jpg"
-     },
-     {
-      "title": "What a Luxury Kenya Safari Really Costs When You Step Up From Mid-Range Camps",
-      "date": "Thu, 31 Dec 2026 09:24:34 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/11/divulge-adventures-safari-2-1024x681.jpg"
-     },
-     {
-      "title": "Torn Between Kenya and South Africa? How Wildlife, Flights and Costs Compare for a Week on",
-      "date": "Thu, 31 Dec 2026 08:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/02/Ghost-of-Giza-1024x683.jpg"
-     },
-     {
-      "title": "Tented Camp vs Lodge in Kenya, Decided by Sleep, Budget and Who Travels With You",
-      "date": "Thu, 31 Dec 2026 07:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/05/masai-mara-accommodations-angama-mara-premium-lodge-3-1-1024x683.jpg"
      }
     ]
    },
@@ -377,8 +377,13 @@
     "xml_ok": true,
     "items": 9,
     "items_with_image": 9,
-    "newest": "Thu, 31 Dec 2026 13:25:41 +0000",
+    "newest": "Fri, 01 Jan 2027 05:24:38 +0000",
     "sample": [
+     {
+      "title": "Elephants Under Kilimanjaro, Then Lava and Springs: Planning an Amboseli and Tsavo Safari ",
+      "date": "Fri, 01 Jan 2027 05:24:38 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/01/tsavo-west-national-park-kenya-1024x683.jpg"
+     },
      {
       "title": "Planning a Kenya Group Tour From India for Your Family, Friends or Society",
       "date": "Thu, 31 Dec 2026 13:25:41 +0000",
@@ -398,11 +403,6 @@
       "title": "Torn Between Kenya and South Africa? How Wildlife, Flights and Costs Compare for a Week on",
       "date": "Thu, 31 Dec 2026 08:00:00 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2026/02/Ghost-of-Giza-1024x683.jpg"
-     },
-     {
-      "title": "Tented Camp vs Lodge in Kenya, Decided by Sleep, Budget and Who Travels With You",
-      "date": "Thu, 31 Dec 2026 07:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/05/masai-mara-accommodations-angama-mara-premium-lodge-3-1-1024x683.jpg"
      }
     ]
    },
@@ -742,6 +742,23 @@
     ]
    },
    {
+    "url": "https://divulgeadventures.com/tag/kenya-itinerary/feed/",
+    "status": 200,
+    "content_type": "application/rss+xml; charset=UTF-8",
+    "starts_with": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\"\n\txmlns:content=\"http://purl.org/rss/1.0/modules/content/\"\n\txmln",
+    "xml_ok": true,
+    "items": 1,
+    "items_with_image": 1,
+    "newest": "Fri, 01 Jan 2027 05:24:38 +0000",
+    "sample": [
+     {
+      "title": "Elephants Under Kilimanjaro, Then Lava and Springs: Planning an Amboseli and Tsavo Safari ",
+      "date": "Fri, 01 Jan 2027 05:24:38 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/01/tsavo-west-national-park-kenya-1024x683.jpg"
+     }
+    ]
+   },
+   {
     "url": "https://divulgeadventures.com/tag/kenya-national-parks/feed/",
     "status": 200,
     "content_type": "application/rss+xml; charset=UTF-8",
@@ -800,8 +817,13 @@
     "xml_ok": true,
     "items": 9,
     "items_with_image": 9,
-    "newest": "Thu, 31 Dec 2026 13:25:41 +0000",
+    "newest": "Fri, 01 Jan 2027 05:24:38 +0000",
     "sample": [
+     {
+      "title": "Elephants Under Kilimanjaro, Then Lava and Springs: Planning an Amboseli and Tsavo Safari ",
+      "date": "Fri, 01 Jan 2027 05:24:38 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/01/tsavo-west-national-park-kenya-1024x683.jpg"
+     },
      {
       "title": "Planning a Kenya Group Tour From India for Your Family, Friends or Society",
       "date": "Thu, 31 Dec 2026 13:25:41 +0000",
@@ -821,11 +843,6 @@
       "title": "Torn Between Kenya and South Africa? How Wildlife, Flights and Costs Compare for a Week on",
       "date": "Thu, 31 Dec 2026 08:00:00 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2026/02/Ghost-of-Giza-1024x683.jpg"
-     },
-     {
-      "title": "Tented Camp vs Lodge in Kenya, Decided by Sleep, Budget and Who Travels With You",
-      "date": "Thu, 31 Dec 2026 07:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/05/masai-mara-accommodations-angama-mara-premium-lodge-3-1-1024x683.jpg"
      }
     ]
    },
@@ -1500,9 +1517,24 @@
     "starts_with": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\"\n\txmlns:content=\"http://purl.org/rss/1.0/modules/content/\"\n\txmln",
     "xml_ok": true,
     "items": 9,
-    "items_with_image": 8,
-    "newest": "Thu, 31 Dec 2026 05:24:29 +0000",
+    "items_with_image": 9,
+    "newest": "Fri, 01 Jan 2027 09:24:24 +0000",
     "sample": [
+     {
+      "title": "Serengeti and Ngorongoro in Five Days: Which Nights Go Where, and What the Trip Costs",
+      "date": "Fri, 01 Jan 2027 09:24:24 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/best-serengeti-camps-2-1024x684.jpg"
+     },
+     {
+      "title": "Busy Serengeti or Quiet Ruaha? How to Choose Between Tanzania’s North and South",
+      "date": "Fri, 01 Jan 2027 08:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/best-serengeti-camps-7-1024x684.jpg"
+     },
+     {
+      "title": "How to Time the Grumeti River Crossing in the Serengeti’s Western Corridor",
+      "date": "Fri, 01 Jan 2027 07:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2025/11/5563-x-3708divulge_adventures-1024x683.jpg"
+     },
      {
       "title": "Planning Your First Tanzania Safari From the US, One Decision at a Time",
       "date": "Thu, 31 Dec 2026 05:24:29 +0000",
@@ -1512,21 +1544,6 @@
       "title": "What a Day in the Ngorongoro Crater Really Costs, and Why Your Group Size Matters Most",
       "date": "Tue, 29 Dec 2026 11:25:23 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/tanzania-northern-circuit-itinerary-1024x683.jpg"
-     },
-     {
-      "title": "Is a Tanzania Safari Ever Truly All Inclusive? What Our Prices Cover",
-      "date": "Tue, 29 Dec 2026 09:24:32 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/01/6000-x-4000divulge_adventures-25-1024x683.jpg"
-     },
-     {
-      "title": "Book a Peak-Season Safari About a Year Ahead, and a Green-Season Trip in Three Months",
-      "date": "Tue, 29 Dec 2026 08:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/01/divulge-adventures-safari-3-1024x681.jpg"
-     },
-     {
-      "title": "Do You Pay a Travel Agent Fee on an African Safari? How Agent Pricing Works",
-      "date": "Mon, 28 Dec 2026 13:55:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/africa-group-safaris-divulge-adventures-4-1024x681.jpg"
      }
     ]
    },
@@ -1674,8 +1691,18 @@
     "xml_ok": true,
     "items": 9,
     "items_with_image": 9,
-    "newest": "Thu, 31 Dec 2026 05:24:29 +0000",
+    "newest": "Fri, 01 Jan 2027 09:24:24 +0000",
     "sample": [
+     {
+      "title": "Serengeti and Ngorongoro in Five Days: Which Nights Go Where, and What the Trip Costs",
+      "date": "Fri, 01 Jan 2027 09:24:24 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/best-serengeti-camps-2-1024x684.jpg"
+     },
+     {
+      "title": "Busy Serengeti or Quiet Ruaha? How to Choose Between Tanzania’s North and South",
+      "date": "Fri, 01 Jan 2027 08:00:00 +0000",
+      "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/best-serengeti-camps-7-1024x684.jpg"
+     },
      {
       "title": "Planning Your First Tanzania Safari From the US, One Decision at a Time",
       "date": "Thu, 31 Dec 2026 05:24:29 +0000",
@@ -1690,16 +1717,6 @@
       "title": "Living in the UAE? Your Tanzania Safari Is One Connection and Five Days Away",
       "date": "Sun, 27 Dec 2026 16:00:00 +0000",
       "image": "https://divulgeadventures.com/wp-content/uploads/2026/12/safari-lodges-that-accept-toddlers-1024x682.jpg"
-     },
-     {
-      "title": "Should You Stay on Zanzibar’s North or East Coast After a Tanzania Safari?",
-      "date": "Sun, 27 Dec 2026 13:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/07/zanzibar-beach-holidays-1024x594.jpg"
-     },
-     {
-      "title": "How Two People Can Plan a Tanzania Safari That Feels Like Their Own Trip",
-      "date": "Sun, 27 Dec 2026 12:00:00 +0000",
-      "image": "https://divulgeadventures.com/wp-content/uploads/2026/10/male-lion-on-a-rock-in-the-serengeti-1024x683.jpg"
      }
     ]
    },
@@ -2030,8 +2047,18 @@
     "xml_ok": true,
     "items": 10,
     "items_with_image": 10,
-    "newest": "Thu, 31 Dec 2026 10:00:51 +0000",
+    "newest": "Fri, 01 Jan 2027 10:00:24 +0000",
     "sample": [
+     {
+      "title": "Merino Wool for Hiking: Is It Worth It on Kenyan and Tanzanian Trails?",
+      "date": "Fri, 01 Jan 2027 10:00:24 +0000",
+      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/07/WhatsApp-Image-2026-04-14-at-10.41.25-1020x1024.jpeg"
+     },
+     {
+      "title": "Castle Forest, Mt Kenya: How to Visit, the Walk to Kamweti Falls and What to Pack",
+      "date": "Fri, 01 Jan 2027 09:00:35 +0000",
+      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/12/Castle-Forest-and-Kamweti-Falls-1024x576.jpg"
+     },
      {
       "title": "Sun Hat vs Cap for Hiking: Which One Should You Wear on Open Trails?",
       "date": "Thu, 31 Dec 2026 10:00:51 +0000",
@@ -2046,16 +2073,6 @@
       "title": "Compression Shorts for Hiking: Do You Need Them, and Which Pair Works?",
       "date": "Wed, 30 Dec 2026 10:31:05 +0000",
       "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/11/a-hiker-standing-on-top-of-a-bare-dirt-hill-like-the-loose-summits-of--1024x683.jpg"
-     },
-     {
-      "title": "Shira Plateau: How to Walk Kilimanjaro’s High Western Moorland in a Day",
-      "date": "Wed, 30 Dec 2026 10:30:59 +0000",
-      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/07/dirt-path-through-scrub-towards-kilimanjaro-on-the-rongai-route-the-st-1024x681.jpg"
-     },
-     {
-      "title": "Lightweight Hiking Boots: When Going Light Is Right, and When It Is Not",
-      "date": "Tue, 29 Dec 2026 10:00:22 +0000",
-      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/07/brown-leather-hiking-boots-standing-on-rock-the-type-of-terrain-the-lo-1024x683.jpg"
      }
     ]
    },
@@ -2067,8 +2084,13 @@
     "xml_ok": true,
     "items": 10,
     "items_with_image": 10,
-    "newest": "Thu, 31 Dec 2026 10:00:51 +0000",
+    "newest": "Fri, 01 Jan 2027 10:00:24 +0000",
     "sample": [
+     {
+      "title": "Merino Wool for Hiking: Is It Worth It on Kenyan and Tanzanian Trails?",
+      "date": "Fri, 01 Jan 2027 10:00:24 +0000",
+      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/07/WhatsApp-Image-2026-04-14-at-10.41.25-1020x1024.jpeg"
+     },
      {
       "title": "Sun Hat vs Cap for Hiking: Which One Should You Wear on Open Trails?",
       "date": "Thu, 31 Dec 2026 10:00:51 +0000",
@@ -2088,11 +2110,6 @@
       "title": "Rucksack vs Backpack: Which One Do You Need for Hiking?",
       "date": "Mon, 28 Dec 2026 10:05:39 +0000",
       "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/10/brown-hiking-backpack-resting-on-a-grassy-hillside-ready-for-the-next--1024x768.jpg"
-     },
-     {
-      "title": "Travel Pillow Guide: How to Choose One for Buses, Camping and Long Trips",
-      "date": "Sun, 27 Dec 2026 11:30:28 +0000",
-      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/12/Quality-Ultralight-Inflatable-Camping-Pillow.jpeg"
      }
     ]
    },
@@ -2141,8 +2158,13 @@
     "xml_ok": true,
     "items": 10,
     "items_with_image": 10,
-    "newest": "Thu, 31 Dec 2026 10:00:44 +0000",
+    "newest": "Fri, 01 Jan 2027 09:00:35 +0000",
     "sample": [
+     {
+      "title": "Castle Forest, Mt Kenya: How to Visit, the Walk to Kamweti Falls and What to Pack",
+      "date": "Fri, 01 Jan 2027 09:00:35 +0000",
+      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/12/Castle-Forest-and-Kamweti-Falls-1024x576.jpg"
+     },
      {
       "title": "When to Climb Kilimanjaro: Month-by-Month Weather, Crowds and Full Moon Dates",
       "date": "Thu, 31 Dec 2026 10:00:44 +0000",
@@ -2162,11 +2184,6 @@
       "title": "Mt Kipipiri: A Hiker’s Guide to the Quiet Mountain Beside the Aberdares",
       "date": "Mon, 28 Dec 2026 09:00:45 +0000",
       "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/12/Mt-Kipipiri-Hike-1024x664.jpeg"
-     },
-     {
-      "title": "Aberdare National Park: A Hiker’s Guide to Trails, Fees and Gates",
-      "date": "Sun, 27 Dec 2026 10:00:21 +0000",
-      "image": "https://hikingoutdoorhub.com/wp-content/uploads/2026/07/hiking-nairobi-kenya-9-1024x682.jpeg"
      }
     ]
    },
@@ -2523,6 +2540,7 @@
    "group-safari",
    "group-safaris",
    "group-travel",
+   "grumeti-river",
    "guided-safari",
    "halal-travel",
    "half-term",
@@ -2569,6 +2587,7 @@
    "kenya-fly-in-safari",
    "kenya-group-safari",
    "kenya-honeymoon",
+   "kenya-itinerary",
    "kenya-national-parks",
    "kenya-park-fees",
    "kenya-primates",
@@ -2860,6 +2879,7 @@
    "watamu",
    "wellness-retreat",
    "wellness-travel",
+   "western-corridor",
    "western-kenya",
    "western-tanzania",
    "whale-sharks",
@@ -2922,6 +2942,7 @@
    "camping-tent",
    "canoeing",
    "canopy-walk",
+   "castle-forest",
    "caves-in-kenya",
    "chafing",
    "cherangani-hills",
@@ -2981,6 +3002,7 @@
    "hiking-clothes-kenya",
    "hiking-clothing",
    "hiking-clothing-nairobi",
+   "hiking-fabrics",
    "hiking-footwear",
    "hiking-footwear-kenya",
    "hiking-for-beginners",
@@ -3024,6 +3046,7 @@
    "kajiado",
    "kakamega-forest",
    "kamelogon",
+   "kamweti-falls",
    "karen",
    "karrimor",
    "karura-forest",
@@ -3044,6 +3067,7 @@
    "kilimanjaro-packing",
    "kilimanjaro-routes",
    "kilimanjaro-weather",
+   "kirinyaga",
    "kitum-cave",
    "knee-pain-hiking",
    "koitobos",
@@ -3091,6 +3115,7 @@
    "mt-kenya-camping",
    "mt-kenya-climb",
    "mt-kenya-foothills",
+   "mt-kenya-forest",
    "mt-kenya-gear",
    "mt-kenya-hikes",
    "mt-kenya-park-fees",
@@ -3214,6 +3239,7 @@
    "walking-stick",
    "warm-hats",
    "waterfall-chasing",
+   "waterfall-hikes-kenya",
    "waterfalls-in-kenya",
    "waterproof-boots",
    "waterproof-hiking-boots",
