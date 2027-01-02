@@ -2000,3 +2000,9 @@ Format: YYYY-MM-DD | image URL | slug
 2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2026/10/flamingos-taking-flight-over-lake-nakuru-kenya.jpg | lake-bogoria-geysers-flamingos-rift-valley
 2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2025/12/IMG_7362-scaled.jpg | lake-bogoria-geysers-flamingos-rift-valley
 2027-01-01 | https://divulgeadventures.com/wp-content/uploads/2026/11/lake-nakuru-safari-guide.jpg | lake-bogoria-geysers-flamingos-rift-valley
+2027-01-02 | https://divulgeadventures.com/wp-content/uploads/2025/11/6000-x-4000divulge_adventures-36-scaled.jpg | ol-pejeta-safari-cost
+2027-01-02 | https://divulgeadventures.com/wp-content/uploads/2025/11/divulge-adventures-Ol-Pejeta-Conservancy.jpeg | ol-pejeta-safari-cost
+2027-01-02 | https://divulgeadventures.com/wp-content/uploads/2025/11/6000-x-4000divulge_adventures-64-scaled.jpg | ol-pejeta-safari-cost
+2027-01-02 | https://divulgeadventures.com/wp-content/uploads/2025/11/Divulge-Adventures-Olpejeta-Conservancy.jpeg | ol-pejeta-safari-cost
+2027-01-02 | https://divulgeadventures.com/wp-content/uploads/2025/11/5724-x-4000divulge_adventures-scaled.jpg | ol-pejeta-safari-cost
+2027-01-02 | https://divulgeadventures.com/wp-content/uploads/2025/12/4527-x-2741divulge_adventures_1-44-scaled.jpg | ol-pejeta-safari-cost

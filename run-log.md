@@ -4,6 +4,13 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2027-01-02 08:48 | New post 2
+- "Ol Pejeta Safari Cost, Line by Line: Entry Fees, Extras and Camps" https://divulgeadventures.com/ol-pejeta-safari-cost/ (SEO title "Ol Pejeta Safari Cost: Fees, Extras and 3 Best Price Levels"). Kenya, Safari Planning Tips; LEADS FIRST group 1 cost row KE-035. Status publish, review score 8, scheduled 2027-01-02 10:00 +03:00; about 2,790 words; validate.py PASS. Numbered 2 because the pre-scheduled 2027-01-02-3 Tanzania safety post counts as one of today's files; no catch-up owed (31 Dec and 1 Jan both have 2 posts).
+- Fees and experience prices from the Ol Pejeta 2026 tariff, entry-fee page (updated Oct 2026) and 2026-2027 experiences factsheet, all checked January 2027; no 2027 tariff is published yet, so the post says rates are reconfirmed before invoicing. Links the 7 Day Special Five Ol Pejeta, Meru and Samburu Safari (US$2,915 / 4,150 / 6,100) and the 8 Days Mount Kenya Climb and Safari (US$1,950). Field notes: Samburu reserve fee, holiday supplements.
+- Skipped: KE-032 amboseli safari cost set to skip (queued as markets/queue-fr-it-es.md row 39); KE-033 hells gate and KE-034 lake nakuru cost passed over (day-trip or short-trip searches, fail the LEADS test; left todo); 8 day Kenya itinerary (KE-050) passed over as it sits between the existing 7 and 9 day posts.
+- Images: featured + 5 body, all owner photos (Ol Pejeta rhinos, Divulge vehicle with rhino, rhino memorial, northern Kenya Grevy's zebra), size-checked (1,280-2,048 px wide); 0 Unsplash (connector failed to connect). All but one were used in other posts within the last 14 days because no other Ol Pejeta photos exist. No credits.
+- Could not open: divulgeadventures.com trip pages for the 9 Day Kenya Fly-in and 7 Day Camera Club (permission request not answered; their site-data copies are empty, so neither price is quoted); olpejetaconservancy.org rhinos and our-story pages (permission request not answered); Wikivoyage Ol Pejeta page (not found).
+
 ## 2027-01-01 20:15 Trip Optimiser
 - Trip queue finished: no rows with status `todo` left in TRIP_QUEUE.md. No trip files written or changed.
 - Price tiers: paused, no new trips (highest trip ID in site-data/trips.json is 16419).
@@ -987,11 +994,3 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 ## 2026-12-23 23:40 | Market agent asia-gulf: nothing to do (duplicate run)
 - Scheduled run fired after today's asia-gulf post was already done (15:55 run: /8-day-kenya-and-tanzania-itinerary/, scheduled 16:00). No new post written.
 - Catch-up: none owed (21 Dec done; 22 Dec is an even date). Credit check: no photo credit captions in posts/market-*.json.
-
-## 2026-12-23 20:58 | Market agent us-canada: nothing to do (duplicate run)
-- Scheduled run fired at 20:55 after today's us-canada post was already done (07:55 run: /kenya-and-tanzania-safari-cost/, scheduled 09:00). No new post written.
-- Catch-up: none owed (21 Dec done; 22 Dec is an even date). Credit check: no photo credit captions in posts/market-*.json.
-
-## 2026-12-23 20:56 | Market agent fr-it-es: nothing to do (duplicate run)
-- Scheduled run fired at 20:55 after today's fr-it-es post was already done (13:50 run: /kenya-safari-and-beach-itinerary/, publish 14:00). No new post written.
-- Catch-up: none owed (21 Dec has its fr-it-es entries; 22 Dec is an even date, not scheduled). Next row: 25, "7 day tanzania safari itinerary".

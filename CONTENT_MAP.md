@@ -471,6 +471,7 @@ The original 8 clusters were moved into TOPIC_BANK.csv on 2026-10-08 (their unwr
 - https://divulgeadventures.com/kenya-vs-south-africa-safari/ (kenya vs south africa safari)
 - https://divulgeadventures.com/grumeti-river-crossing/ (grumeti river crossing)
 - https://divulgeadventures.com/northern-vs-southern-tanzania-safari/ (northern vs southern tanzania safari)
+- https://divulgeadventures.com/ol-pejeta-safari-cost/ (ol pejeta safari cost)
 
 ## Indexing brake (owner rule, 30 Nov 2026)
 
