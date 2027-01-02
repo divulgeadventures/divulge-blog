@@ -4,6 +4,11 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2027-01-02 09:15 Trip Optimiser
+- Trip queue finished: no rows with status `todo` left in TRIP_QUEUE.md. No trip files written or changed.
+- Owner to decide: the queue has been empty since the 1 Jan 09:20 run; add rows to TRIP_QUEUE.md (e.g. the new trips 16417 and 16419) or pause this scheduled task.
+- Could not open: none.
+
 ## 2027-01-02 08:48 | New post 2
 - "Ol Pejeta Safari Cost, Line by Line: Entry Fees, Extras and Camps" https://divulgeadventures.com/ol-pejeta-safari-cost/ (SEO title "Ol Pejeta Safari Cost: Fees, Extras and 3 Best Price Levels"). Kenya, Safari Planning Tips; LEADS FIRST group 1 cost row KE-035. Status publish, review score 8, scheduled 2027-01-02 10:00 +03:00; about 2,790 words; validate.py PASS. Numbered 2 because the pre-scheduled 2027-01-02-3 Tanzania safety post counts as one of today's files; no catch-up owed (31 Dec and 1 Jan both have 2 posts).
 - Fees and experience prices from the Ol Pejeta 2026 tariff, entry-fee page (updated Oct 2026) and 2026-2027 experiences factsheet, all checked January 2027; no 2027 tariff is published yet, so the post says rates are reconfirmed before invoicing. Links the 7 Day Special Five Ol Pejeta, Meru and Samburu Safari (US$2,915 / 4,150 / 6,100) and the 8 Days Mount Kenya Climb and Safari (US$1,950). Field notes: Samburu reserve fee, holiday supplements.
