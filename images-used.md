@@ -2006,3 +2006,7 @@ Format: YYYY-MM-DD | image URL | slug
 2027-01-02 | https://divulgeadventures.com/wp-content/uploads/2025/11/Divulge-Adventures-Olpejeta-Conservancy.jpeg | ol-pejeta-safari-cost
 2027-01-02 | https://divulgeadventures.com/wp-content/uploads/2025/11/5724-x-4000divulge_adventures-scaled.jpg | ol-pejeta-safari-cost
 2027-01-02 | https://divulgeadventures.com/wp-content/uploads/2025/12/4527-x-2741divulge_adventures_1-44-scaled.jpg | ol-pejeta-safari-cost
+2027-01-02 | https://divulgeadventures.com/wp-content/uploads/2026/10/green-and-blue-turaco-perched-in-a-tree.jpg | kakamega-forest
+2027-01-02 | https://divulgeadventures.com/wp-content/uploads/2026/05/black-and-white-colobus-monkey-at-karuma-falls-uganda.jpg | kakamega-forest
+2027-01-02 | https://divulgeadventures.com/wp-content/uploads/2026/10/kenya-turaco-birding-safari-hartlaubs-turaco-a-green-bird-of-east-africas-highla.jpg | kakamega-forest
+2027-01-02 | https://divulgeadventures.com/wp-content/uploads/2026/10/colourful-bird-on-a-branch-in-the-forest.jpg | kakamega-forest

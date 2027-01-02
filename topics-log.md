@@ -370,3 +370,4 @@ Format: YYYY-MM-DD | <destination> <bank id> (or cluster N before the bank) | ca
 2027-01-01 | MARKET asia-gulf | Safari Planning Tips | eid safari in kenya | eid-safari-in-kenya
 2027-01-01 | REFRESH | Destination Tips | lake bogoria | lake-bogoria-geysers-flamingos-rift-valley
 2027-01-02 | Kenya KE-035 | Safari Planning Tips | ol pejeta safari cost | ol-pejeta-safari-cost
+2027-01-02 | REFRESH | Destination Tips | kakamega forest | kakamega-forest

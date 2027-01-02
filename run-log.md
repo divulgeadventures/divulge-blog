@@ -4,6 +4,12 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2027-01-02 12:48 | Refresh
+- "Kakamega Forest on Foot: Entry Fees, Walks and Birds of Kenya's Only Rainforest" https://divulgeadventures.com/kakamega-forest/ (SEO title and meta kept from the 31 Dec CTR fix: "Kakamega Forest: Entry Fees, 5 Best Walks and When to Go"; focus keyword "kakamega forest"). Kenya, Destination Tips. Review score 9; validate.py PASS (about 2,700 words). REFRESH_QUEUE row done. Today's 2 new posts were already in place and no catch-up was owed, so this run did the refresh; the 18:48 run has nothing left to do.
+- New: H2 "Kakamega Forest entry fee" with the full KWS table (US$50/25 non-resident, US$20/10 African citizen, KES 675/350 resident, KES 500/250 East African, vehicle KES 600; cashless KWSPay/eCitizen), linked to the KWS fee PDF and park page (checked January 2027); Isecheno (KFS) fee flagged as not published online; 5-walk table to match the SEO title; biodiversity figures linked to the Key Biodiversity Areas factsheet and Magical Kenya; links the 14 Day Kenya Birding Tour (US$4,700) and 15 Day Kenya Birding and Wildlife Safari (US$5,140); dropped the 5 Day birding trip link (that trip does not visit Kakamega). Field notes: holiday supplements, guide languages. The old cannibalisation note is settled: /divulgeadventures-com-kakamega-forest/ already redirects here (CONTENT_MAP entry updated).
+- Images: 4 body images, all owner photos (2 turacos, a sunbird, colobus at Karuma Falls; alt text says where each was taken), 0 Unsplash (connector failed to connect); featured image kept; no credits. OWNER CHECK: the Kakamega-named Media Library photos (kakamega-forest-1 to -6) are all under 800 px wide, below the 1,080 px rule, so none was used; and the file "black-and-white-colobus-monkey-in-the-forest.jpg" actually shows an Asian langur, not a colobus, so it should be renamed or added to BLOCKED_IMAGES.md.
+- Could not open: NHS Fit for Travel Kenya page (site blocks automated reading); TravelHealthPro country/113 (shows Jamaica, not Kenya); BirdLife Data Zone Kakamega IBA factsheet (page data did not load).
+
 ## 2027-01-02 09:15 Trip Optimiser
 - Trip queue finished: no rows with status `todo` left in TRIP_QUEUE.md. No trip files written or changed.
 - Owner to decide: the queue has been empty since the 1 Jan 09:20 run; add rows to TRIP_QUEUE.md (e.g. the new trips 16417 and 16419) or pause this scheduled task.
@@ -990,12 +996,3 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 - Images: 4 owner (featured + 3 body), 2 Unsplash (Tarangire elephants, Ngorongoro rhinos); no credits. Links 5 matching 8-day trips with From prices.
 - Field note used: 2026-12-21 holiday supplements. Could not open: none.
 
-## 2026-12-23 21:20 | Market agent dach-nl-be (owner sprint, post 1)
-- "How to Book a Kenya Safari With a German- or Dutch-Speaking Guide" https://divulgeadventures.com/german-speaking-safari-kenya/ (SEO title "German Speaking Safari in Kenya: 6 Best Trips to Book"; queue row 16, focus keyword refined to 'german speaking safari'). Status publish, scheduled 2026-12-24 01:00 +03:00 (earlier hours taken by other market agents); review score 8; about 2,370 words.
-- Owner sprint (23 Dec 20:51): row 14 'kilimanjaro climb from germany' marked skip (LEADS: a climb, not a 4+ day safari).
-- Images: featured + 4 body, all owner photos not used since 9 Dec, 0 Unsplash; no captions or credits. Field notes: guide languages, holiday supplements. Facts reused from December 2026 checks: eTA US$30, KWS Amboseli/Nakuru US$90, Mara US$200 Jul-Dec (Narok County), euro reference rates 18 Dec. DE and NL title/meta blocks added. OWNER CHECK: the post says a German speaking safari costs the same as our English-guided trips (no language supplement); please confirm.
-- Could not open: none.
-
-## 2026-12-23 23:40 | Market agent asia-gulf: nothing to do (duplicate run)
-- Scheduled run fired after today's asia-gulf post was already done (15:55 run: /8-day-kenya-and-tanzania-itinerary/, scheduled 16:00). No new post written.
-- Catch-up: none owed (21 Dec done; 22 Dec is an even date). Credit check: no photo credit captions in posts/market-*.json.

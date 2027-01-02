@@ -154,7 +154,7 @@ The original 8 clusters were moved into TOPIC_BANK.csv on 2026-10-08 (their unwr
 
 ### Destination Tips
 - https://divulgeadventures.com/lake-bogoria-geysers-flamingos-rift-valley/ (lake bogoria)
-- https://divulgeadventures.com/divulgeadventures-com-kakamega-forest/
+- https://divulgeadventures.com/kakamega-forest/ (kakamega forest)
 - https://divulgeadventures.com/best-national-parks-in-tanzania-divulge/
 - https://divulgeadventures.com/nairobi-national-park-kenyas/
 - https://divulgeadventures.com/zanzibar-beach-holidays-extension/
