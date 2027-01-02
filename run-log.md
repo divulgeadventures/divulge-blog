@@ -4,6 +4,11 @@ Every run of the Divulge daily blog task adds a short entry at the TOP of this l
 
 ---
 
+## 2027-01-02 14:15 Trip Optimiser
+- Trip queue finished: no rows with status `todo` left in TRIP_QUEUE.md. No trip files written or changed.
+- Owner to decide: the queue has been empty since the 1 Jan 09:20 run; add rows to TRIP_QUEUE.md (e.g. the new trips 16417 and 16419) or pause this scheduled task.
+- Could not open: none.
+
 ## 2027-01-02 12:48 | Refresh
 - "Kakamega Forest on Foot: Entry Fees, Walks and Birds of Kenya's Only Rainforest" https://divulgeadventures.com/kakamega-forest/ (SEO title and meta kept from the 31 Dec CTR fix: "Kakamega Forest: Entry Fees, 5 Best Walks and When to Go"; focus keyword "kakamega forest"). Kenya, Destination Tips. Review score 9; validate.py PASS (about 2,700 words). REFRESH_QUEUE row done. Today's 2 new posts were already in place and no catch-up was owed, so this run did the refresh; the 18:48 run has nothing left to do.
 - New: H2 "Kakamega Forest entry fee" with the full KWS table (US$50/25 non-resident, US$20/10 African citizen, KES 675/350 resident, KES 500/250 East African, vehicle KES 600; cashless KWSPay/eCitizen), linked to the KWS fee PDF and park page (checked January 2027); Isecheno (KFS) fee flagged as not published online; 5-walk table to match the SEO title; biodiversity figures linked to the Key Biodiversity Areas factsheet and Magical Kenya; links the 14 Day Kenya Birding Tour (US$4,700) and 15 Day Kenya Birding and Wildlife Safari (US$5,140); dropped the 5 Day birding trip link (that trip does not visit Kakamega). Field notes: holiday supplements, guide languages. The old cannibalisation note is settled: /divulgeadventures-com-kakamega-forest/ already redirects here (CONTENT_MAP entry updated).
